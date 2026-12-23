@@ -1,0 +1,90 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:gcmd="https://gcmd.earthdata.nasa.gov/kms#" xmlns:dcterms="http://purl.org/dc/terms/" xml:base="https://gcmd.earthdata.nasa.gov/kms/concept/">
+  <gcmd:gcmd>
+    <gcmd:hits>6</gcmd:hits>
+    <gcmd:page_num>1</gcmd:page_num>
+    <gcmd:page_size>2000</gcmd:page_size>
+    <gcmd:termsOfUse>https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf</gcmd:termsOfUse>
+    <gcmd:keywordVersion>25.5</gcmd:keywordVersion>
+    <gcmd:viewer>https://gcmd.earthdata.nasa.gov/KeywordViewer/scheme/all</gcmd:viewer>
+  </gcmd:gcmd>
+  <skos:Concept rdf:about="eabd9cfd-9885-4699-be85-ce4f172eeb27">
+    <skos:broader rdf:resource="9d03a2d8-132d-49ea-95d5-6dea6d769053"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Science Associated</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Science Associated [eabd9cfd-9885-4699-be85-ce4f172eeb27,278067] - Metadata Association Type [9d03a2d8-132d-49ea-95d5-6dea6d769053,265795]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/MetadataAssociationType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="9d03a2d8-132d-49ea-95d5-6dea6d769053">
+    <skos:prefLabel xml:lang="en">Metadata Association Type</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Metadata Association Type [9d03a2d8-132d-49ea-95d5-6dea6d769053,265795] - Science Associated [eabd9cfd-9885-4699-be85-ce4f172eeb27,278067]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Metadata Association Type [9d03a2d8-132d-49ea-95d5-6dea6d769053,265795] - Parent [483744ff-530a-4ee6-be64-1c39759554b1,278055]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Metadata Association Type [9d03a2d8-132d-49ea-95d5-6dea6d769053,265795] - Input [05e2b0c3-8cc0-454f-b1d2-8423681bcfd1,278063]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Metadata Association Type [9d03a2d8-132d-49ea-95d5-6dea6d769053,265795] - Dependent [0f27cea5-08b1-4069-9c7e-9848502efcb7,278059]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Metadata Association Type [9d03a2d8-132d-49ea-95d5-6dea6d769053,265795] - Other [2992faf4-390c-42c2-bb5a-e0f868010561,278071]</skos:changeNote>
+    <skos:narrower rdf:resource="eabd9cfd-9885-4699-be85-ce4f172eeb27"/>
+    <skos:narrower rdf:resource="2992faf4-390c-42c2-bb5a-e0f868010561"/>
+    <skos:narrower rdf:resource="0f27cea5-08b1-4069-9c7e-9848502efcb7"/>
+    <skos:narrower rdf:resource="05e2b0c3-8cc0-454f-b1d2-8423681bcfd1"/>
+    <skos:narrower rdf:resource="483744ff-530a-4ee6-be64-1c39759554b1"/>
+    <dcterms:modified>2016-09-21 15:00:17.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/MetadataAssociationType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2992faf4-390c-42c2-bb5a-e0f868010561">
+    <skos:broader rdf:resource="9d03a2d8-132d-49ea-95d5-6dea6d769053"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Other</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Other [2992faf4-390c-42c2-bb5a-e0f868010561,278071] - Metadata Association Type [9d03a2d8-132d-49ea-95d5-6dea6d769053,265795]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/MetadataAssociationType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0f27cea5-08b1-4069-9c7e-9848502efcb7">
+    <skos:broader rdf:resource="9d03a2d8-132d-49ea-95d5-6dea6d769053"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Dependent</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Dependent [0f27cea5-08b1-4069-9c7e-9848502efcb7,278059] - Metadata Association Type [9d03a2d8-132d-49ea-95d5-6dea6d769053,265795]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/MetadataAssociationType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="05e2b0c3-8cc0-454f-b1d2-8423681bcfd1">
+    <skos:broader rdf:resource="9d03a2d8-132d-49ea-95d5-6dea6d769053"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Input</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Input [05e2b0c3-8cc0-454f-b1d2-8423681bcfd1,278063] - Metadata Association Type [9d03a2d8-132d-49ea-95d5-6dea6d769053,265795]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/MetadataAssociationType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="483744ff-530a-4ee6-be64-1c39759554b1">
+    <skos:broader rdf:resource="9d03a2d8-132d-49ea-95d5-6dea6d769053"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Parent</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Parent [483744ff-530a-4ee6-be64-1c39759554b1,278055] - Metadata Association Type [9d03a2d8-132d-49ea-95d5-6dea6d769053,265795]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/MetadataAssociationType"/>
+  </skos:Concept>
+</rdf:RDF>

@@ -1,0 +1,30 @@
+<capabilities version="0.5">
+  <software>
+    <version>26.2.7-2</version>
+  </software>
+  <documentation>https://wiki.earthdata.nasa.gov/spaces/ED/pages/452232553/Keyword+Management+Service+KMS+User+s+Guide</documentation>
+  <termsOfUse>https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf</termsOfUse>
+  <urls>
+    <a name="get_status" href="/status" params="format=[xml|html]" action="N/A"/>
+    <a name="get_concept_fullpaths" href="/concept_fullpaths/concept_uuid/{conceptId}" params="None" action="GET"/>
+    <a name="get_concept" href="/concept/{conceptId}[.{format}]" params="format=[rdf|xml|]&amp;version={label}" action="GET, PUT, DELETE"/>
+    <a name="get_concept_schemes" href="/concept_schemes" params="version={label}" action="GET"/>
+    <a name="get_concepts_by_scheme" href="/concepts/concept_scheme/{conceptScheme}" params="format=[rdf|xml|json|csv]&amp;version={label}&amp;page_num=&amp;page_size=" action="GET, POST"/>
+    <a name="get_concepts_by_scheme_pattern" href="/concepts/concept_scheme/{conceptScheme}/pattern/{pattern}" params="format=[rdf|xml]&amp;version={label}" action="GET"/>
+    <a name="get_concepts_all" href="/concepts" params="format=[rdf|xml]&amp;version={label}" action="GET"/>
+    <a name="get_concepts_root" href="/concepts/root" params="format=[rdf|xml]&amp;version={label}" action="GET"/>
+    <a name="get_concepts_by_pattern" href="/concepts/pattern/{pattern}" params="format=[rdf|xml]&amp;version={label}" action="GET"/>
+    <a name="get_concept_by_short_name" href="/concept/short_name/{short_name}" params="version=&amp;scheme=" action="GET"/>
+    <a name="get_concept_by_alt_label" href="/concept/alt_label/{alt_label}" params="version=&amp;scheme=" action="GET"/>
+    <a name="get_concept_by_full_path" href="/concept/full_path/{full_path}" action="GET"/>
+    <a name="get_metadata_correction_audit" href="/metadata_correction_audit" params="collectionConceptId=&amp;keywordConceptUuid=&amp;action=&amp;scheme=&amp;status=&amp;nativeFormat=&amp;source=&amp;startDate=&amp;endDate=&amp;paginationToken=&amp;includeDiff=&amp;format=&amp;limit=" action="GET"/>
+    <a name="get_metadata_correction_audit_run" href="/metadata_correction_audit/{runId}" params="includeDiff=&amp;format=" action="GET"/>
+    <a name="get_metadata_correction_audit_published" href="/metadata_correction_audit/published" params="paginationToken=&amp;includeDiff=&amp;format=&amp;limit=" action="GET"/>
+    <a name="get_metadata_correction_audit_published_version" href="/metadata_correction_audit/published/{versionName}" params="paginationToken=&amp;includeDiff=&amp;format=&amp;limit=" action="GET"/>
+    <a name="get_concept_versions" href="/concept_versions/version_type/{versionType}" params="None" action="GET"/>
+    <a name="get_historical_concept_by_full_path" href="/concept/historical/full_path/{full_path}" params="scheme=" action="GET"/>
+    <a name="get_historical_concept_by_short_name" href="/concept/historical/short_name/{short_name}" params="scheme=" action="GET"/>
+    <a name="get_historical_concept_versions" href="/concept_versions/historical" params="None" action="GET"/>
+    <a name="get_historical_concepts_in_scheme" href="/concepts/historical/concept_scheme/{conceptScheme}" params="version=" action="GET"/>
+  </urls>
+</capabilities>

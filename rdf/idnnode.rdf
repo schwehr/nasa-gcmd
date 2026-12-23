@@ -1,0 +1,932 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:gcmd="https://gcmd.earthdata.nasa.gov/kms#" xmlns:dcterms="http://purl.org/dc/terms/" xml:base="https://gcmd.earthdata.nasa.gov/kms/concept/">
+  <gcmd:gcmd>
+    <gcmd:hits>127</gcmd:hits>
+    <gcmd:page_num>1</gcmd:page_num>
+    <gcmd:page_size>2000</gcmd:page_size>
+    <gcmd:termsOfUse>https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf</gcmd:termsOfUse>
+    <gcmd:keywordVersion>25.5</gcmd:keywordVersion>
+    <gcmd:viewer>https://gcmd.earthdata.nasa.gov/KeywordViewer/scheme/all</gcmd:viewer>
+  </gcmd:gcmd>
+  <skos:Concept rdf:about="092d6914-19ac-4db8-bcf7-6d33461022c8">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <dcterms:created>2015-06-02</dcterms:created>
+    <skos:prefLabel xml:lang="en">vERSO</skos:prefLabel>
+    <skos:changeNote>Date=2015-06-02 User Id=aaleman Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=vERSO [092d6914-19ac-4db8-bcf7-6d33461022c8,157981] - IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,151525]</skos:changeNote>
+    <skos:changeNote>Date=2015-06-02 User Id=aaleman Entity=AltLabel Operation=INSERT 
+User Note=added new idn node
+System Note=insert AltLabel
+New Value=id: null
+text: vERSO Project: Ecosystem Responses to Global Change: A Multi-scale Approach in the Southern Ocean
+language code: en</skos:changeNote>
+    <dcterms:modified>2015-06-02 14:19:36.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+    <gcmd:altLabel gcmd:text="vERSO Project: Ecosystem Responses to Global Change: A Multi-scale Approach in the Southern Ocean" xml:lang="en" gcmd:category="primary"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="118d366b-c4c7-432c-bd96-4cee2263a541">
+    <skos:prefLabel xml:lang="en">IDN Nodes</skos:prefLabel>
+    <skos:changeNote>Date=2012-10-03 User Id=mpmorahan Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,39183] - ISRO/MOSDAC [87917f21-cfa1-43d1-bea6-3029e16ea878,40649]</skos:changeNote>
+    <skos:changeNote>Date=2012-10-03 User Id=mpmorahan Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,39183] - ISRO/NOEDA [ce899816-4263-4d38-9ed7-6da83dacaeb7,40653]</skos:changeNote>
+    <skos:changeNote>Date=2016-04-06 User Id=mpmorahan Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,151525] - ISRO/UOPS [7dd28f93-f9df-4ce1-b812-f973f3c687aa,158889]</skos:changeNote>
+    <skos:changeNote>Date=2014-05-19 User Id=128.183.164.42 Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,81469] - GERMANY/EUMETSAT [3197a75d-b6cf-430d-891b-b7fea05a0a2b,106387]</skos:changeNote>
+    <skos:changeNote>Date=2015-06-03 User Id=aaleman Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,151525] - SOOS [51f5487c-098e-4387-b0f0-09eb9d55b0d5,157989]</skos:changeNote>
+    <skos:changeNote>Date=2015-11-03 User Id=aaleman Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,151525] - ACE/CRC [13381733-968f-4fd6-b70c-aac6a77b2657,158475]</skos:changeNote>
+    <skos:changeNote>Date=2018-07-06 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,353689] - ISRIC/WDC-Soils [6cadc09f-68aa-4726-8a11-5af8f347b9d6,367795]</skos:changeNote>
+    <skos:changeNote>Date=2015-06-02 User Id=aaleman Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,151525] - vERSO [092d6914-19ac-4db8-bcf7-6d33461022c8,157981]</skos:changeNote>
+    <skos:changeNote>Date=2014-12-11 User Id=mpmorahan Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,81469] - RUSSIA/ROSCOSMOS [512020f4-adac-42a2-a478-2c2242aa7243,106685]</skos:changeNote>
+    <skos:changeNote>Date=2015-12-01 User Id=gee-cee Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,151525] - DOE/ORNL/NGEE/Arctic [4381ace1-e19b-4a31-9938-010aecab5633,158527]</skos:changeNote>
+    <skos:changeNote>Date=2013-05-29 User Id=aaleman Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,81469] - ACADIS [913d42e2-1641-4f5e-8273-379ddd3812d5,105169]</skos:changeNote>
+    <skos:changeNote>Date=2012-10-24 User Id=mpmorahan Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,81469] - ISRO [8875a321-f769-4c6c-9f39-fb597a0e1678,81975]</skos:changeNote>
+    <skos:changeNote>Date=2014-02-07 User Id=aaleman Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,81469] - PacIOOS [0f2fa2cb-7a5d-4762-b6bc-78a19f98abff,106141]</skos:changeNote>
+    <skos:changeNote>Date=2014-03-07 User Id=aaleman Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,81469] - AMD/SE [df312b2e-c2ff-45f7-851c-b5a92dccb848,106209]</skos:changeNote>
+    <skos:changeNote>Date=2013-06-12 User Id=aaleman Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,81469] - EU/EMSO [390e49dc-8ab5-4e69-b16d-f25d26d520b5,105213]</skos:changeNote>
+    <skos:narrower rdf:resource="092d6914-19ac-4db8-bcf7-6d33461022c8"/>
+    <skos:narrower rdf:resource="bd6e7ba3-7d6f-4655-9a05-7587f2d87bfe"/>
+    <skos:narrower rdf:resource="8a0868ba-a22a-47b1-9827-d54c274bce35"/>
+    <skos:narrower rdf:resource="98d77582-2190-40cf-90b7-d5614920c149"/>
+    <skos:narrower rdf:resource="03d77986-98aa-4ad4-9070-2b7a41eadb31"/>
+    <skos:narrower rdf:resource="6cadc09f-68aa-4726-8a11-5af8f347b9d6"/>
+    <skos:narrower rdf:resource="170ec227-c44b-4787-9889-a50134bcc8da"/>
+    <skos:narrower rdf:resource="56858bc0-679b-4cb1-acff-03d90f23e1c7"/>
+    <skos:narrower rdf:resource="81f394bf-aa57-4742-98d7-3b9c5fc0b27e"/>
+    <skos:narrower rdf:resource="4d1dbf8a-fad8-4b42-b20a-7d64fe40abbc"/>
+    <skos:narrower rdf:resource="4d2f1eed-4919-44b7-ac9e-9d0a372b99f3"/>
+    <skos:narrower rdf:resource="6345a51f-886d-4cbf-8535-63ef717c73d1"/>
+    <skos:narrower rdf:resource="bc7ebca0-7a56-48ba-900f-689ed6f994bf"/>
+    <skos:narrower rdf:resource="c6504217-f251-4375-817e-1fcf6edc322f"/>
+    <skos:narrower rdf:resource="1e9c313a-ca4a-4fab-a80f-c7aeb68a5d0b"/>
+    <skos:narrower rdf:resource="9abc9ff6-51d1-4f14-a500-fde5cb917a28"/>
+    <skos:narrower rdf:resource="2736d700-1760-491e-9fe3-dea1907c10a9"/>
+    <skos:narrower rdf:resource="bdc61022-422e-49f8-b5f9-313b7e037fab"/>
+    <skos:narrower rdf:resource="03718300-c4bf-43cb-a709-8af9863f0869"/>
+    <skos:narrower rdf:resource="101a20ca-88bd-45a3-9882-c2e8a1c4dd29"/>
+    <skos:narrower rdf:resource="3197a75d-b6cf-430d-891b-b7fea05a0a2b"/>
+    <skos:narrower rdf:resource="0d3fac3b-eaab-46bf-aa67-985cae48032f"/>
+    <skos:narrower rdf:resource="51f5487c-098e-4387-b0f0-09eb9d55b0d5"/>
+    <skos:narrower rdf:resource="1b25904e-7ccd-4ef3-b733-2ef741163d54"/>
+    <skos:narrower rdf:resource="5870c4a9-1729-440f-b220-b862eeb0d7f8"/>
+    <skos:narrower rdf:resource="c81db2d7-e55c-4109-8312-96b5bcaab96d"/>
+    <skos:narrower rdf:resource="bd50357e-76d9-4568-9a32-288138070d47"/>
+    <skos:narrower rdf:resource="d4221a3f-66ef-43b7-9d4b-b311675f0622"/>
+    <skos:narrower rdf:resource="5bf0c40e-c279-4f8e-bf14-24458a33beab"/>
+    <skos:narrower rdf:resource="512020f4-adac-42a2-a478-2c2242aa7243"/>
+    <skos:narrower rdf:resource="8c29c974-d599-4a7a-a05e-769ae04e1a59"/>
+    <skos:narrower rdf:resource="d7c402cb-af86-46a3-99ec-e507a1a04d2c"/>
+    <skos:narrower rdf:resource="ce899816-4263-4d38-9ed7-6da83dacaeb7"/>
+    <skos:narrower rdf:resource="47308f11-79b0-46c2-b0c9-06d0b15ae845"/>
+    <skos:narrower rdf:resource="d7efff40-2309-4ba3-9a91-ff838e53ad2a"/>
+    <skos:narrower rdf:resource="7fcd5522-84b0-48d1-927d-4d7751064b9c"/>
+    <skos:narrower rdf:resource="b23bda57-63ec-4f9e-be6c-c49dacb05190"/>
+    <skos:narrower rdf:resource="4381ace1-e19b-4a31-9938-010aecab5633"/>
+    <skos:narrower rdf:resource="1b054f0b-9521-46e0-8cd4-e8673bd52509"/>
+    <skos:narrower rdf:resource="072df70d-da3d-4225-aced-b65337f35da2"/>
+    <skos:narrower rdf:resource="c394da5f-408e-4f69-9053-d303d024429f"/>
+    <skos:narrower rdf:resource="0f2fa2cb-7a5d-4762-b6bc-78a19f98abff"/>
+    <skos:narrower rdf:resource="92783493-aa3f-4bbd-b83d-557962a8932f"/>
+    <skos:narrower rdf:resource="edff0791-121c-40aa-adf2-33feb2bc30e5"/>
+    <skos:narrower rdf:resource="695d70f0-4ea0-4576-84bc-341785afc174"/>
+    <skos:narrower rdf:resource="913d42e2-1641-4f5e-8273-379ddd3812d5"/>
+    <skos:narrower rdf:resource="4683ea2b-dd4d-4d55-b862-7a3e608a8c99"/>
+    <skos:narrower rdf:resource="3720a713-d1b8-4f65-8cba-250f9e231e1f"/>
+    <skos:narrower rdf:resource="3d117d54-4c0f-4630-8b46-a6ddb1ffc9b3"/>
+    <skos:narrower rdf:resource="21474392-1374-433e-b4b0-46c19c1561b2"/>
+    <skos:narrower rdf:resource="e8e17a9b-c5aa-4924-b065-7a485d019299"/>
+    <skos:narrower rdf:resource="0529a07c-08e1-48c0-8619-d9f6880e6d44"/>
+    <skos:narrower rdf:resource="b9e13335-23b0-4396-a902-64ad91396ef2"/>
+    <skos:narrower rdf:resource="1d9168a9-9f8e-4e9d-aea9-150b62d799f9"/>
+    <skos:narrower rdf:resource="13381733-968f-4fd6-b70c-aac6a77b2657"/>
+    <skos:narrower rdf:resource="8875a321-f769-4c6c-9f39-fb597a0e1678"/>
+    <skos:narrower rdf:resource="76970a29-898b-4052-ac89-a6622241492c"/>
+    <skos:narrower rdf:resource="7dd28f93-f9df-4ce1-b812-f973f3c687aa"/>
+    <skos:narrower rdf:resource="0653ebf8-bd12-4bb3-b080-d45bb0b388db"/>
+    <skos:narrower rdf:resource="956c8ad7-5e1f-4689-a620-2fa2cfdf6b62"/>
+    <skos:narrower rdf:resource="a3762c96-8b6b-43bc-9627-b51e895cbca8"/>
+    <skos:narrower rdf:resource="a7261961-aa0f-41f1-8756-6f375ccc5140"/>
+    <skos:narrower rdf:resource="6f2cd8c2-c011-4c5c-aefb-0c3393984f72"/>
+    <skos:narrower rdf:resource="b6ee7e42-f9f0-4a1f-b598-34495f6415c7"/>
+    <skos:narrower rdf:resource="b131a9e2-e994-41e2-9f61-afcf215f6c39"/>
+    <skos:narrower rdf:resource="ef83cb9a-bcc3-49bc-bb29-7e95b3e8f55d"/>
+    <skos:narrower rdf:resource="d9e5f883-a434-4ad9-b827-ae0709409397"/>
+    <skos:narrower rdf:resource="c6af1a42-5c10-4eec-b787-b78c15fb4014"/>
+    <skos:narrower rdf:resource="8a4ce0a0-5655-4baa-b6da-3a24299e6852"/>
+    <skos:narrower rdf:resource="3b79ca1c-593e-481e-a231-724a3a7f0994"/>
+    <skos:narrower rdf:resource="11a7ad28-cd0c-437d-a419-a1f0844de3e5"/>
+    <skos:narrower rdf:resource="23bfb318-a393-48ae-90e4-82b3d40d7069"/>
+    <skos:narrower rdf:resource="e391283c-257e-4569-b43a-437b8fcb2772"/>
+    <skos:narrower rdf:resource="02f99b1f-5902-42db-a168-9babe290ef08"/>
+    <skos:narrower rdf:resource="ac2f8729-77aa-4910-ae57-efbc9381ecdd"/>
+    <skos:narrower rdf:resource="3fc6d574-ee3a-4a82-af08-6b88a3ae7ead"/>
+    <skos:narrower rdf:resource="c9f29a5a-fc32-4f94-afd3-e8427f7c579e"/>
+    <skos:narrower rdf:resource="b071cdf8-5501-4095-8afe-fbfd3a268797"/>
+    <skos:narrower rdf:resource="b80f1a5d-3beb-4b9e-b7eb-c2037bba255b"/>
+    <skos:narrower rdf:resource="a129a240-aa2a-4f58-b15c-dcfab7208663"/>
+    <skos:narrower rdf:resource="c09ed6fa-6b01-4901-9e56-7de45d330a0c"/>
+    <skos:narrower rdf:resource="df312b2e-c2ff-45f7-851c-b5a92dccb848"/>
+    <skos:narrower rdf:resource="0228bd6f-7f35-452d-ba96-19df1f552284"/>
+    <skos:narrower rdf:resource="2a82a286-2ed1-4038-a4ee-30de38898f44"/>
+    <skos:narrower rdf:resource="9ae20472-ba4c-4b01-8d97-857b73fa3c95"/>
+    <skos:narrower rdf:resource="25c40da1-4161-4bea-a49b-5635dc6c7f0c"/>
+    <skos:narrower rdf:resource="603e666b-2edc-4d81-b9f7-ca55fd91bb1d"/>
+    <skos:narrower rdf:resource="48b9719b-25de-413d-8299-2058c7a24730"/>
+    <skos:narrower rdf:resource="42e54d0a-fa33-472b-9c78-1b5783bc315a"/>
+    <skos:narrower rdf:resource="f81093d9-6bc9-4211-8cfb-17064c7d0edf"/>
+    <skos:narrower rdf:resource="f1151da1-30af-4fc7-9783-51bdd6354c8b"/>
+    <skos:narrower rdf:resource="cb1ac463-39fe-4f03-b41c-5564411aef50"/>
+    <skos:narrower rdf:resource="ac04669c-e280-4dfc-8d26-a111cf78971c"/>
+    <skos:narrower rdf:resource="16158f17-bd57-4b30-abdc-f213d3996b4e"/>
+    <skos:narrower rdf:resource="2efb470f-61f8-4046-b2ee-ebed27e2f310"/>
+    <skos:narrower rdf:resource="877527cc-51bd-4ea0-872c-d79731abfa84"/>
+    <skos:narrower rdf:resource="cffbdff0-700c-4964-b9be-ee928dd29b05"/>
+    <skos:narrower rdf:resource="38d7cefd-85c6-4e92-93aa-a239601ad9ae"/>
+    <skos:narrower rdf:resource="54db9be0-841b-4fd8-88ad-743f99964e0b"/>
+    <skos:narrower rdf:resource="66041ba2-e4b6-497d-b753-a5a80c8c3345"/>
+    <skos:narrower rdf:resource="b3c6dc17-6f4a-4ec0-afc0-0007fc20855e"/>
+    <skos:narrower rdf:resource="f518808a-38c7-410c-a987-0bbe967c9763"/>
+    <skos:narrower rdf:resource="8875bcf1-a8e6-445c-b5bf-dabbe248265c"/>
+    <skos:narrower rdf:resource="d609be88-89f1-4a70-999d-9b7f8fbeab75"/>
+    <skos:narrower rdf:resource="a89ffa20-a111-4f43-b286-58ee76e9513f"/>
+    <skos:narrower rdf:resource="2132cc3c-ab36-48d3-bc21-7b1d47e9fe53"/>
+    <skos:narrower rdf:resource="8f0abfc6-c41f-4269-ad32-be8d8ae1c634"/>
+    <skos:narrower rdf:resource="c59cc5b3-f0ca-4519-af5b-b6a6a8330878"/>
+    <skos:narrower rdf:resource="1209a4b6-aae5-4041-ac59-326252a3aace"/>
+    <skos:narrower rdf:resource="390e49dc-8ab5-4e69-b16d-f25d26d520b5"/>
+    <skos:narrower rdf:resource="61fb16eb-c889-4852-976c-9b638de7bfab"/>
+    <skos:narrower rdf:resource="d3306863-ef0a-4f8c-8eb2-3a403571f1e4"/>
+    <skos:narrower rdf:resource="87917f21-cfa1-43d1-bea6-3029e16ea878"/>
+    <skos:narrower rdf:resource="1274e999-7b99-468d-90e6-935bc7654f7d"/>
+    <skos:narrower rdf:resource="6edf29ba-5e3f-4aae-9406-f63abc4cb314"/>
+    <skos:narrower rdf:resource="d711d9ad-686b-4665-9213-322bf9956caa"/>
+    <skos:narrower rdf:resource="bae3773a-b62b-4ce6-b6a8-9d26aba92734"/>
+    <skos:narrower rdf:resource="36ed7ad1-bd3c-489d-82cf-14827276e1b0"/>
+    <skos:narrower rdf:resource="93c41a40-e1c9-43b1-bbf6-c71cf1e55e47"/>
+    <skos:narrower rdf:resource="7cba95ac-1984-4f71-89ca-aa3932f35f8c"/>
+    <skos:narrower rdf:resource="f3a42a8c-2671-4f58-ab2d-68cefe9bd4dd"/>
+    <skos:narrower rdf:resource="3c6dbb11-d46d-4c66-872e-4538c3322c04"/>
+    <skos:narrower rdf:resource="a67e9739-f8e7-4ea1-9805-3b42d7d0a02c"/>
+    <skos:narrower rdf:resource="70797bb2-9117-4981-891b-7e6a2f79a7e5"/>
+    <skos:narrower rdf:resource="fd2afb0b-ce8b-40f9-942c-754fd83e8579"/>
+    <skos:narrower rdf:resource="f5a440da-3c08-4f80-960f-03a06f7580d5"/>
+    <dcterms:modified>2018-07-06 15:48:31.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="bd6e7ba3-7d6f-4655-9a05-7587f2d87bfe">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">OBIS/SCAR-MARBIN</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8a0868ba-a22a-47b1-9827-d54c274bce35">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/UA</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="98d77582-2190-40cf-90b7-d5614920c149">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/ES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="03d77986-98aa-4ad4-9070-2b7a41eadb31">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">SLOAN</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6cadc09f-68aa-4726-8a11-5af8f347b9d6">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <dcterms:created>2018-07-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">ISRIC/WDC-Soils</skos:prefLabel>
+    <skos:changeNote>Date=2018-07-06 User Id=sritz Entity=Definition Operation=INSERT 
+System Note=insert Definition
+New Value=id: null
+text: World Data Centre for Soils ISRIC
+language code: en</skos:changeNote>
+    <skos:changeNote>Date=2018-07-06 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=ISRIC/WDC-Soils [6cadc09f-68aa-4726-8a11-5af8f347b9d6,367795] - IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,353689]</skos:changeNote>
+    <skos:changeNote>Date=2018-07-06 User Id=sritz Entity=Definition Operation=UPDATE Field=reference 
+System Note=update Definition
+New Value=https://www.isric.online/about/world-data-centre-soils-wdc-soils</skos:changeNote>
+    <gcmd:reference gcmd:text="https://www.isric.online/about/world-data-centre-soils-wdc-soils" xml:lang="en"/>
+    <skos:definition xml:lang="en">World Data Centre for Soils ISRIC</skos:definition>
+    <dcterms:modified>2018-07-06 15:49:46.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="170ec227-c44b-4787-9889-a50134bcc8da">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/NL</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="56858bc0-679b-4cb1-acff-03d90f23e1c7">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">JAPAN/JST</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="81f394bf-aa57-4742-98d7-3b9c5fc0b27e">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/AR</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4d1dbf8a-fad8-4b42-b20a-7d64fe40abbc">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">ANTABIF</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4d2f1eed-4919-44b7-ac9e-9d0a372b99f3">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/KR</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6345a51f-886d-4cbf-8535-63ef717c73d1">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">ARCTIC/ES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="bc7ebca0-7a56-48ba-900f-689ed6f994bf">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">IPY/NL</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c6504217-f251-4375-817e-1fcf6edc322f">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">OBIS/AADC</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1e9c313a-ca4a-4fab-a80f-c7aeb68a5d0b">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">CANADA/CGDI</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="9abc9ff6-51d1-4f14-a500-fde5cb917a28">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">OBIS/CA</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2736d700-1760-491e-9fe3-dea1907c10a9">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/IND</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="bdc61022-422e-49f8-b5f9-313b7e037fab">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">OBIS/BR</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="03718300-c4bf-43cb-a709-8af9863f0869">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">GOMC/ESIP</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="101a20ca-88bd-45a3-9882-c2e8a1c4dd29">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/CN</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3197a75d-b6cf-430d-891b-b7fea05a0a2b">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <dcterms:created>2014-05-19</dcterms:created>
+    <skos:prefLabel xml:lang="en">GERMANY/EUMETSAT</skos:prefLabel>
+    <skos:changeNote>Date=2014-05-19 User Id=128.183.164.42 Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=GERMANY/EUMETSAT [3197a75d-b6cf-430d-891b-b7fea05a0a2b,106387] - IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,81469]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0d3fac3b-eaab-46bf-aa67-985cae48032f">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/CH</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="51f5487c-098e-4387-b0f0-09eb9d55b0d5">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <dcterms:created>2015-06-03</dcterms:created>
+    <skos:prefLabel xml:lang="en">SOOS</skos:prefLabel>
+    <skos:changeNote>Date=2015-06-03 User Id=aaleman Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=SOOS [51f5487c-098e-4387-b0f0-09eb9d55b0d5,157989] - IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,151525]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1b25904e-7ccd-4ef3-b733-2ef741163d54">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">USA/USGS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5870c4a9-1729-440f-b220-b862eeb0d7f8">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">USA/DOD</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c81db2d7-e55c-4109-8312-96b5bcaab96d">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">USA/CIESIN</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="bd50357e-76d9-4568-9a32-288138070d47">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">MOHC</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d4221a3f-66ef-43b7-9d4b-b311675f0622">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">FRANCE/CNES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5bf0c40e-c279-4f8e-bf14-24458a33beab">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">GERMANY/DLR</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="512020f4-adac-42a2-a478-2c2242aa7243">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <dcterms:created>2014-12-11</dcterms:created>
+    <skos:prefLabel xml:lang="en">RUSSIA/ROSCOSMOS</skos:prefLabel>
+    <skos:changeNote>Date=2014-12-11 User Id=mpmorahan Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=RUSSIA/ROSCOSMOS [512020f4-adac-42a2-a478-2c2242aa7243,106685] - IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,81469]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8c29c974-d599-4a7a-a05e-769ae04e1a59">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">IPY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d7c402cb-af86-46a3-99ec-e507a1a04d2c">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/AU</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ce899816-4263-4d38-9ed7-6da83dacaeb7">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <dcterms:created>2012-10-03</dcterms:created>
+    <skos:prefLabel xml:lang="en">ISRO/NOEDA</skos:prefLabel>
+    <skos:changeNote>Date=2012-10-03 User Id=mpmorahan Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=ISRO/NOEDA [ce899816-4263-4d38-9ed7-6da83dacaeb7,40653] - IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,39183]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="47308f11-79b0-46c2-b0c9-06d0b15ae845">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d7efff40-2309-4ba3-9a91-ff838e53ad2a">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">JAPAN/JAXA</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7fcd5522-84b0-48d1-927d-4d7751064b9c">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">CD</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b23bda57-63ec-4f9e-be6c-c49dacb05190">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/CA</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4381ace1-e19b-4a31-9938-010aecab5633">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <dcterms:created>2015-12-01</dcterms:created>
+    <skos:prefLabel xml:lang="en">DOE/ORNL/NGEE/Arctic</skos:prefLabel>
+    <skos:changeNote>Date=2015-12-01 User Id=gee-cee Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=DOE/ORNL/NGEE/Arctic [4381ace1-e19b-4a31-9938-010aecab5633,158527] - IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,151525]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1b054f0b-9521-46e0-8cd4-e8673bd52509">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">OBIS/AR</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="072df70d-da3d-4225-aced-b65337f35da2">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">ARGENTINA/CONAE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c394da5f-408e-4f69-9053-d303d024429f">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">CLIVAR</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0f2fa2cb-7a5d-4762-b6bc-78a19f98abff">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <dcterms:created>2014-02-07</dcterms:created>
+    <skos:prefLabel xml:lang="en">PacIOOS</skos:prefLabel>
+    <skos:changeNote>Date=2014-02-07 User Id=aaleman Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=PacIOOS [0f2fa2cb-7a5d-4762-b6bc-78a19f98abff,106141] - IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,81469]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="92783493-aa3f-4bbd-b83d-557962a8932f">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">OBIS/JP</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="edff0791-121c-40aa-adf2-33feb2bc30e5">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">CEOS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="695d70f0-4ea0-4576-84bc-341785afc174">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/SCAR-MARBIN</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="913d42e2-1641-4f5e-8273-379ddd3812d5">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <dcterms:created>2013-05-29</dcterms:created>
+    <skos:prefLabel xml:lang="en">ACADIS</skos:prefLabel>
+    <skos:changeNote>Date=2013-05-29 User Id=aaleman Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=ACADIS [913d42e2-1641-4f5e-8273-379ddd3812d5,105169] - IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,81469]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4683ea2b-dd4d-4d55-b862-7a3e608a8c99">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">OBIS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3720a713-d1b8-4f65-8cba-250f9e231e1f">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">CHINA/NSMC</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3d117d54-4c0f-4630-8b46-a6ddb1ffc9b3">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">USA/NOAA</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="21474392-1374-433e-b4b0-46c19c1561b2">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/JP</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e8e17a9b-c5aa-4924-b065-7a485d019299">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/US</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0529a07c-08e1-48c0-8619-d9f6880e6d44">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/NO</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b9e13335-23b0-4396-a902-64ad91396ef2">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/UY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1d9168a9-9f8e-4e9d-aea9-150b62d799f9">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AUSTRALIA/AMMC</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="13381733-968f-4fd6-b70c-aac6a77b2657">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <dcterms:created>2015-11-03</dcterms:created>
+    <skos:prefLabel xml:lang="en">ACE/CRC</skos:prefLabel>
+    <skos:changeNote>Date=2015-11-03 User Id=aaleman Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=ACE/CRC [13381733-968f-4fd6-b70c-aac6a77b2657,158475] - IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,151525]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8875a321-f769-4c6c-9f39-fb597a0e1678">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <dcterms:created>2012-10-24</dcterms:created>
+    <skos:prefLabel xml:lang="en">ISRO</skos:prefLabel>
+    <skos:changeNote>Date=2012-10-24 User Id=mpmorahan Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=ISRO [8875a321-f769-4c6c-9f39-fb597a0e1678,81975] - IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,81469]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="76970a29-898b-4052-ac89-a6622241492c">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/MY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7dd28f93-f9df-4ce1-b812-f973f3c687aa">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <dcterms:created>2016-04-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">ISRO/UOPS</skos:prefLabel>
+    <skos:changeNote>Date=2016-04-06 User Id=mpmorahan Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=ISRO/UOPS [7dd28f93-f9df-4ce1-b812-f973f3c687aa,158889] - IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,151525]</skos:changeNote>
+    <skos:changeNote>Date=2016-04-06 User Id=mpmorahan Entity=Definition Operation=INSERT 
+System Note=insert Definition
+New Value=id: null
+text: User Order Processing System
+language code: en</skos:changeNote>
+    <skos:definition xml:lang="en">User Order Processing System</skos:definition>
+    <dcterms:modified>2016-04-06 16:40:09.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0653ebf8-bd12-4bb3-b080-d45bb0b388db">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">USA/NCAR</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="956c8ad7-5e1f-4689-a620-2fa2cfdf6b62">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">ESA/ESRIN</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="a3762c96-8b6b-43bc-9627-b51e895cbca8">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">OBIS/NZ</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="a7261961-aa0f-41f1-8756-6f375ccc5140">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">OBIS/UA</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6f2cd8c2-c011-4c5c-aefb-0c3393984f72">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">UKRAINE/WDCGSD</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b6ee7e42-f9f0-4a1f-b598-34495f6415c7">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">UNEP/GRID/ICIMOD</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b131a9e2-e994-41e2-9f61-afcf215f6c39">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">GERMANY/GFZ</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ef83cb9a-bcc3-49bc-bb29-7e95b3e8f55d">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/BE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d9e5f883-a434-4ad9-b827-ae0709409397">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/CL</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c6af1a42-5c10-4eec-b787-b78c15fb4014">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">WGISS27</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8a4ce0a0-5655-4baa-b6da-3a24299e6852">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">USA/NSF</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3b79ca1c-593e-481e-a231-724a3a7f0994">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">ARCTIC/JP</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="11a7ad28-cd0c-437d-a419-a1f0844de3e5">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">GOSIC/GCOS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="23bfb318-a393-48ae-90e4-82b3d40d7069">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">IMBER</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e391283c-257e-4569-b43a-437b8fcb2772">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">EUROBIS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="02f99b1f-5902-42db-a168-9babe290ef08">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">GOMMP</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ac2f8729-77aa-4910-ae57-efbc9381ecdd">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">MOHCP</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3fc6d574-ee3a-4a82-af08-6b88a3ae7ead">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">GOSIC</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c9f29a5a-fc32-4f94-afd3-e8427f7c579e">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">BRAZIL/INPE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b071cdf8-5501-4095-8afe-fbfd3a268797">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">OBIS/COML</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b80f1a5d-3beb-4b9e-b7eb-c2037bba255b">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">OBIS/US</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="a129a240-aa2a-4f58-b15c-dcfab7208663">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">RUSSIA/RAS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c09ed6fa-6b01-4901-9e56-7de45d330a0c">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">ARCTIC/CN</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="df312b2e-c2ff-45f7-851c-b5a92dccb848">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <dcterms:created>2014-03-07</dcterms:created>
+    <skos:prefLabel xml:lang="en">AMD/SE</skos:prefLabel>
+    <skos:changeNote>Date=2014-03-07 User Id=aaleman Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=AMD/SE [df312b2e-c2ff-45f7-851c-b5a92dccb848,106209] - IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,81469]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0228bd6f-7f35-452d-ba96-19df1f552284">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">GOSIC/GTOS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2a82a286-2ed1-4038-a4ee-30de38898f44">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">NEW ZEALAND/ICAIR</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="9ae20472-ba4c-4b01-8d97-857b73fa3c95">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">USA/NASA</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="25c40da1-4161-4bea-a49b-5635dc6c7f0c">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">GOSIC/GAW</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="603e666b-2edc-4d81-b9f7-ca55fd91bb1d">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">ARCTIC/FR</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="48b9719b-25de-413d-8299-2058c7a24730">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">OBIS/AU</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="42e54d0a-fa33-472b-9c78-1b5783bc315a">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">TW/NSPO</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f81093d9-6bc9-4211-8cfb-17064c7d0edf">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/IT</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f1151da1-30af-4fc7-9783-51bdd6354c8b">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">OBIS/CN</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="cb1ac463-39fe-4f03-b41c-5564411aef50">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AUSTRALIA/CSIRO</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ac04669c-e280-4dfc-8d26-a111cf78971c">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">GOSIC/GOOS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="16158f17-bd57-4b30-abdc-f213d3996b4e">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">UNEP/GRID</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2efb470f-61f8-4046-b2ee-ebed27e2f310">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">ECHO</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="877527cc-51bd-4ea0-872c-d79731abfa84">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">USA/USDA</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="cffbdff0-700c-4964-b9be-ee928dd29b05">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">OBIS/CO</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="38d7cefd-85c6-4e92-93aa-a239601ad9ae">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AUSTRALIA/ANU</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="54db9be0-841b-4fd8-88ad-743f99964e0b">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">GISTDA</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="66041ba2-e4b6-497d-b753-a5a80c8c3345">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">OBIS/CL</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b3c6dc17-6f4a-4ec0-afc0-0007fc20855e">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/INT</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f518808a-38c7-410c-a987-0bbe967c9763">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/EE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8875bcf1-a8e6-445c-b5bf-dabbe248265c">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/DE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d609be88-89f1-4a70-999d-9b7f8fbeab75">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">GOMODP/ARC</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="a89ffa20-a111-4f43-b286-58ee76e9513f">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">CHINA/SMC</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2132cc3c-ab36-48d3-bc21-7b1d47e9fe53">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/FI</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8f0abfc6-c41f-4269-ad32-be8d8ae1c634">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">OBIS/SEAMAP</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c59cc5b3-f0ca-4519-af5b-b6a6a8330878">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/NZ</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1209a4b6-aae5-4041-ac59-326252a3aace">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">GOMOOS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="390e49dc-8ab5-4e69-b16d-f25d26d520b5">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <dcterms:created>2013-06-12</dcterms:created>
+    <skos:prefLabel xml:lang="en">EU/EMSO</skos:prefLabel>
+    <skos:changeNote>Date=2013-06-12 User Id=aaleman Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=EU/EMSO [390e49dc-8ab5-4e69-b16d-f25d26d520b5,105213] - IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,81469]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="61fb16eb-c889-4852-976c-9b638de7bfab">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/FR</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d3306863-ef0a-4f8c-8eb2-3a403571f1e4">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">ARCTIC/NL</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="87917f21-cfa1-43d1-bea6-3029e16ea878">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <dcterms:created>2012-10-03</dcterms:created>
+    <skos:prefLabel xml:lang="en">ISRO/MOSDAC</skos:prefLabel>
+    <skos:changeNote>Date=2012-10-03 User Id=mpmorahan Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=ISRO/MOSDAC [87917f21-cfa1-43d1-bea6-3029e16ea878,40649] - IDN Nodes [118d366b-c4c7-432c-bd96-4cee2263a541,39183]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1274e999-7b99-468d-90e6-935bc7654f7d">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">DOKIPY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6edf29ba-5e3f-4aae-9406-f63abc4cb314">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/UK</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d711d9ad-686b-4665-9213-322bf9956caa">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">ARCTIC</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="bae3773a-b62b-4ce6-b6a8-9d26aba92734">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">UN</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="36ed7ad1-bd3c-489d-82cf-14827276e1b0">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">OBIS/IN</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="93c41a40-e1c9-43b1-bbf6-c71cf1e55e47">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">KOBIS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7cba95ac-1984-4f71-89ca-aa3932f35f8c">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">PANGAEA</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f3a42a8c-2671-4f58-ab2d-68cefe9bd4dd">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">NETHERLANDS/NLR-NEONET</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3c6dbb11-d46d-4c66-872e-4538c3322c04">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">OBIS/ZA</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="a67e9739-f8e7-4ea1-9805-3b42d7d0a02c">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">ARCTIC/NO</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="70797bb2-9117-4981-891b-7e6a2f79a7e5">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">MOP</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="fd2afb0b-ce8b-40f9-942c-754fd83e8579">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">AMD/ZA</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f5a440da-3c08-4f80-960f-03a06f7580d5">
+    <skos:broader rdf:resource="118d366b-c4c7-432c-bd96-4cee2263a541"/>
+    <skos:prefLabel xml:lang="en">PI-GCOS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/idnnode"/>
+  </skos:Concept>
+</rdf:RDF>

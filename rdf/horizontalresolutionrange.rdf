@@ -1,0 +1,109 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:gcmd="https://gcmd.earthdata.nasa.gov/kms#" xmlns:dcterms="http://purl.org/dc/terms/" xml:base="https://gcmd.earthdata.nasa.gov/kms/concept/">
+  <gcmd:gcmd>
+    <gcmd:hits>15</gcmd:hits>
+    <gcmd:page_num>1</gcmd:page_num>
+    <gcmd:page_size>2000</gcmd:page_size>
+    <gcmd:termsOfUse>https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf</gcmd:termsOfUse>
+    <gcmd:keywordVersion>25.5</gcmd:keywordVersion>
+    <gcmd:viewer>https://gcmd.earthdata.nasa.gov/KeywordViewer/scheme/all</gcmd:viewer>
+  </gcmd:gcmd>
+  <skos:Concept rdf:about="8d520e8b-e1c6-4c18-bf8a-7a41b006f66f">
+    <skos:broader rdf:resource="1499785c-8b74-45f4-bbf7-19d2d4e43b2f"/>
+    <skos:prefLabel xml:lang="en">250 km - &lt;  500 km  or approximately  2.5 degrees - &lt; 5.0 degrees</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/horizontalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1499785c-8b74-45f4-bbf7-19d2d4e43b2f">
+    <skos:prefLabel xml:lang="en">Horizontal Resolution Ranges</skos:prefLabel>
+    <skos:changeNote>Date=2013-03-18 User Id=gee-cee Entity=NarrowerRelation Operation=DELETE 
+User Note=Remove Concepts
+System Note=delete narrower relation
+Old Value=Horizontal Resolution Ranges [1499785c-8b74-45f4-bbf7-19d2d4e43b2f,81823] - 50 km - &lt; 100 km or approximately .5 degree - &lt; 1 degree [9fedbb67-fc17-4a39-87e9-1138adb51c23,81829]</skos:changeNote>
+    <skos:narrower rdf:resource="8d520e8b-e1c6-4c18-bf8a-7a41b006f66f"/>
+    <skos:narrower rdf:resource="abf43d91-a65d-4b3b-a6dd-593e211b2c7b"/>
+    <skos:narrower rdf:resource="e2d588c7-76a5-4655-bfaf-bf66874b61c4"/>
+    <skos:narrower rdf:resource="3b36beea-9637-4213-bdbe-42e878ca14df"/>
+    <skos:narrower rdf:resource="437daa1f-f584-4afc-9104-b245f3a3d26d"/>
+    <skos:narrower rdf:resource="e5c4876e-47b7-4d53-90a2-081a6b150140"/>
+    <skos:narrower rdf:resource="8d197170-3639-4850-b012-0cae4a288e2b"/>
+    <skos:narrower rdf:resource="75c9d806-9e29-40f5-b479-4c63c90f77a9"/>
+    <skos:narrower rdf:resource="08e4b31c-0be3-49cd-9374-caac345e7402"/>
+    <skos:narrower rdf:resource="c19001e4-dfbf-491b-b6d5-c4d0cee8f2fe"/>
+    <skos:narrower rdf:resource="2207b375-113b-4499-a5a6-0ae6edc2aae8"/>
+    <skos:narrower rdf:resource="35a7a6f2-69fe-4ba7-a2b5-91f83f52afb3"/>
+    <skos:narrower rdf:resource="6dd8224f-944e-4798-ac48-44c23a567eeb"/>
+    <skos:narrower rdf:resource="9e5ebee1-3ba2-4522-8d90-7ddf47987581"/>
+    <dcterms:modified>2013-03-18 17:04:17.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/horizontalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="abf43d91-a65d-4b3b-a6dd-593e211b2c7b">
+    <skos:broader rdf:resource="1499785c-8b74-45f4-bbf7-19d2d4e43b2f"/>
+    <skos:prefLabel xml:lang="en">1 meter - &lt; 30 meters</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/horizontalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e2d588c7-76a5-4655-bfaf-bf66874b61c4">
+    <skos:broader rdf:resource="1499785c-8b74-45f4-bbf7-19d2d4e43b2f"/>
+    <skos:prefLabel xml:lang="en">500 km - &lt; 1000 km or approximately 5 degrees - &lt; 10 degrees</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/horizontalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3b36beea-9637-4213-bdbe-42e878ca14df">
+    <skos:broader rdf:resource="1499785c-8b74-45f4-bbf7-19d2d4e43b2f"/>
+    <skos:prefLabel xml:lang="en">10 km - &lt; 50 km or approximately .09 degree - &lt; .5 degree</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/horizontalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="437daa1f-f584-4afc-9104-b245f3a3d26d">
+    <skos:broader rdf:resource="1499785c-8b74-45f4-bbf7-19d2d4e43b2f"/>
+    <skos:prefLabel xml:lang="en">30 meters - &lt; 100 meters</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/horizontalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e5c4876e-47b7-4d53-90a2-081a6b150140">
+    <skos:broader rdf:resource="1499785c-8b74-45f4-bbf7-19d2d4e43b2f"/>
+    <skos:prefLabel xml:lang="en">250 meters - &lt; 500 meters</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/horizontalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8d197170-3639-4850-b012-0cae4a288e2b">
+    <skos:broader rdf:resource="1499785c-8b74-45f4-bbf7-19d2d4e43b2f"/>
+    <skos:prefLabel xml:lang="en">100 meters - &lt; 250 meters</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/horizontalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="75c9d806-9e29-40f5-b479-4c63c90f77a9">
+    <skos:broader rdf:resource="1499785c-8b74-45f4-bbf7-19d2d4e43b2f"/>
+    <skos:prefLabel xml:lang="en">Point Resolution</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/horizontalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="08e4b31c-0be3-49cd-9374-caac345e7402">
+    <skos:broader rdf:resource="1499785c-8b74-45f4-bbf7-19d2d4e43b2f"/>
+    <skos:prefLabel xml:lang="en">&lt; 1 meter</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/horizontalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c19001e4-dfbf-491b-b6d5-c4d0cee8f2fe">
+    <skos:broader rdf:resource="1499785c-8b74-45f4-bbf7-19d2d4e43b2f"/>
+    <skos:prefLabel xml:lang="en">&gt; 1000 km or &gt; 10 degrees</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/horizontalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2207b375-113b-4499-a5a6-0ae6edc2aae8">
+    <skos:broader rdf:resource="1499785c-8b74-45f4-bbf7-19d2d4e43b2f"/>
+    <skos:prefLabel xml:lang="en">100 km - &lt; 250 km or approximately 1 degree - &lt; 2.5 degrees</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/horizontalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="35a7a6f2-69fe-4ba7-a2b5-91f83f52afb3">
+    <skos:broader rdf:resource="1499785c-8b74-45f4-bbf7-19d2d4e43b2f"/>
+    <skos:prefLabel xml:lang="en">50 km  - &lt; 100 km or approximately .5 degree - &lt; 1 degree</skos:prefLabel>
+    <skos:changeNote>Date=2013-03-19 User Id=gee-cee Entity=PrefLabel Operation=UPDATE Field=text 
+User Note=corrected spacing in valid. RC.
+System Note=update PrefLabel
+Old Value=50 km  - &lt; 100 km   or approximately   .5   degree - &lt; 1    degree
+New Value=50 km  - &lt; 100 km or approximately .5 degree - &lt; 1 degree</skos:changeNote>
+    <dcterms:modified>2013-03-19 10:34:03.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/horizontalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6dd8224f-944e-4798-ac48-44c23a567eeb">
+    <skos:broader rdf:resource="1499785c-8b74-45f4-bbf7-19d2d4e43b2f"/>
+    <skos:prefLabel xml:lang="en">1 km - &lt; 10 km or approximately .01 degree - &lt; .09 degree</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/horizontalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="9e5ebee1-3ba2-4522-8d90-7ddf47987581">
+    <skos:broader rdf:resource="1499785c-8b74-45f4-bbf7-19d2d4e43b2f"/>
+    <skos:prefLabel xml:lang="en">500 meters - &lt; 1 km</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/horizontalresolutionrange"/>
+  </skos:Concept>
+</rdf:RDF>

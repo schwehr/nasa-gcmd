@@ -1,0 +1,60 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:gcmd="https://gcmd.earthdata.nasa.gov/kms#" xmlns:dcterms="http://purl.org/dc/terms/" xml:base="https://gcmd.earthdata.nasa.gov/kms/concept/">
+  <gcmd:gcmd>
+    <gcmd:hits>4</gcmd:hits>
+    <gcmd:page_num>1</gcmd:page_num>
+    <gcmd:page_size>2000</gcmd:page_size>
+    <gcmd:termsOfUse>https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf</gcmd:termsOfUse>
+    <gcmd:keywordVersion>25.5</gcmd:keywordVersion>
+    <gcmd:viewer>https://gcmd.earthdata.nasa.gov/KeywordViewer/scheme/all</gcmd:viewer>
+  </gcmd:gcmd>
+  <skos:Concept rdf:about="b45a8880-f8d4-444b-9616-7093d17af970">
+    <skos:broader rdf:resource="7e8086f8-a35a-433d-ba29-9bc948511cd1"/>
+    <dcterms:created>2019-12-04</dcterms:created>
+    <skos:prefLabel xml:lang="en">North American Datum (NAD) 1983</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=North American Datum (NAD) 1983 [b45a8880-f8d4-444b-9616-7093d17af970,423581] - Projection Datum Names [7e8086f8-a35a-433d-ba29-9bc948511cd1,423549]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionDatumNames"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7e8086f8-a35a-433d-ba29-9bc948511cd1">
+    <skos:prefLabel xml:lang="en">Projection Datum Names</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Projection Datum Names [7e8086f8-a35a-433d-ba29-9bc948511cd1,423549] - World Geodetic System (WGS) 1984 [df5d437f-4346-4ee7-89fb-bd6bbf71e8c6,423583]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Projection Datum Names [7e8086f8-a35a-433d-ba29-9bc948511cd1,423549] - North American Datum (NAD) 1983 [b45a8880-f8d4-444b-9616-7093d17af970,423581]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Projection Datum Names [7e8086f8-a35a-433d-ba29-9bc948511cd1,423549] - North American Datum (NAD) 1927 [a5e23990-f514-4015-ae8b-35fe6788c331,423579]</skos:changeNote>
+    <skos:narrower rdf:resource="b45a8880-f8d4-444b-9616-7093d17af970"/>
+    <skos:narrower rdf:resource="a5e23990-f514-4015-ae8b-35fe6788c331"/>
+    <skos:narrower rdf:resource="df5d437f-4346-4ee7-89fb-bd6bbf71e8c6"/>
+    <dcterms:modified>2019-12-04 16:29:57.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionDatumNames"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="a5e23990-f514-4015-ae8b-35fe6788c331">
+    <skos:broader rdf:resource="7e8086f8-a35a-433d-ba29-9bc948511cd1"/>
+    <dcterms:created>2019-12-04</dcterms:created>
+    <skos:prefLabel xml:lang="en">North American Datum (NAD) 1927</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=North American Datum (NAD) 1927 [a5e23990-f514-4015-ae8b-35fe6788c331,423579] - Projection Datum Names [7e8086f8-a35a-433d-ba29-9bc948511cd1,423549]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionDatumNames"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="df5d437f-4346-4ee7-89fb-bd6bbf71e8c6">
+    <skos:broader rdf:resource="7e8086f8-a35a-433d-ba29-9bc948511cd1"/>
+    <dcterms:created>2019-12-04</dcterms:created>
+    <skos:prefLabel xml:lang="en">World Geodetic System (WGS) 1984</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=World Geodetic System (WGS) 1984 [df5d437f-4346-4ee7-89fb-bd6bbf71e8c6,423583] - Projection Datum Names [7e8086f8-a35a-433d-ba29-9bc948511cd1,423549]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionDatumNames"/>
+  </skos:Concept>
+</rdf:RDF>

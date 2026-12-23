@@ -1,0 +1,371 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:gcmd="https://gcmd.earthdata.nasa.gov/kms#" xmlns:dcterms="http://purl.org/dc/terms/" xml:base="https://gcmd.earthdata.nasa.gov/kms/concept/">
+  <gcmd:gcmd>
+    <gcmd:hits>21</gcmd:hits>
+    <gcmd:page_num>1</gcmd:page_num>
+    <gcmd:page_size>2000</gcmd:page_size>
+    <gcmd:termsOfUse>https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf</gcmd:termsOfUse>
+    <gcmd:keywordVersion>25.5</gcmd:keywordVersion>
+    <gcmd:viewer>https://gcmd.earthdata.nasa.gov/KeywordViewer/scheme/all</gcmd:viewer>
+  </gcmd:gcmd>
+  <skos:Concept rdf:about="48c02bf7-36db-4139-9955-753cb018bb5c">
+    <skos:broader rdf:resource="e97d2b88-a545-4882-801b-40964a2bc723"/>
+    <dcterms:created>2019-12-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">DescribeCoverage</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=DescribeCoverage [48c02bf7-36db-4139-9955-753cb018bb5c,423805] - Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/Operations"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e97d2b88-a545-4882-801b-40964a2bc723">
+    <skos:prefLabel xml:lang="en">Operations</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=DELETE 
+User Note=Remove Concepts
+System Note=delete narrower relation
+Old Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - Format Conversion [00e486fc-f58b-45e0-8ebd-78fa934ab494,423595]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - GetFeature [780459b0-67a7-4fc5-bb4c-c769f1367462,423819]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - DescribeCoverage [48c02bf7-36db-4139-9955-753cb018bb5c,423805]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - Variable Aggregation [1a0060a1-f046-4535-aab7-436d4db08be4,423597]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - GetCoverage [47fd3a19-f4fc-4536-b0c9-b54007c29fe1,423807]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - GetFeatureWithLock [99221b68-ed74-4d71-a654-d459d1af4a56,423821]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - GetLegendGraphic [e228289a-e188-419d-b531-ac9267d4e657,423811]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - GetMap [b9f9cd42-3be3-4f05-a9d9-be87ab6f8d8d,423809]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - Reprojection [9d7b3ad8-b1e9-4126-ac57-3bdf1db9703a,423591]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - DescribeFeatureType [79775124-8f25-4af7-b1fa-1970b063e8e1,423815]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - DescribeStoredQueries [e7a34817-3e5e-4685-b64a-751e96a12d51,423833]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - Regridding [3101420d-81fb-45b4-bc22-2549a56ca020,423593]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - Temporal Subsetting [213c4f28-8017-456c-ae9e-a44cc06957f6,423587]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - DropStoredQuery [1b4a365e-e611-446e-8b5d-24fa5677402c,423829]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=DELETE 
+User Note=Remove Concepts
+System Note=delete narrower relation
+Old Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - Regridding [3101420d-81fb-45b4-bc22-2549a56ca020,423593]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - ListStoredQueries [604f481f-a793-4944-aa1b-4cf18eef7f2b,423831]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - Transaction [89ccacf9-89c2-467a-9d1f-77a614700ff0,423825]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - LockFeature [a628136a-049b-4e2d-9547-f596cf27ade0,423823]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - Variable Subsetting [dc22c29e-cb96-453e-b140-d3da8734a798,423589]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - CreateStoredQuery [ac4d1b70-5b7e-4cf6-8f7f-a94ced2d408c,423827]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - GetFeatureInfo [8c09a82a-9be4-48b0-a0d6-a1c34fc6f25e,423813]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=DELETE 
+User Note=Remove Concepts
+System Note=delete narrower relation
+Old Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - Reprojection [9d7b3ad8-b1e9-4126-ac57-3bdf1db9703a,423591]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - VARIABLE_SUBSETTING [1cd3267a-f923-4f54-8662-3d47351ec4f4,423839]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - SPATIAL_SUBSETTING [3a5e58f3-5aaf-41de-8a39-455e127c6ac2,423835]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - Spatial Subsetting [9d4b23e2-05b2-47f8-9e05-7d66788bc01d,423585]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=DELETE 
+User Note=Remove Concepts
+System Note=delete narrower relation
+Old Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - Spatial Subsetting [9d4b23e2-05b2-47f8-9e05-7d66788bc01d,423585]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=DELETE 
+User Note=Remove Concepts
+System Note=delete narrower relation
+Old Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - Variable Subsetting [dc22c29e-cb96-453e-b140-d3da8734a798,423589]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - TEMPORAL_SUBSETTING [ed567f43-a195-48ab-8a39-fb81e75e8a7a,423837]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - GetPropertyValue [4f02784a-c0ad-4534-83f3-1335496eae7d,423817]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - GetCapabilities [d9bbd6ab-f323-43ee-aee4-8c7004667154,423803]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=DELETE 
+User Note=Remove Concepts
+System Note=delete narrower relation
+Old Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - Variable Aggregation [1a0060a1-f046-4535-aab7-436d4db08be4,423597]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - VARIABLE_AGGREGATION [bde376c4-ba7e-4891-8fdb-3a678c350907,423841]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - Format Conversion [00e486fc-f58b-45e0-8ebd-78fa934ab494,423595]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=NarrowerRelation Operation=DELETE 
+User Note=Remove Concepts
+System Note=delete narrower relation
+Old Value=Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547] - Temporal Subsetting [213c4f28-8017-456c-ae9e-a44cc06957f6,423587]</skos:changeNote>
+    <skos:narrower rdf:resource="48c02bf7-36db-4139-9955-753cb018bb5c"/>
+    <skos:narrower rdf:resource="4f02784a-c0ad-4534-83f3-1335496eae7d"/>
+    <skos:narrower rdf:resource="1b4a365e-e611-446e-8b5d-24fa5677402c"/>
+    <skos:narrower rdf:resource="89ccacf9-89c2-467a-9d1f-77a614700ff0"/>
+    <skos:narrower rdf:resource="ed567f43-a195-48ab-8a39-fb81e75e8a7a"/>
+    <skos:narrower rdf:resource="d9bbd6ab-f323-43ee-aee4-8c7004667154"/>
+    <skos:narrower rdf:resource="b9f9cd42-3be3-4f05-a9d9-be87ab6f8d8d"/>
+    <skos:narrower rdf:resource="ac4d1b70-5b7e-4cf6-8f7f-a94ced2d408c"/>
+    <skos:narrower rdf:resource="e228289a-e188-419d-b531-ac9267d4e657"/>
+    <skos:narrower rdf:resource="1cd3267a-f923-4f54-8662-3d47351ec4f4"/>
+    <skos:narrower rdf:resource="604f481f-a793-4944-aa1b-4cf18eef7f2b"/>
+    <skos:narrower rdf:resource="47fd3a19-f4fc-4536-b0c9-b54007c29fe1"/>
+    <skos:narrower rdf:resource="e7a34817-3e5e-4685-b64a-751e96a12d51"/>
+    <skos:narrower rdf:resource="bde376c4-ba7e-4891-8fdb-3a678c350907"/>
+    <skos:narrower rdf:resource="a628136a-049b-4e2d-9547-f596cf27ade0"/>
+    <skos:narrower rdf:resource="79775124-8f25-4af7-b1fa-1970b063e8e1"/>
+    <skos:narrower rdf:resource="3a5e58f3-5aaf-41de-8a39-455e127c6ac2"/>
+    <skos:narrower rdf:resource="780459b0-67a7-4fc5-bb4c-c769f1367462"/>
+    <skos:narrower rdf:resource="99221b68-ed74-4d71-a654-d459d1af4a56"/>
+    <skos:narrower rdf:resource="8c09a82a-9be4-48b0-a0d6-a1c34fc6f25e"/>
+    <dcterms:modified>2019-12-06 15:31:34.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/Operations"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4f02784a-c0ad-4534-83f3-1335496eae7d">
+    <skos:broader rdf:resource="e97d2b88-a545-4882-801b-40964a2bc723"/>
+    <dcterms:created>2019-12-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">GetPropertyValue</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=GetPropertyValue [4f02784a-c0ad-4534-83f3-1335496eae7d,423817] - Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/Operations"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1b4a365e-e611-446e-8b5d-24fa5677402c">
+    <skos:broader rdf:resource="e97d2b88-a545-4882-801b-40964a2bc723"/>
+    <dcterms:created>2019-12-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">DropStoredQuery</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=DropStoredQuery [1b4a365e-e611-446e-8b5d-24fa5677402c,423829] - Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/Operations"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="89ccacf9-89c2-467a-9d1f-77a614700ff0">
+    <skos:broader rdf:resource="e97d2b88-a545-4882-801b-40964a2bc723"/>
+    <dcterms:created>2019-12-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">Transaction</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Transaction [89ccacf9-89c2-467a-9d1f-77a614700ff0,423825] - Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/Operations"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ed567f43-a195-48ab-8a39-fb81e75e8a7a">
+    <skos:broader rdf:resource="e97d2b88-a545-4882-801b-40964a2bc723"/>
+    <dcterms:created>2019-12-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">TEMPORAL_SUBSETTING</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=TEMPORAL_SUBSETTING [ed567f43-a195-48ab-8a39-fb81e75e8a7a,423837] - Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/Operations"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d9bbd6ab-f323-43ee-aee4-8c7004667154">
+    <skos:broader rdf:resource="e97d2b88-a545-4882-801b-40964a2bc723"/>
+    <dcterms:created>2019-12-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">GetCapabilities</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=GetCapabilities [d9bbd6ab-f323-43ee-aee4-8c7004667154,423803] - Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/Operations"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b9f9cd42-3be3-4f05-a9d9-be87ab6f8d8d">
+    <skos:broader rdf:resource="e97d2b88-a545-4882-801b-40964a2bc723"/>
+    <dcterms:created>2019-12-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">GetMap</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=GetMap [b9f9cd42-3be3-4f05-a9d9-be87ab6f8d8d,423809] - Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/Operations"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ac4d1b70-5b7e-4cf6-8f7f-a94ced2d408c">
+    <skos:broader rdf:resource="e97d2b88-a545-4882-801b-40964a2bc723"/>
+    <dcterms:created>2019-12-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">CreateStoredQuery</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=CreateStoredQuery [ac4d1b70-5b7e-4cf6-8f7f-a94ced2d408c,423827] - Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/Operations"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e228289a-e188-419d-b531-ac9267d4e657">
+    <skos:broader rdf:resource="e97d2b88-a545-4882-801b-40964a2bc723"/>
+    <dcterms:created>2019-12-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">GetLegendGraphic</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=GetLegendGraphic [e228289a-e188-419d-b531-ac9267d4e657,423811] - Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/Operations"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1cd3267a-f923-4f54-8662-3d47351ec4f4">
+    <skos:broader rdf:resource="e97d2b88-a545-4882-801b-40964a2bc723"/>
+    <dcterms:created>2019-12-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">VARIABLE_SUBSETTING</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=VARIABLE_SUBSETTING [1cd3267a-f923-4f54-8662-3d47351ec4f4,423839] - Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/Operations"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="604f481f-a793-4944-aa1b-4cf18eef7f2b">
+    <skos:broader rdf:resource="e97d2b88-a545-4882-801b-40964a2bc723"/>
+    <dcterms:created>2019-12-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">ListStoredQueries</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=ListStoredQueries [604f481f-a793-4944-aa1b-4cf18eef7f2b,423831] - Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/Operations"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="47fd3a19-f4fc-4536-b0c9-b54007c29fe1">
+    <skos:broader rdf:resource="e97d2b88-a545-4882-801b-40964a2bc723"/>
+    <dcterms:created>2019-12-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">GetCoverage</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=GetCoverage [47fd3a19-f4fc-4536-b0c9-b54007c29fe1,423807] - Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/Operations"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e7a34817-3e5e-4685-b64a-751e96a12d51">
+    <skos:broader rdf:resource="e97d2b88-a545-4882-801b-40964a2bc723"/>
+    <dcterms:created>2019-12-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">DescribeStoredQueries</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=DescribeStoredQueries [e7a34817-3e5e-4685-b64a-751e96a12d51,423833] - Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/Operations"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="bde376c4-ba7e-4891-8fdb-3a678c350907">
+    <skos:broader rdf:resource="e97d2b88-a545-4882-801b-40964a2bc723"/>
+    <dcterms:created>2019-12-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">VARIABLE_AGGREGATION</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=VARIABLE_AGGREGATION [bde376c4-ba7e-4891-8fdb-3a678c350907,423841] - Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/Operations"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="a628136a-049b-4e2d-9547-f596cf27ade0">
+    <skos:broader rdf:resource="e97d2b88-a545-4882-801b-40964a2bc723"/>
+    <dcterms:created>2019-12-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">LockFeature</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=LockFeature [a628136a-049b-4e2d-9547-f596cf27ade0,423823] - Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/Operations"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="79775124-8f25-4af7-b1fa-1970b063e8e1">
+    <skos:broader rdf:resource="e97d2b88-a545-4882-801b-40964a2bc723"/>
+    <dcterms:created>2019-12-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">DescribeFeatureType</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=DescribeFeatureType [79775124-8f25-4af7-b1fa-1970b063e8e1,423815] - Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/Operations"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3a5e58f3-5aaf-41de-8a39-455e127c6ac2">
+    <skos:broader rdf:resource="e97d2b88-a545-4882-801b-40964a2bc723"/>
+    <dcterms:created>2019-12-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">SPATIAL_SUBSETTING</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=SPATIAL_SUBSETTING [3a5e58f3-5aaf-41de-8a39-455e127c6ac2,423835] - Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/Operations"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="780459b0-67a7-4fc5-bb4c-c769f1367462">
+    <skos:broader rdf:resource="e97d2b88-a545-4882-801b-40964a2bc723"/>
+    <dcterms:created>2019-12-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">GetFeature</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=GetFeature [780459b0-67a7-4fc5-bb4c-c769f1367462,423819] - Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/Operations"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="99221b68-ed74-4d71-a654-d459d1af4a56">
+    <skos:broader rdf:resource="e97d2b88-a545-4882-801b-40964a2bc723"/>
+    <dcterms:created>2019-12-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">GetFeatureWithLock</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=GetFeatureWithLock [99221b68-ed74-4d71-a654-d459d1af4a56,423821] - Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/Operations"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8c09a82a-9be4-48b0-a0d6-a1c34fc6f25e">
+    <skos:broader rdf:resource="e97d2b88-a545-4882-801b-40964a2bc723"/>
+    <dcterms:created>2019-12-06</dcterms:created>
+    <skos:prefLabel xml:lang="en">GetFeatureInfo</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-06 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=GetFeatureInfo [8c09a82a-9be4-48b0-a0d6-a1c34fc6f25e,423813] - Operations [e97d2b88-a545-4882-801b-40964a2bc723,423547]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/Operations"/>
+  </skos:Concept>
+</rdf:RDF>

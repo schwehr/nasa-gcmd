@@ -1,0 +1,150 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:gcmd="https://gcmd.earthdata.nasa.gov/kms#" xmlns:dcterms="http://purl.org/dc/terms/" xml:base="https://gcmd.earthdata.nasa.gov/kms/concept/">
+  <gcmd:gcmd>
+    <gcmd:hits>10</gcmd:hits>
+    <gcmd:page_num>1</gcmd:page_num>
+    <gcmd:page_size>2000</gcmd:page_size>
+    <gcmd:termsOfUse>https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf</gcmd:termsOfUse>
+    <gcmd:keywordVersion>25.5</gcmd:keywordVersion>
+    <gcmd:viewer>https://gcmd.earthdata.nasa.gov/KeywordViewer/scheme/all</gcmd:viewer>
+  </gcmd:gcmd>
+  <skos:Concept rdf:about="8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9">
+    <skos:prefLabel xml:lang="en">Phone Type</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Phone Type [8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9,265787] - Direct Line [e88d4800-0e1c-4068-a6e8-43818b0952ce,277863]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Phone Type [8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9,265787] - TDD/TTY Phone [cc1af044-bcae-4551-a081-85d7f2f83380,277887]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Phone Type [8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9,265787] - Other [80ac3cee-85af-4b80-a058-dbbbf8d36455,277895]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Phone Type [8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9,265787] - Fax [7f8041cd-489d-4bdd-a971-260a15c3c442,277875]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Phone Type [8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9,265787] - Primary [923ed6bf-e8d7-48be-8611-ff9a5b6aff85,277867]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Phone Type [8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9,265787] - Modem [c79c855c-11fe-45aa-b2c0-9737e31ce42e,277883]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Phone Type [8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9,265787] - Telephone [6955016a-4764-4ce9-9952-3e326280054e,277871]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Phone Type [8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9,265787] - Mobile [783bc4eb-6614-4eb1-b0fd-cc69847e165f,277879]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Phone Type [8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9,265787] - U.S. toll free [1c30abd2-3284-4fb5-9234-f96255c06d5a,277891]</skos:changeNote>
+    <skos:narrower rdf:resource="c79c855c-11fe-45aa-b2c0-9737e31ce42e"/>
+    <skos:narrower rdf:resource="1c30abd2-3284-4fb5-9234-f96255c06d5a"/>
+    <skos:narrower rdf:resource="7f8041cd-489d-4bdd-a971-260a15c3c442"/>
+    <skos:narrower rdf:resource="cc1af044-bcae-4551-a081-85d7f2f83380"/>
+    <skos:narrower rdf:resource="6955016a-4764-4ce9-9952-3e326280054e"/>
+    <skos:narrower rdf:resource="923ed6bf-e8d7-48be-8611-ff9a5b6aff85"/>
+    <skos:narrower rdf:resource="e88d4800-0e1c-4068-a6e8-43818b0952ce"/>
+    <skos:narrower rdf:resource="80ac3cee-85af-4b80-a058-dbbbf8d36455"/>
+    <skos:narrower rdf:resource="783bc4eb-6614-4eb1-b0fd-cc69847e165f"/>
+    <dcterms:modified>2016-09-21 14:31:05.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/PhoneType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c79c855c-11fe-45aa-b2c0-9737e31ce42e">
+    <skos:broader rdf:resource="8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Modem</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Modem [c79c855c-11fe-45aa-b2c0-9737e31ce42e,277883] - Phone Type [8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9,265787]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/PhoneType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1c30abd2-3284-4fb5-9234-f96255c06d5a">
+    <skos:broader rdf:resource="8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">U.S. toll free</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=U.S. toll free [1c30abd2-3284-4fb5-9234-f96255c06d5a,277891] - Phone Type [8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9,265787]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/PhoneType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7f8041cd-489d-4bdd-a971-260a15c3c442">
+    <skos:broader rdf:resource="8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Fax</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Fax [7f8041cd-489d-4bdd-a971-260a15c3c442,277875] - Phone Type [8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9,265787]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/PhoneType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="cc1af044-bcae-4551-a081-85d7f2f83380">
+    <skos:broader rdf:resource="8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">TDD/TTY Phone</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=TDD/TTY Phone [cc1af044-bcae-4551-a081-85d7f2f83380,277887] - Phone Type [8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9,265787]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/PhoneType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6955016a-4764-4ce9-9952-3e326280054e">
+    <skos:broader rdf:resource="8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Telephone</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Telephone [6955016a-4764-4ce9-9952-3e326280054e,277871] - Phone Type [8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9,265787]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/PhoneType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="923ed6bf-e8d7-48be-8611-ff9a5b6aff85">
+    <skos:broader rdf:resource="8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Primary</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Primary [923ed6bf-e8d7-48be-8611-ff9a5b6aff85,277867] - Phone Type [8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9,265787]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/PhoneType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e88d4800-0e1c-4068-a6e8-43818b0952ce">
+    <skos:broader rdf:resource="8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Direct Line</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Direct Line [e88d4800-0e1c-4068-a6e8-43818b0952ce,277863] - Phone Type [8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9,265787]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/PhoneType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="80ac3cee-85af-4b80-a058-dbbbf8d36455">
+    <skos:broader rdf:resource="8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Other</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Other [80ac3cee-85af-4b80-a058-dbbbf8d36455,277895] - Phone Type [8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9,265787]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/PhoneType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="783bc4eb-6614-4eb1-b0fd-cc69847e165f">
+    <skos:broader rdf:resource="8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Mobile</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Mobile [783bc4eb-6614-4eb1-b0fd-cc69847e165f,277879] - Phone Type [8b0d5cf7-f3b0-4c08-8a31-3727bc4377b9,265787]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/PhoneType"/>
+  </skos:Concept>
+</rdf:RDF>

@@ -1,0 +1,6 @@
+"Keyword Version: 25.5","Revision: 2026-12-22T14:40:38.794Z","Timestamp: 2026-12-22 14:43:11","Terms Of Use: https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf","The most up to date XML representations can be found here: https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/GranuleSpatialRepresentation/?format=xml"
+"GranuleSpatialRepresentation","UUID"
+"CARTESIAN","e7f64018-5180-4d84-84cf-ccc3818d0e93"
+"GEODETIC","b5c08ad7-df3b-4ebd-88cb-dff31667f7bd"
+"NO_SPATIAL","20522543-1c05-4f50-99c6-ead7766040a7"
+"ORBIT","22421b63-0fd1-483a-8aa9-72794ab61e60"

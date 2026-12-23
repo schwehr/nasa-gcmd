@@ -1,0 +1,73 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:gcmd="https://gcmd.earthdata.nasa.gov/kms#" xmlns:dcterms="http://purl.org/dc/terms/" xml:base="https://gcmd.earthdata.nasa.gov/kms/concept/">
+  <gcmd:gcmd>
+    <gcmd:hits>5</gcmd:hits>
+    <gcmd:page_num>1</gcmd:page_num>
+    <gcmd:page_size>2000</gcmd:page_size>
+    <gcmd:termsOfUse>https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf</gcmd:termsOfUse>
+    <gcmd:keywordVersion>25.5</gcmd:keywordVersion>
+    <gcmd:viewer>https://gcmd.earthdata.nasa.gov/KeywordViewer/scheme/all</gcmd:viewer>
+  </gcmd:gcmd>
+  <skos:Concept rdf:about="abac3987-b485-4d1c-8af7-31b682a69ea0">
+    <dcterms:created>2016-06-09</dcterms:created>
+    <skos:prefLabel xml:lang="en">VERSION 9.9.3</skos:prefLabel>
+    <skos:changeNote>Date=2016-06-09 User Id=saritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=VERSION 9.9.3 [abac3987-b485-4d1c-8af7-31b682a69ea0,188137] - Collection Data Type [a6bf86f0-2e57-11e6-9091-782bcb3d2cf8,188109]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/CollectionDataType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="62a5777d-3582-498a-b900-54110baf8eb4">
+    <skos:prefLabel xml:lang="en">Collection Data Type</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Collection Data Type [62a5777d-3582-498a-b900-54110baf8eb4,265807] - NEAR_REAL_TIME [ad598334-f541-4be4-888c-c2dc7eb54194,278179]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Collection Data Type [62a5777d-3582-498a-b900-54110baf8eb4,265807] - SCIENCE_QUALITY [10e8a2ae-a550-4e89-ba7a-a9f5a9d7caaf,278175]</skos:changeNote>
+    <skos:changeNote>Date=2016-06-09 User Id=saritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Collection Data Type [a6bf86f0-2e57-11e6-9091-782bcb3d2cf8,188109] - VERSION 9.9.3 [abac3987-b485-4d1c-8af7-31b682a69ea0,188137]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Collection Data Type [62a5777d-3582-498a-b900-54110baf8eb4,265807] - OTHER [f2a18701-ff6d-45b3-8712-158a68912790,278183]</skos:changeNote>
+    <skos:narrower rdf:resource="10e8a2ae-a550-4e89-ba7a-a9f5a9d7caaf"/>
+    <skos:narrower rdf:resource="f2a18701-ff6d-45b3-8712-158a68912790"/>
+    <skos:narrower rdf:resource="ad598334-f541-4be4-888c-c2dc7eb54194"/>
+    <dcterms:modified>2016-09-21 15:09:38.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/CollectionDataType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="10e8a2ae-a550-4e89-ba7a-a9f5a9d7caaf">
+    <skos:broader rdf:resource="62a5777d-3582-498a-b900-54110baf8eb4"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">SCIENCE_QUALITY</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=SCIENCE_QUALITY [10e8a2ae-a550-4e89-ba7a-a9f5a9d7caaf,278175] - Collection Data Type [62a5777d-3582-498a-b900-54110baf8eb4,265807]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/CollectionDataType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f2a18701-ff6d-45b3-8712-158a68912790">
+    <skos:broader rdf:resource="62a5777d-3582-498a-b900-54110baf8eb4"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">OTHER</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=OTHER [f2a18701-ff6d-45b3-8712-158a68912790,278183] - Collection Data Type [62a5777d-3582-498a-b900-54110baf8eb4,265807]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/CollectionDataType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ad598334-f541-4be4-888c-c2dc7eb54194">
+    <skos:broader rdf:resource="62a5777d-3582-498a-b900-54110baf8eb4"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">NEAR_REAL_TIME</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=NEAR_REAL_TIME [ad598334-f541-4be4-888c-c2dc7eb54194,278179] - Collection Data Type [62a5777d-3582-498a-b900-54110baf8eb4,265807]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/CollectionDataType"/>
+  </skos:Concept>
+</rdf:RDF>

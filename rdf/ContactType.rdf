@@ -1,0 +1,203 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:gcmd="https://gcmd.earthdata.nasa.gov/kms#" xmlns:dcterms="http://purl.org/dc/terms/" xml:base="https://gcmd.earthdata.nasa.gov/kms/concept/">
+  <gcmd:gcmd>
+    <gcmd:hits>13</gcmd:hits>
+    <gcmd:page_num>1</gcmd:page_num>
+    <gcmd:page_size>2000</gcmd:page_size>
+    <gcmd:termsOfUse>https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf</gcmd:termsOfUse>
+    <gcmd:keywordVersion>25.5</gcmd:keywordVersion>
+    <gcmd:viewer>https://gcmd.earthdata.nasa.gov/KeywordViewer/scheme/all</gcmd:viewer>
+  </gcmd:gcmd>
+  <skos:Concept rdf:about="4b86e1dc-99bd-41c9-a786-2a837440278d">
+    <skos:broader rdf:resource="8c84f591-ec2b-4dc4-8002-7fc9586ffcca"/>
+    <dcterms:created>2016-09-22</dcterms:created>
+    <skos:prefLabel xml:lang="en">Telephone</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Telephone [4b86e1dc-99bd-41c9-a786-2a837440278d,278311] - Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ContactType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4361c360-051f-49eb-8ef4-7032372d0c15">
+    <skos:broader rdf:resource="8c84f591-ec2b-4dc4-8002-7fc9586ffcca"/>
+    <dcterms:created>2016-09-22</dcterms:created>
+    <skos:prefLabel xml:lang="en">Primary</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Primary [4361c360-051f-49eb-8ef4-7032372d0c15,278303] - Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ContactType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8c84f591-ec2b-4dc4-8002-7fc9586ffcca">
+    <skos:prefLabel xml:lang="en">Contact Type</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823] - Modem [3a28dca7-3b59-4c5d-857d-92cacae98913,278299]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823] - Direct Line [4bf5222b-c82f-449d-85fb-dae1876d7eaa,278279]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823] - Facebook [7c3a0d69-7d0c-44b0-abfb-d73f89c6fdcc,278287]</skos:changeNote>
+    <skos:changeNote>Date=2022-02-24 User Id=rosy.cordova Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,831794] - Rosy [6d315dc4-4517-4eff-9eaa-fa079bd54311,836040]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823] - Email [d73aa4d6-247d-4232-b047-e2aa86f0ee60,278283]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823] - Primary [4361c360-051f-49eb-8ef4-7032372d0c15,278303]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823] - TDD/TYY Phone [7ebf494c-daeb-4765-b418-73d784602f47,278307]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823] - Twitter [825b5fdb-ed0b-4730-a15d-457f2a8731a0,278315]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823] - Mobile [1f9b7882-8d34-4268-a0da-66e523bbdf11,278295]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823] - Other [dbbd3fa4-61d8-4c6b-9741-9359f2442a52,278323]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823] - Telephone [4b86e1dc-99bd-41c9-a786-2a837440278d,278311]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823] - U.S. toll free [745ddec8-e62a-4789-bd9d-969fcc4f6d46,278319]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823] - Fax [5ecb68ac-304c-46a2-88ee-e12b7617116b,278291]</skos:changeNote>
+    <skos:changeNote>Date=2022-02-24 User Id=rosy.cordova Entity=NarrowerRelation Operation=DELETE 
+User Note=Remove Concepts
+System Note=delete narrower relation
+Old Value=Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,831794] - Rosy [6d315dc4-4517-4eff-9eaa-fa079bd54311,836040]</skos:changeNote>
+    <skos:narrower rdf:resource="4b86e1dc-99bd-41c9-a786-2a837440278d"/>
+    <skos:narrower rdf:resource="4361c360-051f-49eb-8ef4-7032372d0c15"/>
+    <skos:narrower rdf:resource="7c3a0d69-7d0c-44b0-abfb-d73f89c6fdcc"/>
+    <skos:narrower rdf:resource="4bf5222b-c82f-449d-85fb-dae1876d7eaa"/>
+    <skos:narrower rdf:resource="745ddec8-e62a-4789-bd9d-969fcc4f6d46"/>
+    <skos:narrower rdf:resource="825b5fdb-ed0b-4730-a15d-457f2a8731a0"/>
+    <skos:narrower rdf:resource="3a28dca7-3b59-4c5d-857d-92cacae98913"/>
+    <skos:narrower rdf:resource="7ebf494c-daeb-4765-b418-73d784602f47"/>
+    <skos:narrower rdf:resource="1f9b7882-8d34-4268-a0da-66e523bbdf11"/>
+    <skos:narrower rdf:resource="5ecb68ac-304c-46a2-88ee-e12b7617116b"/>
+    <skos:narrower rdf:resource="d73aa4d6-247d-4232-b047-e2aa86f0ee60"/>
+    <skos:narrower rdf:resource="dbbd3fa4-61d8-4c6b-9741-9359f2442a52"/>
+    <dcterms:modified>2022-02-24 13:02:00.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ContactType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7c3a0d69-7d0c-44b0-abfb-d73f89c6fdcc">
+    <skos:broader rdf:resource="8c84f591-ec2b-4dc4-8002-7fc9586ffcca"/>
+    <dcterms:created>2016-09-22</dcterms:created>
+    <skos:prefLabel xml:lang="en">Facebook</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Facebook [7c3a0d69-7d0c-44b0-abfb-d73f89c6fdcc,278287] - Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ContactType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4bf5222b-c82f-449d-85fb-dae1876d7eaa">
+    <skos:broader rdf:resource="8c84f591-ec2b-4dc4-8002-7fc9586ffcca"/>
+    <dcterms:created>2016-09-22</dcterms:created>
+    <skos:prefLabel xml:lang="en">Direct Line</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Direct Line [4bf5222b-c82f-449d-85fb-dae1876d7eaa,278279] - Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ContactType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="745ddec8-e62a-4789-bd9d-969fcc4f6d46">
+    <skos:broader rdf:resource="8c84f591-ec2b-4dc4-8002-7fc9586ffcca"/>
+    <dcterms:created>2016-09-22</dcterms:created>
+    <skos:prefLabel xml:lang="en">U.S. toll free</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=U.S. toll free [745ddec8-e62a-4789-bd9d-969fcc4f6d46,278319] - Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ContactType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="825b5fdb-ed0b-4730-a15d-457f2a8731a0">
+    <skos:broader rdf:resource="8c84f591-ec2b-4dc4-8002-7fc9586ffcca"/>
+    <dcterms:created>2016-09-22</dcterms:created>
+    <skos:prefLabel xml:lang="en">Twitter</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Twitter [825b5fdb-ed0b-4730-a15d-457f2a8731a0,278315] - Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ContactType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3a28dca7-3b59-4c5d-857d-92cacae98913">
+    <skos:broader rdf:resource="8c84f591-ec2b-4dc4-8002-7fc9586ffcca"/>
+    <dcterms:created>2016-09-22</dcterms:created>
+    <skos:prefLabel xml:lang="en">Modem</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Modem [3a28dca7-3b59-4c5d-857d-92cacae98913,278299] - Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ContactType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7ebf494c-daeb-4765-b418-73d784602f47">
+    <skos:broader rdf:resource="8c84f591-ec2b-4dc4-8002-7fc9586ffcca"/>
+    <dcterms:created>2016-09-22</dcterms:created>
+    <skos:prefLabel xml:lang="en">TDD/TYY Phone</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=TDD/TYY Phone [7ebf494c-daeb-4765-b418-73d784602f47,278307] - Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ContactType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1f9b7882-8d34-4268-a0da-66e523bbdf11">
+    <skos:broader rdf:resource="8c84f591-ec2b-4dc4-8002-7fc9586ffcca"/>
+    <dcterms:created>2016-09-22</dcterms:created>
+    <skos:prefLabel xml:lang="en">Mobile</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Mobile [1f9b7882-8d34-4268-a0da-66e523bbdf11,278295] - Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ContactType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5ecb68ac-304c-46a2-88ee-e12b7617116b">
+    <skos:broader rdf:resource="8c84f591-ec2b-4dc4-8002-7fc9586ffcca"/>
+    <dcterms:created>2016-09-22</dcterms:created>
+    <skos:prefLabel xml:lang="en">Fax</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Fax [5ecb68ac-304c-46a2-88ee-e12b7617116b,278291] - Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ContactType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d73aa4d6-247d-4232-b047-e2aa86f0ee60">
+    <skos:broader rdf:resource="8c84f591-ec2b-4dc4-8002-7fc9586ffcca"/>
+    <dcterms:created>2016-09-22</dcterms:created>
+    <skos:prefLabel xml:lang="en">Email</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Email [d73aa4d6-247d-4232-b047-e2aa86f0ee60,278283] - Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ContactType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="dbbd3fa4-61d8-4c6b-9741-9359f2442a52">
+    <skos:broader rdf:resource="8c84f591-ec2b-4dc4-8002-7fc9586ffcca"/>
+    <dcterms:created>2016-09-22</dcterms:created>
+    <skos:prefLabel xml:lang="en">Other</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-22 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Other [dbbd3fa4-61d8-4c6b-9741-9359f2442a52,278323] - Contact Type [8c84f591-ec2b-4dc4-8002-7fc9586ffcca,265823]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ContactType"/>
+  </skos:Concept>
+</rdf:RDF>

@@ -1,0 +1,75 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:gcmd="https://gcmd.earthdata.nasa.gov/kms#" xmlns:dcterms="http://purl.org/dc/terms/" xml:base="https://gcmd.earthdata.nasa.gov/kms/concept/">
+  <gcmd:gcmd>
+    <gcmd:hits>5</gcmd:hits>
+    <gcmd:page_num>1</gcmd:page_num>
+    <gcmd:page_size>2000</gcmd:page_size>
+    <gcmd:termsOfUse>https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf</gcmd:termsOfUse>
+    <gcmd:keywordVersion>25.5</gcmd:keywordVersion>
+    <gcmd:viewer>https://gcmd.earthdata.nasa.gov/KeywordViewer/scheme/all</gcmd:viewer>
+  </gcmd:gcmd>
+  <skos:Concept rdf:about="b5c08ad7-df3b-4ebd-88cb-dff31667f7bd">
+    <skos:broader rdf:resource="d48348ea-bf06-4f04-91bd-647f3839aefd"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">GEODETIC</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=GEODETIC [b5c08ad7-df3b-4ebd-88cb-dff31667f7bd,278199] - Granule Spatial Representation [d48348ea-bf06-4f04-91bd-647f3839aefd,265813]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/GranuleSpatialRepresentation"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d48348ea-bf06-4f04-91bd-647f3839aefd">
+    <skos:prefLabel xml:lang="en">Granule Spatial Representation</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Granule Spatial Representation [d48348ea-bf06-4f04-91bd-647f3839aefd,265813] - ORBIT [22421b63-0fd1-483a-8aa9-72794ab61e60,278203]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Granule Spatial Representation [d48348ea-bf06-4f04-91bd-647f3839aefd,265813] - NO_SPATIAL [20522543-1c05-4f50-99c6-ead7766040a7,278207]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Granule Spatial Representation [d48348ea-bf06-4f04-91bd-647f3839aefd,265813] - CARTESIAN [e7f64018-5180-4d84-84cf-ccc3818d0e93,278195]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Granule Spatial Representation [d48348ea-bf06-4f04-91bd-647f3839aefd,265813] - GEODETIC [b5c08ad7-df3b-4ebd-88cb-dff31667f7bd,278199]</skos:changeNote>
+    <skos:narrower rdf:resource="b5c08ad7-df3b-4ebd-88cb-dff31667f7bd"/>
+    <skos:narrower rdf:resource="22421b63-0fd1-483a-8aa9-72794ab61e60"/>
+    <skos:narrower rdf:resource="e7f64018-5180-4d84-84cf-ccc3818d0e93"/>
+    <skos:narrower rdf:resource="20522543-1c05-4f50-99c6-ead7766040a7"/>
+    <dcterms:modified>2016-09-21 15:12:30.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/GranuleSpatialRepresentation"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="22421b63-0fd1-483a-8aa9-72794ab61e60">
+    <skos:broader rdf:resource="d48348ea-bf06-4f04-91bd-647f3839aefd"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">ORBIT</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=ORBIT [22421b63-0fd1-483a-8aa9-72794ab61e60,278203] - Granule Spatial Representation [d48348ea-bf06-4f04-91bd-647f3839aefd,265813]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/GranuleSpatialRepresentation"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e7f64018-5180-4d84-84cf-ccc3818d0e93">
+    <skos:broader rdf:resource="d48348ea-bf06-4f04-91bd-647f3839aefd"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">CARTESIAN</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=CARTESIAN [e7f64018-5180-4d84-84cf-ccc3818d0e93,278195] - Granule Spatial Representation [d48348ea-bf06-4f04-91bd-647f3839aefd,265813]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/GranuleSpatialRepresentation"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="20522543-1c05-4f50-99c6-ead7766040a7">
+    <skos:broader rdf:resource="d48348ea-bf06-4f04-91bd-647f3839aefd"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">NO_SPATIAL</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=NO_SPATIAL [20522543-1c05-4f50-99c6-ead7766040a7,278207] - Granule Spatial Representation [d48348ea-bf06-4f04-91bd-647f3839aefd,265813]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/GranuleSpatialRepresentation"/>
+  </skos:Concept>
+</rdf:RDF>

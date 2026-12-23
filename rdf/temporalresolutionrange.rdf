@@ -1,0 +1,201 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:gcmd="https://gcmd.earthdata.nasa.gov/kms#" xmlns:dcterms="http://purl.org/dc/terms/" xml:base="https://gcmd.earthdata.nasa.gov/kms/concept/">
+  <gcmd:gcmd>
+    <gcmd:hits>22</gcmd:hits>
+    <gcmd:page_num>1</gcmd:page_num>
+    <gcmd:page_size>2000</gcmd:page_size>
+    <gcmd:termsOfUse>https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf</gcmd:termsOfUse>
+    <gcmd:keywordVersion>25.5</gcmd:keywordVersion>
+    <gcmd:viewer>https://gcmd.earthdata.nasa.gov/KeywordViewer/scheme/all</gcmd:viewer>
+  </gcmd:gcmd>
+  <skos:Concept rdf:about="6f3ef789-a98a-403d-b976-63e0f0e6cdad">
+    <skos:broader rdf:resource="502ad03c-dba8-4b32-8af5-13fa947c3988"/>
+    <dcterms:created>2024-05-30</dcterms:created>
+    <skos:prefLabel xml:lang="en">Multi-Year</skos:prefLabel>
+    <skos:changeNote>Date=2024-05-30 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Multi-Year [6f3ef789-a98a-403d-b976-63e0f0e6cdad,1693852] - Temporal Resolution Ranges [502ad03c-dba8-4b32-8af5-13fa947c3988,1689014]</skos:changeNote>
+    <skos:changeNote>Date=2024-05-30 User Id=sritz Entity=Definition Operation=INSERT 
+System Note=insert Definition
+New Value=id: null
+text: Data whose temporal range spans across multiple years.
+language code: en</skos:changeNote>
+    <skos:definition xml:lang="en">Data whose temporal range spans across multiple years.</skos:definition>
+    <dcterms:modified>2024-05-30 15:26:12.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7b2a303c-3cb7-4961-9851-650548964674">
+    <skos:broader rdf:resource="502ad03c-dba8-4b32-8af5-13fa947c3988"/>
+    <skos:prefLabel xml:lang="en">Weekly - &lt; Monthly</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8900c323-8789-4403-91e9-c399de369935">
+    <skos:broader rdf:resource="502ad03c-dba8-4b32-8af5-13fa947c3988"/>
+    <skos:prefLabel xml:lang="en">Monthly - &lt; Annual</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="93c0fe11-a6a6-49b2-886f-4c281848126c">
+    <skos:broader rdf:resource="502ad03c-dba8-4b32-8af5-13fa947c3988"/>
+    <dcterms:created>2024-06-26</dcterms:created>
+    <skos:prefLabel xml:lang="en">Varies</skos:prefLabel>
+    <skos:changeNote>Date=2024-06-26 User Id=tstevens Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Varies [93c0fe11-a6a6-49b2-886f-4c281848126c,1724105] - Temporal Resolution Ranges [502ad03c-dba8-4b32-8af5-13fa947c3988,1719265]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="af931dca-9a7d-4ba9-b40f-2a21e31f2d5b">
+    <skos:broader rdf:resource="502ad03c-dba8-4b32-8af5-13fa947c3988"/>
+    <skos:prefLabel xml:lang="en">Annual Climatology</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3d97e993-dc6a-41ff-8a49-3e837c1fc2b1">
+    <skos:broader rdf:resource="502ad03c-dba8-4b32-8af5-13fa947c3988"/>
+    <skos:prefLabel xml:lang="en">Decadal</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="502ad03c-dba8-4b32-8af5-13fa947c3988">
+    <skos:prefLabel xml:lang="en">Temporal Resolution Ranges</skos:prefLabel>
+    <skos:changeNote>Date=2024-06-26 User Id=tstevens Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Temporal Resolution Ranges [502ad03c-dba8-4b32-8af5-13fa947c3988,1719265] - Varies [93c0fe11-a6a6-49b2-886f-4c281848126c,1724105]</skos:changeNote>
+    <skos:changeNote>Date=2016-06-09 User Id=saritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Temporal Resolution Ranges [502ad03c-dba8-4b32-8af5-13fa947c3988,176435] - Diurnal [99ef187e-6940-4c10-8d65-00d4426d493b,188031]</skos:changeNote>
+    <skos:changeNote>Date=2024-05-30 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Temporal Resolution Ranges [502ad03c-dba8-4b32-8af5-13fa947c3988,1689014] - Multi-Year [6f3ef789-a98a-403d-b976-63e0f0e6cdad,1693852]</skos:changeNote>
+    <skos:changeNote>Date=2017-06-01 User Id=tstevens Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Temporal Resolution Ranges [502ad03c-dba8-4b32-8af5-13fa947c3988,296627] - Subannual [7afdb8ba-a504-45b6-b301-730e3c69d23a,309625]</skos:changeNote>
+    <skos:changeNote>Date=2017-06-01 User Id=tstevens Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Temporal Resolution Ranges [502ad03c-dba8-4b32-8af5-13fa947c3988,296627] - Seasonal [7c5420a6-94e2-40ca-9dff-20309090d327,309621]</skos:changeNote>
+    <skos:narrower rdf:resource="6f3ef789-a98a-403d-b976-63e0f0e6cdad"/>
+    <skos:narrower rdf:resource="7b2a303c-3cb7-4961-9851-650548964674"/>
+    <skos:narrower rdf:resource="8900c323-8789-4403-91e9-c399de369935"/>
+    <skos:narrower rdf:resource="93c0fe11-a6a6-49b2-886f-4c281848126c"/>
+    <skos:narrower rdf:resource="af931dca-9a7d-4ba9-b40f-2a21e31f2d5b"/>
+    <skos:narrower rdf:resource="3d97e993-dc6a-41ff-8a49-3e837c1fc2b1"/>
+    <skos:narrower rdf:resource="42a2f639-d1c3-4e82-a8b8-63f0f4a60ac6"/>
+    <skos:narrower rdf:resource="bca20202-2b06-4657-a425-5b0e416bce0c"/>
+    <skos:narrower rdf:resource="99ef187e-6940-4c10-8d65-00d4426d493b"/>
+    <skos:narrower rdf:resource="1ac968ef-a90a-4ffc-adbf-ea0c0d69a7f9"/>
+    <skos:narrower rdf:resource="e0040d4b-e398-4b65-bd42-d39434b5cc95"/>
+    <skos:narrower rdf:resource="f86e464a-cf9d-4e15-a39b-501855d1dc5a"/>
+    <skos:narrower rdf:resource="f308a8db-40ea-4932-a58c-fb0a093959dc"/>
+    <skos:narrower rdf:resource="7c5420a6-94e2-40ca-9dff-20309090d327"/>
+    <skos:narrower rdf:resource="7afdb8ba-a504-45b6-b301-730e3c69d23a"/>
+    <skos:narrower rdf:resource="48ff676f-836c-4cff-bc88-4c4cc06b2e1b"/>
+    <skos:narrower rdf:resource="2de882f0-d84a-471e-8fb5-9f8a1c7913c1"/>
+    <skos:narrower rdf:resource="027dee16-b361-481e-868d-add966eb5b71"/>
+    <skos:narrower rdf:resource="40e09855-fb48-4a7d-9851-d6e809e6c309"/>
+    <skos:narrower rdf:resource="8c8c70b1-f6c5-4f34-89b5-510049b8c8ab"/>
+    <skos:narrower rdf:resource="31765761-b153-478a-92b3-1088997fd74b"/>
+    <dcterms:modified>2024-06-26 11:15:11.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="42a2f639-d1c3-4e82-a8b8-63f0f4a60ac6">
+    <skos:broader rdf:resource="502ad03c-dba8-4b32-8af5-13fa947c3988"/>
+    <skos:prefLabel xml:lang="en">&lt; 1 second</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="bca20202-2b06-4657-a425-5b0e416bce0c">
+    <skos:broader rdf:resource="502ad03c-dba8-4b32-8af5-13fa947c3988"/>
+    <skos:prefLabel xml:lang="en">1 minute - &lt; 1 hour</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="99ef187e-6940-4c10-8d65-00d4426d493b">
+    <skos:broader rdf:resource="502ad03c-dba8-4b32-8af5-13fa947c3988"/>
+    <dcterms:created>2016-06-09</dcterms:created>
+    <skos:prefLabel xml:lang="en">Diurnal</skos:prefLabel>
+    <skos:changeNote>Date=2016-06-09 User Id=saritz Entity=Definition Operation=INSERT 
+System Note=insert Definition
+New Value=id: null
+text: A diurnal cycle is any pattern that recurs every 24 hours as a result of one full rotation of the Earth[1] with respect to the Sun.
+language code: en</skos:changeNote>
+    <skos:changeNote>Date=2016-06-09 User Id=saritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Diurnal [99ef187e-6940-4c10-8d65-00d4426d493b,188031] - Temporal Resolution Ranges [502ad03c-dba8-4b32-8af5-13fa947c3988,176435]</skos:changeNote>
+    <gcmd:reference gcmd:text="http://en.mimi.hu/meteorology/diurnal_cycle.html" xml:lang="en"/>
+    <skos:definition xml:lang="en">A diurnal cycle is any pattern that recurs every 24 hours as a result of one full rotation of the Earth[1] with respect to the Sun.</skos:definition>
+    <dcterms:modified>2016-06-09 11:17:43.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1ac968ef-a90a-4ffc-adbf-ea0c0d69a7f9">
+    <skos:broader rdf:resource="502ad03c-dba8-4b32-8af5-13fa947c3988"/>
+    <skos:prefLabel xml:lang="en">Daily - &lt; Weekly</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e0040d4b-e398-4b65-bd42-d39434b5cc95">
+    <skos:broader rdf:resource="502ad03c-dba8-4b32-8af5-13fa947c3988"/>
+    <skos:prefLabel xml:lang="en">Pentad Climatology</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f86e464a-cf9d-4e15-a39b-501855d1dc5a">
+    <skos:broader rdf:resource="502ad03c-dba8-4b32-8af5-13fa947c3988"/>
+    <skos:prefLabel xml:lang="en">Daily Climatology</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f308a8db-40ea-4932-a58c-fb0a093959dc">
+    <skos:broader rdf:resource="502ad03c-dba8-4b32-8af5-13fa947c3988"/>
+    <skos:prefLabel xml:lang="en">Climate Normal (30-year climatology)</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7c5420a6-94e2-40ca-9dff-20309090d327">
+    <skos:broader rdf:resource="502ad03c-dba8-4b32-8af5-13fa947c3988"/>
+    <dcterms:created>2017-06-01</dcterms:created>
+    <skos:prefLabel xml:lang="en">Seasonal</skos:prefLabel>
+    <skos:changeNote>Date=2017-06-01 User Id=tstevens Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Seasonal [7c5420a6-94e2-40ca-9dff-20309090d327,309621] - Temporal Resolution Ranges [502ad03c-dba8-4b32-8af5-13fa947c3988,296627]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7afdb8ba-a504-45b6-b301-730e3c69d23a">
+    <skos:broader rdf:resource="502ad03c-dba8-4b32-8af5-13fa947c3988"/>
+    <dcterms:created>2017-06-01</dcterms:created>
+    <skos:prefLabel xml:lang="en">Subannual</skos:prefLabel>
+    <skos:changeNote>Date=2017-06-01 User Id=tstevens Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Subannual [7afdb8ba-a504-45b6-b301-730e3c69d23a,309625] - Temporal Resolution Ranges [502ad03c-dba8-4b32-8af5-13fa947c3988,296627]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="48ff676f-836c-4cff-bc88-4c4cc06b2e1b">
+    <skos:broader rdf:resource="502ad03c-dba8-4b32-8af5-13fa947c3988"/>
+    <skos:prefLabel xml:lang="en">1 second - &lt; 1 minute</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2de882f0-d84a-471e-8fb5-9f8a1c7913c1">
+    <skos:broader rdf:resource="502ad03c-dba8-4b32-8af5-13fa947c3988"/>
+    <skos:prefLabel xml:lang="en">Weekly Climatology</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="027dee16-b361-481e-868d-add966eb5b71">
+    <skos:broader rdf:resource="502ad03c-dba8-4b32-8af5-13fa947c3988"/>
+    <skos:prefLabel xml:lang="en">Hourly Climatology</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="40e09855-fb48-4a7d-9851-d6e809e6c309">
+    <skos:broader rdf:resource="502ad03c-dba8-4b32-8af5-13fa947c3988"/>
+    <skos:prefLabel xml:lang="en">Annual</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8c8c70b1-f6c5-4f34-89b5-510049b8c8ab">
+    <skos:broader rdf:resource="502ad03c-dba8-4b32-8af5-13fa947c3988"/>
+    <skos:prefLabel xml:lang="en">Monthly Climatology</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="31765761-b153-478a-92b3-1088997fd74b">
+    <skos:broader rdf:resource="502ad03c-dba8-4b32-8af5-13fa947c3988"/>
+    <skos:prefLabel xml:lang="en">Hourly - &lt; Daily</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/temporalresolutionrange"/>
+  </skos:Concept>
+</rdf:RDF>

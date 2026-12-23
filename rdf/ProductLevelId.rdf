@@ -1,0 +1,453 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:gcmd="https://gcmd.earthdata.nasa.gov/kms#" xmlns:dcterms="http://purl.org/dc/terms/" xml:base="https://gcmd.earthdata.nasa.gov/kms/concept/">
+  <gcmd:gcmd>
+    <gcmd:hits>17</gcmd:hits>
+    <gcmd:page_num>1</gcmd:page_num>
+    <gcmd:page_size>2000</gcmd:page_size>
+    <gcmd:termsOfUse>https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf</gcmd:termsOfUse>
+    <gcmd:keywordVersion>25.5</gcmd:keywordVersion>
+    <gcmd:viewer>https://gcmd.earthdata.nasa.gov/KeywordViewer/scheme/all</gcmd:viewer>
+  </gcmd:gcmd>
+  <skos:Concept rdf:about="3797d495-1849-4c33-bdb6-50e40d5b74e4">
+    <skos:broader rdf:resource="6eb7a3bb-2330-4086-9a77-79e46470f1e6"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">2G</skos:prefLabel>
+    <skos:changeNote>Date=2016-10-26 User Id=saritz Entity=AltLabel Operation=INSERT 
+System Note=insert AltLabel
+New Value=id: null
+text: Level 2G
+language code: en</skos:changeNote>
+    <skos:changeNote>Date=2016-10-26 User Id=saritz Entity=PrefLabel Operation=UPDATE Field=text 
+System Note=update PrefLabel
+Old Value=Level 2G
+New Value=2G</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Level 2G [3797d495-1849-4c33-bdb6-50e40d5b74e4,278239] - Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815]</skos:changeNote>
+    <dcterms:modified>2016-10-26 17:06:37.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProductLevelId"/>
+    <gcmd:altLabel gcmd:text="Level 2G" xml:lang="en"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6eb7a3bb-2330-4086-9a77-79e46470f1e6">
+    <skos:prefLabel xml:lang="en">Product Level Id</skos:prefLabel>
+    <skos:changeNote>Date=2023-08-17 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,1405681] - 3A [04c81482-22a0-4899-91f2-0cc3f0ef6db4,1409910]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815] - Level 2P [f14f5874-765a-4d2b-af98-f681c870ec61,278243]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815] - Level 1T [f0adb8af-d267-48e5-bf19-7a1ac0c62b33,278231]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815] - Level 1B [133f0bed-a48c-4a1a-8790-4f2485a55a4f,278227]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815] - Level 2 [6bd06926-fde3-45f1-8895-678416d854f6,278235]</skos:changeNote>
+    <skos:changeNote>Date=2023-08-17 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,1405681] - 2B [ef126a1a-e2b7-4ddf-acd9-ecf743d35760,1409908]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815] - Level NA [b85956c5-19b8-4e2a-bdae-358f9f1be0ab,278255]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815] - Not provided [acb6dc53-b39d-4590-8963-9cf2fa624b6a,278211]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815] - Level 1A [87fdeb97-2d3e-4812-8540-b88f425d920c,278223]</skos:changeNote>
+    <skos:changeNote>Date=2023-08-17 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,1405681] - 2A [7f4a899c-0273-4a1d-8928-2fd71ceecaa6,1409907]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815] - Level 1 [a930f39b-a41f-4122-8a79-c800960ffda5,278219]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815] - Level 2G [3797d495-1849-4c33-bdb6-50e40d5b74e4,278239]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815] - Level 3 [808cdb91-d7eb-4625-96c5-0e2caed61636,278247]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815] - Level 4 [af090ded-5f1f-49bd-96ef-ebe2f4227e69,278251]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815] - Level 0 [b58fa5bb-dfc7-4d6c-b240-161fe44c15d3,278215]</skos:changeNote>
+    <skos:changeNote>Date=2023-08-17 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,1405681] - 1C [e208ff78-0860-4717-bc52-8c02e4abec19,1409909]</skos:changeNote>
+    <skos:narrower rdf:resource="3797d495-1849-4c33-bdb6-50e40d5b74e4"/>
+    <skos:narrower rdf:resource="6bd06926-fde3-45f1-8895-678416d854f6"/>
+    <skos:narrower rdf:resource="133f0bed-a48c-4a1a-8790-4f2485a55a4f"/>
+    <skos:narrower rdf:resource="04c81482-22a0-4899-91f2-0cc3f0ef6db4"/>
+    <skos:narrower rdf:resource="e208ff78-0860-4717-bc52-8c02e4abec19"/>
+    <skos:narrower rdf:resource="808cdb91-d7eb-4625-96c5-0e2caed61636"/>
+    <skos:narrower rdf:resource="f14f5874-765a-4d2b-af98-f681c870ec61"/>
+    <skos:narrower rdf:resource="a930f39b-a41f-4122-8a79-c800960ffda5"/>
+    <skos:narrower rdf:resource="87fdeb97-2d3e-4812-8540-b88f425d920c"/>
+    <skos:narrower rdf:resource="f0adb8af-d267-48e5-bf19-7a1ac0c62b33"/>
+    <skos:narrower rdf:resource="7f4a899c-0273-4a1d-8928-2fd71ceecaa6"/>
+    <skos:narrower rdf:resource="af090ded-5f1f-49bd-96ef-ebe2f4227e69"/>
+    <skos:narrower rdf:resource="ef126a1a-e2b7-4ddf-acd9-ecf743d35760"/>
+    <skos:narrower rdf:resource="acb6dc53-b39d-4590-8963-9cf2fa624b6a"/>
+    <skos:narrower rdf:resource="b58fa5bb-dfc7-4d6c-b240-161fe44c15d3"/>
+    <skos:narrower rdf:resource="b85956c5-19b8-4e2a-bdae-358f9f1be0ab"/>
+    <dcterms:modified>2023-08-17 15:13:10.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProductLevelId"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6bd06926-fde3-45f1-8895-678416d854f6">
+    <skos:broader rdf:resource="6eb7a3bb-2330-4086-9a77-79e46470f1e6"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">2</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Level 2 [6bd06926-fde3-45f1-8895-678416d854f6,278235] - Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815]</skos:changeNote>
+    <skos:changeNote>Date=2016-10-26 User Id=saritz Entity=AltLabel Operation=INSERT 
+System Note=insert AltLabel
+New Value=id: null
+text: Level 2
+language code: en</skos:changeNote>
+    <skos:changeNote>Date=2016-10-26 User Id=saritz Entity=PrefLabel Operation=UPDATE Field=text 
+System Note=update PrefLabel
+Old Value=Level 2
+New Value=2</skos:changeNote>
+    <skos:changeNote>Date=2023-08-17 User Id=sritz Entity=Definition Operation=INSERT 
+System Note=insert Definition
+New Value=id: null
+text: Derived geophysical variables at the same resolution and location as L1 source data.
+language code: en</skos:changeNote>
+    <gcmd:reference gcmd:text="NASA EOSDIS Standard Processing Levels: https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-information-policy/data-levels" xml:lang="en"/>
+    <skos:definition xml:lang="en">Derived geophysical variables at the same resolution and location as L1 source data.</skos:definition>
+    <dcterms:modified>2023-08-17 15:24:34.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProductLevelId"/>
+    <gcmd:altLabel gcmd:text="Level 2" xml:lang="en"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="133f0bed-a48c-4a1a-8790-4f2485a55a4f">
+    <skos:broader rdf:resource="6eb7a3bb-2330-4086-9a77-79e46470f1e6"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">1B</skos:prefLabel>
+    <skos:changeNote>Date=2023-08-17 User Id=sritz Entity=Definition Operation=INSERT 
+System Note=insert Definition
+New Value=id: null
+text: L1B data are L1A data that have been processed to sensor units (not all instruments have L1B source data).
+language code: en</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Level 1B [133f0bed-a48c-4a1a-8790-4f2485a55a4f,278227] - Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815]</skos:changeNote>
+    <skos:changeNote>Date=2016-10-26 User Id=saritz Entity=PrefLabel Operation=UPDATE Field=text 
+System Note=update PrefLabel
+Old Value=Level 1B
+New Value=1B</skos:changeNote>
+    <skos:changeNote>Date=2016-10-26 User Id=saritz Entity=AltLabel Operation=INSERT 
+System Note=insert AltLabel
+New Value=id: null
+text: Level 1B
+language code: en</skos:changeNote>
+    <gcmd:reference gcmd:text="NASA EOSDIS Standard Processing Levels: https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-information-policy/data-levels" xml:lang="en"/>
+    <skos:definition xml:lang="en">L1B data are L1A data that have been processed to sensor units (not all instruments have L1B source data).</skos:definition>
+    <dcterms:modified>2023-08-17 15:23:47.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProductLevelId"/>
+    <gcmd:altLabel gcmd:text="Level 1B" xml:lang="en"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="04c81482-22a0-4899-91f2-0cc3f0ef6db4">
+    <skos:broader rdf:resource="6eb7a3bb-2330-4086-9a77-79e46470f1e6"/>
+    <dcterms:created>2023-08-17</dcterms:created>
+    <skos:prefLabel xml:lang="en">3A</skos:prefLabel>
+    <skos:changeNote>Date=2023-08-17 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=3A [04c81482-22a0-4899-91f2-0cc3f0ef6db4,1409910] - Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,1405681]</skos:changeNote>
+    <skos:changeNote>Date=2023-08-17 User Id=sritz Entity=Definition Operation=INSERT 
+System Note=insert Definition
+New Value=id: null
+text: L3A data are generally periodic summaries (weekly, ten-day, monthly) of L2 products.
+language code: en</skos:changeNote>
+    <gcmd:reference gcmd:text="NASA EOSDIS Standard Processing Levels: https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-information-policy/data-levels" xml:lang="en"/>
+    <skos:definition xml:lang="en">L3A data are generally periodic summaries (weekly, ten-day, monthly) of L2 products.</skos:definition>
+    <dcterms:modified>2023-08-17 15:13:26.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProductLevelId"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e208ff78-0860-4717-bc52-8c02e4abec19">
+    <skos:broader rdf:resource="6eb7a3bb-2330-4086-9a77-79e46470f1e6"/>
+    <dcterms:created>2023-08-17</dcterms:created>
+    <skos:prefLabel xml:lang="en">1C</skos:prefLabel>
+    <skos:changeNote>Date=2023-08-17 User Id=sritz Entity=Definition Operation=INSERT 
+System Note=insert Definition
+New Value=id: null
+text: L1C data are L1B data that include new variables to describe the spectra. These variables allow the user to identify which L1C channels have been copied directly from the L1B and which have been synthesized from L1B and why.
+language code: en</skos:changeNote>
+    <skos:changeNote>Date=2023-08-17 User Id=sritz Entity=Definition Operation=UPDATE Field=reference 
+System Note=update Definition
+Old Value=https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-information-policy/data-levels
+New Value=NASA EOSDIS Standard Processing Levels: https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-information-policy/data-levels</skos:changeNote>
+    <skos:changeNote>Date=2023-08-17 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=1C [e208ff78-0860-4717-bc52-8c02e4abec19,1409909] - Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,1405681]</skos:changeNote>
+    <gcmd:reference gcmd:text="NASA EOSDIS Standard Processing Levels: https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-information-policy/data-levels" xml:lang="en"/>
+    <skos:definition xml:lang="en">L1C data are L1B data that include new variables to describe the spectra. These variables allow the user to identify which L1C channels have been copied directly from the L1B and which have been synthesized from L1B and why.</skos:definition>
+    <dcterms:modified>2023-08-17 15:09:54.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProductLevelId"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="808cdb91-d7eb-4625-96c5-0e2caed61636">
+    <skos:broader rdf:resource="6eb7a3bb-2330-4086-9a77-79e46470f1e6"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">3</skos:prefLabel>
+    <skos:changeNote>Date=2016-10-26 User Id=saritz Entity=AltLabel Operation=INSERT 
+System Note=insert AltLabel
+New Value=id: null
+text: Level 3
+language code: en</skos:changeNote>
+    <skos:changeNote>Date=2023-08-17 User Id=sritz Entity=Definition Operation=INSERT 
+System Note=insert Definition
+New Value=id: null
+text: Variables mapped on uniform space-time grid scales, usually with some completeness and consistency.
+language code: en</skos:changeNote>
+    <skos:changeNote>Date=2016-10-26 User Id=saritz Entity=PrefLabel Operation=UPDATE Field=text 
+System Note=update PrefLabel
+Old Value=Level 3
+New Value=3</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Level 3 [808cdb91-d7eb-4625-96c5-0e2caed61636,278247] - Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815]</skos:changeNote>
+    <gcmd:reference gcmd:text="NASA EOSDIS Standard Processing Levels: https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-information-policy/data-levels" xml:lang="en"/>
+    <skos:definition xml:lang="en">Variables mapped on uniform space-time grid scales, usually with some completeness and consistency.</skos:definition>
+    <dcterms:modified>2023-08-17 15:25:30.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProductLevelId"/>
+    <gcmd:altLabel gcmd:text="Level 3" xml:lang="en"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f14f5874-765a-4d2b-af98-f681c870ec61">
+    <skos:broader rdf:resource="6eb7a3bb-2330-4086-9a77-79e46470f1e6"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">2P</skos:prefLabel>
+    <skos:changeNote>Date=2016-10-26 User Id=saritz Entity=PrefLabel Operation=UPDATE Field=text 
+System Note=update PrefLabel
+Old Value=Level 2P
+New Value=2P</skos:changeNote>
+    <skos:changeNote>Date=2016-10-26 User Id=saritz Entity=AltLabel Operation=INSERT 
+System Note=insert AltLabel
+New Value=id: null
+text: Level 2P
+language code: en</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Level 2P [f14f5874-765a-4d2b-af98-f681c870ec61,278243] - Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815]</skos:changeNote>
+    <dcterms:modified>2016-10-26 17:07:00.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProductLevelId"/>
+    <gcmd:altLabel gcmd:text="Level 2P" xml:lang="en"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="a930f39b-a41f-4122-8a79-c800960ffda5">
+    <skos:broader rdf:resource="6eb7a3bb-2330-4086-9a77-79e46470f1e6"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">1</skos:prefLabel>
+    <skos:changeNote>Date=2016-10-26 User Id=saritz Entity=PrefLabel Operation=UPDATE Field=text 
+System Note=update PrefLabel
+Old Value=Level 1
+New Value=1</skos:changeNote>
+    <skos:changeNote>Date=2016-10-26 User Id=saritz Entity=AltLabel Operation=INSERT 
+System Note=insert AltLabel
+New Value=id: null
+text: Level 1
+language code: en</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Level 1 [a930f39b-a41f-4122-8a79-c800960ffda5,278219] - Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815]</skos:changeNote>
+    <dcterms:modified>2016-10-26 17:04:10.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProductLevelId"/>
+    <gcmd:altLabel gcmd:text="Level 1" xml:lang="en"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="87fdeb97-2d3e-4812-8540-b88f425d920c">
+    <skos:broader rdf:resource="6eb7a3bb-2330-4086-9a77-79e46470f1e6"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">1A</skos:prefLabel>
+    <skos:changeNote>Date=2016-10-26 User Id=saritz Entity=PrefLabel Operation=UPDATE Field=text 
+System Note=update PrefLabel
+Old Value=Level 1A
+New Value=1A</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Level 1A [87fdeb97-2d3e-4812-8540-b88f425d920c,278223] - Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815]</skos:changeNote>
+    <skos:changeNote>Date=2016-10-26 User Id=saritz Entity=AltLabel Operation=INSERT 
+System Note=insert AltLabel
+New Value=id: null
+text: Level 1A
+language code: en</skos:changeNote>
+    <skos:changeNote>Date=2023-08-17 User Id=sritz Entity=Definition Operation=INSERT 
+System Note=insert Definition
+New Value=id: null
+text: Level 1A (L1A) data are reconstructed, unprocessed instrument data at full resolution, time-referenced, and annotated with ancillary information, including radiometric and geometric calibration coefficients and georeferencing parameters (e.g., platform ephemeris) computed and appended but not applied to L0 data.
+language code: en</skos:changeNote>
+    <gcmd:reference gcmd:text="NASA EOSDIS Standard Processing Levels: https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-information-policy/data-levels" xml:lang="en"/>
+    <skos:definition xml:lang="en">Level 1A (L1A) data are reconstructed, unprocessed instrument data at full resolution, time-referenced, and annotated with ancillary information, including radiometric and geometric calibration coefficients and georeferencing parameters (e.g., platform ephemeris) computed and appended but not applied to L0 data.</skos:definition>
+    <dcterms:modified>2023-08-17 15:23:14.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProductLevelId"/>
+    <gcmd:altLabel gcmd:text="Level 1A" xml:lang="en"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f0adb8af-d267-48e5-bf19-7a1ac0c62b33">
+    <skos:broader rdf:resource="6eb7a3bb-2330-4086-9a77-79e46470f1e6"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">1T</skos:prefLabel>
+    <skos:changeNote>Date=2016-10-26 User Id=saritz Entity=AltLabel Operation=INSERT 
+System Note=insert AltLabel
+New Value=id: null
+text: Level 1T
+language code: en</skos:changeNote>
+    <skos:changeNote>Date=2016-10-26 User Id=saritz Entity=PrefLabel Operation=UPDATE Field=text 
+System Note=update PrefLabel
+Old Value=Level 1T
+New Value=1T</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Level 1T [f0adb8af-d267-48e5-bf19-7a1ac0c62b33,278231] - Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815]</skos:changeNote>
+    <dcterms:modified>2016-10-26 17:05:53.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProductLevelId"/>
+    <gcmd:altLabel gcmd:text="Level 1T" xml:lang="en"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7f4a899c-0273-4a1d-8928-2fd71ceecaa6">
+    <skos:broader rdf:resource="6eb7a3bb-2330-4086-9a77-79e46470f1e6"/>
+    <dcterms:created>2023-08-17</dcterms:created>
+    <skos:prefLabel xml:lang="en">2A</skos:prefLabel>
+    <skos:changeNote>Date=2023-08-17 User Id=sritz Entity=Definition Operation=UPDATE Field=reference 
+System Note=update Definition
+Old Value=https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-information-policy/data-levels
+New Value=NASA EOSDIS Standard Data Processing Levels:
+https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-information-policy/data-levels</skos:changeNote>
+    <skos:changeNote>Date=2023-08-17 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=2A [7f4a899c-0273-4a1d-8928-2fd71ceecaa6,1409907] - Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,1405681]</skos:changeNote>
+    <skos:changeNote>Date=2023-08-17 User Id=sritz Entity=Definition Operation=INSERT 
+System Note=insert Definition
+New Value=id: null
+text: L2A data contains information derived from the geolocated sensor data, such as ground elevation, highest and lowest surface return elevations, energy quantile heights (“relative height” metrics), and other waveform-derived metrics describing the intercepted surface.
+language code: en</skos:changeNote>
+    <gcmd:reference gcmd:text="NASA EOSDIS Standard Data Processing Levels: https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-information-policy/data-levels" xml:lang="en"/>
+    <skos:definition xml:lang="en">L2A data contains information derived from the geolocated sensor data, such as ground elevation, highest and lowest surface return elevations, energy quantile heights (“relative height” metrics), and other waveform-derived metrics describing the intercepted surface.</skos:definition>
+    <dcterms:modified>2023-08-17 14:50:31.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProductLevelId"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="af090ded-5f1f-49bd-96ef-ebe2f4227e69">
+    <skos:broader rdf:resource="6eb7a3bb-2330-4086-9a77-79e46470f1e6"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">4</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Level 4 [af090ded-5f1f-49bd-96ef-ebe2f4227e69,278251] - Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815]</skos:changeNote>
+    <skos:changeNote>Date=2016-10-26 User Id=saritz Entity=AltLabel Operation=INSERT 
+System Note=insert AltLabel
+New Value=id: null
+text: Level 4
+language code: en</skos:changeNote>
+    <skos:changeNote>Date=2023-08-17 User Id=sritz Entity=Definition Operation=INSERT 
+System Note=insert Definition
+New Value=id: null
+text: Model output or results from analyses of lower-level data (e.g., variables derived from multiple measurements).
+language code: en</skos:changeNote>
+    <skos:changeNote>Date=2016-10-26 User Id=saritz Entity=PrefLabel Operation=UPDATE Field=text 
+System Note=update PrefLabel
+Old Value=Level 4
+New Value=4</skos:changeNote>
+    <gcmd:reference gcmd:text="NASA EOSDIS Standard Processing Levels: https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-information-policy/data-levels" xml:lang="en"/>
+    <skos:definition xml:lang="en">Model output or results from analyses of lower-level data (e.g., variables derived from multiple measurements).</skos:definition>
+    <dcterms:modified>2023-08-17 15:26:09.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProductLevelId"/>
+    <gcmd:altLabel gcmd:text="Level 4" xml:lang="en"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ef126a1a-e2b7-4ddf-acd9-ecf743d35760">
+    <skos:broader rdf:resource="6eb7a3bb-2330-4086-9a77-79e46470f1e6"/>
+    <dcterms:created>2023-08-17</dcterms:created>
+    <skos:prefLabel xml:lang="en">2B</skos:prefLabel>
+    <skos:changeNote>Date=2023-08-17 User Id=sritz Entity=Definition Operation=INSERT 
+System Note=insert Definition
+New Value=id: null
+text: L2B data are L2A data that have been processed to sensor units (not all instruments will have a L2B equivalent).
+language code: en</skos:changeNote>
+    <skos:changeNote>Date=2023-08-17 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=2B [ef126a1a-e2b7-4ddf-acd9-ecf743d35760,1409908] - Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,1405681]</skos:changeNote>
+    <gcmd:reference gcmd:text="NASA EOSDIS Standard Data Processing Levels: https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-information-policy/data-levels" xml:lang="en"/>
+    <skos:definition xml:lang="en">L2B data are L2A data that have been processed to sensor units (not all instruments will have a L2B equivalent).</skos:definition>
+    <dcterms:modified>2023-08-17 14:51:40.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProductLevelId"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="acb6dc53-b39d-4590-8963-9cf2fa624b6a">
+    <skos:broader rdf:resource="6eb7a3bb-2330-4086-9a77-79e46470f1e6"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Not provided</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Not provided [acb6dc53-b39d-4590-8963-9cf2fa624b6a,278211] - Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProductLevelId"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b58fa5bb-dfc7-4d6c-b240-161fe44c15d3">
+    <skos:broader rdf:resource="6eb7a3bb-2330-4086-9a77-79e46470f1e6"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">0</skos:prefLabel>
+    <skos:changeNote>Date=2016-10-26 User Id=saritz Entity=AltLabel Operation=INSERT 
+System Note=insert AltLabel
+New Value=id: null
+text: Level 0
+language code: en</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Level 0 [b58fa5bb-dfc7-4d6c-b240-161fe44c15d3,278215] - Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815]</skos:changeNote>
+    <skos:changeNote>Date=2016-10-26 User Id=saritz Entity=PrefLabel Operation=UPDATE Field=text 
+System Note=update PrefLabel
+Old Value=Level 0
+New Value=0</skos:changeNote>
+    <skos:changeNote>Date=2023-08-17 User Id=sritz Entity=Definition Operation=INSERT 
+System Note=insert Definition
+New Value=id: null
+text: Reconstructed, unprocessed instrument and payload data at full resolution, with any and all communications artifacts (e.g., synchronization frames, communications headers, duplicate data) removed. (In most cases, NASA&apos;s EOS Data and Operations System [EDOS] provides these data to the DAACs as production data sets for processing by the Science Data Processing Segment [SDPS] or by one of the SIPS to produce higher-level products.)
+language code: en</skos:changeNote>
+    <gcmd:reference gcmd:text="NASA EOSDIS Standard Processing Levels: https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-information-policy/data-levels" xml:lang="en"/>
+    <skos:definition xml:lang="en">Reconstructed, unprocessed instrument and payload data at full resolution, with any and all communications artifacts (e.g., synchronization frames, communications headers, duplicate data) removed. (In most cases, NASA&apos;s EOS Data and Operations System [EDOS] provides these data to the DAACs as production data sets for processing by the Science Data Processing Segment [SDPS] or by one of the SIPS to produce higher-level products.)</skos:definition>
+    <dcterms:modified>2023-08-17 15:22:31.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProductLevelId"/>
+    <gcmd:altLabel gcmd:text="Level 0" xml:lang="en"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b85956c5-19b8-4e2a-bdae-358f9f1be0ab">
+    <skos:broader rdf:resource="6eb7a3bb-2330-4086-9a77-79e46470f1e6"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">NA</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Level NA [b85956c5-19b8-4e2a-bdae-358f9f1be0ab,278255] - Product Level Id [6eb7a3bb-2330-4086-9a77-79e46470f1e6,265815]</skos:changeNote>
+    <skos:changeNote>Date=2016-10-26 User Id=saritz Entity=PrefLabel Operation=UPDATE Field=text 
+System Note=update PrefLabel
+Old Value=Level NA
+New Value=NA</skos:changeNote>
+    <dcterms:modified>2016-10-26 17:07:56.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProductLevelId"/>
+  </skos:Concept>
+</rdf:RDF>

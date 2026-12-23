@@ -1,0 +1,785 @@
+{
+  "source": "https://cmr.earthdata.nasa.gov/kms",
+  "version": "25.5",
+  "creation_date": "2026-12-22",
+  "scheme_count": 43,
+  "global_concepts_total": 15890,
+  "sum_scheme_rdf_counts": 15446,
+  "sum_scheme_rdf_unique_uuids": 15446,
+  "sum_scheme_csv_data_rows": 15402,
+  "total_rdf_bytes": 33227679,
+  "total_csv_bytes": 2202928,
+  "schemes": [
+    {
+      "name": "ChainedOperations",
+      "longName": "Chained Operations",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 800,
+      "csv_data_rows": 7,
+      "csv_header": [
+        "ChainedOperations",
+        "UUID"
+      ],
+      "rdf_bytes": 21679,
+      "rdf_pages": 1,
+      "rdf_total_count": 8,
+      "rdf_element_count": 8,
+      "rdf_unique_uuids": 8
+    },
+    {
+      "name": "CollectionDataType",
+      "longName": "Collection Data Type",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 553,
+      "csv_data_rows": 3,
+      "csv_header": [
+        "CollectionDataType",
+        "UUID"
+      ],
+      "rdf_bytes": 5188,
+      "rdf_pages": 1,
+      "rdf_total_count": 5,
+      "rdf_element_count": 5,
+      "rdf_unique_uuids": 5
+    },
+    {
+      "name": "ContactType",
+      "longName": "Contact Type",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 976,
+      "csv_data_rows": 12,
+      "csv_header": [
+        "ContactType",
+        "UUID"
+      ],
+      "rdf_bytes": 14123,
+      "rdf_pages": 1,
+      "rdf_total_count": 13,
+      "rdf_element_count": 13,
+      "rdf_unique_uuids": 13
+    },
+    {
+      "name": "CoordinateSystem",
+      "longName": "Coordinate System",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 490,
+      "csv_data_rows": 2,
+      "csv_header": [
+        "CoordinateSystem",
+        "UUID"
+      ],
+      "rdf_bytes": 3142,
+      "rdf_pages": 1,
+      "rdf_total_count": 3,
+      "rdf_element_count": 3,
+      "rdf_unique_uuids": 3
+    },
+    {
+      "name": "DataFormat",
+      "longName": "Data Format",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": true,
+      "csv_bytes": 9104,
+      "csv_data_rows": 172,
+      "csv_header": [
+        "Short_Name",
+        "Long_Name",
+        "UUID"
+      ],
+      "rdf_bytes": 474444,
+      "rdf_pages": 1,
+      "rdf_total_count": 173,
+      "rdf_element_count": 173,
+      "rdf_unique_uuids": 173
+    },
+    {
+      "name": "DatasetLanguage",
+      "longName": "Dataset Language",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 1920,
+      "csv_data_rows": 31,
+      "csv_header": [
+        "DatasetLanguage",
+        "UUID"
+      ],
+      "rdf_bytes": 33884,
+      "rdf_pages": 1,
+      "rdf_total_count": 32,
+      "rdf_element_count": 32,
+      "rdf_unique_uuids": 32
+    },
+    {
+      "name": "DatasetProgress",
+      "longName": "Dataset Progress",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 792,
+      "csv_data_rows": 8,
+      "csv_header": [
+        "DatasetProgress",
+        "UUID"
+      ],
+      "rdf_bytes": 12220,
+      "rdf_pages": 1,
+      "rdf_total_count": 9,
+      "rdf_element_count": 9,
+      "rdf_unique_uuids": 9
+    },
+    {
+      "name": "DistributionSizeUnit",
+      "longName": "Distribution Size Unit",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 617,
+      "csv_data_rows": 5,
+      "csv_header": [
+        "DistributionSizeUnit",
+        "UUID"
+      ],
+      "rdf_bytes": 6302,
+      "rdf_pages": 1,
+      "rdf_total_count": 6,
+      "rdf_element_count": 6,
+      "rdf_unique_uuids": 6
+    },
+    {
+      "name": "DurationUnit",
+      "longName": "Duration Unit",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 519,
+      "csv_data_rows": 3,
+      "csv_header": [
+        "DurationUnit",
+        "UUID"
+      ],
+      "rdf_bytes": 4778,
+      "rdf_pages": 1,
+      "rdf_total_count": 4,
+      "rdf_element_count": 4,
+      "rdf_unique_uuids": 4
+    },
+    {
+      "name": "GranuleSpatialRepresentation",
+      "longName": "Granule Spatial Representation",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 613,
+      "csv_data_rows": 4,
+      "csv_header": [
+        "GranuleSpatialRepresentation",
+        "UUID"
+      ],
+      "rdf_bytes": 5432,
+      "rdf_pages": 1,
+      "rdf_total_count": 5,
+      "rdf_element_count": 5,
+      "rdf_unique_uuids": 5
+    },
+    {
+      "name": "MeasurementName",
+      "longName": "Measurement Name",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": true,
+      "csv_bytes": 20708,
+      "csv_data_rows": 250,
+      "csv_header": [
+        "Context_Medium",
+        "Object",
+        "Quantity",
+        "UUID"
+      ],
+      "rdf_bytes": 382641,
+      "rdf_pages": 1,
+      "rdf_total_count": 251,
+      "rdf_element_count": 251,
+      "rdf_unique_uuids": 251
+    },
+    {
+      "name": "MetadataAssociationType",
+      "longName": "Metadata Association Type",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 656,
+      "csv_data_rows": 5,
+      "csv_header": [
+        "MetadataAssociationType",
+        "UUID"
+      ],
+      "rdf_bytes": 6452,
+      "rdf_pages": 1,
+      "rdf_total_count": 6,
+      "rdf_element_count": 6,
+      "rdf_unique_uuids": 6
+    },
+    {
+      "name": "MetadataLanguage",
+      "longName": "Metadata Language",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 389,
+      "csv_data_rows": 0,
+      "csv_header": [
+        "MetadataLanguage",
+        "UUID"
+      ],
+      "rdf_bytes": 960,
+      "rdf_pages": 1,
+      "rdf_total_count": 1,
+      "rdf_element_count": 1,
+      "rdf_unique_uuids": 1
+    },
+    {
+      "name": "MimeType",
+      "longName": "Mime Type",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 2784,
+      "csv_data_rows": 40,
+      "csv_header": [
+        "MimeType",
+        "UUID"
+      ],
+      "rdf_bytes": 119487,
+      "rdf_pages": 1,
+      "rdf_total_count": 41,
+      "rdf_element_count": 41,
+      "rdf_unique_uuids": 41
+    },
+    {
+      "name": "MultimediaFormat",
+      "longName": "Multimedia Format",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 985,
+      "csv_data_rows": 13,
+      "csv_header": [
+        "MultimediaFormat",
+        "UUID"
+      ],
+      "rdf_bytes": 14616,
+      "rdf_pages": 1,
+      "rdf_total_count": 14,
+      "rdf_element_count": 14,
+      "rdf_unique_uuids": 14
+    },
+    {
+      "name": "Operations",
+      "longName": "Operations",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 1526,
+      "csv_data_rows": 20,
+      "csv_header": [
+        "Operations",
+        "UUID"
+      ],
+      "rdf_bytes": 26360,
+      "rdf_pages": 1,
+      "rdf_total_count": 21,
+      "rdf_element_count": 21,
+      "rdf_unique_uuids": 21
+    },
+    {
+      "name": "OrganizationPersonnelRole",
+      "longName": "Organization Personnel Role",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 468,
+      "csv_data_rows": 1,
+      "csv_header": [
+        "OrganizationPersonnelRole",
+        "UUID"
+      ],
+      "rdf_bytes": 2162,
+      "rdf_pages": 1,
+      "rdf_total_count": 2,
+      "rdf_element_count": 2,
+      "rdf_unique_uuids": 2
+    },
+    {
+      "name": "OrganizationType",
+      "longName": "Organization Type",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 595,
+      "csv_data_rows": 4,
+      "csv_header": [
+        "OrganizationType",
+        "UUID"
+      ],
+      "rdf_bytes": 5273,
+      "rdf_pages": 1,
+      "rdf_total_count": 5,
+      "rdf_element_count": 5,
+      "rdf_unique_uuids": 5
+    },
+    {
+      "name": "PersistentIdentifier",
+      "longName": "Persistent Identifier",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 487,
+      "csv_data_rows": 2,
+      "csv_header": [
+        "PersistentIdentifier",
+        "UUID"
+      ],
+      "rdf_bytes": 4000,
+      "rdf_pages": 1,
+      "rdf_total_count": 3,
+      "rdf_element_count": 3,
+      "rdf_unique_uuids": 3
+    },
+    {
+      "name": "PersonnelRole",
+      "longName": "Personnel Role",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 702,
+      "csv_data_rows": 5,
+      "csv_header": [
+        "PersonnelRole",
+        "UUID"
+      ],
+      "rdf_bytes": 6469,
+      "rdf_pages": 1,
+      "rdf_total_count": 6,
+      "rdf_element_count": 6,
+      "rdf_unique_uuids": 6
+    },
+    {
+      "name": "PhoneType",
+      "longName": "Phone Type",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 826,
+      "csv_data_rows": 9,
+      "csv_header": [
+        "PhoneType",
+        "UUID"
+      ],
+      "rdf_bytes": 10346,
+      "rdf_pages": 1,
+      "rdf_total_count": 10,
+      "rdf_element_count": 10,
+      "rdf_unique_uuids": 10
+    },
+    {
+      "name": "PlatformType",
+      "longName": "Platform Type",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 1211,
+      "csv_data_rows": 13,
+      "csv_header": [
+        "PlatformType",
+        "UUID"
+      ],
+      "rdf_bytes": 15396,
+      "rdf_pages": 1,
+      "rdf_total_count": 14,
+      "rdf_element_count": 14,
+      "rdf_unique_uuids": 14
+    },
+    {
+      "name": "Private",
+      "longName": "Private",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 464,
+      "csv_data_rows": 2,
+      "csv_header": [
+        "Private",
+        "UUID"
+      ],
+      "rdf_bytes": 3033,
+      "rdf_pages": 1,
+      "rdf_total_count": 3,
+      "rdf_element_count": 3,
+      "rdf_unique_uuids": 3
+    },
+    {
+      "name": "ProductFlag",
+      "longName": "Product Flag",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 678,
+      "csv_data_rows": 5,
+      "csv_header": [
+        "ProductFlag",
+        "UUID"
+      ],
+      "rdf_bytes": 6375,
+      "rdf_pages": 1,
+      "rdf_total_count": 6,
+      "rdf_element_count": 6,
+      "rdf_unique_uuids": 6
+    },
+    {
+      "name": "ProductLevelId",
+      "longName": "Product Level Id",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 1094,
+      "csv_data_rows": 16,
+      "csv_header": [
+        "ProductLevelId",
+        "UUID"
+      ],
+      "rdf_bytes": 31819,
+      "rdf_pages": 1,
+      "rdf_total_count": 17,
+      "rdf_element_count": 17,
+      "rdf_unique_uuids": 17
+    },
+    {
+      "name": "ProjectionAuthority",
+      "longName": "Projection Authority",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 1233,
+      "csv_data_rows": 18,
+      "csv_header": [
+        "ProjectionAuthority",
+        "UUID"
+      ],
+      "rdf_bytes": 19942,
+      "rdf_pages": 1,
+      "rdf_total_count": 19,
+      "rdf_element_count": 19,
+      "rdf_unique_uuids": 19
+    },
+    {
+      "name": "ProjectionDatumNames",
+      "longName": "Projection Datum Names",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 617,
+      "csv_data_rows": 3,
+      "csv_header": [
+        "ProjectionDatumNames",
+        "UUID"
+      ],
+      "rdf_bytes": 4440,
+      "rdf_pages": 1,
+      "rdf_total_count": 4,
+      "rdf_element_count": 4,
+      "rdf_unique_uuids": 4
+    },
+    {
+      "name": "ProjectionName",
+      "longName": "Projection Name",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 3898,
+      "csv_data_rows": 51,
+      "csv_header": [
+        "ProjectionName",
+        "UUID"
+      ],
+      "rdf_bytes": 58312,
+      "rdf_pages": 1,
+      "rdf_total_count": 52,
+      "rdf_element_count": 52,
+      "rdf_unique_uuids": 52
+    },
+    {
+      "name": "SpatialCoverageType",
+      "longName": "Spatial Coverage Type",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": false,
+      "csv_bytes": 662,
+      "csv_data_rows": 5,
+      "csv_header": [
+        "SpatialCoverageType",
+        "UUID"
+      ],
+      "rdf_bytes": 6430,
+      "rdf_pages": 1,
+      "rdf_total_count": 6,
+      "rdf_element_count": 6,
+      "rdf_unique_uuids": 6
+    },
+    {
+      "name": "chronounits",
+      "longName": "Chronostratigraphic Units",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": true,
+      "csv_bytes": 18085,
+      "csv_data_rows": 183,
+      "csv_header": [
+        "Eon",
+        "Era",
+        "Period",
+        "Epoch",
+        "Age",
+        "Sub-Age",
+        "UUID"
+      ],
+      "rdf_bytes": 428990,
+      "rdf_pages": 1,
+      "rdf_total_count": 184,
+      "rdf_element_count": 184,
+      "rdf_unique_uuids": 184
+    },
+    {
+      "name": "discipline",
+      "longName": "Disciplines",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": true,
+      "csv_bytes": 32243,
+      "csv_data_rows": 449,
+      "csv_header": [
+        "Discipline_Name",
+        "Subdiscipline",
+        "UUID"
+      ],
+      "rdf_bytes": 183279,
+      "rdf_pages": 1,
+      "rdf_total_count": 450,
+      "rdf_element_count": 450,
+      "rdf_unique_uuids": 450
+    },
+    {
+      "name": "horizontalresolutionrange",
+      "longName": "Horizontal Resolution Ranges",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": true,
+      "csv_bytes": 1516,
+      "csv_data_rows": 14,
+      "csv_header": [
+        "Horizontal_Resolution_Range",
+        "UUID"
+      ],
+      "rdf_bytes": 8043,
+      "rdf_pages": 1,
+      "rdf_total_count": 15,
+      "rdf_element_count": 15,
+      "rdf_unique_uuids": 15
+    },
+    {
+      "name": "idnnode",
+      "longName": "IDN Nodes",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": true,
+      "csv_bytes": 7165,
+      "csv_data_rows": 126,
+      "csv_header": [
+        "Short_Name",
+        "Long_Name",
+        "UUID"
+      ],
+      "rdf_bytes": 61744,
+      "rdf_pages": 1,
+      "rdf_total_count": 127,
+      "rdf_element_count": 127,
+      "rdf_unique_uuids": 127
+    },
+    {
+      "name": "instruments",
+      "longName": "Instruments",
+      "updateDate": "2025-07-28",
+      "hasCsvHeaders": true,
+      "csv_bytes": 352379,
+      "csv_data_rows": 2118,
+      "csv_header": [
+        "Category",
+        "Class",
+        "Type",
+        "Subtype",
+        "Short_Name",
+        "Long_Name",
+        "UUID"
+      ],
+      "rdf_bytes": 5339876,
+      "rdf_pages": 2,
+      "rdf_total_count": 2119,
+      "rdf_element_count": 2119,
+      "rdf_unique_uuids": 2119
+    },
+    {
+      "name": "isotopiccategory",
+      "longName": "ISO Topic Categories",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": true,
+      "csv_bytes": 1560,
+      "csv_data_rows": 21,
+      "csv_header": [
+        "ISO_Topic_Category",
+        "UUID"
+      ],
+      "rdf_bytes": 10926,
+      "rdf_pages": 1,
+      "rdf_total_count": 22,
+      "rdf_element_count": 22,
+      "rdf_unique_uuids": 22
+    },
+    {
+      "name": "locations",
+      "longName": "Locations",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": true,
+      "csv_bytes": 68614,
+      "csv_data_rows": 658,
+      "csv_header": [
+        "Location_Category",
+        "Location_Type",
+        "Location_Subregion1",
+        "Location_Subregion2",
+        "Location_Subregion3",
+        "Location_Subregion4",
+        "UUID"
+      ],
+      "rdf_bytes": 407718,
+      "rdf_pages": 1,
+      "rdf_total_count": 659,
+      "rdf_element_count": 659,
+      "rdf_unique_uuids": 659
+    },
+    {
+      "name": "platforms",
+      "longName": "Platforms",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": true,
+      "csv_bytes": 191703,
+      "csv_data_rows": 1333,
+      "csv_header": [
+        "Basis",
+        "Category",
+        "Sub_Category",
+        "Short_Name",
+        "Long_Name",
+        "UUID"
+      ],
+      "rdf_bytes": 6335540,
+      "rdf_pages": 1,
+      "rdf_total_count": 1334,
+      "rdf_element_count": 1334,
+      "rdf_unique_uuids": 1334
+    },
+    {
+      "name": "projects",
+      "longName": "Projects",
+      "updateDate": "2025-07-28",
+      "hasCsvHeaders": true,
+      "csv_bytes": 218598,
+      "csv_data_rows": 2124,
+      "csv_header": [
+        "Bucket",
+        "Short_Name",
+        "Long_Name",
+        "UUID"
+      ],
+      "rdf_bytes": 5257672,
+      "rdf_pages": 2,
+      "rdf_total_count": 2125,
+      "rdf_element_count": 2125,
+      "rdf_unique_uuids": 2125
+    },
+    {
+      "name": "providers",
+      "longName": "Providers",
+      "updateDate": "2025-07-28",
+      "hasCsvHeaders": true,
+      "csv_bytes": 734578,
+      "csv_data_rows": 3728,
+      "csv_header": [
+        "Bucket_Level0",
+        "Bucket_Level1",
+        "Bucket_Level2",
+        "Bucket_Level3",
+        "Short_Name",
+        "Long_Name",
+        "Data_Center_URL",
+        "UUID"
+      ],
+      "rdf_bytes": 6837265,
+      "rdf_pages": 2,
+      "rdf_total_count": 3729,
+      "rdf_element_count": 3729,
+      "rdf_unique_uuids": 3729
+    },
+    {
+      "name": "rucontenttype",
+      "longName": "Related URL Content Types",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": true,
+      "csv_bytes": 11172,
+      "csv_data_rows": 119,
+      "csv_header": [
+        "URLContentType",
+        "Type",
+        "Subtype",
+        "UUID"
+      ],
+      "rdf_bytes": 242859,
+      "rdf_pages": 1,
+      "rdf_total_count": 120,
+      "rdf_element_count": 120,
+      "rdf_unique_uuids": 120
+    },
+    {
+      "name": "sciencekeywords",
+      "longName": "Science Keywords",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": true,
+      "csv_bytes": 506529,
+      "csv_data_rows": 3792,
+      "csv_header": [
+        "Category",
+        "Topic",
+        "Term",
+        "Variable_Level_1",
+        "Variable_Level_2",
+        "Variable_Level_3",
+        "Detailed_Variable",
+        "UUID"
+      ],
+      "rdf_bytes": 6789918,
+      "rdf_pages": 2,
+      "rdf_total_count": 3793,
+      "rdf_element_count": 3793,
+      "rdf_unique_uuids": 3793
+    },
+    {
+      "name": "temporalresolutionrange",
+      "longName": "Temporal Resolution Ranges",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": true,
+      "csv_bytes": 1602,
+      "csv_data_rows": 21,
+      "csv_header": [
+        "Temporal_Resolution_Range",
+        "UUID"
+      ],
+      "rdf_bytes": 14225,
+      "rdf_pages": 1,
+      "rdf_total_count": 22,
+      "rdf_element_count": 22,
+      "rdf_unique_uuids": 22
+    },
+    {
+      "name": "verticalresolutionrange",
+      "longName": "Vertical Resolution Ranges",
+      "updateDate": "2025-07-25",
+      "hasCsvHeaders": true,
+      "csv_bytes": 817,
+      "csv_data_rows": 7,
+      "csv_header": [
+        "Vertical_Resolution_Range",
+        "UUID"
+      ],
+      "rdf_bytes": 3919,
+      "rdf_pages": 1,
+      "rdf_total_count": 8,
+      "rdf_element_count": 8,
+      "rdf_unique_uuids": 8
+    }
+  ]
+}

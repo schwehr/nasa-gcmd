@@ -1,0 +1,45 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:gcmd="https://gcmd.earthdata.nasa.gov/kms#" xmlns:dcterms="http://purl.org/dc/terms/" xml:base="https://gcmd.earthdata.nasa.gov/kms/concept/">
+  <gcmd:gcmd>
+    <gcmd:hits>3</gcmd:hits>
+    <gcmd:page_num>1</gcmd:page_num>
+    <gcmd:page_size>2000</gcmd:page_size>
+    <gcmd:termsOfUse>https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf</gcmd:termsOfUse>
+    <gcmd:keywordVersion>25.5</gcmd:keywordVersion>
+    <gcmd:viewer>https://gcmd.earthdata.nasa.gov/KeywordViewer/scheme/all</gcmd:viewer>
+  </gcmd:gcmd>
+  <skos:Concept rdf:about="1984b2b1-e3b1-4b66-8e6a-f5994d8d0cfd">
+    <skos:prefLabel xml:lang="en">Coordinate System</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Coordinate System [1984b2b1-e3b1-4b66-8e6a-f5994d8d0cfd,265811] - GEODETIC [101c6721-61ed-40a1-96a5-6f0281db42cb,278191]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Coordinate System [1984b2b1-e3b1-4b66-8e6a-f5994d8d0cfd,265811] - CARTESIAN [b3340a5e-f3a9-4d96-8b72-37b1083d934c,278187]</skos:changeNote>
+    <skos:narrower rdf:resource="101c6721-61ed-40a1-96a5-6f0281db42cb"/>
+    <skos:narrower rdf:resource="b3340a5e-f3a9-4d96-8b72-37b1083d934c"/>
+    <dcterms:modified>2016-09-21 15:10:58.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/CoordinateSystem"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="101c6721-61ed-40a1-96a5-6f0281db42cb">
+    <skos:broader rdf:resource="1984b2b1-e3b1-4b66-8e6a-f5994d8d0cfd"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">GEODETIC</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=GEODETIC [101c6721-61ed-40a1-96a5-6f0281db42cb,278191] - Coordinate System [1984b2b1-e3b1-4b66-8e6a-f5994d8d0cfd,265811]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/CoordinateSystem"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b3340a5e-f3a9-4d96-8b72-37b1083d934c">
+    <skos:broader rdf:resource="1984b2b1-e3b1-4b66-8e6a-f5994d8d0cfd"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">CARTESIAN</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=CARTESIAN [b3340a5e-f3a9-4d96-8b72-37b1083d934c,278187] - Coordinate System [1984b2b1-e3b1-4b66-8e6a-f5994d8d0cfd,265811]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/CoordinateSystem"/>
+  </skos:Concept>
+</rdf:RDF>

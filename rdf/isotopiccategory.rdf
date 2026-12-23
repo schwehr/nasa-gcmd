@@ -1,0 +1,159 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:gcmd="https://gcmd.earthdata.nasa.gov/kms#" xmlns:dcterms="http://purl.org/dc/terms/" xml:base="https://gcmd.earthdata.nasa.gov/kms/concept/">
+  <gcmd:gcmd>
+    <gcmd:hits>22</gcmd:hits>
+    <gcmd:page_num>1</gcmd:page_num>
+    <gcmd:page_size>2000</gcmd:page_size>
+    <gcmd:termsOfUse>https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf</gcmd:termsOfUse>
+    <gcmd:keywordVersion>25.5</gcmd:keywordVersion>
+    <gcmd:viewer>https://gcmd.earthdata.nasa.gov/KeywordViewer/scheme/all</gcmd:viewer>
+  </gcmd:gcmd>
+  <skos:Concept rdf:about="dbff9ea9-3b00-4cd4-b3ed-21790a797207">
+    <skos:broader rdf:resource="27fa831b-f131-4f6d-8020-cc4ab0896249"/>
+    <skos:prefLabel xml:lang="en">OCEANS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f5329742-d55b-4804-82f5-1beb25ff9255">
+    <skos:broader rdf:resource="27fa831b-f131-4f6d-8020-cc4ab0896249"/>
+    <skos:prefLabel xml:lang="en">BOUNDARIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="27fa831b-f131-4f6d-8020-cc4ab0896249">
+    <skos:prefLabel xml:lang="en">ISO Topic Categories</skos:prefLabel>
+    <skos:changeNote>Date=2016-10-28 User Id=gee-cee Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=ISO Topic Categories [27fa831b-f131-4f6d-8020-cc4ab0896249,265247] - EXTRA TERRESTRIAL [a4fde165-9941-4a03-8728-415d63a68dab,278471]</skos:changeNote>
+    <skos:changeNote>Date=2016-10-28 User Id=gee-cee Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=ISO Topic Categories [27fa831b-f131-4f6d-8020-cc4ab0896249,265247] - DISASTER [c4d36195-daba-48a5-9ba6-61755ae75873,278475]</skos:changeNote>
+    <skos:narrower rdf:resource="dbff9ea9-3b00-4cd4-b3ed-21790a797207"/>
+    <skos:narrower rdf:resource="f5329742-d55b-4804-82f5-1beb25ff9255"/>
+    <skos:narrower rdf:resource="0f6206e9-1c4f-44f5-8c54-5c7daaa2c770"/>
+    <skos:narrower rdf:resource="ef90500d-0b55-4404-9b26-28e216cf1697"/>
+    <skos:narrower rdf:resource="0353d44f-2fc2-44df-9143-b1a3b86d5aa1"/>
+    <skos:narrower rdf:resource="f061db63-5414-4b8f-a2d4-c8a7a1a650d6"/>
+    <skos:narrower rdf:resource="1ebf71bd-d007-42f8-8f9b-8c44a6b65a28"/>
+    <skos:narrower rdf:resource="a4fde165-9941-4a03-8728-415d63a68dab"/>
+    <skos:narrower rdf:resource="817c2e64-1db4-4e63-9872-53a2d2f28ef8"/>
+    <skos:narrower rdf:resource="26173055-5433-42b3-bd00-9a1f6ba294e1"/>
+    <skos:narrower rdf:resource="d68cebd2-9cc9-46ba-b454-7a80efe4e1bf"/>
+    <skos:narrower rdf:resource="2184c696-62aa-46a8-b2d4-9727b11bc8ea"/>
+    <skos:narrower rdf:resource="c4d36195-daba-48a5-9ba6-61755ae75873"/>
+    <skos:narrower rdf:resource="26ebb539-cae2-4961-9252-7f367642fa57"/>
+    <skos:narrower rdf:resource="c3d9cf68-90b1-46be-914c-38ecb2e70097"/>
+    <skos:narrower rdf:resource="3681060f-2927-4bcb-82d0-bff84235ebbf"/>
+    <skos:narrower rdf:resource="d9cd5b7e-e9e7-4746-bbc8-bc69f7b606c7"/>
+    <skos:narrower rdf:resource="2ea4f8f6-204f-4a9a-b711-dde64b4a7908"/>
+    <skos:narrower rdf:resource="4c68c358-7a7a-4e52-b6eb-86f4ee84e869"/>
+    <skos:narrower rdf:resource="81a52fa1-4a8f-4c4d-9736-7aaf0859df9d"/>
+    <skos:narrower rdf:resource="eb1b563c-c8d2-47df-af42-6c2064e74c8e"/>
+    <dcterms:modified>2016-10-28 15:06:38.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0f6206e9-1c4f-44f5-8c54-5c7daaa2c770">
+    <skos:broader rdf:resource="27fa831b-f131-4f6d-8020-cc4ab0896249"/>
+    <skos:prefLabel xml:lang="en">INTELLIGENCE/MILITARY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ef90500d-0b55-4404-9b26-28e216cf1697">
+    <skos:broader rdf:resource="27fa831b-f131-4f6d-8020-cc4ab0896249"/>
+    <skos:prefLabel xml:lang="en">PLANNING CADASTRE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0353d44f-2fc2-44df-9143-b1a3b86d5aa1">
+    <skos:broader rdf:resource="27fa831b-f131-4f6d-8020-cc4ab0896249"/>
+    <skos:prefLabel xml:lang="en">INLAND WATERS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f061db63-5414-4b8f-a2d4-c8a7a1a650d6">
+    <skos:broader rdf:resource="27fa831b-f131-4f6d-8020-cc4ab0896249"/>
+    <skos:prefLabel xml:lang="en">LOCATION</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1ebf71bd-d007-42f8-8f9b-8c44a6b65a28">
+    <skos:broader rdf:resource="27fa831b-f131-4f6d-8020-cc4ab0896249"/>
+    <skos:prefLabel xml:lang="en">CLIMATOLOGY/METEOROLOGY/ATMOSPHERE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="a4fde165-9941-4a03-8728-415d63a68dab">
+    <skos:broader rdf:resource="27fa831b-f131-4f6d-8020-cc4ab0896249"/>
+    <dcterms:created>2016-10-28</dcterms:created>
+    <skos:prefLabel xml:lang="en">EXTRA TERRESTRIAL</skos:prefLabel>
+    <skos:changeNote>Date=2016-10-28 User Id=gee-cee Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=EXTRA TERRESTRIAL [a4fde165-9941-4a03-8728-415d63a68dab,278471] - ISO Topic Categories [27fa831b-f131-4f6d-8020-cc4ab0896249,265247]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="817c2e64-1db4-4e63-9872-53a2d2f28ef8">
+    <skos:broader rdf:resource="27fa831b-f131-4f6d-8020-cc4ab0896249"/>
+    <skos:prefLabel xml:lang="en">SOCIETY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="26173055-5433-42b3-bd00-9a1f6ba294e1">
+    <skos:broader rdf:resource="27fa831b-f131-4f6d-8020-cc4ab0896249"/>
+    <skos:prefLabel xml:lang="en">FARMING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d68cebd2-9cc9-46ba-b454-7a80efe4e1bf">
+    <skos:broader rdf:resource="27fa831b-f131-4f6d-8020-cc4ab0896249"/>
+    <skos:prefLabel xml:lang="en">TRANSPORTATION</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2184c696-62aa-46a8-b2d4-9727b11bc8ea">
+    <skos:broader rdf:resource="27fa831b-f131-4f6d-8020-cc4ab0896249"/>
+    <skos:prefLabel xml:lang="en">UTILITIES/COMMUNICATIONS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c4d36195-daba-48a5-9ba6-61755ae75873">
+    <skos:broader rdf:resource="27fa831b-f131-4f6d-8020-cc4ab0896249"/>
+    <dcterms:created>2016-10-28</dcterms:created>
+    <skos:prefLabel xml:lang="en">DISASTER</skos:prefLabel>
+    <skos:changeNote>Date=2016-10-28 User Id=gee-cee Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=DISASTER [c4d36195-daba-48a5-9ba6-61755ae75873,278475] - ISO Topic Categories [27fa831b-f131-4f6d-8020-cc4ab0896249,265247]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="26ebb539-cae2-4961-9252-7f367642fa57">
+    <skos:broader rdf:resource="27fa831b-f131-4f6d-8020-cc4ab0896249"/>
+    <skos:prefLabel xml:lang="en">IMAGERY/BASE MAPS/EARTH COVER</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c3d9cf68-90b1-46be-914c-38ecb2e70097">
+    <skos:broader rdf:resource="27fa831b-f131-4f6d-8020-cc4ab0896249"/>
+    <skos:prefLabel xml:lang="en">BIOTA</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3681060f-2927-4bcb-82d0-bff84235ebbf">
+    <skos:broader rdf:resource="27fa831b-f131-4f6d-8020-cc4ab0896249"/>
+    <skos:prefLabel xml:lang="en">HEALTH</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d9cd5b7e-e9e7-4746-bbc8-bc69f7b606c7">
+    <skos:broader rdf:resource="27fa831b-f131-4f6d-8020-cc4ab0896249"/>
+    <skos:prefLabel xml:lang="en">GEOSCIENTIFIC INFORMATION</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2ea4f8f6-204f-4a9a-b711-dde64b4a7908">
+    <skos:broader rdf:resource="27fa831b-f131-4f6d-8020-cc4ab0896249"/>
+    <skos:prefLabel xml:lang="en">STRUCTURE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4c68c358-7a7a-4e52-b6eb-86f4ee84e869">
+    <skos:broader rdf:resource="27fa831b-f131-4f6d-8020-cc4ab0896249"/>
+    <skos:prefLabel xml:lang="en">ELEVATION</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="81a52fa1-4a8f-4c4d-9736-7aaf0859df9d">
+    <skos:broader rdf:resource="27fa831b-f131-4f6d-8020-cc4ab0896249"/>
+    <skos:prefLabel xml:lang="en">ENVIRONMENT</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="eb1b563c-c8d2-47df-af42-6c2064e74c8e">
+    <skos:broader rdf:resource="27fa831b-f131-4f6d-8020-cc4ab0896249"/>
+    <skos:prefLabel xml:lang="en">ECONOMY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/isotopiccategory"/>
+  </skos:Concept>
+</rdf:RDF>

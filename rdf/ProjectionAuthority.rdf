@@ -1,0 +1,285 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:gcmd="https://gcmd.earthdata.nasa.gov/kms#" xmlns:dcterms="http://purl.org/dc/terms/" xml:base="https://gcmd.earthdata.nasa.gov/kms/concept/">
+  <gcmd:gcmd>
+    <gcmd:hits>19</gcmd:hits>
+    <gcmd:page_num>1</gcmd:page_num>
+    <gcmd:page_size>2000</gcmd:page_size>
+    <gcmd:termsOfUse>https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf</gcmd:termsOfUse>
+    <gcmd:keywordVersion>25.5</gcmd:keywordVersion>
+    <gcmd:viewer>https://gcmd.earthdata.nasa.gov/KeywordViewer/scheme/all</gcmd:viewer>
+  </gcmd:gcmd>
+  <skos:Concept rdf:about="1cb807b4-0c84-4afa-b0c2-3245a5125f41">
+    <skos:broader rdf:resource="0cffc8cf-f913-43c8-9c7b-179eb6749c4f"/>
+    <dcterms:created>2019-12-04</dcterms:created>
+    <skos:prefLabel xml:lang="en">900913</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=900913 [1cb807b4-0c84-4afa-b0c2-3245a5125f41,423675] - Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionAuthority"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0cffc8cf-f913-43c8-9c7b-179eb6749c4f">
+    <skos:prefLabel xml:lang="en">Projection Authority</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539] - 9822 [36c63f5c-5306-4133-afd4-107343865cdf,423663]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539] - 3785 [f7ecfae5-dde6-4fcb-b415-d3172ab91ca7,423645]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539] - 26917 [abf64b03-1a34-4daf-89c1-7f463183abe0,423673]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539] - 54003 [82a189c0-1264-4af1-8e3a-9ef8dfc3f3d1,423665]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539] - 3410 [67606429-5d07-4d23-af2d-9e3c7126a11e,423655]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539] - 9807 [5b5767e2-7e1a-4c9a-97b4-a3bda1ee2835,423647]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539] - 2163 [03beaaba-1d89-463a-aa53-8cad8ee5b794,423651]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539] - 54004 [df5704ba-fb6a-4733-8233-8fcbc6f36fab,423667]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539] - 3411 [1f967806-e67c-4ed3-847d-6542a03bd0b5,423661]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539] - 6931 [0c62f978-7718-4fda-a065-cd0e1ad7cfc6,423657]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539] - 3395 [f648eff9-f5c3-4cb7-9aef-4a51e58dad03,423643]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539] - 54009 [d78d2f75-2098-442d-8299-4e498686eef7,423671]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539] - 4326 [5834adab-8d9a-4be7-b6df-dba30f1e14bf,423641]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539] - 6933 [89653df0-3950-42f6-8716-8434db762179,423659]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539] - 3408 [9abf55a2-7255-47b7-9cbe-8e6eecd1bcfc,423653]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539] - 2000.63 [e27884cc-5a03-4d9d-bf4e-33522c78c509,423649]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539] - 900913 [1cb807b4-0c84-4afa-b0c2-3245a5125f41,423675]</skos:changeNote>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539] - 54008 [5fe83cf2-682f-454c-a7f9-4fffb127fd3d,423669]</skos:changeNote>
+    <skos:narrower rdf:resource="1cb807b4-0c84-4afa-b0c2-3245a5125f41"/>
+    <skos:narrower rdf:resource="1f967806-e67c-4ed3-847d-6542a03bd0b5"/>
+    <skos:narrower rdf:resource="d78d2f75-2098-442d-8299-4e498686eef7"/>
+    <skos:narrower rdf:resource="36c63f5c-5306-4133-afd4-107343865cdf"/>
+    <skos:narrower rdf:resource="03beaaba-1d89-463a-aa53-8cad8ee5b794"/>
+    <skos:narrower rdf:resource="5b5767e2-7e1a-4c9a-97b4-a3bda1ee2835"/>
+    <skos:narrower rdf:resource="9abf55a2-7255-47b7-9cbe-8e6eecd1bcfc"/>
+    <skos:narrower rdf:resource="abf64b03-1a34-4daf-89c1-7f463183abe0"/>
+    <skos:narrower rdf:resource="67606429-5d07-4d23-af2d-9e3c7126a11e"/>
+    <skos:narrower rdf:resource="f7ecfae5-dde6-4fcb-b415-d3172ab91ca7"/>
+    <skos:narrower rdf:resource="df5704ba-fb6a-4733-8233-8fcbc6f36fab"/>
+    <skos:narrower rdf:resource="5834adab-8d9a-4be7-b6df-dba30f1e14bf"/>
+    <skos:narrower rdf:resource="89653df0-3950-42f6-8716-8434db762179"/>
+    <skos:narrower rdf:resource="f648eff9-f5c3-4cb7-9aef-4a51e58dad03"/>
+    <skos:narrower rdf:resource="0c62f978-7718-4fda-a065-cd0e1ad7cfc6"/>
+    <skos:narrower rdf:resource="e27884cc-5a03-4d9d-bf4e-33522c78c509"/>
+    <skos:narrower rdf:resource="82a189c0-1264-4af1-8e3a-9ef8dfc3f3d1"/>
+    <skos:narrower rdf:resource="5fe83cf2-682f-454c-a7f9-4fffb127fd3d"/>
+    <dcterms:modified>2019-12-04 17:04:43.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionAuthority"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1f967806-e67c-4ed3-847d-6542a03bd0b5">
+    <skos:broader rdf:resource="0cffc8cf-f913-43c8-9c7b-179eb6749c4f"/>
+    <dcterms:created>2019-12-04</dcterms:created>
+    <skos:prefLabel xml:lang="en">3411</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=3411 [1f967806-e67c-4ed3-847d-6542a03bd0b5,423661] - Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionAuthority"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d78d2f75-2098-442d-8299-4e498686eef7">
+    <skos:broader rdf:resource="0cffc8cf-f913-43c8-9c7b-179eb6749c4f"/>
+    <dcterms:created>2019-12-04</dcterms:created>
+    <skos:prefLabel xml:lang="en">54009</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=54009 [d78d2f75-2098-442d-8299-4e498686eef7,423671] - Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionAuthority"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="36c63f5c-5306-4133-afd4-107343865cdf">
+    <skos:broader rdf:resource="0cffc8cf-f913-43c8-9c7b-179eb6749c4f"/>
+    <dcterms:created>2019-12-04</dcterms:created>
+    <skos:prefLabel xml:lang="en">9822</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=9822 [36c63f5c-5306-4133-afd4-107343865cdf,423663] - Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionAuthority"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="03beaaba-1d89-463a-aa53-8cad8ee5b794">
+    <skos:broader rdf:resource="0cffc8cf-f913-43c8-9c7b-179eb6749c4f"/>
+    <dcterms:created>2019-12-04</dcterms:created>
+    <skos:prefLabel xml:lang="en">2163</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=2163 [03beaaba-1d89-463a-aa53-8cad8ee5b794,423651] - Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionAuthority"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5b5767e2-7e1a-4c9a-97b4-a3bda1ee2835">
+    <skos:broader rdf:resource="0cffc8cf-f913-43c8-9c7b-179eb6749c4f"/>
+    <dcterms:created>2019-12-04</dcterms:created>
+    <skos:prefLabel xml:lang="en">9807</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=9807 [5b5767e2-7e1a-4c9a-97b4-a3bda1ee2835,423647] - Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionAuthority"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="9abf55a2-7255-47b7-9cbe-8e6eecd1bcfc">
+    <skos:broader rdf:resource="0cffc8cf-f913-43c8-9c7b-179eb6749c4f"/>
+    <dcterms:created>2019-12-04</dcterms:created>
+    <skos:prefLabel xml:lang="en">3408</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=3408 [9abf55a2-7255-47b7-9cbe-8e6eecd1bcfc,423653] - Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionAuthority"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="abf64b03-1a34-4daf-89c1-7f463183abe0">
+    <skos:broader rdf:resource="0cffc8cf-f913-43c8-9c7b-179eb6749c4f"/>
+    <dcterms:created>2019-12-04</dcterms:created>
+    <skos:prefLabel xml:lang="en">26917</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=26917 [abf64b03-1a34-4daf-89c1-7f463183abe0,423673] - Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionAuthority"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="67606429-5d07-4d23-af2d-9e3c7126a11e">
+    <skos:broader rdf:resource="0cffc8cf-f913-43c8-9c7b-179eb6749c4f"/>
+    <dcterms:created>2019-12-04</dcterms:created>
+    <skos:prefLabel xml:lang="en">3410</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=3410 [67606429-5d07-4d23-af2d-9e3c7126a11e,423655] - Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionAuthority"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f7ecfae5-dde6-4fcb-b415-d3172ab91ca7">
+    <skos:broader rdf:resource="0cffc8cf-f913-43c8-9c7b-179eb6749c4f"/>
+    <dcterms:created>2019-12-04</dcterms:created>
+    <skos:prefLabel xml:lang="en">3785</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=3785 [f7ecfae5-dde6-4fcb-b415-d3172ab91ca7,423645] - Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionAuthority"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="df5704ba-fb6a-4733-8233-8fcbc6f36fab">
+    <skos:broader rdf:resource="0cffc8cf-f913-43c8-9c7b-179eb6749c4f"/>
+    <dcterms:created>2019-12-04</dcterms:created>
+    <skos:prefLabel xml:lang="en">54004</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=54004 [df5704ba-fb6a-4733-8233-8fcbc6f36fab,423667] - Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionAuthority"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5834adab-8d9a-4be7-b6df-dba30f1e14bf">
+    <skos:broader rdf:resource="0cffc8cf-f913-43c8-9c7b-179eb6749c4f"/>
+    <dcterms:created>2019-12-04</dcterms:created>
+    <skos:prefLabel xml:lang="en">4326</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=4326 [5834adab-8d9a-4be7-b6df-dba30f1e14bf,423641] - Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionAuthority"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="89653df0-3950-42f6-8716-8434db762179">
+    <skos:broader rdf:resource="0cffc8cf-f913-43c8-9c7b-179eb6749c4f"/>
+    <dcterms:created>2019-12-04</dcterms:created>
+    <skos:prefLabel xml:lang="en">6933</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=6933 [89653df0-3950-42f6-8716-8434db762179,423659] - Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionAuthority"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f648eff9-f5c3-4cb7-9aef-4a51e58dad03">
+    <skos:broader rdf:resource="0cffc8cf-f913-43c8-9c7b-179eb6749c4f"/>
+    <dcterms:created>2019-12-04</dcterms:created>
+    <skos:prefLabel xml:lang="en">3395</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=3395 [f648eff9-f5c3-4cb7-9aef-4a51e58dad03,423643] - Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionAuthority"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0c62f978-7718-4fda-a065-cd0e1ad7cfc6">
+    <skos:broader rdf:resource="0cffc8cf-f913-43c8-9c7b-179eb6749c4f"/>
+    <dcterms:created>2019-12-04</dcterms:created>
+    <skos:prefLabel xml:lang="en">6931</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=6931 [0c62f978-7718-4fda-a065-cd0e1ad7cfc6,423657] - Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionAuthority"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e27884cc-5a03-4d9d-bf4e-33522c78c509">
+    <skos:broader rdf:resource="0cffc8cf-f913-43c8-9c7b-179eb6749c4f"/>
+    <dcterms:created>2019-12-04</dcterms:created>
+    <skos:prefLabel xml:lang="en">2000.63</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=2000.63 [e27884cc-5a03-4d9d-bf4e-33522c78c509,423649] - Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionAuthority"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="82a189c0-1264-4af1-8e3a-9ef8dfc3f3d1">
+    <skos:broader rdf:resource="0cffc8cf-f913-43c8-9c7b-179eb6749c4f"/>
+    <dcterms:created>2019-12-04</dcterms:created>
+    <skos:prefLabel xml:lang="en">54003</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=54003 [82a189c0-1264-4af1-8e3a-9ef8dfc3f3d1,423665] - Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionAuthority"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5fe83cf2-682f-454c-a7f9-4fffb127fd3d">
+    <skos:broader rdf:resource="0cffc8cf-f913-43c8-9c7b-179eb6749c4f"/>
+    <dcterms:created>2019-12-04</dcterms:created>
+    <skos:prefLabel xml:lang="en">54008</skos:prefLabel>
+    <skos:changeNote>Date=2019-12-04 User Id=sritz Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=54008 [5fe83cf2-682f-454c-a7f9-4fffb127fd3d,423669] - Projection Authority [0cffc8cf-f913-43c8-9c7b-179eb6749c4f,423539]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionAuthority"/>
+  </skos:Concept>
+</rdf:RDF>

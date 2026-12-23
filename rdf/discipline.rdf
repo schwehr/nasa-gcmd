@@ -1,0 +1,2722 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:gcmd="https://gcmd.earthdata.nasa.gov/kms#" xmlns:dcterms="http://purl.org/dc/terms/" xml:base="https://gcmd.earthdata.nasa.gov/kms/concept/">
+  <gcmd:gcmd>
+    <gcmd:hits>450</gcmd:hits>
+    <gcmd:page_num>1</gcmd:page_num>
+    <gcmd:page_size>2000</gcmd:page_size>
+    <gcmd:termsOfUse>https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf</gcmd:termsOfUse>
+    <gcmd:keywordVersion>25.5</gcmd:keywordVersion>
+    <gcmd:viewer>https://gcmd.earthdata.nasa.gov/KeywordViewer/scheme/all</gcmd:viewer>
+  </gcmd:gcmd>
+  <skos:Concept rdf:about="405a0647-baf6-4c53-91d7-4bc3fe5a787f">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">PSYCHOLOGY</skos:prefLabel>
+    <skos:narrower rdf:resource="398bfb35-4c38-40f6-8898-3f15e62b7f2e"/>
+    <skos:narrower rdf:resource="4aa1d95a-cb6e-4eaa-9dec-627ea42afc96"/>
+    <skos:narrower rdf:resource="47c005c3-5a77-4022-98f8-3b3aa2885f93"/>
+    <skos:narrower rdf:resource="8330a5e3-1f9f-4b54-adbc-8b4f1654454c"/>
+    <skos:narrower rdf:resource="29820729-ad94-4b42-ba05-ae3d765380e5"/>
+    <skos:narrower rdf:resource="6ac6d4ac-bc79-4489-a2ee-ef647c84b955"/>
+    <skos:narrower rdf:resource="d6752e3f-9c2b-4bdf-8439-433fdb5f241d"/>
+    <skos:narrower rdf:resource="7b2249d5-9a15-414b-98b8-35f7a6ab4907"/>
+    <skos:narrower rdf:resource="66543837-1f59-438d-a792-74a032061b1a"/>
+    <skos:narrower rdf:resource="5e27c0bb-7543-4fe1-bd2a-8d8715dd4529"/>
+    <skos:narrower rdf:resource="989b9e42-b157-4983-a3ff-25a364df080f"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="398bfb35-4c38-40f6-8898-3f15e62b7f2e">
+    <skos:broader rdf:resource="405a0647-baf6-4c53-91d7-4bc3fe5a787f"/>
+    <skos:prefLabel xml:lang="en">COMPARATIVE PSYCHOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="04170e5e-e23e-4aa4-b3dd-e11959f4e101">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">MULTIDISCIPLINARY SCIENCES</skos:prefLabel>
+    <skos:changeNote>Date=2025-01-22 User Id=sritz Entity=NarrowerRelation Operation=DELETE 
+User Note=Remove Concepts
+System Note=delete narrower relation
+Old Value=MULTIDISCIPLINARY SCIENCES [04170e5e-e23e-4aa4-b3dd-e11959f4e101,2021741] - GENDER STUDIES [1ca13280-95e1-40d9-aaf7-defa2493c8bd,2021779]</skos:changeNote>
+    <skos:narrower rdf:resource="b6f64b18-78cd-4dc8-b566-0f5831ff294d"/>
+    <skos:narrower rdf:resource="4292d2b6-e0f4-4a87-97c1-5d1333ecff35"/>
+    <skos:narrower rdf:resource="48f5a667-f063-4e86-84d6-3aa6a263e96b"/>
+    <skos:narrower rdf:resource="1023eb1e-7b48-4068-b08d-3a06a713b17d"/>
+    <skos:narrower rdf:resource="553b7dfb-47a3-43be-bd3d-a543a0a2ffa4"/>
+    <skos:narrower rdf:resource="263dd649-c2ae-492d-bb7b-614d9736e11e"/>
+    <skos:narrower rdf:resource="e3007192-0662-48e6-837f-501746a6700f"/>
+    <skos:narrower rdf:resource="596225b7-2cd8-4638-bb75-23bfb491aeb1"/>
+    <skos:narrower rdf:resource="1d9680d9-68b0-4344-8f16-4a065fa73556"/>
+    <skos:narrower rdf:resource="063850e9-61f6-4493-9c74-dff8ec974d4d"/>
+    <skos:narrower rdf:resource="136bca2f-b96e-43d1-9188-e060360eddcd"/>
+    <skos:narrower rdf:resource="85b32f0e-9286-4a82-af29-020f32554cbf"/>
+    <skos:narrower rdf:resource="e153d0b6-e713-4166-95c3-f5e355531ed4"/>
+    <skos:narrower rdf:resource="3acc8b21-30d9-40f4-9f37-ff9793d0b67c"/>
+    <skos:narrower rdf:resource="c94e9340-2fe5-4254-bcbd-8d8aaed45f6e"/>
+    <skos:narrower rdf:resource="1fa705fa-c9ee-40db-907a-427dcc3f3e0d"/>
+    <skos:narrower rdf:resource="fc5da23e-45e2-4cb1-9975-7b4e8037c0e6"/>
+    <skos:narrower rdf:resource="b9d13d2d-7441-42c3-a2fa-be7d011e17da"/>
+    <skos:narrower rdf:resource="788f37a3-c0fe-4f7b-b1ed-826e8a13c2ee"/>
+    <skos:narrower rdf:resource="74762d82-f315-470c-845d-9a8978870b8e"/>
+    <skos:narrower rdf:resource="fb4d9239-17d9-48ea-880a-ad8bc08ea7ca"/>
+    <skos:narrower rdf:resource="76db1692-e095-4c42-ac0e-f23c9f19f1f9"/>
+    <skos:narrower rdf:resource="6df5162a-46fd-435d-9d34-ae6116dd68c4"/>
+    <dcterms:modified>2025-01-22 17:31:10.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b6f64b18-78cd-4dc8-b566-0f5831ff294d">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">CULTURAL STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5980e88c-a192-4f28-bba1-b86762c9b90c">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">PHYSICAL SCIENCES</skos:prefLabel>
+    <skos:narrower rdf:resource="869110e9-ee07-4ebc-aa10-b7069ce78162"/>
+    <skos:narrower rdf:resource="50c75e5a-2f73-4276-a962-a39b848548ae"/>
+    <skos:narrower rdf:resource="8da83cf7-a784-43d4-9ac0-38e61402dbf4"/>
+    <skos:narrower rdf:resource="0880521e-bd6d-4940-81b1-0142f63d10fd"/>
+    <skos:narrower rdf:resource="d8ed1ce2-50ca-47ad-abc2-4c42739071ab"/>
+    <skos:narrower rdf:resource="09742123-977b-4d12-82ef-4f172bc34730"/>
+    <skos:narrower rdf:resource="f12642e6-bb53-4fe1-a2bb-a5ed4884937c"/>
+    <skos:narrower rdf:resource="a4be9662-1407-4b13-bfc8-345550658641"/>
+    <skos:narrower rdf:resource="d976b645-a765-4e6b-a83f-65c26a24a577"/>
+    <skos:narrower rdf:resource="abaec825-28e7-439f-82f8-d9ee9d5a45cd"/>
+    <skos:narrower rdf:resource="7517b459-21a5-45dc-a580-c4ea17510b91"/>
+    <skos:narrower rdf:resource="1d07b34e-8ceb-488c-b06f-881c520a0301"/>
+    <skos:narrower rdf:resource="93a01e26-7caf-4ab4-9f0b-dae7d16ebcbf"/>
+    <skos:narrower rdf:resource="95c6521b-10dc-4e21-93e8-4341e62502bf"/>
+    <skos:narrower rdf:resource="cd2b31f2-f58c-438f-9fcf-85c28ef0381f"/>
+    <skos:narrower rdf:resource="74d0c3a7-9c54-4c9e-a9d1-4aaf2bb5aee9"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="869110e9-ee07-4ebc-aa10-b7069ce78162">
+    <skos:broader rdf:resource="5980e88c-a192-4f28-bba1-b86762c9b90c"/>
+    <skos:prefLabel xml:lang="en">GEOGRAPHY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="340f4643-4137-4985-a649-3d4887545012">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">PLANETARY SCIENCE</skos:prefLabel>
+    <skos:narrower rdf:resource="4b196dfe-1996-43a5-b152-e07377e11564"/>
+    <skos:narrower rdf:resource="7c237c4f-1974-41e0-83ba-78d009506f4b"/>
+    <skos:narrower rdf:resource="ca29081b-ec1a-4ca8-990a-7e40f18dcb14"/>
+    <skos:narrower rdf:resource="7aed7e2f-baf5-472d-9d45-b9dac28f6de5"/>
+    <skos:narrower rdf:resource="caf71061-bdc0-4659-8a88-2dbf76db517d"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4b196dfe-1996-43a5-b152-e07377e11564">
+    <skos:broader rdf:resource="340f4643-4137-4985-a649-3d4887545012"/>
+    <skos:prefLabel xml:lang="en">ATMOSPHERES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2f2fee6d-bb61-4028-a00e-f37fee9ad9fd">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">CLINICAL PSYCHOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3816f823-8519-4eb2-a343-f83fd744493d">
+    <skos:broader rdf:resource="23789cde-a808-48f4-b7e4-3531e4d792f1"/>
+    <skos:prefLabel xml:lang="en">NEUROCHEMISTRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="010693fd-d944-40dd-9fe9-a696401354d6">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">ENVIRONMENTAL SCIENCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1aad53bb-5e9a-4d84-83db-3f473fc006dc">
+    <skos:broader rdf:resource="d77c7858-30b3-4ca7-baf4-10d9863bec0a"/>
+    <skos:prefLabel xml:lang="en">INTERIOR DESIGN</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="46cff7ae-18f7-40f1-aba3-5ac61964ae0c">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">MANUFACTURING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4292d2b6-e0f4-4a87-97c1-5d1333ecff35">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">REGIONAL STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4454e8a5-9b6a-4d1b-9841-be4198d003ee">
+    <skos:broader rdf:resource="e9ec8178-1b67-4e5f-b752-22eb659dddce"/>
+    <skos:prefLabel xml:lang="en">RELATIVITY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="575b2547-37c1-41bf-a147-b5aec14b7c6d">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">OBSTETRICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="06c8dda2-aee6-4ad2-a4d8-223d86c0093e">
+    <skos:broader rdf:resource="3720d245-2e89-4780-9a45-c57ec1fd4d24"/>
+    <skos:prefLabel xml:lang="en">INORGANIC CHEMISTRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2a5f2203-e881-42e8-b6b0-86ab0f6b7616">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">HISTORY</skos:prefLabel>
+    <skos:narrower rdf:resource="b1132418-bf2f-4019-9b4a-6060c3c5c8c3"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="573b9c42-37dc-4121-b5c7-26777f2cf71f">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">ATMOSPHERIC SCIENCES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="327a795a-e9ef-417d-bd7b-ead099fa8c03">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">INTERNATIONAL STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3f155462-0bef-4d4a-b715-f5ca0a040304">
+    <skos:broader rdf:resource="3720d245-2e89-4780-9a45-c57ec1fd4d24"/>
+    <skos:prefLabel xml:lang="en">CLINICAL CHEMISTRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="552badf6-0273-4a11-8615-f31164264c80">
+    <skos:broader rdf:resource="fbf13798-2bcd-4ae7-99f9-a4b69dd425c1"/>
+    <skos:prefLabel xml:lang="en">ORGANIZATIONAL BEHAVIOR</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5330de1f-9bd1-46fc-9cd6-e793509d1389">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">CLINICAL PSYCHOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f">
+    <skos:prefLabel xml:lang="en">Disciplines</skos:prefLabel>
+    <skos:changeNote>Date=2025-01-22 User Id=sritz Entity=NarrowerRelation Operation=DELETE 
+User Note=Remove Concepts
+System Note=delete narrower relation
+Old Value=Disciplines [5b98265f-7cd1-4976-bc78-1ac1e6b9b90f,2006732] - GENDER STUDIES [d7e29a07-6529-413e-a022-a8e8cdea382a,2006945]</skos:changeNote>
+    <skos:changeNote>Date=2025-08-05 User Id=system System Note=Added narrower relation from Disciplines [5b98265f-7cd1-4976-bc78-1ac1e6b9b90f] to TEST [f8fe5181-51c4-4cb5-bf05-d6e51cb646ce]</skos:changeNote>
+    <skos:changeNote>Date=2025-08-05 User Id=system System Note=Removed narrower relation from Disciplines [5b98265f-7cd1-4976-bc78-1ac1e6b9b90f] to TEST [f8fe5181-51c4-4cb5-bf05-d6e51cb646ce]</skos:changeNote>
+    <skos:narrower rdf:resource="405a0647-baf6-4c53-91d7-4bc3fe5a787f"/>
+    <skos:narrower rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:narrower rdf:resource="5980e88c-a192-4f28-bba1-b86762c9b90c"/>
+    <skos:narrower rdf:resource="340f4643-4137-4985-a649-3d4887545012"/>
+    <skos:narrower rdf:resource="010693fd-d944-40dd-9fe9-a696401354d6"/>
+    <skos:narrower rdf:resource="2a5f2203-e881-42e8-b6b0-86ab0f6b7616"/>
+    <skos:narrower rdf:resource="573b9c42-37dc-4121-b5c7-26777f2cf71f"/>
+    <skos:narrower rdf:resource="327a795a-e9ef-417d-bd7b-ead099fa8c03"/>
+    <skos:narrower rdf:resource="5330de1f-9bd1-46fc-9cd6-e793509d1389"/>
+    <skos:narrower rdf:resource="03690eca-5df5-4cc9-bdff-3b4af35e455a"/>
+    <skos:narrower rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:narrower rdf:resource="35425af0-d8d1-4f63-9237-2ad5f4f178a7"/>
+    <skos:narrower rdf:resource="fbf13798-2bcd-4ae7-99f9-a4b69dd425c1"/>
+    <skos:narrower rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:narrower rdf:resource="4f787976-f47c-41f0-b217-c8506459c0ee"/>
+    <skos:narrower rdf:resource="269d1bda-dad1-4b00-8ea2-1fe74d0dc4e4"/>
+    <skos:narrower rdf:resource="329f3057-229e-405b-b28a-0a019d875c9d"/>
+    <skos:narrower rdf:resource="bdf633a6-14d2-4405-acf6-f30c804ca4f4"/>
+    <skos:narrower rdf:resource="c545f752-3005-45fd-9ea1-8c6967e7425d"/>
+    <skos:narrower rdf:resource="4ee1e89e-217c-4ccb-9ddc-3375204d530a"/>
+    <skos:narrower rdf:resource="5a81c449-7e1e-4b5e-a5bb-881c25de770b"/>
+    <skos:narrower rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:narrower rdf:resource="3720d245-2e89-4780-9a45-c57ec1fd4d24"/>
+    <skos:narrower rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:narrower rdf:resource="08b9a904-c3c8-4856-a159-22369259263e"/>
+    <skos:narrower rdf:resource="0a0c8e49-c3bb-49d3-9587-d5931d78d251"/>
+    <skos:narrower rdf:resource="2020ed86-3dce-4847-ba20-01a543d4b829"/>
+    <skos:narrower rdf:resource="0006b2ee-8605-475d-b96b-9a17fdca1695"/>
+    <skos:narrower rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:narrower rdf:resource="5e701473-89f4-43b4-8962-620a1bfe52ea"/>
+    <skos:narrower rdf:resource="01b3534c-8deb-4fcd-bf22-0c5f4a739500"/>
+    <skos:narrower rdf:resource="14472194-52ee-4cbd-a0b4-7555cc195e70"/>
+    <skos:narrower rdf:resource="e0b60b65-5850-4165-ba4b-e68adefd249b"/>
+    <skos:narrower rdf:resource="3cf2dfd5-3054-4ed3-8373-05761cd3641e"/>
+    <skos:narrower rdf:resource="4008af96-5a7b-4dc7-91b6-adcda7b25d10"/>
+    <skos:narrower rdf:resource="0b087bbb-2823-4259-bc41-134fffaa2282"/>
+    <skos:narrower rdf:resource="23789cde-a808-48f4-b7e4-3531e4d792f1"/>
+    <skos:narrower rdf:resource="d06090e8-3dbb-401a-b8df-b2409fdcc4ec"/>
+    <skos:narrower rdf:resource="38b4cdb2-fee5-4378-812c-9717a1c5e3f6"/>
+    <skos:narrower rdf:resource="b5272f6c-c5fb-42d7-a77f-0f3630f28d28"/>
+    <skos:narrower rdf:resource="2ff80d72-24ee-484b-8291-85be6f045b03"/>
+    <skos:narrower rdf:resource="1ba6ae94-b9da-4dee-9b14-5799f22d3322"/>
+    <skos:narrower rdf:resource="02b83a68-ad4a-47dc-91cd-1b8af6f0aa57"/>
+    <skos:narrower rdf:resource="8d4b5dc7-fd29-4aa2-9f22-6bd933ce7d7c"/>
+    <skos:narrower rdf:resource="45f8d9dd-743c-43c3-8957-f57cb70688c9"/>
+    <skos:narrower rdf:resource="fdb29ed9-9a40-4b14-993d-332e53d2a019"/>
+    <skos:narrower rdf:resource="50a78c30-e286-4d97-8915-75fa154c810c"/>
+    <skos:narrower rdf:resource="3c4cc2ed-793f-4d5a-8621-36d82a57ad52"/>
+    <skos:narrower rdf:resource="d4d928d7-099b-4d4a-8f97-c92a09cdf8a7"/>
+    <skos:narrower rdf:resource="49295af4-7da6-47e0-8cfc-b3c20ba52605"/>
+    <skos:narrower rdf:resource="1eea93a9-9441-4c76-bb83-3e0c681331c3"/>
+    <skos:narrower rdf:resource="3f500b6b-979a-4ea5-893e-4cd05d081def"/>
+    <skos:narrower rdf:resource="0f0fde7a-9128-4b3e-9d8a-6faf76b474fb"/>
+    <skos:narrower rdf:resource="e51c7b5e-0700-4d18-b2f5-24526203c4e8"/>
+    <skos:narrower rdf:resource="d77c7858-30b3-4ca7-baf4-10d9863bec0a"/>
+    <skos:narrower rdf:resource="eb7b16f4-5152-4e58-91fa-94cafecd311b"/>
+    <skos:narrower rdf:resource="e53cfcad-d54f-4313-b397-755a4fefbf42"/>
+    <skos:narrower rdf:resource="e9ec8178-1b67-4e5f-b752-22eb659dddce"/>
+    <skos:narrower rdf:resource="cc7499b3-82b7-4e95-b5b4-fbef9a3f408e"/>
+    <skos:narrower rdf:resource="7855c497-dcd9-46df-8af6-09584b1001f6"/>
+    <skos:narrower rdf:resource="9143dba1-5b2c-49a1-84bb-9fae6f1245ac"/>
+    <skos:narrower rdf:resource="ae0ade63-4d8b-4908-9821-a2ec0bec85bc"/>
+    <skos:narrower rdf:resource="eec6b7cd-b166-491f-a8bd-e0dba75f0333"/>
+    <skos:narrower rdf:resource="642714a7-976f-4116-8107-c734c3aa1eff"/>
+    <skos:narrower rdf:resource="64c0e202-fb6a-4861-bc94-4fb6473ebdf8"/>
+    <skos:narrower rdf:resource="7acbb4be-abfd-488a-8892-7c08ea210815"/>
+    <skos:narrower rdf:resource="abb43da5-6059-41bc-8c4d-9b7f5407ce49"/>
+    <skos:narrower rdf:resource="88ed7697-5673-4b1c-8854-33dbc8d8379c"/>
+    <skos:narrower rdf:resource="804265a9-5de6-4ae8-859c-68ff20babc62"/>
+    <skos:narrower rdf:resource="94c7b2e1-2463-4049-b73a-295070ad3a6f"/>
+    <skos:narrower rdf:resource="7715ebc1-1e2e-41b0-abf8-244365cdc4a6"/>
+    <skos:narrower rdf:resource="b0c9d66f-18ef-4ad4-9eed-d847fe64b573"/>
+    <skos:narrower rdf:resource="84182ead-aa11-40c3-a54c-73a63a5b1752"/>
+    <skos:narrower rdf:resource="92d90b96-03cb-45ae-be83-035c3702e7ef"/>
+    <skos:narrower rdf:resource="c0a1f5a3-fa2f-44d4-957b-f636139f4022"/>
+    <skos:narrower rdf:resource="fcd3e011-046a-4feb-a7a2-5da33c4c3027"/>
+    <skos:narrower rdf:resource="77270855-c3f3-4d9c-89a9-d38060fa3d85"/>
+    <skos:narrower rdf:resource="93609303-ddce-4c51-a6c0-1c85120f30a2"/>
+    <skos:narrower rdf:resource="7f55bd5c-3ab7-4911-9a09-791a2d0a0956"/>
+    <skos:narrower rdf:resource="c342953a-dd24-491e-8278-5d68c0de7442"/>
+    <skos:narrower rdf:resource="7b55431b-ec36-4021-8fdd-8da60fd3ba35"/>
+    <skos:narrower rdf:resource="5eec6905-2505-432d-8145-c18ce1411e43"/>
+    <skos:narrower rdf:resource="cf9be1b6-a094-4a14-918c-69a11864fa92"/>
+    <skos:narrower rdf:resource="9bbbfabb-5da7-42b9-a356-9c6be9da9c61"/>
+    <skos:narrower rdf:resource="bc642bd1-d923-47a4-89fa-b99494881768"/>
+    <skos:narrower rdf:resource="6373b0c1-05ca-4d71-86d1-e72cf212cef1"/>
+    <skos:narrower rdf:resource="f4c369ec-bf1c-48f2-a42b-5227f46817a9"/>
+    <skos:narrower rdf:resource="7187a007-8cde-4639-be9f-bf9c4de78dd0"/>
+    <skos:narrower rdf:resource="fbf35f5b-c57b-49c9-bdd6-1db3dfec8a08"/>
+    <skos:narrower rdf:resource="b35fcc05-ea80-4e2b-97cd-168b15182214"/>
+    <skos:narrower rdf:resource="cf15ff96-97d1-4153-bfea-5ddd30320335"/>
+    <skos:narrower rdf:resource="f0ce13ec-389e-4bcc-9f4a-b377c118fabf"/>
+    <skos:narrower rdf:resource="ddbfb940-5f69-4dc7-bbd2-6a3dda069499"/>
+    <skos:narrower rdf:resource="d6d505ba-8e74-4f7f-bc9e-daedfb74987a"/>
+    <skos:narrower rdf:resource="f4911542-49b9-4933-acfa-af9f8408d052"/>
+    <skos:narrower rdf:resource="d2d2001c-f09f-464c-b84a-ce6cadc11fc4"/>
+    <dcterms:modified>2025-01-22 16:56:12.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1b8b7222-8650-4c37-90b7-9c22cfdaaaf7">
+    <skos:broader rdf:resource="b5272f6c-c5fb-42d7-a77f-0f3630f28d28"/>
+    <skos:prefLabel xml:lang="en">RADIOBIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="03690eca-5df5-4cc9-bdff-3b4af35e455a">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">SPACE PHYSICS</skos:prefLabel>
+    <skos:narrower rdf:resource="7e7a0650-e346-4f57-8207-7dd2a3085302"/>
+    <skos:narrower rdf:resource="00d66506-d374-46cf-824f-1fd545505c34"/>
+    <skos:narrower rdf:resource="9d843697-4cff-4def-ba22-3289139303c3"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1af8523d-7c39-4adc-a4f4-f359f878b9ff">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">ALLERGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="501265b8-6044-48d8-98f6-ab558ed51182">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">AGRICULTURAL SCIENCES</skos:prefLabel>
+    <skos:narrower rdf:resource="b9189762-42bb-4086-98d9-f051890b9315"/>
+    <skos:narrower rdf:resource="982c202d-207a-4daf-b05e-5414a710a023"/>
+    <skos:narrower rdf:resource="549a9305-9bcd-4775-905e-733fe89d04f1"/>
+    <skos:narrower rdf:resource="41f970c1-0325-4074-b766-9285df63bd49"/>
+    <skos:narrower rdf:resource="9f50900f-8257-4a1d-bd5a-5de2687b7f88"/>
+    <skos:narrower rdf:resource="fb01fd7d-ec70-4d54-9e0f-9b49b93540a8"/>
+    <skos:narrower rdf:resource="4e4a8e3f-bd01-4d68-8b01-b2cff9ae867e"/>
+    <skos:narrower rdf:resource="4e4a0865-ff49-4d6e-8e71-e78140bb1151"/>
+    <skos:narrower rdf:resource="33b4eb84-fbc0-4da6-91d7-57e8ed5f94e4"/>
+    <skos:narrower rdf:resource="f771edf9-9a12-45c2-8f4e-348ac249956b"/>
+    <skos:narrower rdf:resource="2a83aaf1-85b1-48de-b723-4b1addf18093"/>
+    <skos:narrower rdf:resource="7fe7e13a-97ac-4c07-b891-7ac3ef9d5ac4"/>
+    <skos:narrower rdf:resource="ba5948f1-24fc-41b3-a60b-825eddabe57b"/>
+    <skos:narrower rdf:resource="a6498dd0-5206-44f7-bc4c-ab8694ad63f5"/>
+    <skos:narrower rdf:resource="64e8460c-dc66-4ea0-8238-12119be17908"/>
+    <skos:narrower rdf:resource="3f6de712-1c48-48df-83bd-2c0775737f11"/>
+    <skos:narrower rdf:resource="eba89487-2cd8-41ec-a5fc-3b32a3f7cdec"/>
+    <skos:narrower rdf:resource="f4b308d9-e057-4965-996a-1f5a912d8291"/>
+    <skos:narrower rdf:resource="3ad0103a-d358-4649-ac88-179dfdd9a3b5"/>
+    <skos:narrower rdf:resource="b7c2b251-3e55-41e0-8212-a24a1cd48b02"/>
+    <skos:narrower rdf:resource="aff0cb13-3483-44ba-a772-92003ee7770c"/>
+    <skos:narrower rdf:resource="d24eb728-5023-4b70-8c82-69cc6d7144a1"/>
+    <skos:narrower rdf:resource="c6e70916-5aa6-4223-b0fc-b1cc6ca26aa3"/>
+    <skos:narrower rdf:resource="79da5dc2-a04a-4f77-bcdd-83dad6a3c99a"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b9189762-42bb-4086-98d9-f051890b9315">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">FORESTRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="35425af0-d8d1-4f63-9237-2ad5f4f178a7">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">ASTRONOMY</skos:prefLabel>
+    <skos:narrower rdf:resource="3443b817-5454-43e5-8ad7-4b5c33386961"/>
+    <skos:narrower rdf:resource="52db3276-0217-432d-a291-75f10e10967a"/>
+    <skos:narrower rdf:resource="46076af4-a345-4dcc-9b72-c19b262ebda1"/>
+    <skos:narrower rdf:resource="4ebcb86f-fee5-460e-9a0d-d083917a86f8"/>
+    <skos:narrower rdf:resource="8f82dfe6-3a77-4349-a105-e84d3c32eabf"/>
+    <skos:narrower rdf:resource="72d2624d-6c4a-4e09-b8a8-04115b88a492"/>
+    <skos:narrower rdf:resource="1f485eaf-cbaa-425c-a69d-74cf150239df"/>
+    <skos:narrower rdf:resource="8f2e6214-8356-4450-93d0-46449c49de8c"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3443b817-5454-43e5-8ad7-4b5c33386961">
+    <skos:broader rdf:resource="35425af0-d8d1-4f63-9237-2ad5f4f178a7"/>
+    <skos:prefLabel xml:lang="en">GAMMA RAY ASTRONOMY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="48f5a667-f063-4e86-84d6-3aa6a263e96b">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">GEOGRAPHY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="50c75e5a-2f73-4276-a962-a39b848548ae">
+    <skos:broader rdf:resource="5980e88c-a192-4f28-bba1-b86762c9b90c"/>
+    <skos:prefLabel xml:lang="en">SOIL SCIENCES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0fde38f8-b9a4-453f-827e-ba161dd12c78">
+    <skos:broader rdf:resource="fbf13798-2bcd-4ae7-99f9-a4b69dd425c1"/>
+    <skos:prefLabel xml:lang="en">OPERATIONS RESEARCH</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="fbf13798-2bcd-4ae7-99f9-a4b69dd425c1">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">ADMINISTRATIVE SCIENCES</skos:prefLabel>
+    <skos:narrower rdf:resource="552badf6-0273-4a11-8615-f31164264c80"/>
+    <skos:narrower rdf:resource="0fde38f8-b9a4-453f-827e-ba161dd12c78"/>
+    <skos:narrower rdf:resource="347e65cb-ec81-4209-ad62-d4bf15d689da"/>
+    <skos:narrower rdf:resource="57e97512-58d9-4b67-98e7-4ba716a8296f"/>
+    <skos:narrower rdf:resource="15670ee1-eba8-4c7d-a257-b1fa120043f3"/>
+    <skos:narrower rdf:resource="55662711-e11c-4b85-a166-f6d1ff680c11"/>
+    <skos:narrower rdf:resource="c0b3b343-a7e1-4f83-970c-b64d1a019f44"/>
+    <skos:narrower rdf:resource="8c5e7b2a-ec9d-4fc7-83ac-c005f46eb2ee"/>
+    <skos:narrower rdf:resource="70bb10fd-cfbe-4beb-ae27-e81089fbbafc"/>
+    <skos:narrower rdf:resource="98f4823c-2290-4647-a839-c59b886960fe"/>
+    <skos:narrower rdf:resource="82151dba-70d2-4ccd-b07b-6b436578079c"/>
+    <skos:narrower rdf:resource="fc95bce4-fab3-42d2-a7f1-6348a2672829"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="584acbce-c1b6-41ba-8c82-1e234cfb00d8">
+    <skos:broader rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:prefLabel xml:lang="en">HEALTH MANAGEMENT AND POLICY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="acda63e7-46f3-4238-a25f-327d809a3d26">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">PUBLIC HEALTH</skos:prefLabel>
+    <skos:narrower rdf:resource="584acbce-c1b6-41ba-8c82-1e234cfb00d8"/>
+    <skos:narrower rdf:resource="597d995e-4343-4597-8a65-39a74c2f8a1c"/>
+    <skos:narrower rdf:resource="40ef541f-823b-4876-910a-69640636a449"/>
+    <skos:narrower rdf:resource="5742f504-2494-4e2b-83fc-b545060499d8"/>
+    <skos:narrower rdf:resource="40d73b99-f0c2-4520-93ef-782bd6e490f3"/>
+    <skos:narrower rdf:resource="20b6caa5-e1cf-41ca-acb4-4f4c2d9b8255"/>
+    <skos:narrower rdf:resource="4ce93e1c-ad1f-446b-b178-eb0c49e14eac"/>
+    <skos:narrower rdf:resource="2861e71f-3c09-42bb-adf9-ab59ff499927"/>
+    <skos:narrower rdf:resource="906154cb-327e-4b8e-9f6b-b66fa60cdfe0"/>
+    <skos:narrower rdf:resource="9865d776-dbee-4f8f-bd2e-0022fda90e7f"/>
+    <skos:narrower rdf:resource="be7ce2e6-f1a7-45fc-b238-27fb0233c197"/>
+    <skos:narrower rdf:resource="dc91a731-03d7-4741-a93c-c3799d60d9fe"/>
+    <skos:narrower rdf:resource="862e5ca8-7e13-4e76-b061-585f30bfe3b8"/>
+    <skos:narrower rdf:resource="6c85b664-33e4-4ab2-81f0-e75c0ae0206a"/>
+    <skos:narrower rdf:resource="da72653d-ce4f-4374-a7bd-d2d1c286df94"/>
+    <skos:narrower rdf:resource="a53faa5a-130e-42cb-bb49-a269dd8b189b"/>
+    <skos:narrower rdf:resource="fd4f37f5-efff-4132-b900-3995e41e9875"/>
+    <skos:narrower rdf:resource="afda1b8e-3747-4079-823b-f969474affb9"/>
+    <skos:narrower rdf:resource="f62782b5-56d2-4a20-97f0-1a5036174737"/>
+    <skos:narrower rdf:resource="b3df78ea-5607-4e3f-9736-265c0042df99"/>
+    <skos:narrower rdf:resource="ff81b085-500c-4fd1-8478-ab222f684839"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="16d331c2-e850-401c-935e-324f5f846f07">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">LIBRARY STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4f787976-f47c-41f0-b217-c8506459c0ee">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">LIFE SCIENCES</skos:prefLabel>
+    <skos:narrower rdf:resource="d9876a44-0d7d-45e8-bd57-6921f2e1f111"/>
+    <skos:narrower rdf:resource="1a412c28-c2d2-4066-9130-72ca639e608b"/>
+    <skos:narrower rdf:resource="340df1b0-ef40-4147-8cdf-25889e7752d4"/>
+    <skos:narrower rdf:resource="591b440a-a8af-4eff-98bd-5d2411954b91"/>
+    <skos:narrower rdf:resource="ea4a3a46-e75b-459f-bea4-381620ac13c8"/>
+    <skos:narrower rdf:resource="640ecece-2c42-41b5-9b33-a7b5a18be24f"/>
+    <skos:narrower rdf:resource="1676823d-3e47-4716-b629-0e0bf0541621"/>
+    <skos:narrower rdf:resource="5be73515-93bb-4225-9909-e02efe870a71"/>
+    <skos:narrower rdf:resource="32d3ac29-7e24-4233-a4ef-668055eae574"/>
+    <skos:narrower rdf:resource="544a02c9-5df8-417d-acf7-fbaf7bb0696e"/>
+    <skos:narrower rdf:resource="ee8e806a-fbb0-41d7-88a4-a6c93e0dd548"/>
+    <skos:narrower rdf:resource="bfc2a63b-757f-47c8-afe7-9e9676c77719"/>
+    <skos:narrower rdf:resource="7b885928-55e2-48ad-a7fa-dabf01bf9ccc"/>
+    <skos:narrower rdf:resource="d7956d61-bf53-4424-912f-fc302842d24e"/>
+    <skos:narrower rdf:resource="7a946b81-8b19-48f3-b4bc-e11590bb9e2f"/>
+    <skos:narrower rdf:resource="cc3795a9-506b-40b5-91cb-70c1e5fc1d10"/>
+    <skos:narrower rdf:resource="e8af6657-2f75-4e24-9515-c58d0689ccdc"/>
+    <skos:narrower rdf:resource="5dd5460a-34b7-428d-9876-3d8c30fb4ffc"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d9876a44-0d7d-45e8-bd57-6921f2e1f111">
+    <skos:broader rdf:resource="4f787976-f47c-41f0-b217-c8506459c0ee"/>
+    <skos:prefLabel xml:lang="en">BIOPHYSICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="597d995e-4343-4597-8a65-39a74c2f8a1c">
+    <skos:broader rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:prefLabel xml:lang="en">HEALTH SERVICES ADMINISTRATION</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2b8cd7ca-5593-4561-a68d-468829da045f">
+    <skos:broader rdf:resource="e0b60b65-5850-4165-ba4b-e68adefd249b"/>
+    <skos:prefLabel xml:lang="en">INTERIOR AND CRUST</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1023eb1e-7b48-4068-b08d-3a06a713b17d">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">INTERNATIONAL RELATIONS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="55fa40f5-d45e-406c-bc46-5a77629048b6">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">SEROLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8da83cf7-a784-43d4-9ac0-38e61402dbf4">
+    <skos:broader rdf:resource="5980e88c-a192-4f28-bba1-b86762c9b90c"/>
+    <skos:prefLabel xml:lang="en">PLANETARY SCIENCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1a412c28-c2d2-4066-9130-72ca639e608b">
+    <skos:broader rdf:resource="4f787976-f47c-41f0-b217-c8506459c0ee"/>
+    <skos:prefLabel xml:lang="en">MEDICAL SCIENCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0880521e-bd6d-4940-81b1-0142f63d10fd">
+    <skos:broader rdf:resource="5980e88c-a192-4f28-bba1-b86762c9b90c"/>
+    <skos:prefLabel xml:lang="en">ATMOSPHERIC SCIENCES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="269d1bda-dad1-4b00-8ea2-1fe74d0dc4e4">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">SOCIOLOGY</skos:prefLabel>
+    <skos:narrower rdf:resource="47bdc18a-b0b3-44bc-a020-5594b9f40328"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="42c38561-0ba9-42f5-9192-2ab85d213b17">
+    <skos:broader rdf:resource="d06090e8-3dbb-401a-b8df-b2409fdcc4ec"/>
+    <skos:prefLabel xml:lang="en">RADIO OBSERVATIONS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="08c0dadc-8332-4a10-9500-ba1a24a986b0">
+    <skos:broader rdf:resource="8d4b5dc7-fd29-4aa2-9f22-6bd933ce7d7c"/>
+    <skos:prefLabel xml:lang="en">NEUROCHEMISTRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="553b7dfb-47a3-43be-bd3d-a543a0a2ffa4">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">ENVIRONMENTAL STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="263dd649-c2ae-492d-bb7b-614d9736e11e">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">STATISTICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="329f3057-229e-405b-b28a-0a019d875c9d">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">ENGINEERING</skos:prefLabel>
+    <skos:narrower rdf:resource="68bd6feb-e2a9-460b-8d8a-7695f5ff56da"/>
+    <skos:narrower rdf:resource="be62b0b2-63da-4f5d-bd74-50ff5d601dae"/>
+    <skos:narrower rdf:resource="543166b9-d5fb-4274-a71e-c1df25376536"/>
+    <skos:narrower rdf:resource="0a3df22d-7405-48e5-be5e-4fa61503bf5c"/>
+    <skos:narrower rdf:resource="0630f37e-80a4-41ee-9eba-77a113844eb6"/>
+    <skos:narrower rdf:resource="88c88f8f-760e-40d8-a479-9b125e51257d"/>
+    <skos:narrower rdf:resource="d473bfe3-572b-48f1-8ca1-d16e43429b40"/>
+    <skos:narrower rdf:resource="7dce8862-9b1e-440b-af77-662254e6d518"/>
+    <skos:narrower rdf:resource="af9a813a-c5cd-49eb-9140-51983c6555f6"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="68bd6feb-e2a9-460b-8d8a-7695f5ff56da">
+    <skos:broader rdf:resource="329f3057-229e-405b-b28a-0a019d875c9d"/>
+    <skos:prefLabel xml:lang="en">MARINE ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e3007192-0662-48e6-837f-501746a6700f">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">EARTH SCIENCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="203957a1-dff8-43e7-80cd-c909e48f0786">
+    <skos:broader rdf:resource="bdf633a6-14d2-4405-acf6-f30c804ca4f4"/>
+    <skos:prefLabel xml:lang="en">NEUROANATOMY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="bdf633a6-14d2-4405-acf6-f30c804ca4f4">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">ANATOMY</skos:prefLabel>
+    <skos:changeNote>Date=2025-08-05 User Id=system System Note=Added narrower relation from ANATOMY [bdf633a6-14d2-4405-acf6-f30c804ca4f4] to TEST2 [990cec11-c3a8-45e6-b3d4-dd385be0b8a2]</skos:changeNote>
+    <skos:changeNote>Date=2025-08-05 User Id=system System Note=Removed narrower relation from ANATOMY [bdf633a6-14d2-4405-acf6-f30c804ca4f4] to TEST2 [990cec11-c3a8-45e6-b3d4-dd385be0b8a2]</skos:changeNote>
+    <skos:narrower rdf:resource="203957a1-dff8-43e7-80cd-c909e48f0786"/>
+    <skos:narrower rdf:resource="64c1fa09-8cd2-4b58-8ded-5f63197ed64d"/>
+    <skos:narrower rdf:resource="c0e6d699-b5ba-41b3-ba4a-3108e66b913a"/>
+    <skos:narrower rdf:resource="7e1ae71c-53ce-4a9f-ba97-6de0073da4f5"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="57d05ad5-78be-4b86-b6e6-9d880cce3028">
+    <skos:broader rdf:resource="c545f752-3005-45fd-9ea1-8c6967e7425d"/>
+    <skos:prefLabel xml:lang="en">CULTURAL GEOGRAPHY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c545f752-3005-45fd-9ea1-8c6967e7425d">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">GEOGRAPHY</skos:prefLabel>
+    <skos:narrower rdf:resource="57d05ad5-78be-4b86-b6e6-9d880cce3028"/>
+    <skos:narrower rdf:resource="185ff107-883a-411d-8e5f-e7a28e6334a3"/>
+    <skos:narrower rdf:resource="8593ea0f-91f5-492e-ad0f-2182b82545d2"/>
+    <skos:narrower rdf:resource="bc7020fb-6bed-46a3-bf0f-1dc60a2afc0b"/>
+    <skos:narrower rdf:resource="c8b24e16-500e-4bd2-89d0-bb85206e7af9"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4a55402f-a922-43fe-a437-647d11be9ef6">
+    <skos:broader rdf:resource="d4d928d7-099b-4d4a-8f97-c92a09cdf8a7"/>
+    <skos:prefLabel xml:lang="en">SYSTEMS ECOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4ee1e89e-217c-4ccb-9ddc-3375204d530a">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">PHYSIOLOGY</skos:prefLabel>
+    <skos:narrower rdf:resource="8f26c880-bfc8-4b46-8f3f-06d3454a0b1c"/>
+    <skos:narrower rdf:resource="ae64f7f8-f06f-40ac-ac81-c1a769e6854e"/>
+    <skos:narrower rdf:resource="dd39e7b9-45e8-4b1c-9f58-da8c0549ded7"/>
+    <skos:narrower rdf:resource="62943032-2030-4dc4-8636-b664c0db3807"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2f368272-75f4-49f4-b647-b5c1bc5b323d">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">ROBOTICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7e7a0650-e346-4f57-8207-7dd2a3085302">
+    <skos:broader rdf:resource="03690eca-5df5-4cc9-bdff-3b4af35e455a"/>
+    <skos:prefLabel xml:lang="en">IONOSPHERIC SCIENCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5a81c449-7e1e-4b5e-a5bb-881c25de770b">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">CULTURAL STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="185ff107-883a-411d-8e5f-e7a28e6334a3">
+    <skos:broader rdf:resource="c545f752-3005-45fd-9ea1-8c6967e7425d"/>
+    <skos:prefLabel xml:lang="en">HYDROGRAPHY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4aa1d95a-cb6e-4eaa-9dec-627ea42afc96">
+    <skos:broader rdf:resource="405a0647-baf6-4c53-91d7-4bc3fe5a787f"/>
+    <skos:prefLabel xml:lang="en">INDUSTRIAL PSYCHOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="51f49b4f-1830-452b-a4b5-b40271ff155f">
+    <skos:broader rdf:resource="e9ec8178-1b67-4e5f-b752-22eb659dddce"/>
+    <skos:prefLabel xml:lang="en">THERMAL DYNAMICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="201c3687-dca1-4ffa-be34-ecdc0d3fac06">
+    <skos:broader rdf:resource="5e701473-89f4-43b4-8962-620a1bfe52ea"/>
+    <skos:prefLabel xml:lang="en">BIOTECHNOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="982c202d-207a-4daf-b05e-5414a710a023">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">AQUACULTURE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="549a9305-9bcd-4775-905e-733fe89d04f1">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">AGRICULTURAL ECONOMICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="41f970c1-0325-4074-b766-9285df63bd49">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">PLANT GENETICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1f908362-333d-4485-a8e6-cf40bcc57ed9">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">SOCIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d8ed1ce2-50ca-47ad-abc2-4c42739071ab">
+    <skos:broader rdf:resource="5980e88c-a192-4f28-bba1-b86762c9b90c"/>
+    <skos:prefLabel xml:lang="en">GEOMORPHOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ad11e2b2-db98-4820-b2dc-c075560baca8">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">MEDICAL SCIENCES</skos:prefLabel>
+    <skos:narrower rdf:resource="575b2547-37c1-41bf-a147-b5aec14b7c6d"/>
+    <skos:narrower rdf:resource="1af8523d-7c39-4adc-a4f4-f359f878b9ff"/>
+    <skos:narrower rdf:resource="55fa40f5-d45e-406c-bc46-5a77629048b6"/>
+    <skos:narrower rdf:resource="3d09e17a-24f6-4bab-9664-6a66d92fdd4d"/>
+    <skos:narrower rdf:resource="1edd82c0-79cd-4bd9-a9c5-99c538303a14"/>
+    <skos:narrower rdf:resource="57dee5cf-7508-4054-b496-c02c7eee3020"/>
+    <skos:narrower rdf:resource="44975019-62ed-483a-a57f-dcd851a7e6e1"/>
+    <skos:narrower rdf:resource="1cc2c87c-7fdf-4290-96d2-d477e11c0b28"/>
+    <skos:narrower rdf:resource="3eaca5be-dc90-4fa1-b3d0-65bc0828d386"/>
+    <skos:narrower rdf:resource="514a14a1-b7cf-4e25-8127-2335aaa35b50"/>
+    <skos:narrower rdf:resource="06c29fe3-62cd-45f0-8181-e3fe85430f53"/>
+    <skos:narrower rdf:resource="40bdd237-8732-4d82-9148-5c6e739cb4a1"/>
+    <skos:narrower rdf:resource="3233c8bb-ccb1-4448-9182-3b72f967797e"/>
+    <skos:narrower rdf:resource="1d84c357-258f-4468-b97d-a703fdbf6cb0"/>
+    <skos:narrower rdf:resource="84dc199f-66b1-4286-a4fd-ab180c2dfe8e"/>
+    <skos:narrower rdf:resource="77bc7b0f-38f2-40e2-be1c-856151b4b89d"/>
+    <skos:narrower rdf:resource="cb91bbe3-53b3-41de-a93f-667d4e450879"/>
+    <skos:narrower rdf:resource="eb6ca5e3-f852-4836-9549-bd97b9650fa4"/>
+    <skos:narrower rdf:resource="ec4e5e68-6d22-412b-907b-a1cfa2d59e3d"/>
+    <skos:narrower rdf:resource="7e377c1d-9fe8-40d7-832e-d301a55c46c0"/>
+    <skos:narrower rdf:resource="6da1d6a4-1742-42b6-b67a-cc14acd4a73b"/>
+    <skos:narrower rdf:resource="611f8a8c-6335-4366-a936-44c3a1179dba"/>
+    <skos:narrower rdf:resource="6d204356-6dd8-436e-9f8c-15abf6b9d956"/>
+    <skos:narrower rdf:resource="bc25baca-cc63-4185-bfa9-ccccb58a7816"/>
+    <skos:narrower rdf:resource="9d435b7b-9ed0-4689-8c56-a0b61764489c"/>
+    <skos:narrower rdf:resource="b4595b08-55a2-4325-b5fb-a78ac4a3d0eb"/>
+    <skos:narrower rdf:resource="9e5edb2d-6f97-4c24-959b-858611d1a0ef"/>
+    <skos:narrower rdf:resource="9fc34e8a-bd35-47b1-a10d-356ce403ad4a"/>
+    <skos:narrower rdf:resource="de65c5b9-cfca-46fd-85ea-fa403e78f71c"/>
+    <skos:narrower rdf:resource="a92d05b0-2e37-42e5-8068-ea952c4f26c0"/>
+    <skos:narrower rdf:resource="f036b4c1-48a7-4461-b525-94ab324c843e"/>
+    <skos:narrower rdf:resource="be9289cb-44b6-4a10-946f-ab4834b1d8a5"/>
+    <skos:narrower rdf:resource="72fb074c-8de4-4200-a6d8-f17e88249cec"/>
+    <skos:narrower rdf:resource="6e4a7bc1-3b00-4942-8eb1-1d3e42eaef7e"/>
+    <skos:narrower rdf:resource="f0a69e23-d5a4-4e08-b7d9-8e17cea93d53"/>
+    <skos:narrower rdf:resource="8d8d6ece-2de9-40ee-8828-de66eac05d9f"/>
+    <skos:narrower rdf:resource="9ca8fc70-b0b7-4b57-8894-dc89a69910f4"/>
+    <skos:narrower rdf:resource="dd5653dd-c3c6-411e-bd63-4825d83bba66"/>
+    <skos:narrower rdf:resource="f085d262-ce8a-4f29-b57b-b691fc788725"/>
+    <skos:narrower rdf:resource="fce85670-8d9e-41f1-b863-1dd67829af01"/>
+    <skos:narrower rdf:resource="69bccadc-1719-4bda-b489-eb4f74901c92"/>
+    <skos:narrower rdf:resource="c706e115-31af-4244-8e94-30995ffbdeb3"/>
+    <skos:narrower rdf:resource="8d2a7205-d9ce-4faa-aaa0-0622078979d0"/>
+    <skos:narrower rdf:resource="dec1acae-e8b9-4730-9c5f-4070d268c28e"/>
+    <skos:narrower rdf:resource="d4ac4081-c707-4c11-a63a-bf75c70bff1d"/>
+    <skos:narrower rdf:resource="d9be2471-50f2-411e-a86a-8ef836c88918"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="52db3276-0217-432d-a291-75f10e10967a">
+    <skos:broader rdf:resource="35425af0-d8d1-4f63-9237-2ad5f4f178a7"/>
+    <skos:prefLabel xml:lang="en">RADIO ASTRONOMY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3779122c-2cce-40a6-9af5-515dd74aad2c">
+    <skos:broader rdf:resource="d4d928d7-099b-4d4a-8f97-c92a09cdf8a7"/>
+    <skos:prefLabel xml:lang="en">MARINE ECOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3720d245-2e89-4780-9a45-c57ec1fd4d24">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">CHEMISTRY</skos:prefLabel>
+    <skos:narrower rdf:resource="06c8dda2-aee6-4ad2-a4d8-223d86c0093e"/>
+    <skos:narrower rdf:resource="3f155462-0bef-4d4a-b715-f5ca0a040304"/>
+    <skos:narrower rdf:resource="32d1e36a-f049-44fd-87e6-a9257b4856a2"/>
+    <skos:narrower rdf:resource="08d48baf-ae0c-4ca1-9e13-08aacd1e384b"/>
+    <skos:narrower rdf:resource="7b72d33c-5faf-46b9-9c58-8074b900ffd4"/>
+    <skos:narrower rdf:resource="2a46ab6a-535b-4e3b-aed6-47569a8925fe"/>
+    <skos:narrower rdf:resource="7803573b-6788-4b6e-af49-cf3cbdbb9cbe"/>
+    <skos:narrower rdf:resource="c68650ad-734b-46be-8b8f-3f878238ede1"/>
+    <skos:narrower rdf:resource="9f15cd31-6a8c-4cbd-a92e-92c840870b34"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3d09e17a-24f6-4bab-9664-6a66d92fdd4d">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">OSTEOPATHIC MEDICINE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="40ef541f-823b-4876-910a-69640636a449">
+    <skos:broader rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:prefLabel xml:lang="en">EPIDEMIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="347e65cb-ec81-4209-ad62-d4bf15d689da">
+    <skos:broader rdf:resource="fbf13798-2bcd-4ae7-99f9-a4b69dd425c1"/>
+    <skos:prefLabel xml:lang="en">PUBLIC ADMINISTRATION</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="340df1b0-ef40-4147-8cdf-25889e7752d4">
+    <skos:broader rdf:resource="4f787976-f47c-41f0-b217-c8506459c0ee"/>
+    <skos:prefLabel xml:lang="en">ENVIRONMENTAL SCIENCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="9f50900f-8257-4a1d-bd5a-5de2687b7f88">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">ANIMAL SCIENCES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="fb01fd7d-ec70-4d54-9e0f-9b49b93540a8">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">GENETICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2f52c02f-9ddf-4eda-abd1-3bb6de4c0ca3">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">ENVIRONMENTAL ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">APPLIED SCIENCES</skos:prefLabel>
+    <skos:narrower rdf:resource="2f2fee6d-bb61-4028-a00e-f37fee9ad9fd"/>
+    <skos:narrower rdf:resource="46cff7ae-18f7-40f1-aba3-5ac61964ae0c"/>
+    <skos:narrower rdf:resource="16d331c2-e850-401c-935e-324f5f846f07"/>
+    <skos:narrower rdf:resource="2f368272-75f4-49f4-b647-b5c1bc5b323d"/>
+    <skos:narrower rdf:resource="2f52c02f-9ddf-4eda-abd1-3bb6de4c0ca3"/>
+    <skos:narrower rdf:resource="4427532f-1947-4b63-a587-f768403911bb"/>
+    <skos:narrower rdf:resource="31fddff0-e8a5-4123-b27e-62d49071019e"/>
+    <skos:narrower rdf:resource="0df201a8-b32a-4ea2-a5c6-8b7a10615bb6"/>
+    <skos:narrower rdf:resource="0bf8c8de-1511-4871-b74d-bb5979e57616"/>
+    <skos:narrower rdf:resource="d99890cc-fd13-412d-aca9-2411513ff9a7"/>
+    <skos:narrower rdf:resource="9ae21a88-1ff3-4cbd-aaa9-246d657c6831"/>
+    <skos:narrower rdf:resource="c16980b2-b75e-4b0e-b71a-2978970093e6"/>
+    <skos:narrower rdf:resource="26701a1e-aff5-4756-8da1-58c662be467e"/>
+    <skos:narrower rdf:resource="10547653-8aeb-4f5f-8d8d-aff15fa190df"/>
+    <skos:narrower rdf:resource="3313e6e9-f59e-4340-bc0b-067afd61bf7d"/>
+    <skos:narrower rdf:resource="92ce7852-4bb1-4a37-9b31-9982ba1d0e44"/>
+    <skos:narrower rdf:resource="281ca2ab-68dc-477f-b01f-e71fec17e908"/>
+    <skos:narrower rdf:resource="1b774b3f-8949-4c23-8b00-ba365f6067a7"/>
+    <skos:narrower rdf:resource="8380d2ea-4eae-4762-84a7-b30b3849b39d"/>
+    <skos:narrower rdf:resource="5f0c45a1-9dfc-4ecb-a0ac-376d53534bdf"/>
+    <skos:narrower rdf:resource="84ff12b7-d370-4c6e-b5fb-8de2117efca4"/>
+    <skos:narrower rdf:resource="d3e19fe8-2d29-47da-92e4-b7e012c320b3"/>
+    <skos:narrower rdf:resource="e3d20d1e-f50b-4699-b0d2-0d5be82de82e"/>
+    <skos:narrower rdf:resource="698cd5c2-3ae7-4a51-a3bb-375850304064"/>
+    <skos:narrower rdf:resource="6d42aff8-8862-42a6-825c-25221b75ac7a"/>
+    <skos:narrower rdf:resource="861faecc-4827-48d6-b567-251cbf3cc1c0"/>
+    <skos:narrower rdf:resource="f68fcee3-53d1-48b4-892c-0fe8729c3a46"/>
+    <skos:narrower rdf:resource="718846b2-0d72-4e08-b45c-d2ae05e1a6b6"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="596225b7-2cd8-4638-bb75-23bfb491aeb1">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">ENVIRONMENTAL ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4427532f-1947-4b63-a587-f768403911bb">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">BIOENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="08b9a904-c3c8-4856-a159-22369259263e">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">STATISTICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="09742123-977b-4d12-82ef-4f172bc34730">
+    <skos:broader rdf:resource="5980e88c-a192-4f28-bba1-b86762c9b90c"/>
+    <skos:prefLabel xml:lang="en">MICROGRAVITY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="386b6504-2d13-442d-8ffa-9fab8d82f3a4">
+    <skos:broader rdf:resource="e0b60b65-5850-4165-ba4b-e68adefd249b"/>
+    <skos:prefLabel xml:lang="en">FRESHWATER</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0a0c8e49-c3bb-49d3-9587-d5931d78d251">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">LITERATURE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="503011aa-5c19-468c-b833-a379102bd567">
+    <skos:broader rdf:resource="8d4b5dc7-fd29-4aa2-9f22-6bd933ce7d7c"/>
+    <skos:prefLabel xml:lang="en">IMMUNOCHEMISTRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4e4a8e3f-bd01-4d68-8b01-b2cff9ae867e">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">FERTILIZER CHEMISTRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="32d1e36a-f049-44fd-87e6-a9257b4856a2">
+    <skos:broader rdf:resource="3720d245-2e89-4780-9a45-c57ec1fd4d24"/>
+    <skos:prefLabel xml:lang="en">ORGANIC CHEMISTRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5742f504-2494-4e2b-83fc-b545060499d8">
+    <skos:broader rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:prefLabel xml:lang="en">NUTRITION</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5659bba5-994a-405b-85af-becdc6dc0dd9">
+    <skos:broader rdf:resource="e0b60b65-5850-4165-ba4b-e68adefd249b"/>
+    <skos:prefLabel xml:lang="en">ATMOSPHERE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="40d73b99-f0c2-4520-93ef-782bd6e490f3">
+    <skos:broader rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:prefLabel xml:lang="en">REPRODUCTIVE HEALTH</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2020ed86-3dce-4847-ba20-01a543d4b829">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">PERFORMING ARTS</skos:prefLabel>
+    <skos:narrower rdf:resource="3b6a0359-b03e-4068-82fd-9a2090a3691a"/>
+    <skos:narrower rdf:resource="d3903e4d-8796-407e-a84d-8e5369ec75db"/>
+    <skos:narrower rdf:resource="61c8d8cb-eca5-4aef-b967-36f23e3013ab"/>
+    <skos:narrower rdf:resource="e7c276c8-64a2-40ef-a094-936460abb458"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3b6a0359-b03e-4068-82fd-9a2090a3691a">
+    <skos:broader rdf:resource="2020ed86-3dce-4847-ba20-01a543d4b829"/>
+    <skos:prefLabel xml:lang="en">DANCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2be91e47-1dd0-42d1-8d7a-9f7cea7e4812">
+    <skos:broader rdf:resource="d77c7858-30b3-4ca7-baf4-10d9863bec0a"/>
+    <skos:prefLabel xml:lang="en">PLANNING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="404969a4-f4c6-4f19-b0a1-b8425d51f1d1">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">FINE ARTS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0006b2ee-8605-475d-b96b-9a17fdca1695">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">TIME PERIOD STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="18d7d28a-0a04-4639-bb9c-c19824391371">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">CARTOGRAPHY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="a135e49a-6d74-48b6-be7d-5b8aaceec51c">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">SOCIAL SCIENCES</skos:prefLabel>
+    <skos:narrower rdf:resource="1f908362-333d-4485-a8e6-cf40bcc57ed9"/>
+    <skos:narrower rdf:resource="404969a4-f4c6-4f19-b0a1-b8425d51f1d1"/>
+    <skos:narrower rdf:resource="18d7d28a-0a04-4639-bb9c-c19824391371"/>
+    <skos:narrower rdf:resource="1f0a0b78-41fb-4d91-abc0-43011a5abd4e"/>
+    <skos:narrower rdf:resource="2b2a62a6-bceb-440f-a663-2973b119778a"/>
+    <skos:narrower rdf:resource="22282ac4-97a1-4c21-a096-d813b7a6bc02"/>
+    <skos:narrower rdf:resource="06ac1da3-794c-43cc-ad43-da4fc55d3ad6"/>
+    <skos:narrower rdf:resource="04fcb3be-8379-41e6-b086-61a07f43186a"/>
+    <skos:narrower rdf:resource="8046828b-475d-41ec-843b-bfd53e93340c"/>
+    <skos:narrower rdf:resource="89ea7131-263f-4642-bbb5-09c65457ef3d"/>
+    <skos:narrower rdf:resource="8e76e6aa-c190-4fd8-9e6e-78a1bda26e32"/>
+    <skos:narrower rdf:resource="a9251a0f-3144-44fe-8746-71e2b2e68ab4"/>
+    <skos:narrower rdf:resource="94b52ae4-d496-4b52-a539-eb329f58e99b"/>
+    <skos:narrower rdf:resource="841b5607-558c-4442-b792-595aa196290b"/>
+    <skos:narrower rdf:resource="95cf46e9-448e-41c4-93c5-e6317816d044"/>
+    <skos:narrower rdf:resource="b432bd36-e9fd-4d01-92ca-42f72470943d"/>
+    <skos:narrower rdf:resource="bf1d7a50-aa40-470c-b883-2c17446a8951"/>
+    <skos:narrower rdf:resource="8ba36739-85c7-4090-8b4a-a714ba143f53"/>
+    <skos:narrower rdf:resource="c4bcd06a-b466-4b60-bd39-8a35158bb1f6"/>
+    <skos:narrower rdf:resource="813478bb-0fcc-4b9e-a655-46cda4826c90"/>
+    <skos:narrower rdf:resource="fb424544-c32d-4c8c-b491-a04ae0ab2de2"/>
+    <skos:narrower rdf:resource="ecc88f58-2dc9-4ec5-9c35-bee3238b3e70"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="325323a2-8cac-48cd-8dbd-bbc31d334c11">
+    <skos:broader rdf:resource="e53cfcad-d54f-4313-b397-755a4fefbf42"/>
+    <skos:prefLabel xml:lang="en">BIONICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="568e95f8-9bf2-4ecd-8d83-9d9d17735ff3">
+    <skos:broader rdf:resource="5e701473-89f4-43b4-8962-620a1bfe52ea"/>
+    <skos:prefLabel xml:lang="en">FLUID PHYSICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5e701473-89f4-43b4-8962-620a1bfe52ea">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">MICROGRAVITY</skos:prefLabel>
+    <skos:narrower rdf:resource="201c3687-dca1-4ffa-be34-ecdc0d3fac06"/>
+    <skos:narrower rdf:resource="568e95f8-9bf2-4ecd-8d83-9d9d17735ff3"/>
+    <skos:narrower rdf:resource="65bcea27-e937-4c38-88f6-167feb6326b8"/>
+    <skos:narrower rdf:resource="6d334d17-2b54-4bed-9b60-8695773b8b06"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="47bdc18a-b0b3-44bc-a020-5594b9f40328">
+    <skos:broader rdf:resource="269d1bda-dad1-4b00-8ea2-1fe74d0dc4e4"/>
+    <skos:prefLabel xml:lang="en">MEDICAL SOCIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="31fddff0-e8a5-4123-b27e-62d49071019e">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">COMMUNICATIONS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1f0a0b78-41fb-4d91-abc0-43011a5abd4e">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">EDUCATION</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="57e97512-58d9-4b67-98e7-4ba716a8296f">
+    <skos:broader rdf:resource="fbf13798-2bcd-4ae7-99f9-a4b69dd425c1"/>
+    <skos:prefLabel xml:lang="en">INDUSTRIAL RELATIONS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1d9680d9-68b0-4344-8f16-4a065fa73556">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">BIOENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="01b3534c-8deb-4fcd-bf22-0c5f4a739500">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">MECHANICAL ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="14472194-52ee-4cbd-a0b4-7555cc195e70">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">MANUFACTURING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="20b6caa5-e1cf-41ca-acb4-4f4c2d9b8255">
+    <skos:broader rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:prefLabel xml:lang="en">INTERNATIONAL HEALTH</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="00d66506-d374-46cf-824f-1fd545505c34">
+    <skos:broader rdf:resource="03690eca-5df5-4cc9-bdff-3b4af35e455a"/>
+    <skos:prefLabel xml:lang="en">INTERPLANETARY STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e0b60b65-5850-4165-ba4b-e68adefd249b">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">EARTH SCIENCE</skos:prefLabel>
+    <skos:narrower rdf:resource="2b8cd7ca-5593-4561-a68d-468829da045f"/>
+    <skos:narrower rdf:resource="386b6504-2d13-442d-8ffa-9fab8d82f3a4"/>
+    <skos:narrower rdf:resource="5659bba5-994a-405b-85af-becdc6dc0dd9"/>
+    <skos:narrower rdf:resource="c7d47ab1-aed5-4cf0-8d42-12098e8031e1"/>
+    <skos:narrower rdf:resource="8536c591-5b89-468a-977a-aafb76f78405"/>
+    <skos:narrower rdf:resource="9b356d42-5f3a-49bf-aca7-3ec8f9bcb6ce"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f12642e6-bb53-4fe1-a2bb-a5ed4884937c">
+    <skos:broader rdf:resource="5980e88c-a192-4f28-bba1-b86762c9b90c"/>
+    <skos:prefLabel xml:lang="en">CLIMATOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d3903e4d-8796-407e-a84d-8e5369ec75db">
+    <skos:broader rdf:resource="2020ed86-3dce-4847-ba20-01a543d4b829"/>
+    <skos:prefLabel xml:lang="en">SPEECH</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3cf2dfd5-3054-4ed3-8373-05761cd3641e">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">PHILOSOPHY</skos:prefLabel>
+    <skos:narrower rdf:resource="6a4812d2-b2c1-406b-9ce1-decea588e07b"/>
+    <skos:narrower rdf:resource="5376035d-fb39-491b-a65d-09e85069f0d6"/>
+    <skos:narrower rdf:resource="c14a180c-67c1-4ace-a6fb-ee66e9595593"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6a4812d2-b2c1-406b-9ce1-decea588e07b">
+    <skos:broader rdf:resource="3cf2dfd5-3054-4ed3-8373-05761cd3641e"/>
+    <skos:prefLabel xml:lang="en">EPISTEMOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0df201a8-b32a-4ea2-a5c6-8b7a10615bb6">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">ELECTRICAL ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4008af96-5a7b-4dc7-91b6-adcda7b25d10">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">TELECOMMUNICATIONS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4e4a0865-ff49-4d6e-8e71-e78140bb1151">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">FISHERIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1edd82c0-79cd-4bd9-a9c5-99c538303a14">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">EPIDEMIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="46076af4-a345-4dcc-9b72-c19b262ebda1">
+    <skos:broader rdf:resource="35425af0-d8d1-4f63-9237-2ad5f4f178a7"/>
+    <skos:prefLabel xml:lang="en">COSMIC RAY ASTRONOMY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="08d48baf-ae0c-4ca1-9e13-08aacd1e384b">
+    <skos:broader rdf:resource="3720d245-2e89-4780-9a45-c57ec1fd4d24"/>
+    <skos:prefLabel xml:lang="en">ANALYTICAL CHEMISTRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0bf8c8de-1511-4871-b74d-bb5979e57616">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">HOME ECONOMICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="33b4eb84-fbc0-4da6-91d7-57e8ed5f94e4">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">PLANT ECOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="be62b0b2-63da-4f5d-bd74-50ff5d601dae">
+    <skos:broader rdf:resource="329f3057-229e-405b-b28a-0a019d875c9d"/>
+    <skos:prefLabel xml:lang="en">SYSTEMS ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0b087bbb-2823-4259-bc41-134fffaa2282">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">ENVIRONMENTAL STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2b2a62a6-bceb-440f-a663-2973b119778a">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">PSYCHOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d99890cc-fd13-412d-aca9-2411513ff9a7">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">CIVIL ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="15670ee1-eba8-4c7d-a257-b1fa120043f3">
+    <skos:broader rdf:resource="fbf13798-2bcd-4ae7-99f9-a4b69dd425c1"/>
+    <skos:prefLabel xml:lang="en">PERSONNEL ADMINISTRATION</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4ebcb86f-fee5-460e-9a0d-d083917a86f8">
+    <skos:broader rdf:resource="35425af0-d8d1-4f63-9237-2ad5f4f178a7"/>
+    <skos:prefLabel xml:lang="en">ULTRAVIOLET ASTRONOMY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4ce93e1c-ad1f-446b-b178-eb0c49e14eac">
+    <skos:broader rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:prefLabel xml:lang="en">HEALTH BEHAVIOR</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0c1e971a-4f16-40a3-aa2e-763c816f5c6f">
+    <skos:broader rdf:resource="e51c7b5e-0700-4d18-b2f5-24526203c4e8"/>
+    <skos:prefLabel xml:lang="en">METEOROLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="23789cde-a808-48f4-b7e4-3531e4d792f1">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">NEUROSCIENCE</skos:prefLabel>
+    <skos:narrower rdf:resource="3816f823-8519-4eb2-a343-f83fd744493d"/>
+    <skos:narrower rdf:resource="5bc760c1-4ae8-45d7-aea2-8f81812c9dac"/>
+    <skos:narrower rdf:resource="8a0bec00-7d45-4386-8571-d144b6f0486c"/>
+    <skos:narrower rdf:resource="6671da40-6d06-4ad2-a301-ebfa56c2209f"/>
+    <skos:narrower rdf:resource="23b959a8-8c8d-4647-99b1-03d024592ddc"/>
+    <skos:narrower rdf:resource="76385a5a-bb1b-485b-ad0b-520c3acf0ad4"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5bc760c1-4ae8-45d7-aea2-8f81812c9dac">
+    <skos:broader rdf:resource="23789cde-a808-48f4-b7e4-3531e4d792f1"/>
+    <skos:prefLabel xml:lang="en">NEUROENDOCRINOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3f994d08-ed2f-4913-a17d-01e344f91b23">
+    <skos:broader rdf:resource="d06090e8-3dbb-401a-b8df-b2409fdcc4ec"/>
+    <skos:prefLabel xml:lang="en">ULTRAVIOLET OBSERVATIONS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d06090e8-3dbb-401a-b8df-b2409fdcc4ec">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">SOLAR PHYSICS</skos:prefLabel>
+    <skos:narrower rdf:resource="42c38561-0ba9-42f5-9192-2ab85d213b17"/>
+    <skos:narrower rdf:resource="3f994d08-ed2f-4913-a17d-01e344f91b23"/>
+    <skos:narrower rdf:resource="1a5a7581-0bd6-437c-b629-ad37a8c700dc"/>
+    <skos:narrower rdf:resource="4782aa1a-0458-4e01-b6fb-dd1eebb2aae7"/>
+    <skos:narrower rdf:resource="b95631a4-0d19-40c5-959b-43c15b6dd9f8"/>
+    <skos:narrower rdf:resource="7612c01f-a059-47c7-a767-937f49d36e03"/>
+    <skos:narrower rdf:resource="c49af52b-3ffa-4be2-962b-fe3ed6777a99"/>
+    <skos:narrower rdf:resource="b548c50d-8c19-4f9e-a634-b4f4fa92e7ad"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="9ae21a88-1ff3-4cbd-aaa9-246d657c6831">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">AGRICULTURAL SCIENCES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="57dee5cf-7508-4054-b496-c02c7eee3020">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">OTOLARYNGOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c16980b2-b75e-4b0e-b71a-2978970093e6">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">CRIMINAL JUSTICE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8a0bec00-7d45-4386-8571-d144b6f0486c">
+    <skos:broader rdf:resource="23789cde-a808-48f4-b7e4-3531e4d792f1"/>
+    <skos:prefLabel xml:lang="en">NEUROANATOMY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7b72d33c-5faf-46b9-9c58-8074b900ffd4">
+    <skos:broader rdf:resource="3720d245-2e89-4780-9a45-c57ec1fd4d24"/>
+    <skos:prefLabel xml:lang="en">PHARMACEUTICAL CHEMISTRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="55662711-e11c-4b85-a166-f6d1ff680c11">
+    <skos:broader rdf:resource="fbf13798-2bcd-4ae7-99f9-a4b69dd425c1"/>
+    <skos:prefLabel xml:lang="en">FINANCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7c237c4f-1974-41e0-83ba-78d009506f4b">
+    <skos:broader rdf:resource="340f4643-4137-4985-a649-3d4887545012"/>
+    <skos:prefLabel xml:lang="en">FIELDS AND PARTICLES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="26701a1e-aff5-4756-8da1-58c662be467e">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">TELECOMMUNICATIONS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ca29081b-ec1a-4ca8-990a-7e40f18dcb14">
+    <skos:broader rdf:resource="340f4643-4137-4985-a649-3d4887545012"/>
+    <skos:prefLabel xml:lang="en">SMALL BODIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="063850e9-61f6-4493-9c74-dff8ec974d4d">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">NATURAL HISTORY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f771edf9-9a12-45c2-8f4e-348ac249956b">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">CROP SCIENCES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="38b4cdb2-fee5-4378-812c-9717a1c5e3f6">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">AEROSPACE ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6671da40-6d06-4ad2-a301-ebfa56c2209f">
+    <skos:broader rdf:resource="23789cde-a808-48f4-b7e4-3531e4d792f1"/>
+    <skos:prefLabel xml:lang="en">NEUROPHYSIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="47c005c3-5a77-4022-98f8-3b3aa2885f93">
+    <skos:broader rdf:resource="405a0647-baf6-4c53-91d7-4bc3fe5a787f"/>
+    <skos:prefLabel xml:lang="en">ADOLESCENT PSYCHOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="36407461-1c12-417e-bb60-9002d82a4b96">
+    <skos:broader rdf:resource="b5272f6c-c5fb-42d7-a77f-0f3630f28d28"/>
+    <skos:prefLabel xml:lang="en">AQUATIC SCIENCES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b5272f6c-c5fb-42d7-a77f-0f3630f28d28">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">BIOLOGY</skos:prefLabel>
+    <skos:narrower rdf:resource="1b8b7222-8650-4c37-90b7-9c22cfdaaaf7"/>
+    <skos:narrower rdf:resource="36407461-1c12-417e-bb60-9002d82a4b96"/>
+    <skos:narrower rdf:resource="5b1eb6dd-1c09-4362-a8c4-26e3392c612e"/>
+    <skos:narrower rdf:resource="2ba9ff15-8206-4f74-af8e-af2787c92da2"/>
+    <skos:narrower rdf:resource="5e5381a6-955f-41b0-bb27-7411a096bd0e"/>
+    <skos:narrower rdf:resource="7dd847a0-47bf-466b-9bc8-c4fbe3dd8d3f"/>
+    <skos:narrower rdf:resource="665b9671-44c6-48b0-97d0-e3f0c5061612"/>
+    <skos:narrower rdf:resource="6a6eab7a-49f5-4870-9d77-d80dfcacbc5f"/>
+    <skos:narrower rdf:resource="706e5ff5-fb83-4641-ac2a-09d9def132e8"/>
+    <skos:narrower rdf:resource="f1672e84-97e0-44e5-b425-8921696775ad"/>
+    <skos:narrower rdf:resource="faf5e109-a673-4d69-9c31-8c4597dd10c4"/>
+    <skos:narrower rdf:resource="aedf0c0f-4b32-4aa7-93c2-ab417a73c146"/>
+    <skos:narrower rdf:resource="d5b90f0c-5fe3-41fb-8c67-5fba5a01afca"/>
+    <skos:narrower rdf:resource="eab6ddab-b0a5-4944-baf0-ade965786a95"/>
+    <skos:narrower rdf:resource="e258fe3e-029d-4262-9d63-0476aec9927a"/>
+    <skos:narrower rdf:resource="ec5f63cf-d6d6-4af9-8b52-52b9450a5df4"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="10547653-8aeb-4f5f-8d8d-aff15fa190df">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">PUBLIC HEALTH</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="44975019-62ed-483a-a57f-dcd851a7e6e1">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">DERMATOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="a4be9662-1407-4b13-bfc8-345550658641">
+    <skos:broader rdf:resource="5980e88c-a192-4f28-bba1-b86762c9b90c"/>
+    <skos:prefLabel xml:lang="en">PHYSICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="23b959a8-8c8d-4647-99b1-03d024592ddc">
+    <skos:broader rdf:resource="23789cde-a808-48f4-b7e4-3531e4d792f1"/>
+    <skos:prefLabel xml:lang="en">NEUROBIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="591b440a-a8af-4eff-98bd-5d2411954b91">
+    <skos:broader rdf:resource="4f787976-f47c-41f0-b217-c8506459c0ee"/>
+    <skos:prefLabel xml:lang="en">PSYCHOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1cc2c87c-7fdf-4290-96d2-d477e11c0b28">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">RADIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8f82dfe6-3a77-4349-a105-e84d3c32eabf">
+    <skos:broader rdf:resource="35425af0-d8d1-4f63-9237-2ad5f4f178a7"/>
+    <skos:prefLabel xml:lang="en">MICROWAVE ASTRONOMY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2ff80d72-24ee-484b-8291-85be6f045b03">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">HOME ECONOMICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3313e6e9-f59e-4340-bc0b-067afd61bf7d">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">MECHANICAL ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1530f853-1e8c-4a92-8a77-abd6f969210e">
+    <skos:broader rdf:resource="d4d928d7-099b-4d4a-8f97-c92a09cdf8a7"/>
+    <skos:prefLabel xml:lang="en">AQUATIC ECOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="52583e30-f3ea-4029-9056-0d65a9dd6914">
+    <skos:broader rdf:resource="e9ec8178-1b67-4e5f-b752-22eb659dddce"/>
+    <skos:prefLabel xml:lang="en">MECHANICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1ba6ae94-b9da-4dee-9b14-5799f22d3322">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">SEISMOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8330a5e3-1f9f-4b54-adbc-8b4f1654454c">
+    <skos:broader rdf:resource="405a0647-baf6-4c53-91d7-4bc3fe5a787f"/>
+    <skos:prefLabel xml:lang="en">EDUCATIONAL PSYCHOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b1132418-bf2f-4019-9b4a-6060c3c5c8c3">
+    <skos:broader rdf:resource="2a5f2203-e881-42e8-b6b0-86ab0f6b7616"/>
+    <skos:prefLabel xml:lang="en">ECONOMIC HISTORY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="136bca2f-b96e-43d1-9188-e060360eddcd">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">HUMAN ECOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5b1eb6dd-1c09-4362-a8c4-26e3392c612e">
+    <skos:broader rdf:resource="b5272f6c-c5fb-42d7-a77f-0f3630f28d28"/>
+    <skos:prefLabel xml:lang="en">MICROBIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="02b83a68-ad4a-47dc-91cd-1b8af6f0aa57">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">POLITICAL SCIENCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ea4a3a46-e75b-459f-bea4-381620ac13c8">
+    <skos:broader rdf:resource="4f787976-f47c-41f0-b217-c8506459c0ee"/>
+    <skos:prefLabel xml:lang="en">NEUROSCIENCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="85b32f0e-9286-4a82-af29-020f32554cbf">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">PUBLIC POLICY STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3eaca5be-dc90-4fa1-b3d0-65bc0828d386">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">CLINICAL MEDICINE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5376035d-fb39-491b-a65d-09e85069f0d6">
+    <skos:broader rdf:resource="3cf2dfd5-3054-4ed3-8373-05761cd3641e"/>
+    <skos:prefLabel xml:lang="en">ETHICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="61c8d8cb-eca5-4aef-b967-36f23e3013ab">
+    <skos:broader rdf:resource="2020ed86-3dce-4847-ba20-01a543d4b829"/>
+    <skos:prefLabel xml:lang="en">MUSIC</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d976b645-a765-4e6b-a83f-65c26a24a577">
+    <skos:broader rdf:resource="5980e88c-a192-4f28-bba1-b86762c9b90c"/>
+    <skos:prefLabel xml:lang="en">GEOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e153d0b6-e713-4166-95c3-f5e355531ed4">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">TIME PERIOD STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="abaec825-28e7-439f-82f8-d9ee9d5a45cd">
+    <skos:broader rdf:resource="5980e88c-a192-4f28-bba1-b86762c9b90c"/>
+    <skos:prefLabel xml:lang="en">SOLAR PHYSICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2ba9ff15-8206-4f74-af8e-af2787c92da2">
+    <skos:broader rdf:resource="b5272f6c-c5fb-42d7-a77f-0f3630f28d28"/>
+    <skos:prefLabel xml:lang="en">MOLECULAR BIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3acc8b21-30d9-40f4-9f37-ff9793d0b67c">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">POPULATION STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="514a14a1-b7cf-4e25-8127-2335aaa35b50">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">FORENSIC MEDICINE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7517b459-21a5-45dc-a580-c4ea17510b91">
+    <skos:broader rdf:resource="5980e88c-a192-4f28-bba1-b86762c9b90c"/>
+    <skos:prefLabel xml:lang="en">CHEMISTRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8d4b5dc7-fd29-4aa2-9f22-6bd933ce7d7c">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">BIOCHEMISTRY</skos:prefLabel>
+    <skos:narrower rdf:resource="08c0dadc-8332-4a10-9500-ba1a24a986b0"/>
+    <skos:narrower rdf:resource="503011aa-5c19-468c-b833-a379102bd567"/>
+    <skos:narrower rdf:resource="c0b1e8e5-38d1-40c8-93e1-f577ae0236fd"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="45f8d9dd-743c-43c3-8957-f57cb70688c9">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">DEMOGRAPHY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="543166b9-d5fb-4274-a71e-c1df25376536">
+    <skos:broader rdf:resource="329f3057-229e-405b-b28a-0a019d875c9d"/>
+    <skos:prefLabel xml:lang="en">STRUCTURAL ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8f26c880-bfc8-4b46-8f3f-06d3454a0b1c">
+    <skos:broader rdf:resource="4ee1e89e-217c-4ccb-9ddc-3375204d530a"/>
+    <skos:prefLabel xml:lang="en">ELECTROPHYSIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2a83aaf1-85b1-48de-b723-4b1addf18093">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">ENTOMOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="06c29fe3-62cd-45f0-8181-e3fe85430f53">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">UROLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1a5a7581-0bd6-437c-b629-ad37a8c700dc">
+    <skos:broader rdf:resource="d06090e8-3dbb-401a-b8df-b2409fdcc4ec"/>
+    <skos:prefLabel xml:lang="en">VISIBLE OBSERVATIONS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="640ecece-2c42-41b5-9b33-a7b5a18be24f">
+    <skos:broader rdf:resource="4f787976-f47c-41f0-b217-c8506459c0ee"/>
+    <skos:prefLabel xml:lang="en">PHYSIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4782aa1a-0458-4e01-b6fb-dd1eebb2aae7">
+    <skos:broader rdf:resource="d06090e8-3dbb-401a-b8df-b2409fdcc4ec"/>
+    <skos:prefLabel xml:lang="en">MICROWAVE OBSERVATIONS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7fe7e13a-97ac-4c07-b891-7ac3ef9d5ac4">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">FOOD TECHNOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="22282ac4-97a1-4c21-a096-d813b7a6bc02">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">LAW</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="92ce7852-4bb1-4a37-9b31-9982ba1d0e44">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">PUBLIC POLICY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ba5948f1-24fc-41b3-a60b-825eddabe57b">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">AGRONOMY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="02d70f66-1190-4c49-ad0a-f382423a0eab">
+    <skos:broader rdf:resource="d4d928d7-099b-4d4a-8f97-c92a09cdf8a7"/>
+    <skos:prefLabel xml:lang="en">PALEOECOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0c2ccd18-64b6-40ae-b6d0-35a2a5d42df6">
+    <skos:broader rdf:resource="fdb29ed9-9a40-4b14-993d-332e53d2a019"/>
+    <skos:prefLabel xml:lang="en">BIOMEDICAL ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="fdb29ed9-9a40-4b14-993d-332e53d2a019">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">BIOSTATISTICS</skos:prefLabel>
+    <skos:narrower rdf:resource="0c2ccd18-64b6-40ae-b6d0-35a2a5d42df6"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="a6498dd0-5206-44f7-bc4c-ab8694ad63f5">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">AGRICULTURAL ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="72d2624d-6c4a-4e09-b8a8-04115b88a492">
+    <skos:broader rdf:resource="35425af0-d8d1-4f63-9237-2ad5f4f178a7"/>
+    <skos:prefLabel xml:lang="en">INFRARED ASTRONOMY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1676823d-3e47-4716-b629-0e0bf0541621">
+    <skos:broader rdf:resource="4f787976-f47c-41f0-b217-c8506459c0ee"/>
+    <skos:prefLabel xml:lang="en">MEDICAL SCIENCES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1d07b34e-8ceb-488c-b06f-881c520a0301">
+    <skos:broader rdf:resource="5980e88c-a192-4f28-bba1-b86762c9b90c"/>
+    <skos:prefLabel xml:lang="en">EARTH SCIENCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="50a78c30-e286-4d97-8915-75fa154c810c">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">MATHEMATICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="40bdd237-8732-4d82-9148-5c6e739cb4a1">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">CHRONIC DISEASES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0a3df22d-7405-48e5-be5e-4fa61503bf5c">
+    <skos:broader rdf:resource="329f3057-229e-405b-b28a-0a019d875c9d"/>
+    <skos:prefLabel xml:lang="en">INDUSTRIAL ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="29820729-ad94-4b42-ba05-ae3d765380e5">
+    <skos:broader rdf:resource="405a0647-baf6-4c53-91d7-4bc3fe5a787f"/>
+    <skos:prefLabel xml:lang="en">CLINICAL PSYCHOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1f485eaf-cbaa-425c-a69d-74cf150239df">
+    <skos:broader rdf:resource="35425af0-d8d1-4f63-9237-2ad5f4f178a7"/>
+    <skos:prefLabel xml:lang="en">VISIBLE ASTRONOMY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3c4cc2ed-793f-4d5a-8621-36d82a57ad52">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">TRANSPORTATION</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d4d928d7-099b-4d4a-8f97-c92a09cdf8a7">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">ECOLOGY</skos:prefLabel>
+    <skos:narrower rdf:resource="4a55402f-a922-43fe-a437-647d11be9ef6"/>
+    <skos:narrower rdf:resource="3779122c-2cce-40a6-9af5-515dd74aad2c"/>
+    <skos:narrower rdf:resource="1530f853-1e8c-4a92-8a77-abd6f969210e"/>
+    <skos:narrower rdf:resource="02d70f66-1190-4c49-ad0a-f382423a0eab"/>
+    <skos:narrower rdf:resource="6b3de42c-2e3c-437b-9fac-d1920a980a8c"/>
+    <skos:narrower rdf:resource="7209c13f-eee0-4dd0-ada8-732900b58e61"/>
+    <skos:narrower rdf:resource="d45ca303-30a8-4987-ad86-13a5f86be32c"/>
+    <skos:narrower rdf:resource="fe420f84-e98c-4b4b-85a9-1bc38160e998"/>
+    <skos:narrower rdf:resource="d8af56d2-e22e-4732-91b2-ec5127448775"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e7c276c8-64a2-40ef-a094-936460abb458">
+    <skos:broader rdf:resource="2020ed86-3dce-4847-ba20-01a543d4b829"/>
+    <skos:prefLabel xml:lang="en">THEATER</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c14a180c-67c1-4ace-a6fb-ee66e9595593">
+    <skos:broader rdf:resource="3cf2dfd5-3054-4ed3-8373-05761cd3641e"/>
+    <skos:prefLabel xml:lang="en">METAPHYSICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="281ca2ab-68dc-477f-b01f-e71fec17e908">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="06ac1da3-794c-43cc-ad43-da4fc55d3ad6">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">ECONOMICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="312e97cb-7e7d-4287-8856-c337c3da9c01">
+    <skos:broader rdf:resource="eb7b16f4-5152-4e58-91fa-94cafecd311b"/>
+    <skos:prefLabel xml:lang="en">SOCIO-CULTURAL ANTHROPOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="64e8460c-dc66-4ea0-8238-12119be17908">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">PLANT PHYSIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c94e9340-2fe5-4254-bcbd-8d8aaed45f6e">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">MATHEMATICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3f6de712-1c48-48df-83bd-2c0775737f11">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">HORTICULTURE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="49295af4-7da6-47e0-8cfc-b3c20ba52605">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">ELECTRICAL ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1b774b3f-8949-4c23-8b00-ba365f6067a7">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">TRANSPORTATION</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1eea93a9-9441-4c76-bb83-3e0c681331c3">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">URBAN STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3233c8bb-ccb1-4448-9182-3b72f967797e">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">ORTHOPTICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2a46ab6a-535b-4e3b-aed6-47569a8925fe">
+    <skos:broader rdf:resource="3720d245-2e89-4780-9a45-c57ec1fd4d24"/>
+    <skos:prefLabel xml:lang="en">BIOCHEMISTRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5be73515-93bb-4225-9909-e02efe870a71">
+    <skos:broader rdf:resource="4f787976-f47c-41f0-b217-c8506459c0ee"/>
+    <skos:prefLabel xml:lang="en">HUMAN ECOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="eba89487-2cd8-41ec-a5fc-3b32a3f7cdec">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">BIOTECHNOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="04fcb3be-8379-41e6-b086-61a07f43186a">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">HUMAN ECOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7803573b-6788-4b6e-af49-cf3cbdbb9cbe">
+    <skos:broader rdf:resource="3720d245-2e89-4780-9a45-c57ec1fd4d24"/>
+    <skos:prefLabel xml:lang="en">AGRICULTURAL CHEMISTRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2861e71f-3c09-42bb-adf9-ab59ff499927">
+    <skos:broader rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:prefLabel xml:lang="en">COMMUNITY MEDICINE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3f500b6b-979a-4ea5-893e-4cd05d081def">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">ROBOTICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ae64f7f8-f06f-40ac-ac81-c1a769e6854e">
+    <skos:broader rdf:resource="4ee1e89e-217c-4ccb-9ddc-3375204d530a"/>
+    <skos:prefLabel xml:lang="en">NEUROPHYSIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="32d3ac29-7e24-4233-a4ef-668055eae574">
+    <skos:broader rdf:resource="4f787976-f47c-41f0-b217-c8506459c0ee"/>
+    <skos:prefLabel xml:lang="en">BIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8380d2ea-4eae-4762-84a7-b30b3849b39d">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">FORENSIC SCIENCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0630f37e-80a4-41ee-9eba-77a113844eb6">
+    <skos:broader rdf:resource="329f3057-229e-405b-b28a-0a019d875c9d"/>
+    <skos:prefLabel xml:lang="en">COMPUTER ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0f0fde7a-9128-4b3e-9d8a-6faf76b474fb">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">PALEONTOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1fa705fa-c9ee-40db-907a-427dcc3f3e0d">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">RELIGIOUS STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5f0c45a1-9dfc-4ecb-a0ac-376d53534bdf">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">CHEMICAL ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6ac6d4ac-bc79-4489-a2ee-ef647c84b955">
+    <skos:broader rdf:resource="405a0647-baf6-4c53-91d7-4bc3fe5a787f"/>
+    <skos:prefLabel xml:lang="en">SOCIAL PSYCHOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="544a02c9-5df8-417d-acf7-fbaf7bb0696e">
+    <skos:broader rdf:resource="4f787976-f47c-41f0-b217-c8506459c0ee"/>
+    <skos:prefLabel xml:lang="en">PHENOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="1d84c357-258f-4468-b97d-a703fdbf6cb0">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">COMMUNICABLE DISEASES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f4b308d9-e057-4965-996a-1f5a912d8291">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">AGRICULTURAL EXTENSION</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e51c7b5e-0700-4d18-b2f5-24526203c4e8">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">CLIMATOLOGY</skos:prefLabel>
+    <skos:narrower rdf:resource="0c1e971a-4f16-40a3-aa2e-763c816f5c6f"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="84ff12b7-d370-4c6e-b5fb-8de2117efca4">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">COMPUTER SCIENCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="fc5da23e-45e2-4cb1-9975-7b4e8037c0e6">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">INTERNATIONAL STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="93a01e26-7caf-4ab4-9f0b-dae7d16ebcbf">
+    <skos:broader rdf:resource="5980e88c-a192-4f28-bba1-b86762c9b90c"/>
+    <skos:prefLabel xml:lang="en">HYDROLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b9d13d2d-7441-42c3-a2fa-be7d011e17da">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">URBAN STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d3e19fe8-2d29-47da-92e4-b7e012c320b3">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">NUCLEAR ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d6752e3f-9c2b-4bdf-8439-433fdb5f241d">
+    <skos:broader rdf:resource="405a0647-baf6-4c53-91d7-4bc3fe5a787f"/>
+    <skos:prefLabel xml:lang="en">CHILD PSYCHOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7b2249d5-9a15-414b-98b8-35f7a6ab4907">
+    <skos:broader rdf:resource="405a0647-baf6-4c53-91d7-4bc3fe5a787f"/>
+    <skos:prefLabel xml:lang="en">ETHNOPSYCHOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c68650ad-734b-46be-8b8f-3f878238ede1">
+    <skos:broader rdf:resource="3720d245-2e89-4780-9a45-c57ec1fd4d24"/>
+    <skos:prefLabel xml:lang="en">ATMOSPHERIC CHEMISTRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e3d20d1e-f50b-4699-b0d2-0d5be82de82e">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">JOURNALISM</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8f2e6214-8356-4450-93d0-46449c49de8c">
+    <skos:broader rdf:resource="35425af0-d8d1-4f63-9237-2ad5f4f178a7"/>
+    <skos:prefLabel xml:lang="en">X-RAY ASTRONOMY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3ad0103a-d358-4649-ac88-179dfdd9a3b5">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">AGROCLIMATOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="95c6521b-10dc-4e21-93e8-4341e62502bf">
+    <skos:broader rdf:resource="5980e88c-a192-4f28-bba1-b86762c9b90c"/>
+    <skos:prefLabel xml:lang="en">SEISMOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="88c88f8f-760e-40d8-a479-9b125e51257d">
+    <skos:broader rdf:resource="329f3057-229e-405b-b28a-0a019d875c9d"/>
+    <skos:prefLabel xml:lang="en">CONTROL ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="788f37a3-c0fe-4f7b-b1ed-826e8a13c2ee">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">INTERNATIONAL DEVELOPMENT</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b7c2b251-3e55-41e0-8212-a24a1cd48b02">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">PLANT PATHOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d473bfe3-572b-48f1-8ca1-d16e43429b40">
+    <skos:broader rdf:resource="329f3057-229e-405b-b28a-0a019d875c9d"/>
+    <skos:prefLabel xml:lang="en">OPERATIONS ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ee8e806a-fbb0-41d7-88a4-a6c93e0dd548">
+    <skos:broader rdf:resource="4f787976-f47c-41f0-b217-c8506459c0ee"/>
+    <skos:prefLabel xml:lang="en">PALEONTOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="dd39e7b9-45e8-4b1c-9f58-da8c0549ded7">
+    <skos:broader rdf:resource="4ee1e89e-217c-4ccb-9ddc-3375204d530a"/>
+    <skos:prefLabel xml:lang="en">PSYCHOPHYSIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="66543837-1f59-438d-a792-74a032061b1a">
+    <skos:broader rdf:resource="405a0647-baf6-4c53-91d7-4bc3fe5a787f"/>
+    <skos:prefLabel xml:lang="en">BEHAVIORAL PSYCHOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="62943032-2030-4dc4-8636-b664c0db3807">
+    <skos:broader rdf:resource="4ee1e89e-217c-4ccb-9ddc-3375204d530a"/>
+    <skos:prefLabel xml:lang="en">ENDOCRINOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d77c7858-30b3-4ca7-baf4-10d9863bec0a">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">DESIGN ARTS</skos:prefLabel>
+    <skos:narrower rdf:resource="1aad53bb-5e9a-4d84-83db-3f473fc006dc"/>
+    <skos:narrower rdf:resource="2be91e47-1dd0-42d1-8d7a-9f7cea7e4812"/>
+    <skos:narrower rdf:resource="cecca60d-b395-4caf-80cd-4f017452fb51"/>
+    <skos:narrower rdf:resource="cfb6f274-5a7e-4909-9e70-607f938cbf6b"/>
+    <skos:narrower rdf:resource="78c16762-8a24-485a-9a68-e350b2b3c305"/>
+    <skos:narrower rdf:resource="680f6094-e8bb-4de8-ab18-c365f700bd96"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="bfc2a63b-757f-47c8-afe7-9e9676c77719">
+    <skos:broader rdf:resource="4f787976-f47c-41f0-b217-c8506459c0ee"/>
+    <skos:prefLabel xml:lang="en">ECOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="cd2b31f2-f58c-438f-9fcf-85c28ef0381f">
+    <skos:broader rdf:resource="5980e88c-a192-4f28-bba1-b86762c9b90c"/>
+    <skos:prefLabel xml:lang="en">OCEANOGRAPHY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="eb7b16f4-5152-4e58-91fa-94cafecd311b">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">ANTHROPOLOGY</skos:prefLabel>
+    <skos:narrower rdf:resource="312e97cb-7e7d-4287-8856-c337c3da9c01"/>
+    <skos:narrower rdf:resource="86f2c8df-5f0c-4a2b-9413-17f4fe6a342a"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e53cfcad-d54f-4313-b397-755a4fefbf42">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">BIOPHYSICS</skos:prefLabel>
+    <skos:narrower rdf:resource="325323a2-8cac-48cd-8dbd-bbc31d334c11"/>
+    <skos:narrower rdf:resource="7c14bbaf-b618-44b8-a518-80393d74eced"/>
+    <skos:narrower rdf:resource="e8af45ed-e5e6-4bf4-a1ee-e565f0a30313"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5e27c0bb-7543-4fe1-bd2a-8d8715dd4529">
+    <skos:broader rdf:resource="405a0647-baf6-4c53-91d7-4bc3fe5a787f"/>
+    <skos:prefLabel xml:lang="en">MEDICAL PSYCHOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7b885928-55e2-48ad-a7fa-dabf01bf9ccc">
+    <skos:broader rdf:resource="4f787976-f47c-41f0-b217-c8506459c0ee"/>
+    <skos:prefLabel xml:lang="en">CHEMISTRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7dce8862-9b1e-440b-af77-662254e6d518">
+    <skos:broader rdf:resource="329f3057-229e-405b-b28a-0a019d875c9d"/>
+    <skos:prefLabel xml:lang="en">INFORMATION ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="9d843697-4cff-4def-ba22-3289139303c3">
+    <skos:broader rdf:resource="03690eca-5df5-4cc9-bdff-3b4af35e455a"/>
+    <skos:prefLabel xml:lang="en">MAGNETOSPHERIC SCIENCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d7956d61-bf53-4424-912f-fc302842d24e">
+    <skos:broader rdf:resource="4f787976-f47c-41f0-b217-c8506459c0ee"/>
+    <skos:prefLabel xml:lang="en">ANATOMY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7aed7e2f-baf5-472d-9d45-b9dac28f6de5">
+    <skos:broader rdf:resource="340f4643-4137-4985-a649-3d4887545012"/>
+    <skos:prefLabel xml:lang="en">GEOSCIENCES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e9ec8178-1b67-4e5f-b752-22eb659dddce">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">PHYSICS</skos:prefLabel>
+    <skos:narrower rdf:resource="4454e8a5-9b6a-4d1b-9841-be4198d003ee"/>
+    <skos:narrower rdf:resource="51f49b4f-1830-452b-a4b5-b40271ff155f"/>
+    <skos:narrower rdf:resource="52583e30-f3ea-4029-9056-0d65a9dd6914"/>
+    <skos:narrower rdf:resource="c7a0a3af-b881-4daf-ae42-e2f5abd69acf"/>
+    <skos:narrower rdf:resource="6986a6a5-8145-4b48-a1b4-a656d84ab3a2"/>
+    <skos:narrower rdf:resource="e36f4497-ca53-4afd-9339-ab0c8310b814"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="698cd5c2-3ae7-4a51-a3bb-375850304064">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">EDUCATION</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="9f15cd31-6a8c-4cbd-a92e-92c840870b34">
+    <skos:broader rdf:resource="3720d245-2e89-4780-9a45-c57ec1fd4d24"/>
+    <skos:prefLabel xml:lang="en">PHYSICAL CHEMISTRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="af9a813a-c5cd-49eb-9140-51983c6555f6">
+    <skos:broader rdf:resource="329f3057-229e-405b-b28a-0a019d875c9d"/>
+    <skos:prefLabel xml:lang="en">SAFETY ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7a946b81-8b19-48f3-b4bc-e11590bb9e2f">
+    <skos:broader rdf:resource="4f787976-f47c-41f0-b217-c8506459c0ee"/>
+    <skos:prefLabel xml:lang="en">LIFE SCIENCES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="cc3795a9-506b-40b5-91cb-70c1e5fc1d10">
+    <skos:broader rdf:resource="4f787976-f47c-41f0-b217-c8506459c0ee"/>
+    <skos:prefLabel xml:lang="en">PUBLIC HEALTH</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e8af6657-2f75-4e24-9515-c58d0689ccdc">
+    <skos:broader rdf:resource="4f787976-f47c-41f0-b217-c8506459c0ee"/>
+    <skos:prefLabel xml:lang="en">BIOCHEMISTRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="caf71061-bdc0-4659-8a88-2dbf76db517d">
+    <skos:broader rdf:resource="340f4643-4137-4985-a649-3d4887545012"/>
+    <skos:prefLabel xml:lang="en">RINGS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="74762d82-f315-470c-845d-9a8978870b8e">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">DEVELOPMENT STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="aff0cb13-3483-44ba-a772-92003ee7770c">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">BOTANY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="74d0c3a7-9c54-4c9e-a9d1-4aaf2bb5aee9">
+    <skos:broader rdf:resource="5980e88c-a192-4f28-bba1-b86762c9b90c"/>
+    <skos:prefLabel xml:lang="en">ASTRONOMY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d24eb728-5023-4b70-8c82-69cc6d7144a1">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">PEST MANAGEMENT</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5dd5460a-34b7-428d-9876-3d8c30fb4ffc">
+    <skos:broader rdf:resource="4f787976-f47c-41f0-b217-c8506459c0ee"/>
+    <skos:prefLabel xml:lang="en">BIOSTATISTICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="fb4d9239-17d9-48ea-880a-ad8bc08ea7ca">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">AREA STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="76db1692-e095-4c42-ac0e-f23c9f19f1f9">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">LIBRARY STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c6e70916-5aa6-4223-b0fc-b1cc6ca26aa3">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">AGROMETEOROLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="989b9e42-b157-4983-a3ff-25a364df080f">
+    <skos:broader rdf:resource="405a0647-baf6-4c53-91d7-4bc3fe5a787f"/>
+    <skos:prefLabel xml:lang="en">EXPERIMENTAL PSYCHOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6df5162a-46fd-435d-9d34-ae6116dd68c4">
+    <skos:broader rdf:resource="04170e5e-e23e-4aa4-b3dd-e11959f4e101"/>
+    <skos:prefLabel xml:lang="en">INFORMATION SCIENCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6d42aff8-8862-42a6-825c-25221b75ac7a">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">DESIGN ARTS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="861faecc-4827-48d6-b567-251cbf3cc1c0">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">MILITARY SCIENCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f68fcee3-53d1-48b4-892c-0fe8729c3a46">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">AEROSPACE ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="76385a5a-bb1b-485b-ad0b-520c3acf0ad4">
+    <skos:broader rdf:resource="23789cde-a808-48f4-b7e4-3531e4d792f1"/>
+    <skos:prefLabel xml:lang="en">NEUROPHARMACOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="718846b2-0d72-4e08-b45c-d2ae05e1a6b6">
+    <skos:broader rdf:resource="4bd67a6a-f6e6-4d4a-9bf5-5f733accacb2"/>
+    <skos:prefLabel xml:lang="en">ADMINISTRATIVE SCIENCES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="79da5dc2-a04a-4f77-bcdd-83dad6a3c99a">
+    <skos:broader rdf:resource="501265b8-6044-48d8-98f6-ab558ed51182"/>
+    <skos:prefLabel xml:lang="en">AGROFORESTRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="84dc199f-66b1-4286-a4fd-ab180c2dfe8e">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">PSYCHIATRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="cc7499b3-82b7-4e95-b5b4-fbef9a3f408e">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">INTERNATIONAL DEVELOPMENT</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="77bc7b0f-38f2-40e2-be1c-856151b4b89d">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">ONCOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="64c1fa09-8cd2-4b58-8ded-5f63197ed64d">
+    <skos:broader rdf:resource="bdf633a6-14d2-4405-acf6-f30c804ca4f4"/>
+    <skos:prefLabel xml:lang="en">CYTOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7855c497-dcd9-46df-8af6-09584b1001f6">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">PHENOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5e5381a6-955f-41b0-bb27-7411a096bd0e">
+    <skos:broader rdf:resource="b5272f6c-c5fb-42d7-a77f-0f3630f28d28"/>
+    <skos:prefLabel xml:lang="en">ZOOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c7d47ab1-aed5-4cf0-8d42-12098e8031e1">
+    <skos:broader rdf:resource="e0b60b65-5850-4165-ba4b-e68adefd249b"/>
+    <skos:prefLabel xml:lang="en">BIOSPHERE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="906154cb-327e-4b8e-9f6b-b66fa60cdfe0">
+    <skos:broader rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:prefLabel xml:lang="en">PARASITOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8046828b-475d-41ec-843b-bfd53e93340c">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">POLITICAL SCIENCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="cb91bbe3-53b3-41de-a93f-667d4e450879">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">ANESTHESIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="eb6ca5e3-f852-4836-9549-bd97b9650fa4">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">NUCLEAR MEDICINE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7dd847a0-47bf-466b-9bc8-c4fbe3dd8d3f">
+    <skos:broader rdf:resource="b5272f6c-c5fb-42d7-a77f-0f3630f28d28"/>
+    <skos:prefLabel xml:lang="en">MARINE BIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c0b3b343-a7e1-4f83-970c-b64d1a019f44">
+    <skos:broader rdf:resource="fbf13798-2bcd-4ae7-99f9-a4b69dd425c1"/>
+    <skos:prefLabel xml:lang="en">INTERNATIONAL BUSINESS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="9143dba1-5b2c-49a1-84bb-9fae6f1245ac">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">COMMUNICATIONS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ae0ade63-4d8b-4908-9821-a2ec0bec85bc">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">FINE ARTS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="eec6b7cd-b166-491f-a8bd-e0dba75f0333">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">LINGUISTICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ec4e5e68-6d22-412b-907b-a1cfa2d59e3d">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">COMMUNITY MEDICINE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="665b9671-44c6-48b0-97d0-e3f0c5061612">
+    <skos:broader rdf:resource="b5272f6c-c5fb-42d7-a77f-0f3630f28d28"/>
+    <skos:prefLabel xml:lang="en">IMMUNOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="cecca60d-b395-4caf-80cd-4f017452fb51">
+    <skos:broader rdf:resource="d77c7858-30b3-4ca7-baf4-10d9863bec0a"/>
+    <skos:prefLabel xml:lang="en">ARCHITECTURE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="65bcea27-e937-4c38-88f6-167feb6326b8">
+    <skos:broader rdf:resource="5e701473-89f4-43b4-8962-620a1bfe52ea"/>
+    <skos:prefLabel xml:lang="en">MATERIALS SCIENCES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="9865d776-dbee-4f8f-bd2e-0022fda90e7f">
+    <skos:broader rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:prefLabel xml:lang="en">MATERNAL AND CHILD HEALTH</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b95631a4-0d19-40c5-959b-43c15b6dd9f8">
+    <skos:broader rdf:resource="d06090e8-3dbb-401a-b8df-b2409fdcc4ec"/>
+    <skos:prefLabel xml:lang="en">GAMMA-RAY OBSERVATIONS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c0e6d699-b5ba-41b3-ba4a-3108e66b913a">
+    <skos:broader rdf:resource="bdf633a6-14d2-4405-acf6-f30c804ca4f4"/>
+    <skos:prefLabel xml:lang="en">HISTOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="642714a7-976f-4116-8107-c734c3aa1eff">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">CHEMICAL ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="89ea7131-263f-4642-bbb5-09c65457ef3d">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">HISTORY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="be7ce2e6-f1a7-45fc-b238-27fb0233c197">
+    <skos:broader rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:prefLabel xml:lang="en">CHRONIC DISEASES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8e76e6aa-c190-4fd8-9e6e-78a1bda26e32">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">LANGUAGES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c0b1e8e5-38d1-40c8-93e1-f577ae0236fd">
+    <skos:broader rdf:resource="8d4b5dc7-fd29-4aa2-9f22-6bd933ce7d7c"/>
+    <skos:prefLabel xml:lang="en">HISTOCYTOCHEMISTRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="64c0e202-fb6a-4861-bc94-4fb6473ebdf8">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">SOIL SCIENCES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7e377c1d-9fe8-40d7-832e-d301a55c46c0">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">EMERGENCY MEDICINE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="a9251a0f-3144-44fe-8746-71e2b2e68ab4">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">ANTHROPOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7acbb4be-abfd-488a-8892-7c08ea210815">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">NATURAL HISTORY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7e1ae71c-53ce-4a9f-ba97-6de0073da4f5">
+    <skos:broader rdf:resource="bdf633a6-14d2-4405-acf6-f30c804ca4f4"/>
+    <skos:prefLabel xml:lang="en">EMBRYOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c7a0a3af-b881-4daf-ae42-e2f5abd69acf">
+    <skos:broader rdf:resource="e9ec8178-1b67-4e5f-b752-22eb659dddce"/>
+    <skos:prefLabel xml:lang="en">STATISTICAL PHYSICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="94b52ae4-d496-4b52-a539-eb329f58e99b">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">PHILOSOPHY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8c5e7b2a-ec9d-4fc7-83ac-c005f46eb2ee">
+    <skos:broader rdf:resource="fbf13798-2bcd-4ae7-99f9-a4b69dd425c1"/>
+    <skos:prefLabel xml:lang="en">MARKETING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6a6eab7a-49f5-4870-9d77-d80dfcacbc5f">
+    <skos:broader rdf:resource="b5272f6c-c5fb-42d7-a77f-0f3630f28d28"/>
+    <skos:prefLabel xml:lang="en">NEUROBIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8536c591-5b89-468a-977a-aafb76f78405">
+    <skos:broader rdf:resource="e0b60b65-5850-4165-ba4b-e68adefd249b"/>
+    <skos:prefLabel xml:lang="en">OCEAN</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="abb43da5-6059-41bc-8c4d-9b7f5407ce49">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">INTERNATIONAL RELATIONS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6da1d6a4-1742-42b6-b67a-cc14acd4a73b">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">IMMUNOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="9361cba2-f2b2-4eed-ae18-c16f56290b9c">
+    <skos:broader rdf:resource="7715ebc1-1e2e-41b0-abf8-244365cdc4a6"/>
+    <skos:prefLabel xml:lang="en">ECONOMIC HISTORY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="88ed7697-5673-4b1c-8854-33dbc8d8379c">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">EDUCATION</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="804265a9-5de6-4ae8-859c-68ff20babc62">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">LANGUAGES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="dc91a731-03d7-4741-a93c-c3799d60d9fe">
+    <skos:broader rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:prefLabel xml:lang="en">OCCUPATIONAL HEALTH</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="94c7b2e1-2463-4049-b73a-295070ad3a6f">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">LIBRARY STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="611f8a8c-6335-4366-a936-44c3a1179dba">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">VENEREOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8e759a19-c092-4afd-82af-cbf8ae5e5918">
+    <skos:broader rdf:resource="92d90b96-03cb-45ae-be83-035c3702e7ef"/>
+    <skos:prefLabel xml:lang="en">INTERNATIONAL LAW</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6d204356-6dd8-436e-9f8c-15abf6b9d956">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">VETERINARY MEDICINE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="841b5607-558c-4442-b792-595aa196290b">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">LINGUISTICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="bc25baca-cc63-4185-bfa9-ccccb58a7816">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">OPTOMETRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6d334d17-2b54-4bed-9b60-8695773b8b06">
+    <skos:broader rdf:resource="5e701473-89f4-43b4-8962-620a1bfe52ea"/>
+    <skos:prefLabel xml:lang="en">COMBUSTION SCIENCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5ff4d2af-b9d3-4686-9afb-777f5f2c91b8">
+    <skos:broader rdf:resource="7715ebc1-1e2e-41b0-abf8-244365cdc4a6"/>
+    <skos:prefLabel xml:lang="en">MICROECONOMICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7715ebc1-1e2e-41b0-abf8-244365cdc4a6">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">ECONOMICS</skos:prefLabel>
+    <skos:narrower rdf:resource="9361cba2-f2b2-4eed-ae18-c16f56290b9c"/>
+    <skos:narrower rdf:resource="5ff4d2af-b9d3-4686-9afb-777f5f2c91b8"/>
+    <skos:narrower rdf:resource="ff37b350-85f4-4b52-a7c3-d80511e1421c"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="9d435b7b-9ed0-4689-8c56-a0b61764489c">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">NEONATOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7c14bbaf-b618-44b8-a518-80393d74eced">
+    <skos:broader rdf:resource="e53cfcad-d54f-4313-b397-755a4fefbf42"/>
+    <skos:prefLabel xml:lang="en">BIOMECHANICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="95cf46e9-448e-41c4-93c5-e6317816d044">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">DEMOGRAPHY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="706e5ff5-fb83-4641-ac2a-09d9def132e8">
+    <skos:broader rdf:resource="b5272f6c-c5fb-42d7-a77f-0f3630f28d28"/>
+    <skos:prefLabel xml:lang="en">ANTHROPOMETRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f1672e84-97e0-44e5-b425-8921696775ad">
+    <skos:broader rdf:resource="b5272f6c-c5fb-42d7-a77f-0f3630f28d28"/>
+    <skos:prefLabel xml:lang="en">GENETICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b0c9d66f-18ef-4ad4-9eed-d847fe64b573">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">OCEANOGRAPHY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b4595b08-55a2-4325-b5fb-a78ac4a3d0eb">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">MEDICAL GENETICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="84182ead-aa11-40c3-a54c-73a63a5b1752">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">HUMAN ECOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="92d90b96-03cb-45ae-be83-035c3702e7ef">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">LAW</skos:prefLabel>
+    <skos:narrower rdf:resource="8e759a19-c092-4afd-82af-cbf8ae5e5918"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c0a1f5a3-fa2f-44d4-957b-f636139f4022">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">GEOMORPHOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b432bd36-e9fd-4d01-92ca-42f72470943d">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">LITERATURE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7612c01f-a059-47c7-a767-937f49d36e03">
+    <skos:broader rdf:resource="d06090e8-3dbb-401a-b8df-b2409fdcc4ec"/>
+    <skos:prefLabel xml:lang="en">X-RAY OBSERVATIONS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="9e5edb2d-6f97-4c24-959b-858611d1a0ef">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">PHARMACY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="fcd3e011-046a-4feb-a7a2-5da33c4c3027">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">CIVIL ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="77270855-c3f3-4d9c-89a9-d38060fa3d85">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">PUBLIC POLICY STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="862e5ca8-7e13-4e76-b061-585f30bfe3b8">
+    <skos:broader rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:prefLabel xml:lang="en">CHRONIC DISEASE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="93609303-ddce-4c51-a6c0-1c85120f30a2">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">GEOLOGY</skos:prefLabel>
+    <skos:narrower rdf:resource="ef9a4b5c-4803-485d-b3ca-9693c921f65d"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7f55bd5c-3ab7-4911-9a09-791a2d0a0956">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">CRIMINAL JUSTICE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c342953a-dd24-491e-8278-5d68c0de7442">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">ARCHAEOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ef9a4b5c-4803-485d-b3ca-9693c921f65d">
+    <skos:broader rdf:resource="93609303-ddce-4c51-a6c0-1c85120f30a2"/>
+    <skos:prefLabel xml:lang="en">GEOPHYSICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="bf1d7a50-aa40-470c-b883-2c17446a8951">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">ARCHAEOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="70bb10fd-cfbe-4beb-ae27-e81089fbbafc">
+    <skos:broader rdf:resource="fbf13798-2bcd-4ae7-99f9-a4b69dd425c1"/>
+    <skos:prefLabel xml:lang="en">ACCOUNTING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="9fc34e8a-bd35-47b1-a10d-356ce403ad4a">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">OPTHALMOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8ba36739-85c7-4090-8b4a-a714ba143f53">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">RELIGIOUS STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7b55431b-ec36-4021-8fdd-8da60fd3ba35">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">MILITARY SCIENCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="cfb6f274-5a7e-4909-9e70-607f938cbf6b">
+    <skos:broader rdf:resource="d77c7858-30b3-4ca7-baf4-10d9863bec0a"/>
+    <skos:prefLabel xml:lang="en">ENVIRONMENTAL DESIGN</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5eec6905-2505-432d-8145-c18ce1411e43">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">RELIGIOUS STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="de65c5b9-cfca-46fd-85ea-fa403e78f71c">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">NEUROLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="a92d05b0-2e37-42e5-8068-ea952c4f26c0">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">INTERNAL MEDICINE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f036b4c1-48a7-4461-b525-94ab324c843e">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">PHARMACOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6c85b664-33e4-4ab2-81f0-e75c0ae0206a">
+    <skos:broader rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:prefLabel xml:lang="en">DEMOGRAPHY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="be9289cb-44b6-4a10-946f-ab4834b1d8a5">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">GERONTOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c4bcd06a-b466-4b60-bd39-8a35158bb1f6">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">CULTURAL STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="78c16762-8a24-485a-9a68-e350b2b3c305">
+    <skos:broader rdf:resource="d77c7858-30b3-4ca7-baf4-10d9863bec0a"/>
+    <skos:prefLabel xml:lang="en">URBAN DESIGN</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="9b356d42-5f3a-49bf-aca7-3ec8f9bcb6ce">
+    <skos:broader rdf:resource="e0b60b65-5850-4165-ba4b-e68adefd249b"/>
+    <skos:prefLabel xml:lang="en">LAND</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="da72653d-ce4f-4374-a7bd-d2d1c286df94">
+    <skos:broader rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:prefLabel xml:lang="en">HEALTH EDUCATION</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6986a6a5-8145-4b48-a1b4-a656d84ab3a2">
+    <skos:broader rdf:resource="e9ec8178-1b67-4e5f-b752-22eb659dddce"/>
+    <skos:prefLabel xml:lang="en">QUANTUM PHYSICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="72fb074c-8de4-4200-a6d8-f17e88249cec">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">PODIATRY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="cf9be1b6-a094-4a14-918c-69a11864fa92">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">FORENSIC SCIENCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6b3de42c-2e3c-437b-9fac-d1920a980a8c">
+    <skos:broader rdf:resource="d4d928d7-099b-4d4a-8f97-c92a09cdf8a7"/>
+    <skos:prefLabel xml:lang="en">TERRESTRIAL ECOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8593ea0f-91f5-492e-ad0f-2182b82545d2">
+    <skos:broader rdf:resource="c545f752-3005-45fd-9ea1-8c6967e7425d"/>
+    <skos:prefLabel xml:lang="en">MEDICAL GEOGRAPHY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="680f6094-e8bb-4de8-ab18-c365f700bd96">
+    <skos:broader rdf:resource="d77c7858-30b3-4ca7-baf4-10d9863bec0a"/>
+    <skos:prefLabel xml:lang="en">LANDSCAPE ARCHITECTURE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="98f4823c-2290-4647-a839-c59b886960fe">
+    <skos:broader rdf:resource="fbf13798-2bcd-4ae7-99f9-a4b69dd425c1"/>
+    <skos:prefLabel xml:lang="en">BUSINESS ECONOMICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="a53faa5a-130e-42cb-bb49-a269dd8b189b">
+    <skos:broader rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:prefLabel xml:lang="en">ENVIRONMENTAL HEALTH</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="9bbbfabb-5da7-42b9-a356-9c6be9da9c61">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">REGIONAL STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="fd4f37f5-efff-4132-b900-3995e41e9875">
+    <skos:broader rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:prefLabel xml:lang="en">COMMUNICABLE DISEASES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7209c13f-eee0-4dd0-ada8-732900b58e61">
+    <skos:broader rdf:resource="d4d928d7-099b-4d4a-8f97-c92a09cdf8a7"/>
+    <skos:prefLabel xml:lang="en">FRESHWATER ECOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="bc7020fb-6bed-46a3-bf0f-1dc60a2afc0b">
+    <skos:broader rdf:resource="c545f752-3005-45fd-9ea1-8c6967e7425d"/>
+    <skos:prefLabel xml:lang="en">HUMAN GEOGRAPHY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6e4a7bc1-3b00-4942-8eb1-1d3e42eaef7e">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">BEHAVIORAL MEDICINE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c8b24e16-500e-4bd2-89d0-bb85206e7af9">
+    <skos:broader rdf:resource="c545f752-3005-45fd-9ea1-8c6967e7425d"/>
+    <skos:prefLabel xml:lang="en">PHYSICAL GEOGRAPHY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="813478bb-0fcc-4b9e-a655-46cda4826c90">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">GEOGRAPHY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f0a69e23-d5a4-4e08-b7d9-8e17cea93d53">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">GYNECOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c49af52b-3ffa-4be2-962b-fe3ed6777a99">
+    <skos:broader rdf:resource="d06090e8-3dbb-401a-b8df-b2409fdcc4ec"/>
+    <skos:prefLabel xml:lang="en">INFRARED OBSERVATIONS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="afda1b8e-3747-4079-823b-f969474affb9">
+    <skos:broader rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:prefLabel xml:lang="en">POPULATION DYNAMICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="bc642bd1-d923-47a4-89fa-b99494881768">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">AREA STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8d8d6ece-2de9-40ee-8828-de66eac05d9f">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">PHYSICAL MEDICINE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="9ca8fc70-b0b7-4b57-8894-dc89a69910f4">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">HOMEOPATHIC MEDICINE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="faf5e109-a673-4d69-9c31-8c4597dd10c4">
+    <skos:broader rdf:resource="b5272f6c-c5fb-42d7-a77f-0f3630f28d28"/>
+    <skos:prefLabel xml:lang="en">BOTANY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="dd5653dd-c3c6-411e-bd63-4825d83bba66">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">NURSING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="86f2c8df-5f0c-4a2b-9413-17f4fe6a342a">
+    <skos:broader rdf:resource="eb7b16f4-5152-4e58-91fa-94cafecd311b"/>
+    <skos:prefLabel xml:lang="en">PHYSICAL ANTHROPOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="82151dba-70d2-4ccd-b07b-6b436578079c">
+    <skos:broader rdf:resource="fbf13798-2bcd-4ae7-99f9-a4b69dd425c1"/>
+    <skos:prefLabel xml:lang="en">OPERATIONAL MANAGEMENT</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f085d262-ce8a-4f29-b57b-b691fc788725">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">PSYCHOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6373b0c1-05ca-4d71-86d1-e72cf212cef1">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">PUBLIC POLICY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="fce85670-8d9e-41f1-b863-1dd67829af01">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">PEDIATRICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="fb424544-c32d-4c8c-b491-a04ae0ab2de2">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">ADMINISTRATIVE SCIENCES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f4c369ec-bf1c-48f2-a42b-5227f46817a9">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">ENVIRONMENTAL ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f62782b5-56d2-4a20-97f0-1a5036174737">
+    <skos:broader rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:prefLabel xml:lang="en">SOCIAL PSYCHOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="69bccadc-1719-4bda-b489-eb4f74901c92">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">NUTRITION</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="7187a007-8cde-4639-be9f-bf9c4de78dd0">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">CARTOGRAPHY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="c706e115-31af-4244-8e94-30995ffbdeb3">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">ADOLESCENT MEDICINE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="fbf35f5b-c57b-49c9-bdd6-1db3dfec8a08">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">BIOENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b35fcc05-ea80-4e2b-97cd-168b15182214">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">NUCLEAR ENGINEERING</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="aedf0c0f-4b32-4aa7-93c2-ab417a73c146">
+    <skos:broader rdf:resource="b5272f6c-c5fb-42d7-a77f-0f3630f28d28"/>
+    <skos:prefLabel xml:lang="en">DEVELOPMENTAL BIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8d2a7205-d9ce-4faa-aaa0-0622078979d0">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">PATHOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b3df78ea-5607-4e3f-9736-265c0042df99">
+    <skos:broader rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:prefLabel xml:lang="en">BIOSTATISTICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="cf15ff96-97d1-4153-bfea-5ddd30320335">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">POPULATION STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d5b90f0c-5fe3-41fb-8c67-5fba5a01afca">
+    <skos:broader rdf:resource="b5272f6c-c5fb-42d7-a77f-0f3630f28d28"/>
+    <skos:prefLabel xml:lang="en">ECOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f0ce13ec-389e-4bcc-9f4a-b377c118fabf">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">INFORMATION SCIENCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ff37b350-85f4-4b52-a7c3-d80511e1421c">
+    <skos:broader rdf:resource="7715ebc1-1e2e-41b0-abf8-244365cdc4a6"/>
+    <skos:prefLabel xml:lang="en">MACROECONOMICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ddbfb940-5f69-4dc7-bbd2-6a3dda069499">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">COMPUTER SCIENCE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b548c50d-8c19-4f9e-a634-b4f4fa92e7ad">
+    <skos:broader rdf:resource="d06090e8-3dbb-401a-b8df-b2409fdcc4ec"/>
+    <skos:prefLabel xml:lang="en">PHOTOSPHERE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d6d505ba-8e74-4f7f-bc9e-daedfb74987a">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">HYDROLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ecc88f58-2dc9-4ec5-9c35-bee3238b3e70">
+    <skos:broader rdf:resource="a135e49a-6d74-48b6-be7d-5b8aaceec51c"/>
+    <skos:prefLabel xml:lang="en">PERFORMING ARTS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ff81b085-500c-4fd1-8478-ab222f684839">
+    <skos:broader rdf:resource="acda63e7-46f3-4238-a25f-327d809a3d26"/>
+    <skos:prefLabel xml:lang="en">COMMUNICABLE DISEASE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="dec1acae-e8b9-4730-9c5f-4070d268c28e">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">ORTHOPEDICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f4911542-49b9-4933-acfa-af9f8408d052">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">JOURNALISM</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="eab6ddab-b0a5-4944-baf0-ade965786a95">
+    <skos:broader rdf:resource="b5272f6c-c5fb-42d7-a77f-0f3630f28d28"/>
+    <skos:prefLabel xml:lang="en">PARASITOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e258fe3e-029d-4262-9d63-0476aec9927a">
+    <skos:broader rdf:resource="b5272f6c-c5fb-42d7-a77f-0f3630f28d28"/>
+    <skos:prefLabel xml:lang="en">ENTOMOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d4ac4081-c707-4c11-a63a-bf75c70bff1d">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">SOCIAL MEDICINE</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ec5f63cf-d6d6-4af9-8b52-52b9450a5df4">
+    <skos:broader rdf:resource="b5272f6c-c5fb-42d7-a77f-0f3630f28d28"/>
+    <skos:prefLabel xml:lang="en">PLANT BIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d9be2471-50f2-411e-a86a-8ef836c88918">
+    <skos:broader rdf:resource="ad11e2b2-db98-4820-b2dc-c075560baca8"/>
+    <skos:prefLabel xml:lang="en">TOXICOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d2d2001c-f09f-464c-b84a-ce6cadc11fc4">
+    <skos:broader rdf:resource="5b98265f-7cd1-4976-bc78-1ac1e6b9b90f"/>
+    <skos:prefLabel xml:lang="en">DEVELOPMENT STUDIES</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d45ca303-30a8-4987-ad86-13a5f86be32c">
+    <skos:broader rdf:resource="d4d928d7-099b-4d4a-8f97-c92a09cdf8a7"/>
+    <skos:prefLabel xml:lang="en">ESTUARINE ECOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="fe420f84-e98c-4b4b-85a9-1bc38160e998">
+    <skos:broader rdf:resource="d4d928d7-099b-4d4a-8f97-c92a09cdf8a7"/>
+    <skos:prefLabel xml:lang="en">RADIATION ECOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="fc95bce4-fab3-42d2-a7f1-6348a2672829">
+    <skos:broader rdf:resource="fbf13798-2bcd-4ae7-99f9-a4b69dd425c1"/>
+    <skos:prefLabel xml:lang="en">BUSINESS ADMINISTRATION</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e36f4497-ca53-4afd-9339-ab0c8310b814">
+    <skos:broader rdf:resource="e9ec8178-1b67-4e5f-b752-22eb659dddce"/>
+    <skos:prefLabel xml:lang="en">SOLID STATE PHYSICS</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d8af56d2-e22e-4732-91b2-ec5127448775">
+    <skos:broader rdf:resource="d4d928d7-099b-4d4a-8f97-c92a09cdf8a7"/>
+    <skos:prefLabel xml:lang="en">PLANT ECOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e8af45ed-e5e6-4bf4-a1ee-e565f0a30313">
+    <skos:broader rdf:resource="e53cfcad-d54f-4313-b397-755a4fefbf42"/>
+    <skos:prefLabel xml:lang="en">ELECTROPHYSIOLOGY</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/discipline"/>
+  </skos:Concept>
+</rdf:RDF>

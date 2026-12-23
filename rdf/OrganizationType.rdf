@@ -1,0 +1,75 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:gcmd="https://gcmd.earthdata.nasa.gov/kms#" xmlns:dcterms="http://purl.org/dc/terms/" xml:base="https://gcmd.earthdata.nasa.gov/kms/concept/">
+  <gcmd:gcmd>
+    <gcmd:hits>5</gcmd:hits>
+    <gcmd:page_num>1</gcmd:page_num>
+    <gcmd:page_size>2000</gcmd:page_size>
+    <gcmd:termsOfUse>https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf</gcmd:termsOfUse>
+    <gcmd:keywordVersion>25.5</gcmd:keywordVersion>
+    <gcmd:viewer>https://gcmd.earthdata.nasa.gov/KeywordViewer/scheme/all</gcmd:viewer>
+  </gcmd:gcmd>
+  <skos:Concept rdf:about="1b39f858-5e56-4173-a3a8-1cb1a5f93e02">
+    <skos:broader rdf:resource="e8a3cc69-e3be-4d7e-8b44-6fa5fbbe9a18"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">PROCESSOR</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=PROCESSOR [1b39f858-5e56-4173-a3a8-1cb1a5f93e02,278111] - Organization Type [e8a3cc69-e3be-4d7e-8b44-6fa5fbbe9a18,265801]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/OrganizationType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e8a3cc69-e3be-4d7e-8b44-6fa5fbbe9a18">
+    <skos:prefLabel xml:lang="en">Organization Type</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Organization Type [e8a3cc69-e3be-4d7e-8b44-6fa5fbbe9a18,265801] - ARCHIVER [4b086952-5047-47ef-9922-4925bf12639b,278103]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Organization Type [e8a3cc69-e3be-4d7e-8b44-6fa5fbbe9a18,265801] - ORIGINATOR [2ea3c4da-0188-4d06-b4b3-d57fe1f07ae2,278107]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Organization Type [e8a3cc69-e3be-4d7e-8b44-6fa5fbbe9a18,265801] - DISTRIBUTOR [9178b85e-e65e-4210-9f53-7b9f897f2c13,278099]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Organization Type [e8a3cc69-e3be-4d7e-8b44-6fa5fbbe9a18,265801] - PROCESSOR [1b39f858-5e56-4173-a3a8-1cb1a5f93e02,278111]</skos:changeNote>
+    <skos:narrower rdf:resource="1b39f858-5e56-4173-a3a8-1cb1a5f93e02"/>
+    <skos:narrower rdf:resource="9178b85e-e65e-4210-9f53-7b9f897f2c13"/>
+    <skos:narrower rdf:resource="4b086952-5047-47ef-9922-4925bf12639b"/>
+    <skos:narrower rdf:resource="2ea3c4da-0188-4d06-b4b3-d57fe1f07ae2"/>
+    <dcterms:modified>2016-09-21 15:05:33.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/OrganizationType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="9178b85e-e65e-4210-9f53-7b9f897f2c13">
+    <skos:broader rdf:resource="e8a3cc69-e3be-4d7e-8b44-6fa5fbbe9a18"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">DISTRIBUTOR</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=DISTRIBUTOR [9178b85e-e65e-4210-9f53-7b9f897f2c13,278099] - Organization Type [e8a3cc69-e3be-4d7e-8b44-6fa5fbbe9a18,265801]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/OrganizationType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4b086952-5047-47ef-9922-4925bf12639b">
+    <skos:broader rdf:resource="e8a3cc69-e3be-4d7e-8b44-6fa5fbbe9a18"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">ARCHIVER</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=ARCHIVER [4b086952-5047-47ef-9922-4925bf12639b,278103] - Organization Type [e8a3cc69-e3be-4d7e-8b44-6fa5fbbe9a18,265801]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/OrganizationType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2ea3c4da-0188-4d06-b4b3-d57fe1f07ae2">
+    <skos:broader rdf:resource="e8a3cc69-e3be-4d7e-8b44-6fa5fbbe9a18"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">ORIGINATOR</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=ORIGINATOR [2ea3c4da-0188-4d06-b4b3-d57fe1f07ae2,278107] - Organization Type [e8a3cc69-e3be-4d7e-8b44-6fa5fbbe9a18,265801]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/OrganizationType"/>
+  </skos:Concept>
+</rdf:RDF>

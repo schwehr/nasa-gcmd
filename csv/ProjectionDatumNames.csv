@@ -1,0 +1,5 @@
+"Keyword Version: 25.5","Revision: 2026-12-22T14:40:38.794Z","Timestamp: 2026-12-22 14:43:53","Terms Of Use: https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf","The most up to date XML representations can be found here: https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/ProjectionDatumNames/?format=xml"
+"ProjectionDatumNames","UUID"
+"North American Datum (NAD) 1927","a5e23990-f514-4015-ae8b-35fe6788c331"
+"North American Datum (NAD) 1983","b45a8880-f8d4-444b-9616-7093d17af970"
+"World Geodetic System (WGS) 1984","df5d437f-4346-4ee7-89fb-bd6bbf71e8c6"

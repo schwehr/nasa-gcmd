@@ -1,0 +1,485 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:gcmd="https://gcmd.earthdata.nasa.gov/kms#" xmlns:dcterms="http://purl.org/dc/terms/" xml:base="https://gcmd.earthdata.nasa.gov/kms/concept/">
+  <gcmd:gcmd>
+    <gcmd:hits>32</gcmd:hits>
+    <gcmd:page_num>1</gcmd:page_num>
+    <gcmd:page_size>2000</gcmd:page_size>
+    <gcmd:termsOfUse>https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf</gcmd:termsOfUse>
+    <gcmd:keywordVersion>25.5</gcmd:keywordVersion>
+    <gcmd:viewer>https://gcmd.earthdata.nasa.gov/KeywordViewer/scheme/all</gcmd:viewer>
+  </gcmd:gcmd>
+  <skos:Concept rdf:about="79ec7ee3-0013-4ef7-a439-bbfcce88fb38">
+    <skos:prefLabel xml:lang="en">Dataset Language</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Chinese [31a3e058-282a-4624-837b-3b166486d1d5,277951]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Korean [d93b3f19-d386-4bd1-853f-ecba1e942e79,278007]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Italian [5fc121cc-1bc6-4e11-aaf5-a7251ac07fb3,277999]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Indonesian [82a93b44-c8fb-49b6-b166-ef51afb9dd6b,277995]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - ENGLISH [b7b664ef-944e-49a0-8aba-a2d62f21c472,277931]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Romanian [2278b602-e626-43a1-9445-edc913822320,278031]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Japanese [5e42acec-96c4-4571-866b-c341b61839b1,278003]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Portuguese [173a9e06-e6d1-4e8b-a272-5aa510fac9c5,278027]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Norwegian [ef525bc9-0f19-4af9-acc1-cf4369340d91,278019]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Polish [866fbc6d-7860-4c2a-914a-6b9f84694bca,278023]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Bosnian [cd61561c-b3e4-472c-9317-a129057aeb6c,277943]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Latvian [4b8049c3-aa05-43e1-bc05-78d4d777ea9f,278011]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Bulgarian [32ae4019-2195-4842-a243-47d56b5374f1,277947]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Lithuanian [21f4a509-7ae7-4c52-9513-3409ed9220d0,278015]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Dutch [2614d5ee-0c22-4747-99f5-58cf89a1236c,277967]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Hungarian [78207270-75c6-4ea1-af9b-20b4a058dcd7,277991]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Vietnamese [f062c3ad-d764-45ac-84d5-884a7622bb65,278051]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Ukrainian [64bac22c-d924-4f06-9711-b37dbff5408d,278047]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Finnish [a3524f43-93e8-488d-928a-74969fe30b1e,277975]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Danish [3cd716ec-0e05-4cdc-861a-0983052f5241,277963]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Czech [2c9b88cd-c055-47a0-8c09-a4872b65450a,277959]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Croatian [e9903c92-ffc9-4dc7-be69-fa09f74dac24,277955]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Russian [4fc8707a-5fa4-4d3f-a894-2d98e273fac0,278035]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - French [e92fcfb8-a175-4abe-9d7b-9d40f235d193,277979]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Arabic [5566c206-98f3-4aa6-bff6-2d09189a9cf6,277939]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Estonian [65da74ce-b4bb-4cdc-8146-46d193b95ea1,277971]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Slovak [75b9c9dd-7371-4f0b-87f4-49c8dfc19c4f,278039]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Hebrew [ab9d2190-a284-4296-a9fe-5622257f57cf,277987]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - German [3d5eb1c6-6c71-403c-92e7-c49eac26fb88,277983]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Afrikaans [6cf81421-b803-4de8-ae43-8e7724221f5a,277935]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793] - Spanish [8f31a791-1182-49cd-b42b-037c6a1c2665,278043]</skos:changeNote>
+    <skos:narrower rdf:resource="6cf81421-b803-4de8-ae43-8e7724221f5a"/>
+    <skos:narrower rdf:resource="78207270-75c6-4ea1-af9b-20b4a058dcd7"/>
+    <skos:narrower rdf:resource="4fc8707a-5fa4-4d3f-a894-2d98e273fac0"/>
+    <skos:narrower rdf:resource="3cd716ec-0e05-4cdc-861a-0983052f5241"/>
+    <skos:narrower rdf:resource="5e42acec-96c4-4571-866b-c341b61839b1"/>
+    <skos:narrower rdf:resource="4b8049c3-aa05-43e1-bc05-78d4d777ea9f"/>
+    <skos:narrower rdf:resource="64bac22c-d924-4f06-9711-b37dbff5408d"/>
+    <skos:narrower rdf:resource="5566c206-98f3-4aa6-bff6-2d09189a9cf6"/>
+    <skos:narrower rdf:resource="65da74ce-b4bb-4cdc-8146-46d193b95ea1"/>
+    <skos:narrower rdf:resource="32ae4019-2195-4842-a243-47d56b5374f1"/>
+    <skos:narrower rdf:resource="866fbc6d-7860-4c2a-914a-6b9f84694bca"/>
+    <skos:narrower rdf:resource="ab9d2190-a284-4296-a9fe-5622257f57cf"/>
+    <skos:narrower rdf:resource="8f31a791-1182-49cd-b42b-037c6a1c2665"/>
+    <skos:narrower rdf:resource="b7b664ef-944e-49a0-8aba-a2d62f21c472"/>
+    <skos:narrower rdf:resource="2278b602-e626-43a1-9445-edc913822320"/>
+    <skos:narrower rdf:resource="82a93b44-c8fb-49b6-b166-ef51afb9dd6b"/>
+    <skos:narrower rdf:resource="cd61561c-b3e4-472c-9317-a129057aeb6c"/>
+    <skos:narrower rdf:resource="a3524f43-93e8-488d-928a-74969fe30b1e"/>
+    <skos:narrower rdf:resource="21f4a509-7ae7-4c52-9513-3409ed9220d0"/>
+    <skos:narrower rdf:resource="173a9e06-e6d1-4e8b-a272-5aa510fac9c5"/>
+    <skos:narrower rdf:resource="2c9b88cd-c055-47a0-8c09-a4872b65450a"/>
+    <skos:narrower rdf:resource="d93b3f19-d386-4bd1-853f-ecba1e942e79"/>
+    <skos:narrower rdf:resource="2614d5ee-0c22-4747-99f5-58cf89a1236c"/>
+    <skos:narrower rdf:resource="75b9c9dd-7371-4f0b-87f4-49c8dfc19c4f"/>
+    <skos:narrower rdf:resource="ef525bc9-0f19-4af9-acc1-cf4369340d91"/>
+    <skos:narrower rdf:resource="e9903c92-ffc9-4dc7-be69-fa09f74dac24"/>
+    <skos:narrower rdf:resource="f062c3ad-d764-45ac-84d5-884a7622bb65"/>
+    <skos:narrower rdf:resource="31a3e058-282a-4624-837b-3b166486d1d5"/>
+    <skos:narrower rdf:resource="3d5eb1c6-6c71-403c-92e7-c49eac26fb88"/>
+    <skos:narrower rdf:resource="e92fcfb8-a175-4abe-9d7b-9d40f235d193"/>
+    <skos:narrower rdf:resource="5fc121cc-1bc6-4e11-aaf5-a7251ac07fb3"/>
+    <dcterms:modified>2016-09-21 14:55:24.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="6cf81421-b803-4de8-ae43-8e7724221f5a">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Afrikaans</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Afrikaans [6cf81421-b803-4de8-ae43-8e7724221f5a,277935] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="78207270-75c6-4ea1-af9b-20b4a058dcd7">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Hungarian</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Hungarian [78207270-75c6-4ea1-af9b-20b4a058dcd7,277991] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4fc8707a-5fa4-4d3f-a894-2d98e273fac0">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Russian</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Russian [4fc8707a-5fa4-4d3f-a894-2d98e273fac0,278035] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3cd716ec-0e05-4cdc-861a-0983052f5241">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Danish</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Danish [3cd716ec-0e05-4cdc-861a-0983052f5241,277963] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5e42acec-96c4-4571-866b-c341b61839b1">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Japanese</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Japanese [5e42acec-96c4-4571-866b-c341b61839b1,278003] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4b8049c3-aa05-43e1-bc05-78d4d777ea9f">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Latvian</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Latvian [4b8049c3-aa05-43e1-bc05-78d4d777ea9f,278011] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="64bac22c-d924-4f06-9711-b37dbff5408d">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Ukrainian</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Ukrainian [64bac22c-d924-4f06-9711-b37dbff5408d,278047] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5566c206-98f3-4aa6-bff6-2d09189a9cf6">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Arabic</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Arabic [5566c206-98f3-4aa6-bff6-2d09189a9cf6,277939] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="65da74ce-b4bb-4cdc-8146-46d193b95ea1">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Estonian</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Estonian [65da74ce-b4bb-4cdc-8146-46d193b95ea1,277971] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="32ae4019-2195-4842-a243-47d56b5374f1">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Bulgarian</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Bulgarian [32ae4019-2195-4842-a243-47d56b5374f1,277947] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="866fbc6d-7860-4c2a-914a-6b9f84694bca">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Polish</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Polish [866fbc6d-7860-4c2a-914a-6b9f84694bca,278023] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ab9d2190-a284-4296-a9fe-5622257f57cf">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Hebrew</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Hebrew [ab9d2190-a284-4296-a9fe-5622257f57cf,277987] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="8f31a791-1182-49cd-b42b-037c6a1c2665">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Spanish</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Spanish [8f31a791-1182-49cd-b42b-037c6a1c2665,278043] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="b7b664ef-944e-49a0-8aba-a2d62f21c472">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">English</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=PrefLabel Operation=UPDATE Field=text 
+User Note=Rename Concept
+System Note=update PrefLabel
+Old Value=ENGLISH
+New Value=English</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=ENGLISH [b7b664ef-944e-49a0-8aba-a2d62f21c472,277931] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2278b602-e626-43a1-9445-edc913822320">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Romanian</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Romanian [2278b602-e626-43a1-9445-edc913822320,278031] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="82a93b44-c8fb-49b6-b166-ef51afb9dd6b">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Indonesian</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Indonesian [82a93b44-c8fb-49b6-b166-ef51afb9dd6b,277995] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="cd61561c-b3e4-472c-9317-a129057aeb6c">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Bosnian</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Bosnian [cd61561c-b3e4-472c-9317-a129057aeb6c,277943] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="a3524f43-93e8-488d-928a-74969fe30b1e">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Finnish</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Finnish [a3524f43-93e8-488d-928a-74969fe30b1e,277975] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="21f4a509-7ae7-4c52-9513-3409ed9220d0">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Lithuanian</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Lithuanian [21f4a509-7ae7-4c52-9513-3409ed9220d0,278015] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="173a9e06-e6d1-4e8b-a272-5aa510fac9c5">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Portuguese</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Portuguese [173a9e06-e6d1-4e8b-a272-5aa510fac9c5,278027] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2c9b88cd-c055-47a0-8c09-a4872b65450a">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Czech</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Czech [2c9b88cd-c055-47a0-8c09-a4872b65450a,277959] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d93b3f19-d386-4bd1-853f-ecba1e942e79">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Korean</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Korean [d93b3f19-d386-4bd1-853f-ecba1e942e79,278007] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="2614d5ee-0c22-4747-99f5-58cf89a1236c">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Dutch</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Dutch [2614d5ee-0c22-4747-99f5-58cf89a1236c,277967] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="75b9c9dd-7371-4f0b-87f4-49c8dfc19c4f">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Slovak</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Slovak [75b9c9dd-7371-4f0b-87f4-49c8dfc19c4f,278039] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="ef525bc9-0f19-4af9-acc1-cf4369340d91">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Norwegian</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Norwegian [ef525bc9-0f19-4af9-acc1-cf4369340d91,278019] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e9903c92-ffc9-4dc7-be69-fa09f74dac24">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Croatian</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Croatian [e9903c92-ffc9-4dc7-be69-fa09f74dac24,277955] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="f062c3ad-d764-45ac-84d5-884a7622bb65">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Vietnamese</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Vietnamese [f062c3ad-d764-45ac-84d5-884a7622bb65,278051] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="31a3e058-282a-4624-837b-3b166486d1d5">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Chinese</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Chinese [31a3e058-282a-4624-837b-3b166486d1d5,277951] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3d5eb1c6-6c71-403c-92e7-c49eac26fb88">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">German</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=German [3d5eb1c6-6c71-403c-92e7-c49eac26fb88,277983] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="e92fcfb8-a175-4abe-9d7b-9d40f235d193">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">French</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=French [e92fcfb8-a175-4abe-9d7b-9d40f235d193,277979] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="5fc121cc-1bc6-4e11-aaf5-a7251ac07fb3">
+    <skos:broader rdf:resource="79ec7ee3-0013-4ef7-a439-bbfcce88fb38"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Italian</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Italian [5fc121cc-1bc6-4e11-aaf5-a7251ac07fb3,277999] - Dataset Language [79ec7ee3-0013-4ef7-a439-bbfcce88fb38,265793]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetLanguage"/>
+  </skos:Concept>
+</rdf:RDF>

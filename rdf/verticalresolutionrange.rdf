@@ -1,0 +1,56 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:gcmd="https://gcmd.earthdata.nasa.gov/kms#" xmlns:dcterms="http://purl.org/dc/terms/" xml:base="https://gcmd.earthdata.nasa.gov/kms/concept/">
+  <gcmd:gcmd>
+    <gcmd:hits>8</gcmd:hits>
+    <gcmd:page_num>1</gcmd:page_num>
+    <gcmd:page_size>2000</gcmd:page_size>
+    <gcmd:termsOfUse>https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf</gcmd:termsOfUse>
+    <gcmd:keywordVersion>25.5</gcmd:keywordVersion>
+    <gcmd:viewer>https://gcmd.earthdata.nasa.gov/KeywordViewer/scheme/all</gcmd:viewer>
+  </gcmd:gcmd>
+  <skos:Concept rdf:about="cf1f085e-4948-4874-9640-e236fff7bc8d">
+    <skos:broader rdf:resource="9728ca44-7bb3-40a4-9dd2-49470ad47fa5"/>
+    <skos:prefLabel xml:lang="en">&lt; 1 meter</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/verticalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="201337ea-fa14-4e58-a538-e92c5ff734a4">
+    <skos:broader rdf:resource="9728ca44-7bb3-40a4-9dd2-49470ad47fa5"/>
+    <skos:prefLabel xml:lang="en">1 meter - &lt; 10 meters</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/verticalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="20505a5b-4df8-4430-83a3-ad7b212c9bfc">
+    <skos:broader rdf:resource="9728ca44-7bb3-40a4-9dd2-49470ad47fa5"/>
+    <skos:prefLabel xml:lang="en">10 meters - &lt; 30 meters</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/verticalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0893353d-4e8c-4b31-bcc5-fce552ccfff3">
+    <skos:broader rdf:resource="9728ca44-7bb3-40a4-9dd2-49470ad47fa5"/>
+    <skos:prefLabel xml:lang="en">Point Resolution</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/verticalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="9728ca44-7bb3-40a4-9dd2-49470ad47fa5">
+    <skos:prefLabel xml:lang="en">Vertical Resolution Ranges</skos:prefLabel>
+    <skos:narrower rdf:resource="cf1f085e-4948-4874-9640-e236fff7bc8d"/>
+    <skos:narrower rdf:resource="201337ea-fa14-4e58-a538-e92c5ff734a4"/>
+    <skos:narrower rdf:resource="20505a5b-4df8-4430-83a3-ad7b212c9bfc"/>
+    <skos:narrower rdf:resource="0893353d-4e8c-4b31-bcc5-fce552ccfff3"/>
+    <skos:narrower rdf:resource="eccf8700-c503-46a3-b6f7-86cf7e48465a"/>
+    <skos:narrower rdf:resource="3f0aa4fc-802c-4804-9f9f-8b666f3a2776"/>
+    <skos:narrower rdf:resource="a66aa809-5320-408d-9cbe-86ed7940b8ec"/>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/verticalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="eccf8700-c503-46a3-b6f7-86cf7e48465a">
+    <skos:broader rdf:resource="9728ca44-7bb3-40a4-9dd2-49470ad47fa5"/>
+    <skos:prefLabel xml:lang="en">100 meters - &lt; 1 km</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/verticalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="3f0aa4fc-802c-4804-9f9f-8b666f3a2776">
+    <skos:broader rdf:resource="9728ca44-7bb3-40a4-9dd2-49470ad47fa5"/>
+    <skos:prefLabel xml:lang="en">&gt; 1 km</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/verticalresolutionrange"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="a66aa809-5320-408d-9cbe-86ed7940b8ec">
+    <skos:broader rdf:resource="9728ca44-7bb3-40a4-9dd2-49470ad47fa5"/>
+    <skos:prefLabel xml:lang="en">30 meters - &lt; 100 meters</skos:prefLabel>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/verticalresolutionrange"/>
+  </skos:Concept>
+</rdf:RDF>

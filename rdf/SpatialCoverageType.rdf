@@ -1,0 +1,90 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:gcmd="https://gcmd.earthdata.nasa.gov/kms#" xmlns:dcterms="http://purl.org/dc/terms/" xml:base="https://gcmd.earthdata.nasa.gov/kms/concept/">
+  <gcmd:gcmd>
+    <gcmd:hits>6</gcmd:hits>
+    <gcmd:page_num>1</gcmd:page_num>
+    <gcmd:page_size>2000</gcmd:page_size>
+    <gcmd:termsOfUse>https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf</gcmd:termsOfUse>
+    <gcmd:keywordVersion>25.5</gcmd:keywordVersion>
+    <gcmd:viewer>https://gcmd.earthdata.nasa.gov/KeywordViewer/scheme/all</gcmd:viewer>
+  </gcmd:gcmd>
+  <skos:Concept rdf:about="d6b02e86-f419-4eac-af02-9da4d83452b4">
+    <skos:broader rdf:resource="26a99b0d-1f56-4969-844e-4b213a036873"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Horizon&amp;amp;Vert</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Horizon&amp;Vert [d6b02e86-f419-4eac-af02-9da4d83452b4,278275] - Spatial Coverage Type [26a99b0d-1f56-4969-844e-4b213a036873,265817]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/SpatialCoverageType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="54b48fd2-19ca-47c7-a6eb-676b456d2ca4">
+    <skos:broader rdf:resource="26a99b0d-1f56-4969-844e-4b213a036873"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Orbit</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Orbit [54b48fd2-19ca-47c7-a6eb-676b456d2ca4,278267] - Spatial Coverage Type [26a99b0d-1f56-4969-844e-4b213a036873,265817]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/SpatialCoverageType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0391636a-d383-4b49-82ba-c867ad6751f9">
+    <skos:broader rdf:resource="26a99b0d-1f56-4969-844e-4b213a036873"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Vertical</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Vertical [0391636a-d383-4b49-82ba-c867ad6751f9,278271] - Spatial Coverage Type [26a99b0d-1f56-4969-844e-4b213a036873,265817]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/SpatialCoverageType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="26a99b0d-1f56-4969-844e-4b213a036873">
+    <skos:prefLabel xml:lang="en">Spatial Coverage Type</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Spatial Coverage Type [26a99b0d-1f56-4969-844e-4b213a036873,265817] - Horizon&amp;Vert [d6b02e86-f419-4eac-af02-9da4d83452b4,278275]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Spatial Coverage Type [26a99b0d-1f56-4969-844e-4b213a036873,265817] - Horizontal [811e8301-3a1f-4bd0-a40e-775e9f617808,278259]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Spatial Coverage Type [26a99b0d-1f56-4969-844e-4b213a036873,265817] - Orbit [54b48fd2-19ca-47c7-a6eb-676b456d2ca4,278267]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Spatial Coverage Type [26a99b0d-1f56-4969-844e-4b213a036873,265817] - Vertical [0391636a-d383-4b49-82ba-c867ad6751f9,278271]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Spatial Coverage Type [26a99b0d-1f56-4969-844e-4b213a036873,265817] - HorizontalVertical [73bf2951-32e2-4546-ac78-f287a64f2982,278263]</skos:changeNote>
+    <skos:narrower rdf:resource="d6b02e86-f419-4eac-af02-9da4d83452b4"/>
+    <skos:narrower rdf:resource="54b48fd2-19ca-47c7-a6eb-676b456d2ca4"/>
+    <skos:narrower rdf:resource="0391636a-d383-4b49-82ba-c867ad6751f9"/>
+    <skos:narrower rdf:resource="811e8301-3a1f-4bd0-a40e-775e9f617808"/>
+    <skos:narrower rdf:resource="73bf2951-32e2-4546-ac78-f287a64f2982"/>
+    <dcterms:modified>2016-09-21 15:16:43.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/SpatialCoverageType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="811e8301-3a1f-4bd0-a40e-775e9f617808">
+    <skos:broader rdf:resource="26a99b0d-1f56-4969-844e-4b213a036873"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">Horizontal</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=Horizontal [811e8301-3a1f-4bd0-a40e-775e9f617808,278259] - Spatial Coverage Type [26a99b0d-1f56-4969-844e-4b213a036873,265817]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/SpatialCoverageType"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="73bf2951-32e2-4546-ac78-f287a64f2982">
+    <skos:broader rdf:resource="26a99b0d-1f56-4969-844e-4b213a036873"/>
+    <dcterms:created>2016-09-21</dcterms:created>
+    <skos:prefLabel xml:lang="en">HorizontalVertical</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=HorizontalVertical [73bf2951-32e2-4546-ac78-f287a64f2982,278263] - Spatial Coverage Type [26a99b0d-1f56-4969-844e-4b213a036873,265817]</skos:changeNote>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/SpatialCoverageType"/>
+  </skos:Concept>
+</rdf:RDF>

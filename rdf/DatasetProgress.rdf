@@ -1,0 +1,123 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:gcmd="https://gcmd.earthdata.nasa.gov/kms#" xmlns:dcterms="http://purl.org/dc/terms/" xml:base="https://gcmd.earthdata.nasa.gov/kms/concept/">
+  <gcmd:gcmd>
+    <gcmd:hits>9</gcmd:hits>
+    <gcmd:page_num>1</gcmd:page_num>
+    <gcmd:page_size>2000</gcmd:page_size>
+    <gcmd:termsOfUse>https://cdn.earthdata.nasa.gov/conduit/upload/5182/KeywordsCommunityGuide_Baseline_v1_SIGNED_FINAL.pdf</gcmd:termsOfUse>
+    <gcmd:keywordVersion>25.5</gcmd:keywordVersion>
+    <gcmd:viewer>https://gcmd.earthdata.nasa.gov/KeywordViewer/scheme/all</gcmd:viewer>
+  </gcmd:gcmd>
+  <skos:Concept rdf:about="1638caf0-d46c-4858-8916-ec14d82cb44c">
+    <skos:prefLabel xml:lang="en">Dataset Progress</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Progress [1638caf0-d46c-4858-8916-ec14d82cb44c,265791] - COMPLETE [4607c5df-a8ed-415b-b962-d28e7583d1ef,277927]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Progress [1638caf0-d46c-4858-8916-ec14d82cb44c,265791] - PLANNED [0f1e9a71-9bda-43d6-86ef-f29472c36ebf,277919]</skos:changeNote>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=NarrowerRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add narrower relation
+New Value=Dataset Progress [1638caf0-d46c-4858-8916-ec14d82cb44c,265791] - IN WORK [946029f4-771c-4399-b0ed-e9e709f05fc1,277923]</skos:changeNote>
+    <skos:changeNote>Date=2025-09-23 User Id=system System Note=Added narrower relation from Dataset Progress [1638caf0-d46c-4858-8916-ec14d82cb44c] to ACTIVE [cb13473f-d297-48e4-aa36-22754a922b80]</skos:changeNote>
+    <skos:changeNote>Date=2025-09-23 User Id=system System Note=Added narrower relation from Dataset Progress [1638caf0-d46c-4858-8916-ec14d82cb44c] to DEPRECATED [59dc3932-3f44-4d17-8cb5-702dfceca8dc]</skos:changeNote>
+    <skos:changeNote>Date=2025-09-23 User Id=system System Note=Added narrower relation from Dataset Progress [1638caf0-d46c-4858-8916-ec14d82cb44c] to NOT PROVIDED [15ca2093-05eb-4ece-8cc7-9d1d68c5a759]</skos:changeNote>
+    <skos:changeNote>Date=2025-09-23 User Id=system System Note=Added narrower relation from Dataset Progress [1638caf0-d46c-4858-8916-ec14d82cb44c] to PREPRINT [d958bfc2-7eb2-4a09-905e-04632ad1db10]</skos:changeNote>
+    <skos:changeNote>Date=2025-09-23 User Id=system System Note=Removed narrower relation from Dataset Progress [1638caf0-d46c-4858-8916-ec14d82cb44c] to IN WORK [946029f4-771c-4399-b0ed-e9e709f05fc1]</skos:changeNote>
+    <skos:changeNote>Date=2025-09-23 User Id=system System Note=Added narrower relation from Dataset Progress [1638caf0-d46c-4858-8916-ec14d82cb44c] to INREVIEW [fd0e0fae-0df1-411a-b994-c7659874e376]</skos:changeNote>
+    <skos:changeNote>Date=2025-09-23 User Id=system System Note=Added narrower relation from Dataset Progress [1638caf0-d46c-4858-8916-ec14d82cb44c] to SUPERSEDED [4d264cf1-67c0-439d-a168-010be602ff8b]</skos:changeNote>
+    <skos:narrower rdf:resource="0f1e9a71-9bda-43d6-86ef-f29472c36ebf"/>
+    <skos:narrower rdf:resource="4607c5df-a8ed-415b-b962-d28e7583d1ef"/>
+    <skos:narrower rdf:resource="cb13473f-d297-48e4-aa36-22754a922b80"/>
+    <skos:narrower rdf:resource="59dc3932-3f44-4d17-8cb5-702dfceca8dc"/>
+    <skos:narrower rdf:resource="15ca2093-05eb-4ece-8cc7-9d1d68c5a759"/>
+    <skos:narrower rdf:resource="d958bfc2-7eb2-4a09-905e-04632ad1db10"/>
+    <skos:narrower rdf:resource="fd0e0fae-0df1-411a-b994-c7659874e376"/>
+    <skos:narrower rdf:resource="4d264cf1-67c0-439d-a168-010be602ff8b"/>
+    <dcterms:modified>2016-09-21 14:48:49.0</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetProgress"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="0f1e9a71-9bda-43d6-86ef-f29472c36ebf">
+    <skos:broader rdf:resource="1638caf0-d46c-4858-8916-ec14d82cb44c"/>
+    <skos:prefLabel xml:lang="en">PLANNED</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=PLANNED [0f1e9a71-9bda-43d6-86ef-f29472c36ebf,277919] - Dataset Progress [1638caf0-d46c-4858-8916-ec14d82cb44c,265791]</skos:changeNote>
+    <skos:changeNote>Date=2025-09-23 User Id=tstevens User Note=added keyword definition</skos:changeNote>
+    <skos:definition xml:lang="en">Refers to datasets to be collected in the future and are thus unavailable at the present time. Examples include: The Hydro spacecraft has not been launched, but information on planned datasets may be available.</skos:definition>
+    <dcterms:modified>2025-09-23T19:33:39.899Z</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetProgress"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4607c5df-a8ed-415b-b962-d28e7583d1ef">
+    <skos:broader rdf:resource="1638caf0-d46c-4858-8916-ec14d82cb44c"/>
+    <skos:prefLabel xml:lang="en">COMPLETE</skos:prefLabel>
+    <skos:changeNote>Date=2016-09-21 User Id=mgenazzi Entity=BroaderRelation Operation=INSERT 
+User Note=Insert Concept
+System Note=add broader relation
+New Value=COMPLETE [4607c5df-a8ed-415b-b962-d28e7583d1ef,277927] - Dataset Progress [1638caf0-d46c-4858-8916-ec14d82cb44c,265791]</skos:changeNote>
+    <skos:definition xml:lang="en">Refers to datasets in which no updates or further data collection will be made. Examples include: Data collection from the Lightning Imaging Sensor (LIS) has been completed due to the end of the TRMM mission. Completion of a legacy version of a product where no further updates will be made such as with CERES EBAF-TOA Ed2.7.</skos:definition>
+    <dcterms:modified>2025-09-23T19:30:50.432Z</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetProgress"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="cb13473f-d297-48e4-aa36-22754a922b80">
+    <skos:broader rdf:resource="1638caf0-d46c-4858-8916-ec14d82cb44c"/>
+    <skos:prefLabel xml:lang="en">ACTIVE</skos:prefLabel>
+    <skos:changeNote>Date=2025-09-23 User Id=system System Note=Added broader relation from ACTIVE [cb13473f-d297-48e4-aa36-22754a922b80] to Dataset Progress [1638caf0-d46c-4858-8916-ec14d82cb44c]</skos:changeNote>
+    <skos:changeNote>Date=2025-09-23 User Id=tstevens User Note=added new keyword</skos:changeNote>
+    <skos:changeNote>Date=2025-09-23 User Id=tstevens User Note=added keyword definition</skos:changeNote>
+    <skos:definition xml:lang="en">Refers to datasets currently in production or data that is continuously being collected or updated. Examples include: Data from an instrument that continually makes observations such as the AIRS instrument on Aqua or MODIS on Terra. Datasets where one version of a dataset is continuously and regularly updated such as VIIRS/NPP Surface Reflectance Daily L2G Global 1km and 500m SIN Grid V001 (doi: 10.5067/VIIRS/VNP09GA.001)</skos:definition>
+    <dcterms:modified>2025-09-23T19:20:47.612Z</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetProgress"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="59dc3932-3f44-4d17-8cb5-702dfceca8dc">
+    <skos:broader rdf:resource="1638caf0-d46c-4858-8916-ec14d82cb44c"/>
+    <skos:prefLabel xml:lang="en">DEPRECATED</skos:prefLabel>
+    <skos:changeNote>Date=2025-09-23 User Id=system System Note=Added broader relation from DEPRECATED [59dc3932-3f44-4d17-8cb5-702dfceca8dc] to Dataset Progress [1638caf0-d46c-4858-8916-ec14d82cb44c]</skos:changeNote>
+    <skos:changeNote>Date=2025-09-23 User Id=tstevens User Note=added new keyword</skos:changeNote>
+    <skos:changeNote>Date=2025-09-23 User Id=tstevens User Note=added keyword definition</skos:changeNote>
+    <skos:definition xml:lang="en">Deprecated products have been retired but are still discoverable for historical purposes.</skos:definition>
+    <dcterms:modified>2025-09-23T19:31:13.981Z</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetProgress"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="15ca2093-05eb-4ece-8cc7-9d1d68c5a759">
+    <skos:broader rdf:resource="1638caf0-d46c-4858-8916-ec14d82cb44c"/>
+    <skos:prefLabel xml:lang="en">NOT PROVIDED</skos:prefLabel>
+    <skos:changeNote>Date=2025-09-23 User Id=tstevens User Note=added new keyword</skos:changeNote>
+    <skos:changeNote>Date=2025-09-23 User Id=system System Note=Added broader relation from NOT PROVIDED [15ca2093-05eb-4ece-8cc7-9d1d68c5a759] to Dataset Progress [1638caf0-d46c-4858-8916-ec14d82cb44c]</skos:changeNote>
+    <skos:definition xml:lang="en"/>
+    <dcterms:modified>2025-09-23T19:09:52.931Z</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetProgress"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="d958bfc2-7eb2-4a09-905e-04632ad1db10">
+    <skos:broader rdf:resource="1638caf0-d46c-4858-8916-ec14d82cb44c"/>
+    <skos:prefLabel xml:lang="en">PREPRINT</skos:prefLabel>
+    <skos:changeNote>Date=2025-09-23 User Id=system System Note=Added broader relation from PREPRINT [d958bfc2-7eb2-4a09-905e-04632ad1db10] to Dataset Progress [1638caf0-d46c-4858-8916-ec14d82cb44c]</skos:changeNote>
+    <skos:changeNote>Date=2025-09-23 User Id=tstevens User Note=added new keyword</skos:changeNote>
+    <skos:definition xml:lang="en">Refers to datasets which are made available prior to completion of validation and review processes to support manuscript publication processes and open science. Preprint datasets are provisional and should not be used for production applications.</skos:definition>
+    <dcterms:modified>2025-09-23T19:34:54.419Z</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetProgress"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="fd0e0fae-0df1-411a-b994-c7659874e376">
+    <skos:broader rdf:resource="1638caf0-d46c-4858-8916-ec14d82cb44c"/>
+    <skos:prefLabel xml:lang="en">INREVIEW</skos:prefLabel>
+    <skos:changeNote>Date=2025-09-23 User Id=system System Note=Added broader relation from INREVIEW [fd0e0fae-0df1-411a-b994-c7659874e376] to Dataset Progress [1638caf0-d46c-4858-8916-ec14d82cb44c]</skos:changeNote>
+    <skos:changeNote>Date=2025-09-23 User Id=tstevens User Note=added new keyword</skos:changeNote>
+    <skos:changeNote>Date=2025-09-23 User Id=tstevens User Note=added keyword definition</skos:changeNote>
+    <skos:definition xml:lang="en">Refers to datasets which are made available to support science team final review. In Review datasets are provisional and should not be used for production applications.
+Note that if restricted access is needed, an INREVIEW dataset may also have an Access Control List applied.</skos:definition>
+    <dcterms:modified>2025-09-23T19:32:59.918Z</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetProgress"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="4d264cf1-67c0-439d-a168-010be602ff8b">
+    <skos:broader rdf:resource="1638caf0-d46c-4858-8916-ec14d82cb44c"/>
+    <skos:prefLabel xml:lang="en">SUPERSEDED</skos:prefLabel>
+    <skos:changeNote>Date=2025-09-23 User Id=system System Note=Added broader relation from SUPERSEDED [4d264cf1-67c0-439d-a168-010be602ff8b] to Dataset Progress [1638caf0-d46c-4858-8916-ec14d82cb44c]</skos:changeNote>
+    <skos:changeNote>Date=2025-09-23 User Id=tstevens User Note=added new keyword</skos:changeNote>
+    <skos:definition xml:lang="en">Refers to datasets which remain publicly available, but for which a newer version is available.</skos:definition>
+    <dcterms:modified>2025-09-23T19:35:22.834Z</dcterms:modified>
+    <skos:inScheme rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/DatasetProgress"/>
+  </skos:Concept>
+</rdf:RDF>
