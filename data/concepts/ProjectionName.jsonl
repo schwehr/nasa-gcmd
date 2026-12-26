@@ -1,0 +1,52 @@
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"Lambert Azimuthal Equal Area","scheme":"ProjectionName","uuid":"00e170c5-050b-4e32-97b1-866875f9ab9f"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"NSIDC EASE Grid North and South (Lambert EA)","scheme":"ProjectionName","uuid":"021693f3-5219-46d1-80ef-7b919c1cb1ee"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","modified":"2019-12-04 17:13:02.0","pref_label":"Universal Transverse Mercator","scheme":"ProjectionName","uuid":"0793e236-b391-4331-b53d-df4d898325ee"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"MODIS Sinusoidal System","scheme":"ProjectionName","uuid":"079746fb-7e2e-4a2e-8631-ec4f1e1cf8a0"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"Cylindrical","scheme":"ProjectionName","uuid":"0b48ea57-c7c6-4f8d-989b-f230aad58c5c"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"WGS 84 / NSIDC EASE-Grid South","scheme":"ProjectionName","uuid":"120632ca-25aa-4bc5-8614-a826ce6203bf"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"NAD83 / UTM zone 17N","scheme":"ProjectionName","uuid":"175c8ba4-4e82-4017-a3eb-2513a3899332"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"NSIDC EASE Grid Global","scheme":"ProjectionName","uuid":"19600d71-1e28-4ed9-b54a-3278d3ac10bf"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"Lambert Conic Conformal","scheme":"ProjectionName","uuid":"1daa2339-d062-4fc9-8526-43ff8d49282f"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"WGS 84 / UTM zone 24N","scheme":"ProjectionName","uuid":"2a75423c-60b8-4010-b87d-4f9d6ed1b4ba"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"Lambert Equal Area","scheme":"ProjectionName","uuid":"366b32d5-531b-4528-9407-f28ff8041708"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"NSIDC EASE-Grid Global","scheme":"ProjectionName","uuid":"405dc152-9080-42ce-a951-d64b3d5a1b58"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"NSIDC Sea Ice Polar Stereographic South","scheme":"ProjectionName","uuid":"48dd67b6-83bb-4a20-8355-0bd17191188b"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"WGS 84 / UPS North (N,E)","scheme":"ProjectionName","uuid":"53738d17-38de-4bfa-aea4-120e58fe5ecf"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"WGS 84 / North Pole LAEA Atlantic","scheme":"ProjectionName","uuid":"54d34e27-a65a-4c63-8480-c6e87c7807b3"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"EASE Grid 2.0 N. Polar","scheme":"ProjectionName","uuid":"5961d03f-2ec4-4434-846f-0ef36d9bc106"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"Space Oblique Mercator","scheme":"ProjectionName","uuid":"5abf21a9-e78d-42db-8425-5bf114720088"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","modified":"2019-12-06 14:48:56.0","pref_label":"WGS 84 / Pseudo-Mercator - Spherical Mercator, Google Maps, OpenStreetMap, Bing, ArcGIS, ESRI","scheme":"ProjectionName","uuid":"5acde91d-019e-47f9-81f1-b31218f6972c"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","modified":"2019-12-06 14:46:58.0","pref_label":"Google Maps Global Mercator - Spherical Mercator","scheme":"ProjectionName","uuid":"5e102dd8-9c48-4803-8c90-b49577b64a68"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"Albers Equal-Area Conic","scheme":"ProjectionName","uuid":"5ed83cee-33fe-40fb-bdad-06f565810942"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"WGS 84 / North Pole LAEA Alaska","scheme":"ProjectionName","uuid":"644ac47c-e626-4f24-8ea3-3191bda7312c"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"UTM Southern Hemisphere","scheme":"ProjectionName","uuid":"6647fd5d-f8c6-4768-9e62-c1b657887ebb"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"WGS 84 / NSIDC EASE-Grid North","scheme":"ProjectionName","uuid":"713d7a61-0148-4206-b39a-4adb797c488d"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"Polar Stereographic","scheme":"ProjectionName","uuid":"7f5b14de-09f4-40fb-ad42-8624eba29d43"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"WGS 84 / North Pole LAEA Canada","scheme":"ProjectionName","uuid":"83cb54aa-6239-4760-9a34-493d8df01bd9"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"NSIDC Sea Ice Polar Stereographic North","scheme":"ProjectionName","uuid":"8b07146f-b0c0-4ce6-9574-f2a833c297bb"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"Military Grid Reference","scheme":"ProjectionName","uuid":"8dd2020b-4806-4450-8a82-451aebb693e3"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"Plate Carree","scheme":"ProjectionName","uuid":"91c87e1c-1c44-4c38-a746-cca0d0c57b01"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"WELD Albers Equal Area","scheme":"ProjectionName","uuid":"96e55211-8fc7-4db9-b2b2-3defbe5b4b28"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"EASE-Grid","scheme":"ProjectionName","uuid":"9877bb7b-aab3-4705-9969-20aa156dc324"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"Geographic","scheme":"ProjectionName","uuid":"9a62f6d1-1bf2-4864-9e44-356672dabea6"}
+{"modified":"2019-12-04 17:19:41.0","pref_label":"Projection Name","scheme":"ProjectionName","uuid":"9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"NSIDC EASE-Grid North","scheme":"ProjectionName","uuid":"a06b5f01-1655-49e9-9b43-aa1725a40295"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"NSIDC EASE-Grid South","scheme":"ProjectionName","uuid":"a2fb3f0f-ea63-4484-974a-fc22bf5e049d"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"Cylindrical Equal Area","scheme":"ProjectionName","uuid":"a63c6013-3c1e-44a1-93a6-01907da538b5"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"UTM Northern Hemisphere","scheme":"ProjectionName","uuid":"b02906d6-2b4e-4abe-8d02-6115b9a78d96"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"Transverse Mercator","scheme":"ProjectionName","uuid":"b2643c4d-915a-42af-bfd1-2ca5f792d9da"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"WGS 84 / UPS South (N,E)","scheme":"ProjectionName","uuid":"b4db32ae-fef0-4a7e-a0c3-e36229456ec7"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"WGS 84 / North Pole LAEA Bering Sea","scheme":"ProjectionName","uuid":"b60e5313-8051-465b-bf03-2510e5d34a21"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"WGS 84 / NSIDC EASE-Grid Global","scheme":"ProjectionName","uuid":"c00d4a75-7569-403f-b2a5-8d46a17d40e6"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"World Mollweide","scheme":"ProjectionName","uuid":"c3c51bd2-cf16-4785-a846-838fed85a332"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"WGS 84 / NSIDC Sea Ice Polar Stereographic South","scheme":"ProjectionName","uuid":"c9a729c9-a1ef-44f4-ab3b-5f2d95735abe"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"Sinusoidal","scheme":"ProjectionName","uuid":"d08f2186-251c-4a3a-ad17-1827095f448b"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"State Plane Coordinates","scheme":"ProjectionName","uuid":"d85c94ab-ebd1-4323-aa05-96e2ace3ad44"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"WGS 84 / North Pole LAEA Europe","scheme":"ProjectionName","uuid":"d8bdb52f-1163-4f15-810e-ef3b624fd7c0"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"Canadian Albers Equal Area Conic","scheme":"ProjectionName","uuid":"daf5324f-4320-4801-a8f0-db52738ab5c9"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"WGS 84 / North Pole LAEA Russia","scheme":"ProjectionName","uuid":"ddbbe8d0-0a66-4167-a7f0-6a0f383ad5e7"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"Mercator","scheme":"ProjectionName","uuid":"ddc692ce-33a4-46fe-af58-fec8f89cb360"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"WGS 84 / Antarctic Polar Stereographic","scheme":"ProjectionName","uuid":"e2a7a67f-6087-4faf-8962-c42c90f58758"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"WGS 84 / NSIDC Sea Ice Polar Stereographic North","scheme":"ProjectionName","uuid":"f11794cc-c919-4d1b-b655-858aa0eae943"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"EASE-Grid 2.0","scheme":"ProjectionName","uuid":"fa08863a-ece9-4eb9-bed3-fe84ff2c2c48"}
+{"broader":["9d37b0bc-31fa-4b2e-b39d-1e19ceefa103"],"created":"2019-12-04","pref_label":"WGS84 - World Geodetic System 1984","scheme":"ProjectionName","uuid":"fda3baa2-2e51-4e4a-abea-2677657d2eb6"}

@@ -1,0 +1,3 @@
+{"broader":["a4632db2-ea6b-45b3-9a3c-17032b07af67"],"created":"2016-06-10","definition":"DOI = Digital Object Identifier","modified":"2016-06-10 16:19:29.0","pref_label":"DOI","reference":"http://www.doi.org/","scheme":"PersistentIdentifier","uuid":"129f7090-e751-4109-8ad4-05972215cfc6"}
+{"broader":["a4632db2-ea6b-45b3-9a3c-17032b07af67"],"created":"2016-06-10","definition":"ARK= Archival Resource Key","modified":"2016-06-10 16:21:14.0","pref_label":"ARK","reference":"https://wiki.ucop.edu/display/Curation/ARK","scheme":"PersistentIdentifier","uuid":"4b2db709-1571-4b25-851e-679f6aee5dc6"}
+{"modified":"2016-06-10 16:18:02.0","pref_label":"Persistent Identifier","scheme":"PersistentIdentifier","uuid":"a4632db2-ea6b-45b3-9a3c-17032b07af67"}

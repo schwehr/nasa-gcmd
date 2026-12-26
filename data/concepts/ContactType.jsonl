@@ -1,0 +1,13 @@
+{"broader":["8c84f591-ec2b-4dc4-8002-7fc9586ffcca"],"created":"2016-09-22","pref_label":"Mobile","scheme":"ContactType","uuid":"1f9b7882-8d34-4268-a0da-66e523bbdf11"}
+{"broader":["8c84f591-ec2b-4dc4-8002-7fc9586ffcca"],"created":"2016-09-22","pref_label":"Modem","scheme":"ContactType","uuid":"3a28dca7-3b59-4c5d-857d-92cacae98913"}
+{"broader":["8c84f591-ec2b-4dc4-8002-7fc9586ffcca"],"created":"2016-09-22","pref_label":"Primary","scheme":"ContactType","uuid":"4361c360-051f-49eb-8ef4-7032372d0c15"}
+{"broader":["8c84f591-ec2b-4dc4-8002-7fc9586ffcca"],"created":"2016-09-22","pref_label":"Telephone","scheme":"ContactType","uuid":"4b86e1dc-99bd-41c9-a786-2a837440278d"}
+{"broader":["8c84f591-ec2b-4dc4-8002-7fc9586ffcca"],"created":"2016-09-22","pref_label":"Direct Line","scheme":"ContactType","uuid":"4bf5222b-c82f-449d-85fb-dae1876d7eaa"}
+{"broader":["8c84f591-ec2b-4dc4-8002-7fc9586ffcca"],"created":"2016-09-22","pref_label":"Fax","scheme":"ContactType","uuid":"5ecb68ac-304c-46a2-88ee-e12b7617116b"}
+{"broader":["8c84f591-ec2b-4dc4-8002-7fc9586ffcca"],"created":"2016-09-22","pref_label":"U.S. toll free","scheme":"ContactType","uuid":"745ddec8-e62a-4789-bd9d-969fcc4f6d46"}
+{"broader":["8c84f591-ec2b-4dc4-8002-7fc9586ffcca"],"created":"2016-09-22","pref_label":"Facebook","scheme":"ContactType","uuid":"7c3a0d69-7d0c-44b0-abfb-d73f89c6fdcc"}
+{"broader":["8c84f591-ec2b-4dc4-8002-7fc9586ffcca"],"created":"2016-09-22","pref_label":"TDD/TYY Phone","scheme":"ContactType","uuid":"7ebf494c-daeb-4765-b418-73d784602f47"}
+{"broader":["8c84f591-ec2b-4dc4-8002-7fc9586ffcca"],"created":"2016-09-22","pref_label":"Twitter","scheme":"ContactType","uuid":"825b5fdb-ed0b-4730-a15d-457f2a8731a0"}
+{"modified":"2022-02-24 13:02:00.0","pref_label":"Contact Type","scheme":"ContactType","uuid":"8c84f591-ec2b-4dc4-8002-7fc9586ffcca"}
+{"broader":["8c84f591-ec2b-4dc4-8002-7fc9586ffcca"],"created":"2016-09-22","pref_label":"Email","scheme":"ContactType","uuid":"d73aa4d6-247d-4232-b047-e2aa86f0ee60"}
+{"broader":["8c84f591-ec2b-4dc4-8002-7fc9586ffcca"],"created":"2016-09-22","pref_label":"Other","scheme":"ContactType","uuid":"dbbd3fa4-61d8-4c6b-9741-9359f2442a52"}

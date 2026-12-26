@@ -1,0 +1,6 @@
+{"broader":["54cfb555-6e95-4e89-96b9-57863cbf732f"],"created":"2016-09-21","pref_label":"DATA_PRODUCT_FILE","scheme":"ProductFlag","uuid":"49ec20fd-a4a3-407a-9c2d-463c416599ea"}
+{"broader":["54cfb555-6e95-4e89-96b9-57863cbf732f"],"created":"2016-09-21","pref_label":"Not provided","scheme":"ProductFlag","uuid":"54019f73-1c31-4d77-9b3c-1554e73b0ae0"}
+{"modified":"2016-09-21 14:36:50.0","pref_label":"Product Flag","scheme":"ProductFlag","uuid":"54cfb555-6e95-4e89-96b9-57863cbf732f"}
+{"broader":["54cfb555-6e95-4e89-96b9-57863cbf732f"],"created":"2016-09-21","pref_label":"INSTRUMENT_ANCILLARY_FILE","scheme":"ProductFlag","uuid":"7f4bc10d-f41f-4fe8-aae4-6a0eab3f6857"}
+{"broader":["54cfb555-6e95-4e89-96b9-57863cbf732f"],"created":"2016-09-21","pref_label":"SYSTEM/SPACECRAFT_FILE","scheme":"ProductFlag","uuid":"a4278bde-151c-4801-8d22-8d8792927514"}
+{"broader":["54cfb555-6e95-4e89-96b9-57863cbf732f"],"created":"2016-09-21","pref_label":"EXTERNAL_DATA","scheme":"ProductFlag","uuid":"ece2e7b5-d379-4efc-89c2-fbc3ede67768"}

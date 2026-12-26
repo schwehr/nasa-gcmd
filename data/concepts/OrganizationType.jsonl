@@ -1,0 +1,5 @@
+{"broader":["e8a3cc69-e3be-4d7e-8b44-6fa5fbbe9a18"],"created":"2016-09-21","pref_label":"PROCESSOR","scheme":"OrganizationType","uuid":"1b39f858-5e56-4173-a3a8-1cb1a5f93e02"}
+{"broader":["e8a3cc69-e3be-4d7e-8b44-6fa5fbbe9a18"],"created":"2016-09-21","pref_label":"ORIGINATOR","scheme":"OrganizationType","uuid":"2ea3c4da-0188-4d06-b4b3-d57fe1f07ae2"}
+{"broader":["e8a3cc69-e3be-4d7e-8b44-6fa5fbbe9a18"],"created":"2016-09-21","pref_label":"ARCHIVER","scheme":"OrganizationType","uuid":"4b086952-5047-47ef-9922-4925bf12639b"}
+{"broader":["e8a3cc69-e3be-4d7e-8b44-6fa5fbbe9a18"],"created":"2016-09-21","pref_label":"DISTRIBUTOR","scheme":"OrganizationType","uuid":"9178b85e-e65e-4210-9f53-7b9f897f2c13"}
+{"modified":"2016-09-21 15:05:33.0","pref_label":"Organization Type","scheme":"OrganizationType","uuid":"e8a3cc69-e3be-4d7e-8b44-6fa5fbbe9a18"}

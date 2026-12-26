@@ -1,0 +1,6 @@
+{"broader":["26a99b0d-1f56-4969-844e-4b213a036873"],"created":"2016-09-21","pref_label":"Vertical","scheme":"SpatialCoverageType","uuid":"0391636a-d383-4b49-82ba-c867ad6751f9"}
+{"modified":"2016-09-21 15:16:43.0","pref_label":"Spatial Coverage Type","scheme":"SpatialCoverageType","uuid":"26a99b0d-1f56-4969-844e-4b213a036873"}
+{"broader":["26a99b0d-1f56-4969-844e-4b213a036873"],"created":"2016-09-21","pref_label":"Orbit","scheme":"SpatialCoverageType","uuid":"54b48fd2-19ca-47c7-a6eb-676b456d2ca4"}
+{"broader":["26a99b0d-1f56-4969-844e-4b213a036873"],"created":"2016-09-21","pref_label":"HorizontalVertical","scheme":"SpatialCoverageType","uuid":"73bf2951-32e2-4546-ac78-f287a64f2982"}
+{"broader":["26a99b0d-1f56-4969-844e-4b213a036873"],"created":"2016-09-21","pref_label":"Horizontal","scheme":"SpatialCoverageType","uuid":"811e8301-3a1f-4bd0-a40e-775e9f617808"}
+{"broader":["26a99b0d-1f56-4969-844e-4b213a036873"],"created":"2016-09-21","pref_label":"Horizon&amp;Vert","scheme":"SpatialCoverageType","uuid":"d6b02e86-f419-4eac-af02-9da4d83452b4"}
