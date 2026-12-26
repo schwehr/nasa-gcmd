@@ -1,0 +1,11 @@
+# Derived SQLite database (rebuilt via scripts/build_sqlite.py)
+/gcmd.sqlite
+/gcmd.sqlite-wal
+/gcmd.sqlite-shm
+/gcmd.sqlite-journal
+*.sqlite.tmp
+
+# Python caches & editor backups
+__pycache__/
+*.py[cod]
+*~

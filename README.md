@@ -35,6 +35,35 @@ Responses served with gzip encoding were decompressed before saving.
   - `concept_schemes.xml`: Registry of the 43 published concept schemes (`name`, `longName`, `updateDate`, and optional `csvHeaders`).
   - `root_concepts.rdf`: Root concepts returned by `/concepts/root?format=rdf&version=published`.
   - `manifest.json`: Machine-readable inventory of per-scheme counts, byte sizes, page counts, and CSV column headers.
+- **`concepts/`** — Option 2 UUID-sharded Markdown + TOML frontmatter (`concepts/<scheme>/<uuid[:2]>/<uuid>.md`, 15,446 files; see [STORAGE-RECOMMENDATIONS.md](STORAGE-RECOMMENDATIONS.md)):
+  - TOML `+++` frontmatter stores `uuid`, `scheme`, `pref_label`, optional `created`/`modified`/`reference`, sorted edge arrays (omitting symmetric non-empty `skos:narrower` inverses), `has_definition`, optional `anomalies`, `[[alt_labels]]`, and `[[resources]]`, escaping control chars and `U+2028`/`U+2029`/`U+200B`.
+  - Markdown body contains `# <pref_label>` and verbatim `## Definition` (plus an optional trailing `## Audit Notes` section ignored by `--verify`).
+- **`history/`** — Separated `skos:changeNote` logs (`history/<scheme>/<uuid[:2]>/<uuid>.jsonl`, 8,243 files / 30,484 notes) in canonical sorted-key JSONL with deterministic `note_id` and parsed headers alongside verbatim `text`.
+- **`index/`** — Fast lookup and audit indexes:
+  - `index/concepts.tsv`: `uuid`, `scheme`, `pref_label`, `full_path`, `file_path`, `has_definition`, `has_history`, `anomaly_count` (15,446 rows).
+  - `index/anomalies.jsonl`: Upstream data-quality anomalies detected on ingest (`365` records).
+  - `index/schemes.json`: KMS version, counts, and scheme metadata.
+- **`scripts/`**:
+  - `scripts/rdf_to_mdfm.py`: Deterministic converter from `rdf/` + `metadata/` to `concepts/`, `history/`, and `index/`, with built-in lossless verification (`--verify`).
+  - `scripts/build_sqlite.py`: Builds the gitignored derived `gcmd.sqlite` database (`STRICT` tables, `file_path` column, `dst_exists` flag for dangling edges, FTS5 `concepts_fts`, and views `concept_paths`, `concept_children`, `scheme_summary`).
+
+### Regenerating and Querying (`option-2-mdfm`)
+
+```bash
+# Regenerate and verify Markdown + TOML frontmatter files from rdf/
+python3 scripts/rdf_to_mdfm.py
+python3 scripts/rdf_to_mdfm.py --verify
+
+# Build the derived local SQLite database (gitignored: gcmd.sqlite)
+python3 scripts/build_sqlite.py
+
+# Example audit queries
+grep 'c99f38ae-5e1b-4ab3-b0b8-9e50ff12aaba' index/concepts.tsv
+git log -p -- concepts/locations/c9/c99f38ae-5e1b-4ab3-b0b8-9e50ff12aaba.md
+sqlite3 gcmd.sqlite "SELECT scheme, file_path, full_path FROM concept_paths WHERE uuid = 'c99f38ae-5e1b-4ab3-b0b8-9e50ff12aaba';"
+sqlite3 gcmd.sqlite "SELECT p.scheme, p.file_path, p.full_path FROM concepts_fts f JOIN concept_paths p ON p.uuid = f.uuid WHERE concepts_fts MATCH 'sea ice thickness' LIMIT 5;"
+sqlite3 gcmd.sqlite "SELECT kind, COUNT(*) FROM anomalies GROUP BY kind ORDER BY kind;"
+```
 
 ## Completeness
 
