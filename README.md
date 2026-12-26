@@ -35,6 +35,37 @@ Responses served with gzip encoding were decompressed before saving.
   - `concept_schemes.xml`: Registry of the 43 published concept schemes (`name`, `longName`, `updateDate`, and optional `csvHeaders`).
   - `root_concepts.rdf`: Root concepts returned by `/concepts/root?format=rdf&version=published`.
   - `manifest.json`: Machine-readable inventory of per-scheme counts, byte sizes, page counts, and CSV column headers.
+- **`lib/gcmd.libsonnet`** — Shared Jsonnet library helper (`gcmd.concept(c)`) enforcing runtime schema `assert`s on required fields and types.
+- **`concepts/`** — `option-jsonnet` one-keyword-per-file Jsonnet directory tree (`15,446` `.jsonnet` files, filenames mapped directly from keyword taxonomy + `prefLabel` slugs):
+  - Primary scheme roots live at `concepts/<scheme>/_index.jsonnet`; internal concepts with children live at `concepts/<scheme>/<ancestor_slugs>/<slug>/_index.jsonnet`; leaves live at `concepts/<scheme>/<ancestor_slugs>/<slug>.jsonnet`.
+  - Labels are normalized via NFKD ASCII transliteration + lowercase `[a-z0-9_]+` slugs; the `10` sibling slug collision groups (`21` concepts) are disambiguated with `__<uuid[:8]>` and logged as `filename_slug_collision` in `index/anomalies.jsonl` (zero case-insensitive path collisions).
+  - Each record wraps `gcmd.concept({...})` importing `lib/gcmd.libsonnet`, uses Jsonnet `|||-` chomped text blocks for multiline definitions (254/255, with quoted fallback for whitespace-only-line edge cases), and omits symmetric non-empty `skos:narrower` inverses. Parsed and verified via Python stdlib in `scripts/rdf_to_jsonnet.py` (no external `jsonnet` binary required).
+- **`history/`** — Separated `skos:changeNote` logs (`history/<scheme>/.../<slug>.jsonl`, `8,243` files / `30,484` notes, mirroring the keyword path layout) in canonical sorted-key JSONL.
+- **`index/`** — Fast lookup and audit indexes:
+  - `index/concepts.tsv`: `uuid`, `scheme`, `pref_label`, `full_path`, `file_path`, `has_definition`, `has_history`, `anomaly_count` (`15,446` rows).
+  - `index/anomalies.jsonl`: Upstream data-quality anomalies plus `10` `filename_slug_collision` records (`375` records total).
+  - `index/schemes.json`: KMS version, format (`jsonnet`), layout (`keyword-path-tree`), counts, and scheme metadata.
+- **`scripts/`**:
+  - `scripts/rdf_to_jsonnet.py`: Deterministic converter from `rdf/` + `metadata/` to `concepts/`, `history/`, and `index/`, with a strict stdlib Python Jsonnet parser and built-in lossless + canonical-format verification (`--verify`).
+  - `scripts/build_sqlite.py`: Builds the gitignored derived `gcmd.sqlite` database (`STRICT` tables, `file_path` column, `dst_exists` flag for dangling edges, FTS5 `concepts_fts`, and views `concept_paths`, `concept_children`, `scheme_summary`).
+
+### Regenerating and Querying (`option-jsonnet`)
+
+```bash
+# Regenerate and verify keyword-mapped Jsonnet files from rdf/
+python3 scripts/rdf_to_jsonnet.py
+python3 scripts/rdf_to_jsonnet.py --verify
+
+# Build the derived local SQLite database (gitignored: gcmd.sqlite)
+python3 scripts/build_sqlite.py
+
+# Example audit queries
+grep 'st_paul' index/concepts.tsv
+git log -p -- concepts/locations/continent/north_america/united_states_of_america/minnesota/st_paul.jsonnet
+sqlite3 gcmd.sqlite "SELECT scheme, file_path, full_path FROM concept_paths WHERE uuid = 'c99f38ae-5e1b-4ab3-b0b8-9e50ff12aaba';"
+sqlite3 gcmd.sqlite "SELECT p.scheme, p.file_path, p.full_path FROM concepts_fts f JOIN concept_paths p ON p.uuid = f.uuid WHERE concepts_fts MATCH 'sea ice thickness' LIMIT 5;"
+sqlite3 gcmd.sqlite "SELECT kind, COUNT(*) FROM anomalies GROUP BY kind ORDER BY kind;"
+```
 
 ## Completeness
 
