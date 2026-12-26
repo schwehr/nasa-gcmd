@@ -1,0 +1,11 @@
+uuid = "b2800856-f1e3-41aa-bdc4-75e9cd626d3f"
+scheme = "sciencekeywords"
+pref_label = "ICE SHEETS"
+reference = "American Meteorological Society Glossary of Meteorology. 'http://amsglossary.allenpress.com/glossary/'"
+definition = """
+A continuous sheet of land ice that covers a very large area and moves outward
+in many directions. This type of ice mass is so thick as to mask the land
+surface contours, in contrast to the smaller and thinner highland ice. The
+continental glacier of Greenland is sometimes called the Inland Ice. This term
+is often used to describe the great ice masses that characterized the ice ages."""
+broader = ["099ab1ae-f4d2-48cc-be2f-86bd58ffc4ca"]

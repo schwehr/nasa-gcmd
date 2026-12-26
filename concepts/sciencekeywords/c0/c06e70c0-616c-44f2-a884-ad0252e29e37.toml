@@ -1,0 +1,9 @@
+uuid = "c06e70c0-616c-44f2-a884-ad0252e29e37"
+scheme = "sciencekeywords"
+pref_label = "CRUST REBOUND"
+created = "2013-03-05"
+modified = "2024-10-29 09:36:49.0"
+reference = "PhysicalGeography.net"
+definition = "Post-glacial rebound (sometimes called continental rebound, glacial isostatic adjustment) is the rise of land masses that were depressed by the huge weight of ice sheets during the last glacial period, through a process known as isostasy. It affects northern Europe (especially Scotland, Fennoscandia and northern Denmark), Siberia, Canada, the Great Lakes of Canada and the United States, parts of Patagonia, and Antarctica."
+broader = ["d7b62912-5970-46b1-be45-6a603c9a6979"]
+related = ["df77e4c7-0b22-4f14-afa5-11b1d335a315"]

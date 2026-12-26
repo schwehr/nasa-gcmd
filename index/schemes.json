@@ -1,0 +1,461 @@
+{
+  "anomaly_count": 365,
+  "change_note_count": 30484,
+  "concept_count": 15446,
+  "creation_date": "2026-12-22",
+  "format": "toml-1.1",
+  "history_file_count": 8243,
+  "scheme_count": 43,
+  "schemes": [
+    {
+      "change_note_count": 56,
+      "concept_count": 8,
+      "history_file_count": 8,
+      "long_name": "Chained Operations",
+      "name": "ChainedOperations",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 8,
+      "concept_count": 5,
+      "history_file_count": 5,
+      "long_name": "Collection Data Type",
+      "name": "CollectionDataType",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 26,
+      "concept_count": 13,
+      "history_file_count": 13,
+      "long_name": "Contact Type",
+      "name": "ContactType",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 4,
+      "concept_count": 3,
+      "history_file_count": 3,
+      "long_name": "Coordinate System",
+      "name": "CoordinateSystem",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 796,
+      "concept_count": 173,
+      "csv_headers": [
+        "Short_Name",
+        "Long_Name",
+        "UUID"
+      ],
+      "history_file_count": 173,
+      "long_name": "Data Format",
+      "name": "DataFormat",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 63,
+      "concept_count": 32,
+      "history_file_count": 32,
+      "long_name": "Dataset Language",
+      "name": "DatasetLanguage",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 28,
+      "concept_count": 9,
+      "history_file_count": 9,
+      "long_name": "Dataset Progress",
+      "name": "DatasetProgress",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 10,
+      "concept_count": 6,
+      "history_file_count": 6,
+      "long_name": "Distribution Size Unit",
+      "name": "DistributionSizeUnit",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 8,
+      "concept_count": 4,
+      "history_file_count": 4,
+      "long_name": "Duration Unit",
+      "name": "DurationUnit",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 8,
+      "concept_count": 5,
+      "history_file_count": 5,
+      "long_name": "Granule Spatial Representation",
+      "name": "GranuleSpatialRepresentation",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 760,
+      "concept_count": 251,
+      "csv_headers": [
+        "Context_Medium",
+        "Object",
+        "Quantity",
+        "UUID"
+      ],
+      "history_file_count": 251,
+      "long_name": "Measurement Name",
+      "name": "MeasurementName",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 10,
+      "concept_count": 6,
+      "history_file_count": 6,
+      "long_name": "Metadata Association Type",
+      "name": "MetadataAssociationType",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 0,
+      "concept_count": 1,
+      "history_file_count": 0,
+      "long_name": "Metadata Language",
+      "name": "MetadataLanguage",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 155,
+      "concept_count": 41,
+      "history_file_count": 41,
+      "long_name": "Mime Type",
+      "name": "MimeType",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 26,
+      "concept_count": 14,
+      "history_file_count": 14,
+      "long_name": "Multimedia Format",
+      "name": "MultimediaFormat",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 54,
+      "concept_count": 21,
+      "history_file_count": 21,
+      "long_name": "Operations",
+      "name": "Operations",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 2,
+      "concept_count": 2,
+      "history_file_count": 2,
+      "long_name": "Organization Personnel Role",
+      "name": "OrganizationPersonnelRole",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 8,
+      "concept_count": 5,
+      "history_file_count": 5,
+      "long_name": "Organization Type",
+      "name": "OrganizationType",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 6,
+      "concept_count": 3,
+      "history_file_count": 3,
+      "long_name": "Persistent Identifier",
+      "name": "PersistentIdentifier",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 10,
+      "concept_count": 6,
+      "history_file_count": 6,
+      "long_name": "Personnel Role",
+      "name": "PersonnelRole",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 18,
+      "concept_count": 10,
+      "history_file_count": 10,
+      "long_name": "Phone Type",
+      "name": "PhoneType",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 27,
+      "concept_count": 14,
+      "history_file_count": 14,
+      "long_name": "Platform Type",
+      "name": "PlatformType",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 4,
+      "concept_count": 3,
+      "history_file_count": 3,
+      "long_name": "Private",
+      "name": "Private",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 10,
+      "concept_count": 6,
+      "history_file_count": 6,
+      "long_name": "Product Flag",
+      "name": "ProductFlag",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 65,
+      "concept_count": 17,
+      "history_file_count": 17,
+      "long_name": "Product Level Id",
+      "name": "ProductLevelId",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 36,
+      "concept_count": 19,
+      "history_file_count": 19,
+      "long_name": "Projection Authority",
+      "name": "ProjectionAuthority",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 6,
+      "concept_count": 4,
+      "history_file_count": 4,
+      "long_name": "Projection Datum Names",
+      "name": "ProjectionDatumNames",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 105,
+      "concept_count": 52,
+      "history_file_count": 52,
+      "long_name": "Projection Name",
+      "name": "ProjectionName",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 10,
+      "concept_count": 6,
+      "history_file_count": 6,
+      "long_name": "Spatial Coverage Type",
+      "name": "SpatialCoverageType",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 503,
+      "concept_count": 184,
+      "csv_headers": [
+        "Eon",
+        "Era",
+        "Period",
+        "Epoch",
+        "Age",
+        "Sub-Age",
+        "UUID"
+      ],
+      "history_file_count": 184,
+      "long_name": "Chronostratigraphic Units",
+      "name": "chronounits",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 6,
+      "concept_count": 450,
+      "csv_headers": [
+        "Discipline_Name",
+        "Subdiscipline",
+        "UUID"
+      ],
+      "history_file_count": 3,
+      "long_name": "Disciplines",
+      "name": "discipline",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 2,
+      "concept_count": 15,
+      "csv_headers": [
+        "Horizontal_Resolution_Range",
+        "UUID"
+      ],
+      "history_file_count": 2,
+      "long_name": "Horizontal Resolution Ranges",
+      "name": "horizontalresolutionrange",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 34,
+      "concept_count": 127,
+      "csv_headers": [
+        "Short_Name",
+        "Long_Name",
+        "UUID"
+      ],
+      "history_file_count": 16,
+      "long_name": "IDN Nodes",
+      "name": "idnnode",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 4166,
+      "concept_count": 2119,
+      "csv_headers": [
+        "Category",
+        "Class",
+        "Type",
+        "Subtype",
+        "Short_Name",
+        "Long_Name",
+        "UUID"
+      ],
+      "history_file_count": 1202,
+      "long_name": "Instruments",
+      "name": "instruments",
+      "update_date": "2025-07-28"
+    },
+    {
+      "change_note_count": 4,
+      "concept_count": 22,
+      "csv_headers": [
+        "ISO_Topic_Category",
+        "UUID"
+      ],
+      "history_file_count": 3,
+      "long_name": "ISO Topic Categories",
+      "name": "isotopiccategory",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 439,
+      "concept_count": 659,
+      "csv_headers": [
+        "Location_Category",
+        "Location_Type",
+        "Location_Subregion1",
+        "Location_Subregion2",
+        "Location_Subregion3",
+        "Location_Subregion4",
+        "UUID"
+      ],
+      "history_file_count": 259,
+      "long_name": "Locations",
+      "name": "locations",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 7087,
+      "concept_count": 1334,
+      "csv_headers": [
+        "Basis",
+        "Category",
+        "Sub_Category",
+        "Short_Name",
+        "Long_Name",
+        "UUID"
+      ],
+      "history_file_count": 1162,
+      "long_name": "Platforms",
+      "name": "platforms",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 2478,
+      "concept_count": 2125,
+      "csv_headers": [
+        "Bucket",
+        "Short_Name",
+        "Long_Name",
+        "UUID"
+      ],
+      "history_file_count": 721,
+      "long_name": "Projects",
+      "name": "projects",
+      "update_date": "2025-07-28"
+    },
+    {
+      "change_note_count": 2696,
+      "concept_count": 3729,
+      "csv_headers": [
+        "Bucket_Level0",
+        "Bucket_Level1",
+        "Bucket_Level2",
+        "Bucket_Level3",
+        "Short_Name",
+        "Long_Name",
+        "Data_Center_URL",
+        "UUID"
+      ],
+      "history_file_count": 784,
+      "long_name": "Providers",
+      "name": "providers",
+      "update_date": "2025-07-28"
+    },
+    {
+      "change_note_count": 525,
+      "concept_count": 120,
+      "csv_headers": [
+        "URLContentType",
+        "Type",
+        "Subtype",
+        "UUID"
+      ],
+      "history_file_count": 120,
+      "long_name": "Related URL Content Types",
+      "name": "rucontenttype",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 10213,
+      "concept_count": 3793,
+      "csv_headers": [
+        "Category",
+        "Topic",
+        "Term",
+        "Variable_Level_1",
+        "Variable_Level_2",
+        "Variable_Level_3",
+        "Detailed_Variable",
+        "UUID"
+      ],
+      "history_file_count": 3043,
+      "long_name": "Science Keywords",
+      "name": "sciencekeywords",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 12,
+      "concept_count": 22,
+      "csv_headers": [
+        "Temporal_Resolution_Range",
+        "UUID"
+      ],
+      "history_file_count": 6,
+      "long_name": "Temporal Resolution Ranges",
+      "name": "temporalresolutionrange",
+      "update_date": "2025-07-25"
+    },
+    {
+      "change_note_count": 0,
+      "concept_count": 8,
+      "csv_headers": [
+        "Vertical_Resolution_Range",
+        "UUID"
+      ],
+      "history_file_count": 0,
+      "long_name": "Vertical Resolution Ranges",
+      "name": "verticalresolutionrange",
+      "update_date": "2025-07-25"
+    }
+  ],
+  "source": "https://cmr.earthdata.nasa.gov/kms",
+  "version": "25.5"
+}
