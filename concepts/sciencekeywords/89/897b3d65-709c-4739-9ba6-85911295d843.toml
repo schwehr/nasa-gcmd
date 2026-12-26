@@ -1,0 +1,8 @@
+uuid = "897b3d65-709c-4739-9ba6-85911295d843"
+scheme = "sciencekeywords"
+pref_label = "ENVIRONMENTAL VULNERABILITY INDEX (EVI)"
+created = "2012-06-26"
+modified = "2012-07-12 13:20:10.0"
+reference = "Environmental Vulnerability Index (EVI) Project C/- South Pacific Applied Geoscience Commission (SOPAC) http://www.vulnerabilityindex.net/Contact.htm"
+definition = "The Environmental Vulnerability Index. \t\t A vulnerability index for the natural environment, the basis of all human welfare, has been developed by the South Pacific Applied Geoscience Commission (SOPAC), the United Nations Environment Programme (UNEP) and their partners. The index was developed through consultation and collaboration with countries, institutions and experts across the globe. This index is designed to be used with economic and social vulnerability indices to provide insights into the processes that can negatively influence the sustainable development of countries.The reason for using indices for this purpose is to provide a rapid and standardised method for characterising vulnerability in an overall sense, and identifying issues that may need to be addressed within each of the three pillars of sustainability, namely environmental, economic and social aspects of a country’s development. Development is often achieved through trade-offs between these pillars. Therefore, in order to promote sustainability, it has become increasingly important to be able to measure how vulnerable each aspect is to damage and to identify ways of building resilience. With this information to hand, the outcome for countries could be optimised for their unique situations and development goals."
+broader = ["23703b6b-ee15-4512-b5b2-f441547e2edf"]
