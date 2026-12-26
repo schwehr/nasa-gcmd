@@ -35,6 +35,32 @@ Responses served with gzip encoding were decompressed before saving.
   - `concept_schemes.xml`: Registry of the 43 published concept schemes (`name`, `longName`, `updateDate`, and optional `csvHeaders`).
   - `root_concepts.rdf`: Root concepts returned by `/concepts/root?format=rdf&version=published`.
   - `manifest.json`: Machine-readable inventory of per-scheme counts, byte sizes, page counts, and CSV column headers.
+- **`data/`** — Canonical, UUID-sorted JSONL representation (Option 1 from [STORAGE-RECOMMENDATIONS.md](STORAGE-RECOMMENDATIONS.md)):
+  - `data/concepts/<scheme>.jsonl` (43 files, 15 MB): 1 deterministic compact JSON line per concept, sorted by `uuid` with sorted keys and edge arrays. Derived symmetric `skos:narrower` inverses are omitted; `U+2028`, `U+2029`, and `U+200B` are JSON-escaped so line-based tools stay safe and invisible characters show up in diffs.
+  - `data/change_notes/<scheme>.jsonl` (43 files, 16 MB): NASA's `30,484` `skos:changeNote` entries separated from current concept state, with deterministic `note_id` (SHA-256 prefix) and parsed `date`/`user_id`/`entity`/`operation` header fields alongside verbatim `text`.
+  - `data/anomalies.jsonl` (72 KB, `365` records): Upstream data-quality anomalies detected on ingest (`128` dangling `related` edges, `220` empty `<skos:definition/>`, `7` sibling duplicate labels, `4` non-ASCII `prefLabel`s, `3` empty `<skos:narrower/>`, `2` empty `<skos:broader/>`, `1` sibling case collision).
+  - `data/schemes.json` (12 KB): KMS version, counts, and scheme metadata.
+- **`scripts/`**:
+  - `scripts/rdf_to_jsonl.py`: Deterministic converter from `rdf/` + `metadata/` to `data/`, with built-in lossless verification (`--verify`).
+  - `scripts/build_sqlite.py`: Builds the gitignored derived `gcmd.sqlite` database (`STRICT` tables, foreign keys, `dst_exists` flag for dangling edges, FTS5 `concepts_fts`, and views `concept_paths`, `concept_children`, `scheme_summary`).
+
+### Regenerating and Querying (`option-1-jsonl`)
+
+```bash
+# Regenerate and verify canonical JSONL files from rdf/
+python3 scripts/rdf_to_jsonl.py
+python3 scripts/rdf_to_jsonl.py --verify
+
+# Build the derived local SQLite database (gitignored: gcmd.sqlite)
+python3 scripts/build_sqlite.py
+
+# Example audit queries
+rg 'c99f38ae-5e1b-4ab3-b0b8-9e50ff12aaba' data/concepts/ | jq .
+git log -p -S 'c99f38ae-5e1b-4ab3-b0b8-9e50ff12aaba' -- data/concepts/
+sqlite3 gcmd.sqlite "SELECT scheme, full_path FROM concept_paths WHERE uuid = 'c99f38ae-5e1b-4ab3-b0b8-9e50ff12aaba';"
+sqlite3 gcmd.sqlite "SELECT p.scheme, p.full_path FROM concepts_fts f JOIN concept_paths p ON p.uuid = f.uuid WHERE concepts_fts MATCH 'sea ice thickness' LIMIT 5;"
+sqlite3 gcmd.sqlite "SELECT kind, COUNT(*) FROM anomalies GROUP BY kind ORDER BY kind;"
+```
 
 ## Completeness
 

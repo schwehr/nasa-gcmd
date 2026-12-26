@@ -1,0 +1,8 @@
+{"broader":["ee18f758-071a-4ac8-8cd6-b217270243ea"],"created":"2019-12-06","pref_label":"Format Conversion","scheme":"ChainedOperations","uuid":"1a4176f6-5253-461c-9ac2-db81929137eb"}
+{"broader":["ee18f758-071a-4ac8-8cd6-b217270243ea"],"created":"2019-12-06","pref_label":"Reprojection","scheme":"ChainedOperations","uuid":"4498cfd2-8f94-4fd1-93ae-34947364ce0b"}
+{"broader":["ee18f758-071a-4ac8-8cd6-b217270243ea"],"created":"2019-12-06","pref_label":"Variable Aggregation","scheme":"ChainedOperations","uuid":"885ca6d6-46c5-444d-88e1-6d933d8636a7"}
+{"broader":["ee18f758-071a-4ac8-8cd6-b217270243ea"],"created":"2019-12-06","pref_label":"Temporal Subsetting","scheme":"ChainedOperations","uuid":"9d0458a2-b179-4b73-b6ab-951beca57784"}
+{"broader":["ee18f758-071a-4ac8-8cd6-b217270243ea"],"created":"2019-12-06","pref_label":"Variable Subsetting","scheme":"ChainedOperations","uuid":"b98e16a5-d1cb-4744-8810-05c5ade290c0"}
+{"broader":["ee18f758-071a-4ac8-8cd6-b217270243ea"],"created":"2019-12-06","pref_label":"Regridding","scheme":"ChainedOperations","uuid":"be356007-ea42-496a-9417-e000bc0d41de"}
+{"broader":["ee18f758-071a-4ac8-8cd6-b217270243ea"],"created":"2019-12-06","pref_label":"Spatial Subsetting","scheme":"ChainedOperations","uuid":"eb453edc-11bf-43b2-8f98-febb2af07539"}
+{"modified":"2019-12-06 15:26:23.0","pref_label":"Chained Operations","scheme":"ChainedOperations","uuid":"ee18f758-071a-4ac8-8cd6-b217270243ea"}

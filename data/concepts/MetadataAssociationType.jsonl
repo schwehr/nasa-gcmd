@@ -1,0 +1,6 @@
+{"broader":["9d03a2d8-132d-49ea-95d5-6dea6d769053"],"created":"2016-09-21","pref_label":"Input","scheme":"MetadataAssociationType","uuid":"05e2b0c3-8cc0-454f-b1d2-8423681bcfd1"}
+{"broader":["9d03a2d8-132d-49ea-95d5-6dea6d769053"],"created":"2016-09-21","pref_label":"Dependent","scheme":"MetadataAssociationType","uuid":"0f27cea5-08b1-4069-9c7e-9848502efcb7"}
+{"broader":["9d03a2d8-132d-49ea-95d5-6dea6d769053"],"created":"2016-09-21","pref_label":"Other","scheme":"MetadataAssociationType","uuid":"2992faf4-390c-42c2-bb5a-e0f868010561"}
+{"broader":["9d03a2d8-132d-49ea-95d5-6dea6d769053"],"created":"2016-09-21","pref_label":"Parent","scheme":"MetadataAssociationType","uuid":"483744ff-530a-4ee6-be64-1c39759554b1"}
+{"modified":"2016-09-21 15:00:17.0","pref_label":"Metadata Association Type","scheme":"MetadataAssociationType","uuid":"9d03a2d8-132d-49ea-95d5-6dea6d769053"}
+{"broader":["9d03a2d8-132d-49ea-95d5-6dea6d769053"],"created":"2016-09-21","pref_label":"Science Associated","scheme":"MetadataAssociationType","uuid":"eabd9cfd-9885-4699-be85-ce4f172eeb27"}
