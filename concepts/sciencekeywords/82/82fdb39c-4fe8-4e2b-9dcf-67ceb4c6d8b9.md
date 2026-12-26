@@ -22,3 +22,15 @@ text = "Tourism Sector"
 ## Definition
 
 The business or industry of providing information, accommodations, transportation, and other services to tourists.​​  Climate and weather are important factors in tourist destination choice, and the tourist sector is susceptible to extreme weather.
+
+## Audit Notes
+
+Approved GCMD v25.5 audit findings (1 issue(s), 2 independent reviewers each):
+
+### science-0893 (`medium` / `unicode` / `definition`)
+
+- **Current (`definition`):** `The business or industry of providing information, accommodations, transportation, and other services to tourists.\u200B\u200B  Climate and weather are important factors in tourist destination choice, and the tourist sector is susceptible to extreme weather.`
+- **Proposed (`definition`):** `The business or industry of providing information, accommodations, transportation, and other services to tourists. Climate and weather are important factors in tourist destination choice, and the tourist sector is susceptible to extreme weather.`
+- **Explanation:** Cleaned definition (unicode, whitespace): normalized spacing/punctuation/typos/markup without changing scientific meaning.
+- **Sources:** primary: [Unicode 18.0.0](http://www.unicode.org/versions/Unicode18.0.0/); wikipedia: [Unicode](https://en.wikipedia.org/wiki/Unicode); wiktionary: `not_applicable`
+- **Reviews:** `mdfm-rev-a1` (approved): Verified parse_mdfm verbatim ground truth and independent primary/Wikipedia/Wiktionary sources. | `mdfm-rev-a2` (approved): Verified unicode fix on definition and confirmed sources.

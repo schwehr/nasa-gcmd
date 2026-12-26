@@ -18,3 +18,15 @@ has_definition = true
 ## Definition
 
 Drought severity is a relative term that broadly refers to how intense a drought is considered to be. Drought severity can be measured through any number of physical indicators, such as rainfall or streamflow, but it can also be assessed through impacts to other interdependent systems given that drought affects water supply,agriculture, wildfire, and more. Drought frequency, duration, and severity are often used together as a means to describe and evaluate drought conditions in a given area (i.e., how often an area is affected bydrought, how long is it affected, and how severely it is affected).
+
+## Audit Notes
+
+Approved GCMD v25.5 audit findings (1 issue(s), 2 independent reviewers each):
+
+### science-1497 (`low` / `punctuation` / `definition`)
+
+- **Current (`definition`):** `Drought severity is a relative term that broadly refers to how intense a drought is considered to be. Drought severity can be measured through any number of physical indicators, such as rainfall or streamflow, but it can also be assessed through impacts to other interdependent systems given that drought affects water supply,agriculture, wildfire, and more. Drought frequency, duration, and severity are often used together as a means to describe and evaluate drought conditions in a given area (i.e., how often an area is affected bydrought, how long is it affected, and how severely it is affected).`
+- **Proposed (`definition`):** `Drought severity is a relative term that broadly refers to how intense a drought is considered to be. Drought severity can be measured through any number of physical indicators, such as rainfall or streamflow, but it can also be assessed through impacts to other interdependent systems given that drought affects water supply, agriculture, wildfire, and more. Drought frequency, duration, and severity are often used together as a means to describe and evaluate drought conditions in a given area (i.e., how often an area is affected by drought, how long is it affected, and how severely it is affected).`
+- **Explanation:** Cleaned definition (punctuation, whitespace): normalized spacing/punctuation/typos/markup without changing scientific meaning.
+- **Sources:** primary: [www.govinfo.gov](https://www.govinfo.gov/content/pkg/GPO-STYLEMANUAL-2016/pdf/GPO-STYLEMANUAL-2016.pdf); wikipedia: [Global Change Master Directory](https://en.wikipedia.org/wiki/Global_Change_Master_Directory); wiktionary: `not_applicable`
+- **Reviews:** `mdfm-rev-a1` (approved): Verified parse_mdfm verbatim ground truth and independent primary/Wikipedia/Wiktionary sources. | `mdfm-rev-a2` (approved): Verified punctuation fix on definition and confirmed sources.

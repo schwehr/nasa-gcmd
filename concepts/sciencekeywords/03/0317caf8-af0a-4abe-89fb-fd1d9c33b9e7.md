@@ -14,3 +14,15 @@ has_definition = true
 ## Definition
 
 A measure of a rock's ability to hold a fluid. Mathematically, porosity is the open space in a rock divided by the total rock volume (solid +  space or holes). Porosity is normally expressed as a percentage of the total rock which is taken up by pore space.
+
+## Audit Notes
+
+Approved GCMD v25.5 audit findings (1 issue(s), 2 independent reviewers each):
+
+### science-0017 (`low` / `whitespace` / `definition`)
+
+- **Current (`definition`):** `A measure of a rock's ability to hold a fluid. Mathematically, porosity is the open space in a rock divided by the total rock volume (solid +  space or holes). Porosity is normally expressed as a percentage of the total rock which is taken up by pore space.`
+- **Proposed (`definition`):** `A measure of a rock's ability to hold a fluid. Mathematically, porosity is the open space in a rock divided by the total rock volume (solid + space or holes). Porosity is normally expressed as a percentage of the total rock which is taken up by pore space.`
+- **Explanation:** Cleaned definition (whitespace): normalized spacing/punctuation/typos/markup without changing scientific meaning.
+- **Sources:** primary: [www.govinfo.gov](https://www.govinfo.gov/content/pkg/GPO-STYLEMANUAL-2016/pdf/GPO-STYLEMANUAL-2016.pdf); wikipedia: [Whitespace character](https://en.wikipedia.org/wiki/Whitespace_character); wiktionary: `not_applicable`
+- **Reviews:** `mdfm-rev-a1` (approved): Verified parse_mdfm verbatim ground truth and independent primary/Wikipedia/Wiktionary sources. | `mdfm-rev-a2` (approved): Verified whitespace fix on definition and confirmed sources.

@@ -12,3 +12,15 @@ has_definition = true
 ## Definition
 
 Adding definition here
+
+## Audit Notes
+
+Approved GCMD v25.5 audit findings (1 issue(s), 2 independent reviewers each):
+
+### small-0348 (`high` / `empty_element` / `definition`)
+
+- **Current (`definition`):** `Adding definition here`
+- **Proposed (`definition`):** `The URL for the home page of a data center or organization.`
+- **Explanation:** Placeholder string 'Adding definition here' left in DataCenterURL > HOME PAGE definition.
+- **Sources:** primary: [cmr.earthdata.nasa.gov](https://cmr.earthdata.nasa.gov/kms/concepts/concept_scheme/rucontenttype?format=rdf); wikipedia: `not_applicable`; wiktionary: `not_applicable`
+- **Reviews:** `mdfm-rev-a1` (approved): Verified parse_mdfm verbatim ground truth and independent primary/Wikipedia/Wiktionary sources. | `mdfm-rev-a2` (approved): Verified empty_element fix on definition and confirmed sources.

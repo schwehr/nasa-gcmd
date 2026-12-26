@@ -34,3 +34,15 @@ category = "primary"
 ## Definition
 
 JPSS-3 is the fourth spacecraft within NOAA's next generation of polar-orbiting satellites. It is scheduled to launch in 2026. Benefiting from on the success of previous JPSS spacecrafts, JPSS-3 contains five similar instruments: (1) VIIRS, (2) CrIS, (3) ATMS, (4) OMPS-N, and (5) RBI.More Information: https://www.jpss.noaa.gov
+
+## Audit Notes
+
+Approved GCMD v25.5 audit findings (1 issue(s), 2 independent reviewers each):
+
+### platforms-0168 (`low` / `punctuation` / `definition`)
+
+- **Current (`definition`):** `JPSS-3 is the fourth spacecraft within NOAA's next generation of polar-orbiting satellites. It is scheduled to launch in 2026. Benefiting from on the success of previous JPSS spacecrafts, JPSS-3 contains five similar instruments: (1) VIIRS, (2) CrIS, (3) ATMS, (4) OMPS-N, and (5) RBI.More Information: https://www.jpss.noaa.gov`
+- **Proposed (`definition`):** `JPSS-3 is the fourth spacecraft within NOAA's next generation of polar-orbiting satellites. It is scheduled to launch in 2026. Benefiting from on the success of previous JPSS spacecrafts, JPSS-3 contains five similar instruments: (1) VIIRS, (2) CrIS, (3) ATMS, (4) OMPS-N, and (5) RBI. More Information: https://www.jpss.noaa.gov`
+- **Explanation:** Definition for JPSS-3: inserted missing space after sentence period.
+- **Sources:** primary: [cmr.earthdata.nasa.gov](https://cmr.earthdata.nasa.gov/kms/concept/2ab4ba32-0bb3-4e4e-bac6-1ff4a3baf0df); wikipedia: `not_found`; wiktionary: [punctuation - Wiktionary](https://en.wiktionary.org/wiki/punctuation)
+- **Reviews:** `mdfm-rev-a1` (approved): Verified definition ground truth in concepts/platforms/2a/2ab4ba32-0bb3-4e4e-bac6-1ff4a3baf0df.md and confirmed primary/Wikipedia/Wiktionary sources support the punctuation fix. | `mdfm-rev-a2` (approved): Verified punctuation fix on definition and confirmed sources.

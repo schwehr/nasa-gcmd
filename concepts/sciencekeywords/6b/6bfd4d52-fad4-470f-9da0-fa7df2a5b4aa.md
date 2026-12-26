@@ -14,3 +14,15 @@ has_definition = true
 ## Definition
 
 Ice Types is a general term applied to sea, river, and lake ice todescribe attributes such as age, stage of development or growth, orsurface feature.
+
+## Audit Notes
+
+Approved GCMD v25.5 audit findings (1 issue(s), 2 independent reviewers each):
+
+### science-0745 (`low` / `whitespace` / `definition`)
+
+- **Current (`definition`):** `Ice Types is a general term applied to sea, river, and lake ice todescribe attributes such as age, stage of development or growth, orsurface feature.`
+- **Proposed (`definition`):** `Ice Types is a general term applied to sea, river, and lake ice to describe attributes such as age, stage of development or growth, or surface feature.`
+- **Explanation:** Cleaned definition (whitespace): normalized spacing/punctuation/typos/markup without changing scientific meaning.
+- **Sources:** primary: [www.govinfo.gov](https://www.govinfo.gov/content/pkg/GPO-STYLEMANUAL-2016/pdf/GPO-STYLEMANUAL-2016.pdf); wikipedia: [Whitespace character](https://en.wikipedia.org/wiki/Whitespace_character); wiktionary: `not_applicable`
+- **Reviews:** `mdfm-rev-a1` (approved): Verified parse_mdfm verbatim ground truth and independent primary/Wikipedia/Wiktionary sources. | `mdfm-rev-a2` (approved): Verified whitespace fix on definition and confirmed sources.

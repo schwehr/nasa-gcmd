@@ -14,3 +14,15 @@ has_definition = true
 ## Definition
 
 The Barremian is an age in the geologic timescale (or a chronostratigraphic stage) between 129.4 ± 1.5 Ma (million years ago) and 125.0 ± 1.0 Ma). It is a subdivision of the Early Cretaceous epoch (or Lower Cretaceous series). It is preceded by the Hauterivian and followed by the Aptian stage.
+
+## Audit Notes
+
+Approved GCMD v25.5 audit findings (1 issue(s), 2 independent reviewers each):
+
+### small-0190 (`medium` / `punctuation` / `definition`)
+
+- **Current (`definition`):** `The Barremian is an age in the geologic timescale (or a chronostratigraphic stage) between 129.4 ± 1.5 Ma (million years ago) and 125.0 ± 1.0 Ma). It is a subdivision of the Early Cretaceous epoch (or Lower Cretaceous series). It is preceded by the Hauterivian and followed by the Aptian stage.`
+- **Proposed (`definition`):** `The Barremian is an age in the geologic timescale (or a chronostratigraphic stage) between 129.4 ± 1.5 Ma (million years ago) and 125.0 ± 1.0 Ma. It is a subdivision of the Early Cretaceous epoch (or Lower Cretaceous series). It is preceded by the Hauterivian and followed by the Aptian stage.`
+- **Explanation:** Stray unmatched ')' in '125.0 ± 1.0 Ma).' in BARREMIAN definition.
+- **Sources:** primary: [https://stratigraphy.org/chart](https://stratigraphy.org/chart); wikipedia: [Barremian](https://en.wikipedia.org/wiki/Barremian); wiktionary: [punctuation - Wiktionary](https://en.wiktionary.org/wiki/punctuation)
+- **Reviews:** `mdfm-rev-a1` (approved): Verified parse_mdfm verbatim ground truth and independent primary/Wikipedia/Wiktionary sources. | `mdfm-rev-a2` (approved): Verified punctuation fix on definition and confirmed sources.

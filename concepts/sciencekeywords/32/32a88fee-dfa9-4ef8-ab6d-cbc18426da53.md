@@ -14,3 +14,15 @@ has_definition = true
 ## Definition
 
 Flow of  Water Vapor across an area per unit time, for 'water vapor flux' units of kg/m^2/s
+
+## Audit Notes
+
+Approved GCMD v25.5 audit findings (1 issue(s), 2 independent reviewers each):
+
+### science-0343 (`low` / `whitespace` / `definition`)
+
+- **Current (`definition`):** `Flow of  Water Vapor across an area per unit time, for 'water vapor flux' units of kg/m^2/s`
+- **Proposed (`definition`):** `Flow of Water Vapor across an area per unit time, for 'water vapor flux' units of kg/m^2/s`
+- **Explanation:** Cleaned definition (whitespace): normalized spacing/punctuation/typos/markup without changing scientific meaning.
+- **Sources:** primary: [www.govinfo.gov](https://www.govinfo.gov/content/pkg/GPO-STYLEMANUAL-2016/pdf/GPO-STYLEMANUAL-2016.pdf); wikipedia: [Whitespace character](https://en.wikipedia.org/wiki/Whitespace_character); wiktionary: `not_applicable`
+- **Reviews:** `mdfm-rev-a1` (approved): Verified parse_mdfm verbatim ground truth and independent primary/Wikipedia/Wiktionary sources. | `mdfm-rev-a2` (approved): Verified whitespace fix on definition and confirmed sources.

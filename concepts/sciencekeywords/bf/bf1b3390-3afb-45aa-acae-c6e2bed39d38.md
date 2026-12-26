@@ -13,3 +13,15 @@ has_definition = true
 ## Definition
 
 Rate of release of ammonia (NH3) into the atmosphere in space and time, and changes in import/export balances.  Major global sources are excreta from domestic animals, fertilizers, oceans, biomass burning, and crops. 
+
+## Audit Notes
+
+Approved GCMD v25.5 audit findings (1 issue(s), 2 independent reviewers each):
+
+### science-1367 (`low` / `whitespace` / `definition`)
+
+- **Current (`definition`):** `Rate of release of ammonia (NH3) into the atmosphere in space and time, and changes in import/export balances.  Major global sources are excreta from domestic animals, fertilizers, oceans, biomass burning, and crops. `
+- **Proposed (`definition`):** `Rate of release of ammonia (NH3) into the atmosphere in space and time, and changes in import/export balances. Major global sources are excreta from domestic animals, fertilizers, oceans, biomass burning, and crops.`
+- **Explanation:** Cleaned definition (whitespace): normalized spacing/punctuation/typos/markup without changing scientific meaning.
+- **Sources:** primary: [www.govinfo.gov](https://www.govinfo.gov/content/pkg/GPO-STYLEMANUAL-2016/pdf/GPO-STYLEMANUAL-2016.pdf); wikipedia: [Whitespace character](https://en.wikipedia.org/wiki/Whitespace_character); wiktionary: `not_applicable`
+- **Reviews:** `mdfm-rev-a1` (approved): Verified parse_mdfm verbatim ground truth and independent primary/Wikipedia/Wiktionary sources. | `mdfm-rev-a2` (approved): Verified whitespace fix on definition and confirmed sources.
