@@ -138,9 +138,6 @@ def can_use_text_block(value: str) -> bool:
       continue
     if code < 0x20 or 0x7F <= code <= 0x9F or ch in "\u2028\u2029\u200b":
       return False
-  for ln in value.split("\n"):
-    if ln != "" and ln.strip() == "":
-      return False
   return True
 
 
