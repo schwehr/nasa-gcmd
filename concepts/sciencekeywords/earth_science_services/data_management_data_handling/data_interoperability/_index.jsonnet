@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "DATA INTEROPERABILITY",
   reference: "IEEE Standard Computer Dictionary",
-  definition: "Interoperability is the ability of two or more systems or components to exchange information and to use the information that has been exchanged.",
+  definition: |||-
+    Interoperability is the ability of two or more systems or components to exchange information and
+    to use the information that has been exchanged.
+  |||,
   broader: ["02d92216-70c6-437c-8c15-2b76f2132921"],
 })

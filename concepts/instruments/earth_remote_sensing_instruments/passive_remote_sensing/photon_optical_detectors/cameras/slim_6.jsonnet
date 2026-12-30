@@ -7,7 +7,12 @@ gcmd.concept({
   pref_label: "SLIM-6",
   modified: "2019-07-24 12:38:21.0",
   reference: "https://earth.esa.int/web/guest/missions/3rd-party-missions/current-missions/dmc-1",
-  definition: "SLIM-6 (Surrey Linear Imager Multispectral 6 channels): 32-metre resolution imager in 3 spectral bands (NIR, red, green) with an extremely wide imaging swath of 600 km.GPS Reflectometry Experiment: to demonstrate GPS reflectometry measurements from the sea surface.Water resistojet: experimental ultra low-cost micropropulsion system",
+  definition: |||-
+    SLIM-6 (Surrey Linear Imager Multispectral 6 channels): 32-metre resolution imager in 3 spectral
+    bands (NIR, red, green) with an extremely wide imaging swath of 600 km.GPS Reflectometry
+    Experiment: to demonstrate GPS reflectometry measurements from the sea surface.Water resistojet:
+    experimental ultra low-cost micropropulsion system
+  |||,
   broader: ["d322ae9d-bde0-448f-948d-777aef096eb6"],
   is_on_platform: [
     "03afbb23-76cc-4241-b5a3-853367f8461f",

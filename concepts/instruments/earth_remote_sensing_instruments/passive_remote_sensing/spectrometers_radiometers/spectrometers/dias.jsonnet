@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2022-04-18",
   modified: "2022-04-18 13:24:43.0",
   reference: "https://espoarchive.nasa.gov/instrument/DIAS",
-  definition: "A solar tracking Direct beam Irradiance Airborne Spectrometer (DIAS) is used for calculation of line of sight ozone and wavelength dependent aerosol optical depths.",
+  definition: |||-
+    A solar tracking Direct beam Irradiance Airborne Spectrometer (DIAS) is used for calculation of
+    line of sight ozone and wavelength dependent aerosol optical depths.
+  |||,
   broader: ["055a79c7-61db-4250-abad-f1e09909f14c"],
   alt_labels: [
     {

@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "CLIMATE MITIGATION",
   created: "2019-09-11",
   reference: "Adapted from the USGCRP Glossary (https://www.globalchange.gov/climate-change/glossary)",
-  definition: "Measures to reduce the amount and speed of future climate change by reducing emissions of heat-trapping gases or removing carbon dioxide from the atmosphere.",
+  definition: |||-
+    Measures to reduce the amount and speed of future climate change by reducing emissions of
+    heat-trapping gases or removing carbon dioxide from the atmosphere.
+  |||,
   broader: ["f69374fe-eda2-4223-b130-096220251235"],
   alt_labels: [
     {

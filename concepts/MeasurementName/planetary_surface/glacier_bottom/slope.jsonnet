@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2019-10-29",
   modified: "2020-12-21 13:32:40.0",
   reference: "http://purl.obolibrary.org/obo/ENVO_00002000",
-  definition: "A solid astronomical body part which is part of the planetary surface between the peak of an elevation or the bottom of a depression and relatively flat surrounding land.",
+  definition: |||-
+    A solid astronomical body part which is part of the planetary surface between the peak of an
+    elevation or the bottom of a depression and relatively flat surrounding land.
+  |||,
   broader: ["b5647175-f5ef-41d7-ac25-9b7a12878bde"],
 })

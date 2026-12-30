@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "Biopsy",
   created: "2021-12-09",
   reference: "NOAA",
-  definition: "Removal of tissue, cells, or fluid from the body for pathology, toxicology, genetics, genomics, stable isotope, endocrine and/or other analysis and tests.",
+  definition: |||-
+    Removal of tissue, cells, or fluid from the body for pathology, toxicology, genetics, genomics,
+    stable isotope, endocrine and/or other analysis and tests.
+  |||,
   broader: ["06668666-32cc-4792-b1dc-26f333b85b52"],
 })

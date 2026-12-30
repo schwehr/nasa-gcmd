@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2021-05-12",
   modified: "2021-05-12 15:58:25.0",
   reference: "Adapted from the American Meteorological Society Glossary of Meteorology. http://amsglossary.allenpress.com/",
-  definition: "Downward portion of longwave radiation. Longwave radiation is typically terrestrial in origin and has wavelengths longer than 4 microns.",
+  definition: |||-
+    Downward portion of longwave radiation. Longwave radiation is typically terrestrial in origin
+    and has wavelengths longer than 4 microns.
+  |||,
   broader: ["68323795-3614-462f-8259-bd5293620799"],
 })

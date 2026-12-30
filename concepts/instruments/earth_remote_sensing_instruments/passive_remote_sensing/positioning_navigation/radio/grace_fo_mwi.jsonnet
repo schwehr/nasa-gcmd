@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2021-06-22",
   modified: "2021-06-22 13:36:48.0",
   reference: "ESA",
-  definition: "GRACE-FO Microwave Instrument (MWI) consists of a GNSS receiver and a K-band ranging (KBR) assembly.",
+  definition: |||-
+    GRACE-FO Microwave Instrument (MWI) consists of a GNSS receiver and a K-band ranging (KBR)
+    assembly.
+  |||,
   broader: ["7561d126-2baf-4583-a6cc-f8159ebf8e94"],
   is_on_platform: ["f75e34e2-ebe7-4a6c-8bf6-da596a36b632"],
   alt_labels: [

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2016-06-13",
   modified: "2016-06-13 12:11:10.0",
   reference: "Alaback, P.B. 1991. Comparative Ecology of temperature rainforests of the Americas along analogous climatic gradients",
-  definition: "Pertaining to forests in temperate latitudes characterized by high annual precipitation over 140 cm and infrequent fire.",
+  definition: |||-
+    Pertaining to forests in temperate latitudes characterized by high annual precipitation over 140
+    cm and infrequent fire.
+  |||,
   broader: ["46e4aaa4-349c-4049-a910-035391360010"],
 })

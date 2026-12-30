@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2024-12-03",
   modified: "2024-12-03 10:24:36.0",
   reference: "https://www.c2es.org/content/climate-resilience-overview/",
-  definition: "The ability of a natural or human system to absorb and recover from climate-induced impacts.",
+  definition: |||-
+    The ability of a natural or human system to absorb and recover from climate-induced impacts.
+  |||,
   broader: ["f69374fe-eda2-4223-b130-096220251235"],
 })

@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2016-06-28",
   modified: "2016-06-28 13:53:54.0",
   reference: "Thompson, Vescio, NOAA Storm Prediction Center, Norman, OK",
-  definition: "Destruction Potential Index (DPI), is a measure of the potential for damage and casualties with a particular outbreak.",
+  definition: |||-
+    Destruction Potential Index (DPI), is a measure of the potential for damage and casualties with
+    a particular outbreak.
+  |||,
   broader: ["a200e677-384a-42d6-8519-1c7735f0adb9"],
   alt_labels: [
     {

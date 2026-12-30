@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2016-07-19",
   modified: "2024-10-22 10:15:12.0",
   reference: "Source: NOAA JPSS, https://www.jpss.noaa.gov/mission_and_instruments.html",
-  definition: "JPSS-4, scheduled to launch in 2031, is the fifth spacecraft within NOAA's next generation of polar-orbiting satellites. Similar to previous JPSS spacecrafts missions, JPSS-4 will host five instruments: (1) VIIRS, (2) CrIS, (3) ATMS, (4) OMPS-N, and (5) RBI.More Information: https://www.jpss.noaa.gov",
+  definition: |||-
+    JPSS-4, scheduled to launch in 2031, is the fifth spacecraft within NOAA's next generation of
+    polar-orbiting satellites. Similar to previous JPSS spacecrafts missions, JPSS-4 will host five
+    instruments: (1) VIIRS, (2) CrIS, (3) ATMS, (4) OMPS-N, and (5) RBI.More Information:
+    https://www.jpss.noaa.gov
+  |||,
   broader: ["5c2364ca-c01a-4f69-8808-282c3854b2f6"],
   related: [
     "043dc242-1014-4e9a-91ee-c472b791b026",

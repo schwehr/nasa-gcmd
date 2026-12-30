@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "CLOUD EMISSIVITY",
   reference: "Glossary of Weather and Climate, American Meteorological Society, 1996.",
-  definition: "The (dimensionless) ratio of the radiant energy emittance of asubstance (clouds) to the ideal emittance of an ideal (blackbody) radiatorat that same temperature.",
+  definition: |||-
+    The (dimensionless) ratio of the radiant energy emittance of asubstance (clouds) to the ideal
+    emittance of an ideal (blackbody) radiatorat that same temperature.
+  |||,
   broader: ["3487d350-a5a5-43d9-a60d-c1407dd2f0ce"],
 })

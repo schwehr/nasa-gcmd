@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "DMSP 5D-2/F15",
   modified: "2024-11-19 08:47:17.0",
   reference: "https://space.oscar.wmo.int/satellites/view/dmsp_f15",
-  definition: "One of a series of meteorological satellites developed and operated by the Air Force under the Defense Meteorological Satellite Program (DMSP). The primary mission was cloud imagery and MW imaging and temperature/humidity sounding.",
+  definition: |||-
+    One of a series of meteorological satellites developed and operated by the Air Force under the
+    Defense Meteorological Satellite Program (DMSP). The primary mission was cloud imagery and MW
+    imaging and temperature/humidity sounding.
+  |||,
   broader: ["1cf8cbcd-c1be-4c78-9272-b62adad59aa1"],
   has_instrument: [
     "2c28b055-3ee0-4f63-8567-9bbef6655564",

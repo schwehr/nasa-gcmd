@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2024-10-23 15:26:04.0",
   reference: "Bradley, R.S. 1999. Paleoclimatology: Reconstructing Climates of the Quaternary, 2nd edition. Harcourt Academic Press.",
-  definition: "Pertaining to the measurement of isotopic (excluding oxygen) signatures in ocean/lake sediments to determine past climatic conditions, and apply those findings to the Earth's climate at the time period in question. Carbon isotope analysis is very important in extracting paleoclimatic signatures from corals and from benthic forams.",
+  definition: |||-
+    Pertaining to the measurement of isotopic (excluding oxygen) signatures in ocean/lake sediments
+    to determine past climatic conditions, and apply those findings to the Earth's climate at the
+    time period in question. Carbon isotope analysis is very important in extracting paleoclimatic
+    signatures from corals and from benthic forams.
+  |||,
   broader: ["5237fae3-c98e-4d4a-9013-d7c824b3862b"],
   related: [
     "096f466a-a86a-42ac-93f7-05a799910817",

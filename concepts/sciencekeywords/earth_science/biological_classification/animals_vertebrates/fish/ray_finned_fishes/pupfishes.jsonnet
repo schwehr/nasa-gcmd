@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "PUPFISHES",
   modified: "2017-03-15 09:41:17.0",
   reference: "biologicaldiversity.org",
-  definition: "Phylum Chordata. Class Actinopterygii. Order Cyprinodontiformes. Pupfish are ray-finned fish similar to minnows but distinguished by small mouths with teeth and typically found in extreme aquatic habitats.",
+  definition: |||-
+    Phylum Chordata. Class Actinopterygii. Order Cyprinodontiformes. Pupfish are ray-finned fish
+    similar to minnows but distinguished by small mouths with teeth and typically found in extreme
+    aquatic habitats.
+  |||,
   broader: ["c69cde73-7bd9-489b-a20b-bd23cfb82d92"],
 })

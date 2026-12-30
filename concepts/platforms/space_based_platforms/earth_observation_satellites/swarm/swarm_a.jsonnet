@@ -8,7 +8,15 @@ gcmd.concept({
   created: "2018-06-13",
   modified: "2020-07-15 12:28:03.0",
   reference: "https://earth.esa.int/web/guest/missions/esa-operational-eo-missions/swarm",
-  definition: "Swarm is the fifth Earth Explorer mission approved in ESA's Living Planet Programme, and was successfully launched on 22 November 2013.As part of the Third Party Missions programme, the e-POP instrument of the Canadian Space Agency's CASSIOPE mission joined the constellation in February 2018.The research objectives of the Swarm mission is to provide the best-ever survey of the geomagnetic field and its temporal evolution as well as the electric field in the atmosphere using a constellation of 3 identical satellites carrying sophisticated magnetometers and electric field instruments.",
+  definition: |||-
+    Swarm is the fifth Earth Explorer mission approved in ESA's Living Planet Programme, and was
+    successfully launched on 22 November 2013.As part of the Third Party Missions programme, the
+    e-POP instrument of the Canadian Space Agency's CASSIOPE mission joined the constellation in
+    February 2018.The research objectives of the Swarm mission is to provide the best-ever survey of
+    the geomagnetic field and its temporal evolution as well as the electric field in the atmosphere
+    using a constellation of 3 identical satellites carrying sophisticated magnetometers and
+    electric field instruments.
+  |||,
   broader: ["1d6d5f82-acd5-4bd2-9324-12884718b353"],
   has_instrument: [
     "03d748ff-7398-4ea8-87e7-38d0ef3e6167",

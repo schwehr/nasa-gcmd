@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "DATA ACCESS/RETRIEVAL",
   reference: "Adapted from Webopedia: http://www.pcwebopedia.com/",
-  definition: "Services that provide online capabilities for searching (typically through a user-friendly web-based search engine) to locate and retrieve (directdownloading or ordering) scientific data sets from databases orarchives.",
+  definition: |||-
+    Services that provide online capabilities for searching (typically through a user-friendly
+    web-based search engine) to locate and retrieve (directdownloading or ordering) scientific data
+    sets from databases orarchives.
+  |||,
   broader: ["02d92216-70c6-437c-8c15-2b76f2132921"],
 })

@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "PERMAFROST",
   modified: "2024-09-26 15:04:36.0",
   reference: "American Meteorological Society Glossary of Meteorology",
-  definition: "A layer of soil or bedrock at a variable depth beneath the surface of the earth in which the temperature has been below freezing continuously from a few to several thousands of years.",
+  definition: |||-
+    A layer of soil or bedrock at a variable depth beneath the surface of the earth in which the
+    temperature has been below freezing continuously from a few to several thousands of years.
+  |||,
   broader: ["3526afb8-0dc9-43c7-8ad4-f34f250a1e91"],
   related: ["fb3ce3be-d830-407f-bd7c-58d66c24b6be"],
 })

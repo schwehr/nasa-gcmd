@@ -7,6 +7,12 @@ gcmd.concept({
   pref_label: "SKIN TEMPERATURE",
   modified: "2013-08-23 10:25:54.0",
   reference: "Department of Oceanography, Texas A & M University",
-  definition: "Refers to the effective radiating temperature of the soil plus canopy surface. It is inferred from satellites in the 8-12 um window region. In climate models, it is the temperature used to determine upward thermal emission. The skin temperature usually shows a larger diurnal variation than the surface air temperature, a factor that needs to be considered when evaluating data/model comparisons.",
+  definition: |||-
+    Refers to the effective radiating temperature of the soil plus canopy surface. It is inferred
+    from satellites in the 8-12 um window region. In climate models, it is the temperature used to
+    determine upward thermal emission. The skin temperature usually shows a larger diurnal variation
+    than the surface air temperature, a factor that needs to be considered when evaluating
+    data/model comparisons.
+  |||,
   broader: ["a228b67f-0791-470b-a4ca-71b8da279332"],
 })

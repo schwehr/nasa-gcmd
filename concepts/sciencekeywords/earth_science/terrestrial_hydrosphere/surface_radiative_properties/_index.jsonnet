@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "SURFACE RADIATIVE PROPERTIES",
   modified: "2025-08-15T13:35:01.705Z",
   reference: "https://www.earthdata.nasa.gov/topics/land-surface/surface-radiative-properties",
-  definition: "Any measurement involving the scattering, absorption, or reflection of electromagnetic radiation at the land surface.",
+  definition: |||-
+    Any measurement involving the scattering, absorption, or reflection of electromagnetic radiation
+    at the land surface.
+  |||,
   broader: ["885735f3-121e-4ca0-ac8b-f37dbc972f03"],
 })

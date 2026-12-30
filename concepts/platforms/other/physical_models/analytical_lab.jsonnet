@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2019-03-01",
   modified: "2022-03-11 14:35:19.0",
   reference: "https://www.abdn.ac.uk/geosciences/departments/geology/geochemistry-535.php",
-  definition: "A laboratory that is used for organic geochemistry, geochemistry and petrology. It includes analytical equipment as well as space set aside for preparative work.",
+  definition: |||-
+    A laboratory that is used for organic geochemistry, geochemistry and petrology. It includes
+    analytical equipment as well as space set aside for preparative work.
+  |||,
   broader: ["c85170ef-cf60-470e-b9d0-f22c138911fd"],
   alt_labels: [
     {

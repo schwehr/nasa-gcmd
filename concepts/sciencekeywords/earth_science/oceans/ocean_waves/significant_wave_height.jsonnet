@@ -6,6 +6,8 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SIGNIFICANT WAVE HEIGHT",
   reference: "Open University. 1989. Waves, Tides and Shallow-Water Processes. Pergamon Press. p. 13.",
-  definition: "The average height of the highest one-third of all waves occurring ina particular time period.",
+  definition: |||-
+    The average height of the highest one-third of all waves occurring ina particular time period.
+  |||,
   broader: ["a04804d5-1064-48fd-a7a7-8da8e10399e1"],
 })

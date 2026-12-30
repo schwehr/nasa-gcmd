@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2016-03-31",
   modified: "2016-03-31 10:13:06.0",
   reference: "http://water.usgs.gov/edu/streamflow2.html",
-  definition: "The volume of water flow, including any suspended solids which is transported through a given cross-sectional area.",
+  definition: |||-
+    The volume of water flow, including any suspended solids which is transported through a given
+    cross-sectional area.
+  |||,
   broader: ["0976b778-91be-40e7-9ed7-ebbf214bb818"],
 })

@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "platforms",
   pref_label: "OBSERVATORIES",
   modified: "2022-02-08 13:00:31.0",
-  definition: "Observatories: Buildings or places designed and equipped for making observations of astronomical, meteorological, or other natural phenomena.",
+  definition: |||-
+    Observatories: Buildings or places designed and equipped for making observations of
+    astronomical, meteorological, or other natural phenomena.
+  |||,
   broader: ["0ec10fd9-492c-498a-b6d8-e2840cc3643b"],
 })

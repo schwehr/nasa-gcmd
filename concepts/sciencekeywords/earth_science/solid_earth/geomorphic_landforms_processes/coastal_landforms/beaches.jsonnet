@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2024-10-29 08:28:34.0",
   reference: "PhysicalGeography.net",
-  definition: "Geological landform along the shoreline of an ocean, sea or lake. It usually consists of loose particles which are often composed of rock, such as sand, gravel, shingle, pebbles, waves or cobblestones.",
+  definition: |||-
+    Geological landform along the shoreline of an ocean, sea or lake. It usually consists of loose
+    particles which are often composed of rock, such as sand, gravel, shingle, pebbles, waves or
+    cobblestones.
+  |||,
   broader: ["c58320e6-3f1d-4c36-9bee-6bad73404c21"],
   related: [
     "4ba798ce-ad0b-4809-94fa-ec1b8e294252",

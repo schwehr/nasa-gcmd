@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "JELLYFISHES",
   reference: "Burn, David M. Animal World. 1980.  Octopus Books Ltd.  London.",
-  definition: "Jellyfish are acoelomate with a body wall divided into two layers andseparated by a jelly-like mesoglea.  They are primarily radiallysymmetrical with no anus and a mouth usually surrounded by tentaclesbearing stinging nematocysts.  Jellyfish are free swimming.",
+  definition: |||-
+    Jellyfish are acoelomate with a body wall divided into two layers andseparated by a jelly-like
+    mesoglea.  They are primarily radiallysymmetrical with no anus and a mouth usually surrounded by
+    tentaclesbearing stinging nematocysts.  Jellyfish are free swimming.
+  |||,
   broader: ["b6164a29-8e14-4861-a30c-fefce375e284"],
 })

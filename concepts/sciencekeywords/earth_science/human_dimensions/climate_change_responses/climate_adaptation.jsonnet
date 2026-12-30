@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "CLIMATE ADAPTATION",
   created: "2019-09-11",
   reference: "Adapted from the USGCRP Glossary (https://www.globalchange.gov/climate-change/glossary)",
-  definition: "Adjustment in natural or human systems to a new or changing environment that exploits beneficial opportunities or moderates negative effects of a changing climate.",
+  definition: |||-
+    Adjustment in natural or human systems to a new or changing environment that exploits beneficial
+    opportunities or moderates negative effects of a changing climate.
+  |||,
   broader: ["f69374fe-eda2-4223-b130-096220251235"],
   alt_labels: [
     {

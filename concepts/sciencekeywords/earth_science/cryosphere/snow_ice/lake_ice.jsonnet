@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "LAKE ICE",
   modified: "2024-10-03 08:26:05.0",
-  definition: "Pertaining to the measurement, and analysis to ice formation on inlandbodies of salt or fresh water.",
+  definition: |||-
+    Pertaining to the measurement, and analysis to ice formation on inlandbodies of salt or fresh
+    water.
+  |||,
   broader: ["aa35a52f-e3d9-41bd-abd2-ec7e1a8101d1"],
   related: ["a99c2917-8f91-4ec8-ad4f-7ee6200ab35d"],
 })

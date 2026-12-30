@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "CLOUD BOUNDARIES",
   modified: "2026-02-18T17:42:23.898Z",
   reference: "https://www.e-education.psu.edu/meteo300/node/711#:~:",
-  definition: "Transition zones between clouds and the surrounding air, primarily marked by sharp changes in moisture, temperature, and turbulence.",
+  definition: |||-
+    Transition zones between clouds and the surrounding air, primarily marked by sharp changes in
+    moisture, temperature, and turbulence.
+  |||,
   broader: ["c9e429cb-eff0-4dd3-9eca-527e0081f65c"],
 })

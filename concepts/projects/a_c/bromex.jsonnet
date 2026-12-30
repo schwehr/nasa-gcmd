@@ -8,7 +8,13 @@ gcmd.concept({
   created: "2018-08-20",
   modified: "2018-08-20 14:27:35.0",
   reference: "https://airbornescience.jpl.nasa.gov/campaign/bromex",
-  definition: "The objective of this interdisciplinary research, anchored by the BRomine, Ozone, and Mercury EXperiment (BROMEX) field study, is to investigate impacts of Arctic sea ice reduction on bromine, ozone, and mercury chemical processes, transport, and distribution, from sea ice surfaces and near leads on the Arctic Ocean, and atmospheric transport of these chemicals to high mountains on land.",
+  definition: |||-
+    The objective of this interdisciplinary research, anchored by the BRomine, Ozone, and Mercury
+    EXperiment (BROMEX) field study, is to investigate impacts of Arctic sea ice reduction on
+    bromine, ozone, and mercury chemical processes, transport, and distribution, from sea ice
+    surfaces and near leads on the Arctic Ocean, and atmospheric transport of these chemicals to
+    high mountains on land.
+  |||,
   broader: ["0c89f3f4-7ab1-43ce-89ee-795d35f0e30a"],
   alt_labels: [
     {

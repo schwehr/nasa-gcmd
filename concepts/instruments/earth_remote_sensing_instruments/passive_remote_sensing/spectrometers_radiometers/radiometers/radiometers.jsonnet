@@ -5,7 +5,10 @@ gcmd.concept({
   uuid: "184150ce-100e-485b-87db-839615af3d1a",
   scheme: "instruments",
   pref_label: "RADIOMETERS",
-  definition: "RADIOMETERS are meters used to detect and measure radiant energythat can be either electromagnetic or acoustic; measuresradiated electromagnetic power.",
+  definition: |||-
+    RADIOMETERS are meters used to detect and measure radiant energythat can be either
+    electromagnetic or acoustic; measuresradiated electromagnetic power.
+  |||,
   broader: ["5b753e40-b3f1-426a-8d92-ffee1d675468"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

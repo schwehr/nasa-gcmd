@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "AGF",
   created: "2020-06-17",
   modified: "2022-08-08 14:45:55.0",
-  definition: "AGF files (Atlas Geo Files) are Atlas GIS native binary geodataset files. These store information about the spatial data.",
+  definition: |||-
+    AGF files (Atlas Geo Files) are Atlas GIS native binary geodataset files. These store
+    information about the spatial data.
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
   alt_labels: [
     {

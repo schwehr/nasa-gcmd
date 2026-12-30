@@ -6,6 +6,11 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "CURRICULUM SUPPORT",
   reference: "U.S. Department of Education",
-  definition: "Curriculum Support Services are defined as Education/Outreach Services that are designed to supplement primary Earth Science and/or Global Environmental Change teaching methods and materials. These materials will either reinforceunderstanding of a previously introduced concept or will introduce a new concept not covered by primary materials.",
+  definition: |||-
+    Curriculum Support Services are defined as Education/Outreach Services that are designed to
+    supplement primary Earth Science and/or Global Environmental Change teaching methods and
+    materials. These materials will either reinforceunderstanding of a previously introduced concept
+    or will introduce a new concept not covered by primary materials.
+  |||,
   broader: ["dc2088f9-ffb7-41c3-b0a1-856ecfec89de"],
 })

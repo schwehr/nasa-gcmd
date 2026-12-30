@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2013-04-02 08:30:21.0",
   reference: "PhysicalGeography.net",
-  definition: "A cone shaped mountain formed out of rock or ash thrown up from inside the earth, frequently with an opening or depression at the top.",
+  definition: |||-
+    A cone shaped mountain formed out of rock or ash thrown up from inside the earth, frequently
+    with an opening or depression at the top.
+  |||,
   broader: ["46172bbe-8bf0-49a0-848f-129c089aeb8e"],
 })

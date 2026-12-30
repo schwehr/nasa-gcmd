@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2014-01-30",
   modified: "2022-03-11 14:25:59.0",
   reference: "http://www.ccpo.odu.edu/POMWEB/",
-  definition: "The Princeton Ocean Model (POM), a simple-to-run yet powerful ocean modeling code to simulate a wide-range of problems, from small-scale coastal processes to global ocean climate change. POM is a sigma coordinate (terrain-following), free surface ocean model with embedded turbulence and wave sub-models, and wet-dry capability.",
+  definition: |||-
+    The Princeton Ocean Model (POM), a simple-to-run yet powerful ocean modeling code to simulate a
+    wide-range of problems, from small-scale coastal processes to global ocean climate change. POM
+    is a sigma coordinate (terrain-following), free surface ocean model with embedded turbulence and
+    wave sub-models, and wet-dry capability.
+  |||,
   broader: ["0a184cdc-c074-4946-90a6-02f03c686341"],
   alt_labels: [
     {

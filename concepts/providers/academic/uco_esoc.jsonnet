@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2020-12-18",
   modified: "2020-12-18 12:22:47.0",
   reference: "http://cires.colorado.edu/esoc/",
-  definition: "The Earth Science and Observation Center (ESOC), at the Cooperative Institute for Research in Environmental Science (CIRES), is a research center dedicated to the understanding of the Earth System, primarily – but not exclusively - through the use of remote sensing techniques.    More information: http://cires.colorado.edu/esoc/",
+  definition: |||-
+    The Earth Science and Observation Center (ESOC), at the Cooperative Institute for Research in
+    Environmental Science (CIRES), is a research center dedicated to the understanding of the Earth
+    System, primarily – but not exclusively - through the use of remote sensing techniques.    More
+    information: http://cires.colorado.edu/esoc/
+  |||,
   broader: ["7700280b-68ee-4644-bf5e-84e7a6adf897"],
   alt_labels: [
     {

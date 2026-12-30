@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2016-03-31",
   modified: "2022-05-25 16:37:30.0",
   reference: "https://gmao.gsfc.nasa.gov/gmao_mission/",
-  definition: "The 'Goddard Earth Observing System' (GEOS) family of models is used for applications across a wide range of spatial scales, from kilometers to many tens of kilometers. The modular structure of the models allows the inclusion of a range of physical, chemical, and biological processes, which are chosen according to the application.",
+  definition: |||-
+    The 'Goddard Earth Observing System' (GEOS) family of models is used for applications across a
+    wide range of spatial scales, from kilometers to many tens of kilometers. The modular structure
+    of the models allows the inclusion of a range of physical, chemical, and biological processes,
+    which are chosen according to the application.
+  |||,
   broader: ["b92ec1f1-157e-4778-8bb3-c60a929bd1de"],
   alt_labels: [
     {

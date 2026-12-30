@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2019-10-25",
   modified: "2020-12-18 13:51:06.0",
   reference: "http://purl.obolibrary.org/obo/PATO_0000161",
-  definition: "A quality of a single process inhering in a bearer by virtue of the bearer's occurrence per unit time.",
+  definition: |||-
+    A quality of a single process inhering in a bearer by virtue of the bearer's occurrence per unit
+    time.
+  |||,
   broader: ["45ecec46-aef5-40c2-9f5c-2a31e4870ca8"],
 })

@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "ISOTOPES",
   modified: "2024-10-24 09:05:26.0",
   reference: "Glossary of Geology, American Geological Institute",
-  definition: "Pertaining to the measurement of the various isotopes (one of two or more species of the same chemical element) found in geochemically significant compounds.",
+  definition: |||-
+    Pertaining to the measurement of the various isotopes (one of two or more species of the same
+    chemical element) found in geochemically significant compounds.
+  |||,
   broader: ["048df94e-841d-4f4d-a5c5-6683d1d07aa6"],
   related: [
     "096f466a-a86a-42ac-93f7-05a799910817",

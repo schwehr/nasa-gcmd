@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2017-06-07",
   modified: "2019-10-09 11:15:04.0",
   reference: "GHRC DAAC, https://ghrc.nsstc.nasa.gov/",
-  definition: "APR-3 is the third generation Airborne Precipitation Radar. APR3 is a dual-frequency, Doppler, dual-polarization radar system that performs cross track scans on each side of DC-8 aircraft path. This instrument collects radar reflectivity, linear depolarization ratio, and Doppler velocity measurements.Additional Information: https://airbornescience.nasa.gov/instrument/APR-3",
+  definition: |||-
+    APR-3 is the third generation Airborne Precipitation Radar. APR3 is a dual-frequency, Doppler,
+    dual-polarization radar system that performs cross track scans on each side of DC-8 aircraft
+    path. This instrument collects radar reflectivity, linear depolarization ratio, and Doppler
+    velocity measurements.Additional Information: https://airbornescience.nasa.gov/instrument/APR-3
+  |||,
   broader: ["6c5ca722-0bc7-4ccd-ad24-39b9d8710140"],
   alt_labels: [
     {

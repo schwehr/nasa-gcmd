@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "GROUND WATER",
   modified: "2016-04-04 09:00:30.0",
   reference: "The Encyclopedic Dictionary of Physical Geography,1997",
-  definition: "Ground water in its broadest sense includes all subsurface water whether in itsliquid, solid or gaseous state, provided it is not chemically combined with theminerals present. In practice, it is all subsurface water that participates inthe hydrological cycle.",
+  definition: |||-
+    Ground water in its broadest sense includes all subsurface water whether in itsliquid, solid or
+    gaseous state, provided it is not chemically combined with theminerals present. In practice, it
+    is all subsurface water that participates inthe hydrological cycle.
+  |||,
   broader: ["885735f3-121e-4ca0-ac8b-f37dbc972f03"],
 })

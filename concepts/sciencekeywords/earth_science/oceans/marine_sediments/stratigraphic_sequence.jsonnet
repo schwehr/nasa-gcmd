@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "STRATIGRAPHIC SEQUENCE",
   modified: "2025-01-06 10:00:01.0",
   reference: "Adapted from: Press, F. and Siever, R. 1986. Earth. W.H. Freeman and Company. Fourth Edition. p. 645.",
-  definition: "A set of deposited sedimentary beds that reflects the depositionalenvironment of those beds and the geologic history of a region.",
+  definition: |||-
+    A set of deposited sedimentary beds that reflects the depositionalenvironment of those beds and
+    the geologic history of a region.
+  |||,
   broader: ["ce4b2c6e-3d69-4cf1-8416-c36e5f9b1b2c"],
   related: [
     "103f1165-1008-4caa-bf77-5259ae1a7a36",

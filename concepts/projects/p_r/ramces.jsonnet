@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "projects",
   pref_label: "RAMCES",
   modified: "2017-04-04 08:33:42.0",
-  definition: "The scientific priority of the RAMCES network is the study of CO2.For more information, please visit: https://ramces.lsce.ipsl.fr",
+  definition: |||-
+    The scientific priority of the RAMCES network is the study of CO2.For more information, please
+    visit: https://ramces.lsce.ipsl.fr
+  |||,
   broader: ["6e0ee015-7fde-40bf-af5a-5b95ad966e32"],
   alt_labels: [
     {

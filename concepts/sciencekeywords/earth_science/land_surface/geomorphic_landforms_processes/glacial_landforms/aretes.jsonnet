@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2013-08-06",
   modified: "2013-08-23 14:47:25.0",
   reference: "PhysicalGeography.net",
-  definition: "An arete is a thin, almost knife-like, ridge of rock which is typically formed when two glaciers erode parallel U-shaped valleys. The arête is a thin ridge of rock that is left separating the two valleys.",
+  definition: |||-
+    An arete is a thin, almost knife-like, ridge of rock which is typically formed when two glaciers
+    erode parallel U-shaped valleys. The arête is a thin ridge of rock that is left separating the
+    two valleys.
+  |||,
   broader: ["b895f4b5-5273-49ef-883f-b67d9f199505"],
 })

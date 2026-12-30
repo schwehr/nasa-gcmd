@@ -6,6 +6,8 @@ gcmd.concept({
   scheme: "rucontenttype",
   pref_label: "SERVICE CONFIGURATION",
   modified: "2026-09-10T16:15:20.084Z",
-  definition: "A direct link to a config file resource used by a data-processing or transformation service.",
+  definition: |||-
+    A direct link to a config file resource used by a data-processing or transformation service.
+  |||,
   broader: ["d25982b9-92e9-4ec0-ab44-48e79ecbe137"],
 })

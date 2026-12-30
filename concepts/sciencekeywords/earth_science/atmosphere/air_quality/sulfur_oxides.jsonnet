@@ -6,6 +6,8 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SULFUR OXIDES",
   reference: "Glossary of Weather and Climate, American Meteorological Society, 1996.",
-  definition: "The concentrations of Sulfur Dioxide (SO2) and Sulfur Trioxide (SO3) inthe atmosphere.",
+  definition: |||-
+    The concentrations of Sulfur Dioxide (SO2) and Sulfur Trioxide (SO3) inthe atmosphere.
+  |||,
   broader: ["77397026-09c9-44e0-b85f-77b2bc9b1630"],
 })

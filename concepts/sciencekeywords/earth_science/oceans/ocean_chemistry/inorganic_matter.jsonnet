@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "INORGANIC MATTER",
   reference: "Adapted from: Webster's College Dictionary. 1991. Random House.",
-  definition: "Dissolved or particulate substances that are not hydrocarbons orhydrocarbon derivatives. Variables such as dissolved inorganic matter(DIM) or particulate inorganic matter (PIM) are included as detailedvariables under inorganic matter.",
+  definition: |||-
+    Dissolved or particulate substances that are not hydrocarbons orhydrocarbon derivatives.
+    Variables such as dissolved inorganic matter(DIM) or particulate inorganic matter (PIM) are
+    included as detailedvariables under inorganic matter.
+  |||,
   broader: ["6eb3919b-85ce-4988-8b78-9d0018fd8089"],
 })

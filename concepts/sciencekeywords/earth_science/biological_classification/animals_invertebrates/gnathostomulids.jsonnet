@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "GNATHOSTOMULIDS",
   modified: "2017-03-13 14:08:19.0",
   reference: "ucmp.berkeley.edu",
-  definition: "Phylum Gnathostomulida, commonly known as jaw worms, are marine microscopic free-living worms characterized by a monocliliated epidermis and complex cuticular mouthparts",
+  definition: |||-
+    Phylum Gnathostomulida, commonly known as jaw worms, are marine microscopic free-living worms
+    characterized by a monocliliated epidermis and complex cuticular mouthparts
+  |||,
   broader: ["abc6f016-d1f0-4725-b847-639de054d13f"],
 })

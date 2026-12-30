@@ -6,7 +6,23 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "GOME",
   modified: "2019-02-15 14:02:08.0",
-  definition: "The Global Ozone Monitoring Experiment (GOME) is a new instrumentadded to the original European Remote Sensing Satellite (ERS-1)payload complement for the second European Remote Sensing Satellite(ERS-2) launched on April 20, 1995.GOME is a nadir-viewing spectrometer which observes solar radiationtransmitted through or scattered from the Earth's atmosphere or fromits surface. The recorded spectra is used to derive a detailed pictureof the atmosphere's content of ozone, nitrogen dioxide, water wapor,oxygen/oxygen dimer and bromine oxide and other trace gases.  TheERS-2 orbit provides global Earth coverage every three days.Related URL: http://earth.esa.int/gomeGroup: Instrument_Details   Entry_ID: GOME   Group: Instrument_Identification      Instrument_Category: Earth Remote Sensing Instruments      Instrument_Class: Passive Remote Sensing      Instrument_Type: Spectrometers/Radiometers      Instrument_Subtype: Spectrometers      Short_Name: GOME      Long_Name: Global Ozone Monitoring Experiment   End_Group   Group: Associated_Platforms      Short_Name: ERS-2   End_Group   Group: Spectral_Frequency_Information      Wavelength_Keyword: X-Ray      Spectral_Frequency_Resolution: 0.2 to 0.4 nm   End_Group   Online_Resource: http://earth.esa.int/gomeEnd_Group",
+  definition: |||-
+    The Global Ozone Monitoring Experiment (GOME) is a new instrumentadded to the original European
+    Remote Sensing Satellite (ERS-1)payload complement for the second European Remote Sensing
+    Satellite(ERS-2) launched on April 20, 1995.GOME is a nadir-viewing spectrometer which observes
+    solar radiationtransmitted through or scattered from the Earth's atmosphere or fromits surface.
+    The recorded spectra is used to derive a detailed pictureof the atmosphere's content of ozone,
+    nitrogen dioxide, water wapor,oxygen/oxygen dimer and bromine oxide and other trace gases.
+    TheERS-2 orbit provides global Earth coverage every three days.Related URL:
+    http://earth.esa.int/gomeGroup: Instrument_Details   Entry_ID: GOME   Group:
+    Instrument_Identification      Instrument_Category: Earth Remote Sensing Instruments
+    Instrument_Class: Passive Remote Sensing      Instrument_Type: Spectrometers/Radiometers
+    Instrument_Subtype: Spectrometers      Short_Name: GOME      Long_Name: Global Ozone Monitoring
+    Experiment   End_Group   Group: Associated_Platforms      Short_Name: ERS-2   End_Group   Group:
+    Spectral_Frequency_Information      Wavelength_Keyword: X-Ray
+    Spectral_Frequency_Resolution: 0.2 to 0.4 nm   End_Group   Online_Resource:
+    http://earth.esa.int/gomeEnd_Group
+  |||,
   broader: ["055a79c7-61db-4250-abad-f1e09909f14c"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

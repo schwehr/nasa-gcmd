@@ -5,7 +5,11 @@ gcmd.concept({
   uuid: "806d0bc3-8d08-4418-800b-972292f3db99",
   scheme: "instruments",
   pref_label: "PHOTOMETERS",
-  definition: "PHOTOMETERS are instruments used for measuring the luminance,luminous intensity, or luminance of a light source; similar to aradiometer, but with an output weighted by the wavelengthresponse of the human eye.",
+  definition: |||-
+    PHOTOMETERS are instruments used for measuring the luminance,luminous intensity, or luminance of
+    a light source; similar to aradiometer, but with an output weighted by the wavelengthresponse of
+    the human eye.
+  |||,
   broader: ["f66daf4f-4d71-49a0-9d3d-205dc7f1faed"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

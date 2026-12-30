@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "WIND SPEED TENDENCY",
   created: "2017-04-20",
   modified: "2017-04-21 14:04:00.0",
-  definition: "The character and amount of atmospheric wind speed change for a three-hour or other specified period ending at the time of observation.",
+  definition: |||-
+    The character and amount of atmospheric wind speed change for a three-hour or other specified
+    period ending at the time of observation.
+  |||,
   broader: ["592d49c4-e8ae-4ab4-bf24-ae4a896d0637"],
 })

@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "projects",
   pref_label: "GNDT-SN1",
   created: "2013-02-21",
-  definition: "Design and development of a seismic monitoring and alarm underwater network in areas highly exposed to seismic risk - Development of a first node in Eastern Sicily (SN-1)http://roma2.rm.ingv.it/en/projects/national/10/GNDT-SN1",
+  definition: |||-
+    Design and development of a seismic monitoring and alarm underwater network in areas highly
+    exposed to seismic risk - Development of a first node in Eastern Sicily
+    (SN-1)http://roma2.rm.ingv.it/en/projects/national/10/GNDT-SN1
+  |||,
   broader: ["af0968ce-ffe3-44a0-86de-2ec9b9a8fa5d"],
   alt_labels: [
     {

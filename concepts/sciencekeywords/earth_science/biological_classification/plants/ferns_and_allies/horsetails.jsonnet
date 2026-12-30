@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "HORSETAILS",
   modified: "2017-03-15 11:16:03.0",
   reference: "ucmp.berkeley.edu",
-  definition: "Class Polypodiopsida. Order Equisetales. Horsetails is in a family of vascular plants, reproduces by spores, with reduced non-photosynthetic leaves and a microphyllis",
+  definition: |||-
+    Class Polypodiopsida. Order Equisetales. Horsetails is in a family of vascular plants,
+    reproduces by spores, with reduced non-photosynthetic leaves and a microphyllis
+  |||,
   broader: ["589875d3-4770-4fb3-871c-b37c7aff4b47"],
 })

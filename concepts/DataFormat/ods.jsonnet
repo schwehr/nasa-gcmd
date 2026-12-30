@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2020-06-23",
   modified: "2022-08-16 13:46:17.0",
   reference: "https://www.techtarget.com/searchwindowsserver/definition/Open-Document-Format-ODF",
-  definition: "The Open Document Format (ODF) is an XML-based open source file format for saving and exchanging text, spreadsheets, charts, and presentations. Files saved under ODF, termed 'OpenDocuments,' have easily recognizable extensions, similar to Microsoft's proprietary .doc or .xls.",
+  definition: |||-
+    The Open Document Format (ODF) is an XML-based open source file format for saving and exchanging
+    text, spreadsheets, charts, and presentations. Files saved under ODF, termed 'OpenDocuments,'
+    have easily recognizable extensions, similar to Microsoft's proprietary .doc or .xls.
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
   alt_labels: [
     {

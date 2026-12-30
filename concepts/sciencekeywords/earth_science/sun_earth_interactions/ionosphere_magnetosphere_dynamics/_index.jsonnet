@@ -8,10 +8,12 @@ gcmd.concept({
   reference: "NOAA/NGDC gloassary of solar-terresrial terms: http://www.ngdc.noaa.gov/stp/GLOSSARY/glossary.html",
   definition: |||-
     Refers to dynamic processess of the Earth's ionosphere and solar magnetosphere
-    triggered by solar events. The magnetosphere is the magnetic cavity surroundingthe earth, carved out of the passing solar wind by virtue of the geomagnetic
+    triggered by solar events. The magnetosphere is the magnetic cavity surroundingthe earth, carved
+    out of the passing solar wind by virtue of the geomagnetic
     field, which prevents, or at least impedes, the direct entry of the solar wind
     plasma into the cavity. The ionosphere is the region of the earth's upper
-    atmosphere containing a small percentage of free electrons and ions produced byphotoionization of the constituents of the atmosphere by solar ultraviolet
+    atmosphere containing a small percentage of free electrons and ions produced byphotoionization
+    of the constituents of the atmosphere by solar ultraviolet
     radiation at very short wavelengths (l.t.1000 angstroms).  The ionosphere
     significantly influences radiowave propagation of frequencies less than about
     30 MHz.

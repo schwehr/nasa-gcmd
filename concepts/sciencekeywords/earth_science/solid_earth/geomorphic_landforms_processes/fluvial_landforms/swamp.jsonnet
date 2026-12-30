@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2013-04-01 09:12:30.0",
   reference: "PhysicalGeography.net",
-  definition: "An area of land that is always soaked with water; low, wet land that supports grass and trees.",
+  definition: |||-
+    An area of land that is always soaked with water; low, wet land that supports grass and trees.
+  |||,
   broader: ["cb5193ab-2d7a-4b35-b7ec-f16ce78ae270"],
 })

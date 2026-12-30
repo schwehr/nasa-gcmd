@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2019-02-05",
   modified: "2019-02-05 16:44:57.0",
   reference: "GHRC DAAC",
-  definition: "A lightning mapping array is a network of time-of-arrival sensors that passively receive VHF impulses from electrical breakdown within thunderstorms.",
+  definition: |||-
+    A lightning mapping array is a network of time-of-arrival sensors that passively receive VHF
+    impulses from electrical breakdown within thunderstorms.
+  |||,
   broader: ["944b7691-af37-4fb4-9393-c114e7997829"],
   alt_labels: [
     {

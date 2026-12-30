@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2014-04-14",
   modified: "2014-04-14 16:19:55.0",
   reference: "Glossary of Meteorology, American Meteorological Society, 2013,  http://glossary.ametsoc.org/wiki/Freezing_drizzle",
-  definition: "Drizzle that falls in liquid form but freezes upon impact to form a coating of glaze.",
+  definition: |||-
+    Drizzle that falls in liquid form but freezes upon impact to form a coating of glaze.
+  |||,
   broader: ["0ffab597-284f-4d1a-b026-a78a6604cec5"],
 })

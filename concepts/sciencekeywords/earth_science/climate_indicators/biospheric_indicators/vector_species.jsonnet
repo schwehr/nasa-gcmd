@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "VECTOR SPECIES",
   created: "2019-04-03",
   reference: "USGCRP Glossary",
-  definition: "An organism, such as an insect, that transmits disease-causing microorganisms such as viruses or bacteria.",
+  definition: |||-
+    An organism, such as an insect, that transmits disease-causing microorganisms such as viruses or
+    bacteria.
+  |||,
   broader: ["76943142-e5a9-4ecf-b496-050dd3d97101"],
   alt_labels: [
     {

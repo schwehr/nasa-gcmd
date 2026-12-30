@@ -6,6 +6,8 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "ATMOSPHERIC CIRCULATION RECONSTRUCTION",
   reference: "WDC for Paleoclimatology http://www.ncdc.noaa.gov/paleo/recons.html",
-  definition: "Reconstruction of past atmospheric circulation conditions based on paleoclimateproxy records.",
+  definition: |||-
+    Reconstruction of past atmospheric circulation conditions based on paleoclimateproxy records.
+  |||,
   broader: ["350c9923-fa80-4f83-8724-2886ac559ac0"],
 })

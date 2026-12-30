@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "CROP HEIGHT",
   created: "2020-01-02",
   reference: "NASA NSIDC, https://nsidc.org/",
-  definition: "Crop Height is defined as the height above the soil (measured in cm) for individual plants.",
+  definition: |||-
+    Crop Height is defined as the height above the soil (measured in cm) for individual plants.
+  |||,
   broader: ["0408bac9-c247-4b00-80de-f4665b813658"],
 })

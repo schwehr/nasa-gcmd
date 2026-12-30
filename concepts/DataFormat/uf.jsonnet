@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2019-10-28",
   modified: "2022-08-17 17:04:36.0",
   reference: "https://www.eol.ucar.edu/content/universal-format",
-  definition: "The Common Doppler Radar Exchange Format, more commonly referred to as Universal Format (UF). Designed primarily to accomodate data for a single ground-based radar, it lacks some of the descriptor information needed to fully describe ELDORA data.",
+  definition: |||-
+    The Common Doppler Radar Exchange Format, more commonly referred to as Universal Format (UF).
+    Designed primarily to accomodate data for a single ground-based radar, it lacks some of the
+    descriptor information needed to fully describe ELDORA data.
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
   alt_labels: [
     {

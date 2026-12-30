@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "ENTRAINMENT",
   modified: "2017-03-10 08:49:10.0",
   reference: "Dictionary of Geological Terms, American Geological Institute, 1984.",
-  definition: "The process of picking up and carrying along, as the collecting and movement of sediment by currents.",
+  definition: |||-
+    The process of picking up and carrying along, as the collecting and movement of sediment by
+    currents.
+  |||,
   broader: ["a246a8cf-e3f9-4045-af9f-dc97f6fe019a"],
 })

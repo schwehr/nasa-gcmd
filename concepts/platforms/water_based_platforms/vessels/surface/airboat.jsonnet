@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "AIRBOAT",
   modified: "2022-02-22 14:41:34.0",
   reference: "Dummett, Robert (January 1, 2006). 'Rescue on The Chattahoochee'. Fire Engineering. Vol. 159, no. 1.",
-  definition: "A flat-bottomed watercraft propelled by an aircraft-type propeller and powered by either an aircraft or automotive engine.",
+  definition: |||-
+    A flat-bottomed watercraft propelled by an aircraft-type propeller and powered by either an
+    aircraft or automotive engine.
+  |||,
   broader: ["59b97a6c-385e-40a2-8422-ecbdb6023c4c"],
 })

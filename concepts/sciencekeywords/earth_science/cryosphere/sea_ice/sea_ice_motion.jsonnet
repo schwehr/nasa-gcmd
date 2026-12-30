@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SEA ICE MOTION",
   reference: "Canadian Ice Service - Environment Canada <a HREF='http://www.cis.ec.gc.ca/manice/chp1_eng.htm' target='_blank'> http://www.cis.ec.gc.ca/manice/chp1_eng.htm</a> <B>",
-  definition: "Refers to the movement and direction of ice fields or floes. Icemotion processes include: diverging, compacting, and shearing.",
+  definition: |||-
+    Refers to the movement and direction of ice fields or floes. Icemotion processes include:
+    diverging, compacting, and shearing.
+  |||,
   broader: ["860e2af9-ce29-4f3f-b027-ae3747eb3e01"],
 })

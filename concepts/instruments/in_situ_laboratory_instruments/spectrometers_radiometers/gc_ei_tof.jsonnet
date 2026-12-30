@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2020-04-14",
   modified: "2020-04-14 14:44:16.0",
   reference: "https://www.tofwerk.com/products/ei-tof-for-gc/",
-  definition: "The Gas Chromatography Electron Impact Mass Spectrometer is a compact, electron impact (EI) mass spectrometer with a heated capillary inlet. Available in bench-top and field-deployable formats.",
+  definition: |||-
+    The Gas Chromatography Electron Impact Mass Spectrometer is a compact, electron impact (EI) mass
+    spectrometer with a heated capillary inlet. Available in bench-top and field-deployable formats.
+  |||,
   broader: ["ecd58f82-8f96-45e1-9547-dd4a02291bd9"],
   alt_labels: [
     {

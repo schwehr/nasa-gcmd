@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2021-05-12",
   modified: "2021-05-12 09:11:28.0",
   reference: "https://assets.thermofisher.com/TFS-Assets/LSG/Specification-Sheets/D19419~.pdf",
-  definition: "The Thermo Scientific Model 5030 SHARP Synchronized Hybrid Ambient Real-time Particulate Monitor combines light scattering photometry and beta attenuation for continuousPM-10/PM-2.5 measurement.",
+  definition: |||-
+    The Thermo Scientific Model 5030 SHARP Synchronized Hybrid Ambient Real-time Particulate Monitor
+    combines light scattering photometry and beta attenuation for continuousPM-10/PM-2.5
+    measurement.
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   alt_labels: [
     {

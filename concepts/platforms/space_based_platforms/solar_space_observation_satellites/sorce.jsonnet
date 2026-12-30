@@ -7,7 +7,14 @@ gcmd.concept({
   pref_label: "SORCE",
   modified: "2022-05-03 09:37:07.0",
   reference: "https://lasp.colorado.edu/home/sorce/",
-  definition: "The Solar Radiation and Climate Experiment (SORCE) is a NASA-sponsored satellite mission that is providing state-of-the-art measurements of incoming x-ray, ultraviolet, visible, near-infrared, and total solar radiation. The measurements provided by SORCE specifically address long-term climate change, natural variability and enhanced climate prediction, and atmospheric ozone and UV-B radiation. These measurements are critical to studies of the Sun; its effect on our Earth system; and its influence on humankind.",
+  definition: |||-
+    The Solar Radiation and Climate Experiment (SORCE) is a NASA-sponsored satellite mission that is
+    providing state-of-the-art measurements of incoming x-ray, ultraviolet, visible, near-infrared,
+    and total solar radiation. The measurements provided by SORCE specifically address long-term
+    climate change, natural variability and enhanced climate prediction, and atmospheric ozone and
+    UV-B radiation. These measurements are critical to studies of the Sun; its effect on our Earth
+    system; and its influence on humankind.
+  |||,
   broader: ["8e8b7689-0a8e-47a4-9c68-5f6a207104d5"],
   has_instrument: [
     "23ea0899-47fc-4ecc-9882-fcc678e86cec",

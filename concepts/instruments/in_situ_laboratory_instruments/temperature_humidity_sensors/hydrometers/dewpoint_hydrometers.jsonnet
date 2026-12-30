@@ -6,7 +6,13 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "DEWPOINT HYDROMETERS",
   modified: "2021-08-04 18:12:57.0",
-  definition: "DEWPOINT HYDROMETERS are instruments used for determining thedewpoint (the temperature at which a given air parcel must becooled at constant pressure and constant water vapor in orderfor saturation to occur); a small temperature sensor is embeddedon the underside of a mirror and the electro-optical system isused to detect the formation of condensate or dew; specularreflectance of the bare mirror decreases the dew layerthickness.",
+  definition: |||-
+    DEWPOINT HYDROMETERS are instruments used for determining thedewpoint (the temperature at which
+    a given air parcel must becooled at constant pressure and constant water vapor in orderfor
+    saturation to occur); a small temperature sensor is embeddedon the underside of a mirror and the
+    electro-optical system isused to detect the formation of condensate or dew; specularreflectance
+    of the bare mirror decreases the dew layerthickness.
+  |||,
   broader: ["c848a856-6210-47c4-b8e3-97427f04a035"],
   related: [
     "a805fcaf-f9c2-4bca-8496-4b0dc032c016",

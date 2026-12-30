@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "ROpenSci",
   created: "2021-01-26",
   modified: "2021-01-26 07:51:33.0",
-  definition: "rOpenSci fosters a culture that values open and reproducible research using shared data and reusable software.",
+  definition: |||-
+    rOpenSci fosters a culture that values open and reproducible research using shared data and
+    reusable software.
+  |||,
   broader: ["aef2fc80-def0-46a4-9259-9dc37e80ed08"],
   resources: [
     {

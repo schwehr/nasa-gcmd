@@ -7,6 +7,11 @@ gcmd.concept({
   pref_label: "JAX90",
   created: "2016-06-15",
   modified: "2016-06-15 11:47:01.0",
-  definition: "The Jacksonville 90 (JAX90) field experiment was conducted during the month of October 1990 over the Gulf of Mexico. These early validation flights collected initial flight data from AMPR, which were then used to develop algorithms relating brightness temperatures observed at different wavelengths to precipitation characteristics.",
+  definition: |||-
+    The Jacksonville 90 (JAX90) field experiment was conducted during the month of October 1990 over
+    the Gulf of Mexico. These early validation flights collected initial flight data from AMPR,
+    which were then used to develop algorithms relating brightness temperatures observed at
+    different wavelengths to precipitation characteristics.
+  |||,
   broader: ["996e8a4b-e690-4a9c-afcf-205fff95b38b"],
 })

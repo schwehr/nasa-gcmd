@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "MINERAL LANDS",
   modified: "2026-02-18T14:25:16.157Z",
   reference: "https://www.merriam-webster.com/dictionary/mineral%20lands",
-  definition: "Lands usually held by a federal government as public lands and valuable for deposits of metals and other minerals.",
+  definition: |||-
+    Lands usually held by a federal government as public lands and valuable for deposits of metals
+    and other minerals.
+  |||,
   broader: ["75c312bc-79f9-4d74-a7c0-3c67c019196c"],
 })

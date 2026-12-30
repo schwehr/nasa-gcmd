@@ -5,7 +5,10 @@ gcmd.concept({
   uuid: "2b2d61c1-30be-429d-8bc3-9ca8b81b4400",
   scheme: "instruments",
   pref_label: "NDIR GAS ANALYZER",
-  definition: "NDIR Gas Analyzers measure the densities of a specificcomponent in a sample gas.[Summary provided by Shimadzu]",
+  definition: |||-
+    NDIR Gas Analyzers measure the densities of a specificcomponent in a sample gas.[Summary
+    provided by Shimadzu]
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   related: [
     "a805fcaf-f9c2-4bca-8496-4b0dc032c016",

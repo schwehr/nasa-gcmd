@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2024-04-05",
   modified: "2024-04-05 09:20:12.0",
   reference: "https://compgenomr.github.io/book/fasta-and-fastq-formats.html",
-  definition: "Both FASTQ and FASTA are file formats designed to store sequence data. FASTA files only store sequence information, while FASTQ files store both sequence data and quality scores/values.",
+  definition: |||-
+    Both FASTQ and FASTA are file formats designed to store sequence data. FASTA files only store
+    sequence information, while FASTQ files store both sequence data and quality scores/values.
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
 })

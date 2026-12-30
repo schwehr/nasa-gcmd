@@ -7,6 +7,11 @@ gcmd.concept({
   pref_label: "LARVACEANS",
   modified: "2017-03-13 14:12:28.0",
   reference: "speciesidentification.org",
-  definition: "Class Appendicularia, Phylum Chordata, commonly called larvaceans are solitary, free-swimming tunicates characterized by a transparent body of a trunk housing internal organs and a tail with a notochord. The trunk secretes a mucous house that encloses the animal therefore making it a gelatinous zooplankton",
+  definition: |||-
+    Class Appendicularia, Phylum Chordata, commonly called larvaceans are solitary, free-swimming
+    tunicates characterized by a transparent body of a trunk housing internal organs and a tail with
+    a notochord. The trunk secretes a mucous house that encloses the animal therefore making it a
+    gelatinous zooplankton
+  |||,
   broader: ["c34af039-4868-41f0-aaf0-39e8e9554e03"],
 })

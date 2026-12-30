@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "Advanced Earth Observing Satellite (ADEOS)",
   modified: "2022-02-27 14:06:43.0",
   reference: "https://eospso.nasa.gov/missions/advanced-earth-observing-satellite",
-  definition: "The Advanced Earth Observing Satellite (ADEOS) was the first international space platform dedicated to Earth environmental research developed and managed by the National Space Development Agency of Japan (NASDA) (The Japanese call her MIDORI).",
+  definition: |||-
+    The Advanced Earth Observing Satellite (ADEOS) was the first international space platform
+    dedicated to Earth environmental research developed and managed by the National Space
+    Development Agency of Japan (NASDA) (The Japanese call her MIDORI).
+  |||,
   broader: ["3466eed1-2fbb-49bf-ab0b-dc08731d502b"],
 })

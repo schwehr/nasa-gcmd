@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2017-08-10",
   modified: "2017-08-10 15:44:31.0",
   reference: "https://ghrc.nsstc.nasa.gov/",
-  definition: "The HYdrological cycle in Mediterranean EXperiment (HyMeX) aimed to improve the understanding, quantification and modelling of the hydrological cycle in the Mediterranean, with emphasis on the predictability and evolution of extreme weather events, inter-annual to decadal variability of the Mediterranean coupled system, and associated trends in the context of global change.",
+  definition: |||-
+    The HYdrological cycle in Mediterranean EXperiment (HyMeX) aimed to improve the understanding,
+    quantification and modelling of the hydrological cycle in the Mediterranean, with emphasis on
+    the predictability and evolution of extreme weather events, inter-annual to decadal variability
+    of the Mediterranean coupled system, and associated trends in the context of global change.
+  |||,
   broader: ["af0968ce-ffe3-44a0-86de-2ec9b9a8fa5d"],
   alt_labels: [
     {

@@ -7,7 +7,14 @@ gcmd.concept({
   pref_label: "RTD",
   created: "2017-06-28",
   modified: "2017-06-28 07:29:24.0",
-  definition: "Resistance Temperature Detectors (RTD) are sensors used to measure temperature. Many RTD elements consist of a length of fine wire wrapped around a ceramic or glass core but other constructions are also used. The RTD wire is a pure material, typically platinum, nickel, or copper. The material has an accurate resistance/temperature relationship which is used to provide an indication of temperature. As RTD elements are fragile, they are often housed in protective probes.",
+  definition: |||-
+    Resistance Temperature Detectors (RTD) are sensors used to measure temperature. Many RTD
+    elements consist of a length of fine wire wrapped around a ceramic or glass core but other
+    constructions are also used. The RTD wire is a pure material, typically platinum, nickel, or
+    copper. The material has an accurate resistance/temperature relationship which is used to
+    provide an indication of temperature. As RTD elements are fragile, they are often housed in
+    protective probes.
+  |||,
   broader: ["bb5a51d9-0ded-40ed-9bfd-7cb0e788f1a5"],
   alt_labels: [
     {

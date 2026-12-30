@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "BACKGROUND INFORMATION",
   reference: "NASA GCMD",
-  definition: "Background Information Services are defined as Education/Outreach Services that are designed to provide supplemental or background information on a particular subject in Earth Science and/or Global Environmental Change.",
+  definition: |||-
+    Background Information Services are defined as Education/Outreach Services that are designed to
+    provide supplemental or background information on a particular subject in Earth Science and/or
+    Global Environmental Change.
+  |||,
   broader: ["97675827-9b0a-4d13-a795-d4a3e78c476a"],
 })

@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "ISOTOPES",
   modified: "2024-10-23 15:31:06.0",
   reference: "Glossary of Ice Age Terms. 'http://academic.emporia.edu/aberjame/ice/gloss.htm'",
-  definition: "Isotopes are a form of an element with a certain number of neutrons, forexample carbon exists in three isotopes: C12, C13, and C14. Some isotopes arenaturally unstable and spontaneously decay at a fixed rate; other isotopes arestable.",
+  definition: |||-
+    Isotopes are a form of an element with a certain number of neutrons, forexample carbon exists in
+    three isotopes: C12, C13, and C14. Some isotopes arenaturally unstable and spontaneously decay
+    at a fixed rate; other isotopes arestable.
+  |||,
   broader: ["860e2af9-ce29-4f3f-b027-ae3747eb3e01"],
   related: [
     "096f466a-a86a-42ac-93f7-05a799910817",

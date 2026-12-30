@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "CBR",
   created: "2017-06-27",
   modified: "2017-06-27 14:37:55.0",
-  definition: "C-BAND RADAR are specialized Radar sets developed for the frequency band 300 MHz to1 GHz. Primarily used for satellite communications, for full-time satellite TV networks or raw satellite feeds. Commonly used in areas that are subject to tropical rainfall.",
+  definition: |||-
+    C-BAND RADAR are specialized Radar sets developed for the frequency band 300 MHz to1 GHz.
+    Primarily used for satellite communications, for full-time satellite TV networks or raw
+    satellite feeds. Commonly used in areas that are subject to tropical rainfall.
+  |||,
   broader: ["824070fa-da29-40fa-ba17-f3d60584bd4d"],
   alt_labels: [
     {

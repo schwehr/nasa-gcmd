@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "K-index (KI)",
   created: "2017-07-14",
   reference: "NOAA NCEI",
-  definition: "K-index in units of degrees Celsius (°C) is a simple index using data from discrete pressure levels instead of a lifted parcel.",
+  definition: |||-
+    K-index in units of degrees Celsius (°C) is a simple index using data from discrete pressure
+    levels instead of a lifted parcel.
+  |||,
   broader: ["7844ae66-f542-442f-8359-05014bc19831"],
 })

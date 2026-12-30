@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2016-08-15",
   modified: "2016-08-15 20:58:29.0",
   reference: "http://www.gsi.go.jp/ENGLISH/index.html",
-  definition: "The Geospatial Information Authority of Japan (GSI) is the only national organization that conducts basic survey and mapping and instructs related organizations to clarify the conditions of land in Japan and that provides the results of surveys to help improve this land.",
+  definition: |||-
+    The Geospatial Information Authority of Japan (GSI) is the only national organization that
+    conducts basic survey and mapping and instructs related organizations to clarify the conditions
+    of land in Japan and that provides the results of surveys to help improve this land.
+  |||,
   broader: ["f5d1252b-e0cd-4c19-9c43-69c7ea65e14d"],
   alt_labels: [
     {

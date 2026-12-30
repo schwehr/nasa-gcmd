@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2012-06-29 13:18:51.0",
   reference: "Princeton University Dictionary",
-  definition: "The rate of malnutrition, which refers to a state of poor nutrition; can result from insufficient or excessive or unbalanced diet or from inability to absorb foods.",
+  definition: |||-
+    The rate of malnutrition, which refers to a state of poor nutrition; can result from
+    insufficient or excessive or unbalanced diet or from inability to absorb foods.
+  |||,
   broader: ["1d1f1722-27ea-4021-922f-68b90c09bfa1"],
 })

@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "TRAVERSE",
   modified: "2022-02-08 14:57:32.0",
   reference: "https://www.bas.ac.uk/polar-operations/sites-and-facilities/facility/rothera/tractor-train-traverse-system/",
-  definition: "A system for transporting science teams and their equipment across vast areas of Antarctica's ice.",
+  definition: |||-
+    A system for transporting science teams and their equipment across vast areas of Antarctica's
+    ice.
+  |||,
   broader: ["8dc44d7b-e349-42ab-860e-18f5acfc1b28"],
   alt_labels: [
     {

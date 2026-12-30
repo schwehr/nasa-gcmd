@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "Acadia Sub-Constellation",
   modified: "2025-12-15T14:54:47.782Z",
   reference: "https://www.capellaspace.com/technology",
-  definition: "Acadia sub-constellation within Capella's SAR satellite fleet, featuring advanced X-band synthetic aperture radar sensors optimized for persistent monitoring and change detection applications.",
+  definition: |||-
+    Acadia sub-constellation within Capella's SAR satellite fleet, featuring advanced X-band
+    synthetic aperture radar sensors optimized for persistent monitoring and change detection
+    applications.
+  |||,
   broader: ["10533a6e-cb52-49a7-a46b-df7bbd9a7436"],
   alt_labels: [
     {

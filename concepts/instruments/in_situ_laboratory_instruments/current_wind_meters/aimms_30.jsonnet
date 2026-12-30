@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2017-03-08",
   modified: "2017-03-08 16:31:59.0",
   reference: "http://aventech.com/products/aimms30.html",
-  definition: "AIMMS-30 is Aventech's third generation wind measurement system which is capable of providing accurate GPS, inertial rates, air-data and meteorological data including:    Barometric (Static) Pressure    Air Speed (including TAS)    Angle-of-Attack (AOA)    Angle-of-Sideslip (AOS)    Temperature (OAT)    Relative Humidity",
+  definition: |||-
+    AIMMS-30 is Aventech's third generation wind measurement system which is capable of providing
+    accurate GPS, inertial rates, air-data and meteorological data including:    Barometric (Static)
+    Pressure    Air Speed (including TAS)    Angle-of-Attack (AOA)    Angle-of-Sideslip (AOS)
+    Temperature (OAT)    Relative Humidity
+  |||,
   broader: ["1b41692e-c7fe-4567-bed9-b938a7400462"],
   alt_labels: [
     {

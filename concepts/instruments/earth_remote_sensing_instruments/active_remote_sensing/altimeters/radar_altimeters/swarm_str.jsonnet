@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2021-06-23",
   modified: "2021-06-23 11:02:32.0",
   reference: "ESA",
-  definition: "The Swarm STR (Star Tracker) assembly provides the attitude of the VFM. Both instruments are co-mounted in a common optical bench to ensure proper alignment for the determination of the highly accurate magnetic field components.",
+  definition: |||-
+    The Swarm STR (Star Tracker) assembly provides the attitude of the VFM. Both instruments are
+    co-mounted in a common optical bench to ensure proper alignment for the determination of the
+    highly accurate magnetic field components.
+  |||,
   broader: ["92ddaaca-40b2-4936-bc1a-28cc5743e8b8"],
   is_on_platform: [
     "054787a6-0c47-43af-a4ee-05c572dd1705",

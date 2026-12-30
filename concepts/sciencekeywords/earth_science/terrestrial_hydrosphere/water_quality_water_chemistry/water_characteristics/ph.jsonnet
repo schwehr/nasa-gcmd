@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "pH",
   modified: "2018-03-12 10:23:34.0",
   reference: "Adapted from: Porteous, A. 1996. Dictionary of Environmental Science and Technology, Second Edition. John Wiley and Sons. p. 413.",
-  definition: "A measure of the alkaline or acid strength of a substance. pH is defined as the logarithm of the reciprocal of the hydrogen ion concentration of a solution.",
+  definition: |||-
+    A measure of the alkaline or acid strength of a substance. pH is defined as the logarithm of the
+    reciprocal of the hydrogen ion concentration of a solution.
+  |||,
   broader: ["f7e97dc3-1181-41b5-8b90-946eb2504110"],
 })

@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "PYRANOMETERS",
   modified: "2021-08-05 16:53:24.0",
-  definition: "PYRANOMETERS sometimes referred as solarimeters; the class ofactinometers that measure the combined intensity of incomingdirect solar radiation and diffuse sky radiation; consists of arecorder and a radiation sensing element that is mounted so itis able to view the entire sky.",
+  definition: |||-
+    PYRANOMETERS sometimes referred as solarimeters; the class ofactinometers that measure the
+    combined intensity of incomingdirect solar radiation and diffuse sky radiation; consists of
+    arecorder and a radiation sensing element that is mounted so itis able to view the entire sky.
+  |||,
   broader: ["5440f386-8dac-4779-91a6-e610a06ab6f5"],
   related: ["a805fcaf-f9c2-4bca-8496-4b0dc032c016"],
   is_on_platform: [

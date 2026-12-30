@@ -5,7 +5,10 @@ gcmd.concept({
   uuid: "99b3c865-d4a4-43f7-b37d-28a24b2c71e5",
   scheme: "instruments",
   pref_label: "GRAB SAMPLERS",
-  definition: "GRAB SAMPLERS are a rapid collection of whole-air samples thatare fitted into a suitable container, such as an n evacuatedcanister or polytetraflouroethylene (PTFE) bag.",
+  definition: |||-
+    GRAB SAMPLERS are a rapid collection of whole-air samples thatare fitted into a suitable
+    container, such as an n evacuatedcanister or polytetraflouroethylene (PTFE) bag.
+  |||,
   broader: ["70815ca9-3685-4e93-a6c5-55ef53d6080c"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

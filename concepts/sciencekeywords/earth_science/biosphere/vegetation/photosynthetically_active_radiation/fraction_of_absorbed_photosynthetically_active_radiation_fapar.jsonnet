@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2016-06-15",
   modified: "2016-06-15 08:45:51.0",
   reference: "FAO",
-  definition: "The fraction of the incoming solar radiation in the Photosynthetically Active Radiation spectral region that is absorbed by a photosynthetic organism, typically describing the light absorption across an integrated plant canopy.",
+  definition: |||-
+    The fraction of the incoming solar radiation in the Photosynthetically Active Radiation spectral
+    region that is absorbed by a photosynthetic organism, typically describing the light absorption
+    across an integrated plant canopy.
+  |||,
   broader: ["db69ecb1-0738-4d82-943f-ae92093f500d"],
 })

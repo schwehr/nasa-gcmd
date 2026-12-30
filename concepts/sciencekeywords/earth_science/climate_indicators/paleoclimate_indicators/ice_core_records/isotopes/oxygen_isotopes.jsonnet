@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "OXYGEN ISOTOPES",
   created: "2015-02-20",
   reference: "National Snow and Ice Data Center CIRES/University of Colorado",
-  definition: "Naturally occurring oxygen is composed of threestable isotopes, 16O, 17O, and 18O, with 16O being the most abundant (99.762% natural abundance)",
+  definition: |||-
+    Naturally occurring oxygen is composed of threestable isotopes, 16O, 17O, and 18O, with 16O
+    being the most abundant (99.762% natural abundance)
+  |||,
   broader: ["a0358b3e-0926-4b17-8b32-c1b15a73cba5"],
 })

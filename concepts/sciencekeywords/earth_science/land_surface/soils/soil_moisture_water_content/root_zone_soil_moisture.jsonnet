@@ -6,6 +6,8 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "ROOT ZONE SOIL MOISTURE",
   created: "2020-01-17",
-  definition: "'root zone soil moisture' describes moisture content in the top 1 meter of the soil column",
+  definition: |||-
+    'root zone soil moisture' describes moisture content in the top 1 meter of the soil column
+  |||,
   broader: ["bbe2ea34-8842-4a9f-9b0b-95dd3c71857f"],
 })

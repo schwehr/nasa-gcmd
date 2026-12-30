@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "WATER VAPOR PROFILES",
   modified: "2017-04-21 13:22:02.0",
   reference: "Glossary of Meteorology, American Meteorological Society",
-  definition: "In meteorology, a profile is defined as a graph of the value of a scalar quantity versus a horizontal, vertical, or time scale. It usually refers to a vertical representation.",
+  definition: |||-
+    In meteorology, a profile is defined as a graph of the value of a scalar quantity versus a
+    horizontal, vertical, or time scale. It usually refers to a vertical representation.
+  |||,
   broader: ["286d2ae0-9d86-4ef0-a2b4-014843a98532"],
 })

@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2023-08-17",
   modified: "2023-08-17 15:13:26.0",
   reference: "NASA EOSDIS Standard Processing Levels: https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-information-policy/data-levels",
-  definition: "L3A data are generally periodic summaries (weekly, ten-day, monthly) of L2 products.",
+  definition: |||-
+    L3A data are generally periodic summaries (weekly, ten-day, monthly) of L2 products.
+  |||,
   broader: ["6eb7a3bb-2330-4086-9a77-79e46470f1e6"],
 })

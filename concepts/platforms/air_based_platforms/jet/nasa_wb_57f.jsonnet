@@ -7,7 +7,13 @@ gcmd.concept({
   pref_label: "NASA WB-57F",
   modified: "2022-02-20 12:14:01.0",
   reference: "NASA",
-  definition: "The NASA Johnson Space Center (JSC) in Houston, Texas is the home of the NASA WB-57 High Altitude Research Program. Two fully operational WB-57 aircraft are based near JSC at Ellington Field. Both aircraft have been flying research missions since the early 1960's, and continue to be an asset to the scientific community with professional, reliable, customer-oriented service designed to meet all scientific objectives.",
+  definition: |||-
+    The NASA Johnson Space Center (JSC) in Houston, Texas is the home of the NASA WB-57 High
+    Altitude Research Program. Two fully operational WB-57 aircraft are based near JSC at Ellington
+    Field. Both aircraft have been flying research missions since the early 1960's, and continue to
+    be an asset to the scientific community with professional, reliable, customer-oriented service
+    designed to meet all scientific objectives.
+  |||,
   broader: ["5b8e4067-db4e-42d4-b4a5-7de5e683125d"],
   has_instrument: [
     "080d3032-aef9-4b1a-bab9-43ecbc12480c",

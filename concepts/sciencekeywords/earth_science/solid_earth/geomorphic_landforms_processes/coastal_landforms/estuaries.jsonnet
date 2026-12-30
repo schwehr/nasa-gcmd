@@ -8,6 +8,12 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2013-03-29 10:22:31.0",
   reference: "PhysicalGeography.net",
-  definition: "Estuaries form a transition zone between river environments and ocean environments and are subject to both marine influences, such as tides, waves, and the influx of saline water; and riverine influences, such as flows of fresh water and sediment. The inflow of both seawater and freshwater provide high levels of nutrients in both the water column and sediment, making estuaries among the most productive natural habitats in the world",
+  definition: |||-
+    Estuaries form a transition zone between river environments and ocean environments and are
+    subject to both marine influences, such as tides, waves, and the influx of saline water; and
+    riverine influences, such as flows of fresh water and sediment. The inflow of both seawater and
+    freshwater provide high levels of nutrients in both the water column and sediment, making
+    estuaries among the most productive natural habitats in the world
+  |||,
   broader: ["c58320e6-3f1d-4c36-9bee-6bad73404c21"],
 })

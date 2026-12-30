@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "UAF",
   created: "2018-12-13",
   modified: "2018-12-13 14:33:07.0",
-  definition: "UAF is a NOAA-wide effort to make environmental datasets easy to find and use. It is an important contribution to realizing the vision of NOAA's Global Earth Observation - Integrated Data Environment (GEO-IDE) Initiative.",
+  definition: |||-
+    UAF is a NOAA-wide effort to make environmental datasets easy to find and use. It is an
+    important contribution to realizing the vision of NOAA's Global Earth Observation - Integrated
+    Data Environment (GEO-IDE) Initiative.
+  |||,
   broader: ["4eb1894b-35b4-406b-8864-944a42bc7702"],
   alt_labels: [
     {

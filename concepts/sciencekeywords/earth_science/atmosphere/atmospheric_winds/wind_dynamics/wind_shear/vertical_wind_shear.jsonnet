@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2017-04-21",
   modified: "2017-04-21 12:42:16.0",
   reference: "Glossary of Meteorology, American Meteorological Society",
-  definition: "The condition produced by a change in wind velocity (speed and/or direction) with height.",
+  definition: |||-
+    The condition produced by a change in wind velocity (speed and/or direction) with height.
+  |||,
   broader: ["05cf5b56-0f86-4819-b713-1272b97b06c5"],
 })

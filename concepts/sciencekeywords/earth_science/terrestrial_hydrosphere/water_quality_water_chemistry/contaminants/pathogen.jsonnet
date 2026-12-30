@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2018-03-06",
   modified: "2018-03-07 09:55:45.0",
   reference: "British Columbia Environmental Protection Division Glossary of Water Quality Terms",
-  definition: "Small unicellular organisms lacking a nucleus and some other eukaryotic organelles, they may have photosynthetic pigments but lack chloroplasts, the specialized photosynthetic organelles in higher plants, and mitochondria.",
+  definition: |||-
+    Small unicellular organisms lacking a nucleus and some other eukaryotic organelles, they may
+    have photosynthetic pigments but lack chloroplasts, the specialized photosynthetic organelles in
+    higher plants, and mitochondria.
+  |||,
   broader: ["42c6d91b-afef-4638-95c5-0d130828b2e7"],
 })

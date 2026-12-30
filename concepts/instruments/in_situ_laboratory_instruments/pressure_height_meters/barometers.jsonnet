@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "BAROMETERS",
   modified: "2021-08-04 17:55:12.0",
-  definition: "BAROMETERS are instruments for measuring atmospheric pressure;two types include mercury barometers and aneroid barometers.",
+  definition: |||-
+    BAROMETERS are instruments for measuring atmospheric pressure;two types include mercury
+    barometers and aneroid barometers.
+  |||,
   broader: ["b5f5efbe-5b2a-405d-b1ea-ab6c90028009"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

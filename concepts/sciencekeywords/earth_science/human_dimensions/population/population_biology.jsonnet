@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2024-04-05",
   modified: "2024-04-05 09:23:03.0",
   reference: "https://link.springer.com/book/10.1007/978-1-4757-2731-9",
-  definition: "The study of the ecology, evolution, and dynamics of populations, or groups of individuals within the same species.",
+  definition: |||-
+    The study of the ecology, evolution, and dynamics of populations, or groups of individuals
+    within the same species.
+  |||,
   broader: ["085edf65-1c8c-414a-b8e4-a1a08ff08f22"],
 })

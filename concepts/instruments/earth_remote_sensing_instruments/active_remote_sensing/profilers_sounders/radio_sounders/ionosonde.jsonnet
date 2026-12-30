@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "IONOSONDE",
   modified: "2021-08-04 17:18:18.0",
-  definition: "IONOSONDE is the traditional technique for measuring theproperties of the ionosphere by transmission and reception ofvertically incident radio pulses at swept frequencies in the HFrange.",
+  definition: |||-
+    IONOSONDE is the traditional technique for measuring theproperties of the ionosphere by
+    transmission and reception ofvertically incident radio pulses at swept frequencies in the
+    HFrange.
+  |||,
   broader: ["9fd01f99-1b20-4a7c-aca8-4ac5d539195f"],
   alt_labels: [
     {

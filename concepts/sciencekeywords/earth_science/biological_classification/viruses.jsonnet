@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "VIRUSES",
   modified: "2017-03-15 11:30:05.0",
   reference: "ncbi.nlm.nih.gov",
-  definition: "Viruses are small non-cellular obligate intracellular parasites made up a genetic material surrounded by protein coat.",
+  definition: |||-
+    Viruses are small non-cellular obligate intracellular parasites made up a genetic material
+    surrounded by protein coat.
+  |||,
   broader: ["fbec5145-79e6-4ed0-a804-6228aa6daba5"],
 })

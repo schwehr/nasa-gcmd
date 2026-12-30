@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2019-10-25",
   modified: "2020-12-21 12:51:21.0",
   reference: "http://purl.obolibrary.org/obo/ENVO_00000134",
-  definition: "Soil or rock and included ice or organic material at or below the freezing point of water (0 degrees Celsius or 32 degrees Fahrenheit) for two or more years.",
+  definition: |||-
+    Soil or rock and included ice or organic material at or below the freezing point of water (0
+    degrees Celsius or 32 degrees Fahrenheit) for two or more years.
+  |||,
   broader: ["e85d6a2d-23c7-405a-b062-caf78f6ab827"],
 })

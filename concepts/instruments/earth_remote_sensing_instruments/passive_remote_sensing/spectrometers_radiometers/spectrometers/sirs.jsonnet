@@ -5,7 +5,11 @@ gcmd.concept({
   uuid: "339fea8e-c365-4296-82e6-75759e3fc410",
   scheme: "instruments",
   pref_label: "SIRS",
-  definition: "The Satellite Infrared Spectrometer (SIRS) is a gratingspectrometer, first carried on Nimbus 3, to obtain temperaturesoundings of the atmosphere. It had eight detectors,Fastie-Ebert optics, and a 12-degree field of view.[Summary provided by Euromet]",
+  definition: |||-
+    The Satellite Infrared Spectrometer (SIRS) is a gratingspectrometer, first carried on Nimbus 3,
+    to obtain temperaturesoundings of the atmosphere. It had eight detectors,Fastie-Ebert optics,
+    and a 12-degree field of view.[Summary provided by Euromet]
+  |||,
   broader: ["055a79c7-61db-4250-abad-f1e09909f14c"],
   is_on_platform: [
     "6b956645-9c85-4b3d-8771-159a62005911",

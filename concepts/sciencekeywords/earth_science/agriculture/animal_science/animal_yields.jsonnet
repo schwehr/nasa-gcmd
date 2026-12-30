@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "ANIMAL YIELDS",
   reference: "Adapted from: Herren, R.V., and R.L. Donahue.  1991.  The Agriculture Dictionary, Delmar Publishers INC.  Albany, New york.  553pp.",
-  definition: "The quantity of animals.  Includes all comercial species.  Does notinclude PRODUCT yield (e.g. number of chicks vs. egg production).",
+  definition: |||-
+    The quantity of animals.  Includes all comercial species.  Does notinclude PRODUCT yield (e.g.
+    number of chicks vs. egg production).
+  |||,
   broader: ["b41894fa-2e3e-475b-b8f0-b6ffdd2d6e9c"],
 })

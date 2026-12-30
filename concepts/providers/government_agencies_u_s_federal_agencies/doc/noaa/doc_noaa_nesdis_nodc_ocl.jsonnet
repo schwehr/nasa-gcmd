@@ -7,7 +7,13 @@ gcmd.concept({
   pref_label: "DOC/NOAA/NESDIS/NODC/OCL",
   modified: "2022-11-07 17:16:06.0",
   reference: "https://www.ncei.noaa.gov/products/ocean-climate-laboratory",
-  definition: "The NCEI Ocean Climate Laboratory Team (OCL) works to improve NCEI's oceanographic data archives through scientific analyses, developing and improving annual, seasonal, and monthly regional ocean climatologies, investigating interannual-to-decadal ocean climate variability, building scientifically, quality-controlled global oceanographic databases, and facilitating international exchange of oceanographic data.",
+  definition: |||-
+    The NCEI Ocean Climate Laboratory Team (OCL) works to improve NCEI's oceanographic data archives
+    through scientific analyses, developing and improving annual, seasonal, and monthly regional
+    ocean climatologies, investigating interannual-to-decadal ocean climate variability, building
+    scientifically, quality-controlled global oceanographic databases, and facilitating
+    international exchange of oceanographic data.
+  |||,
   broader: ["c9003d36-020d-4e86-995a-498945576c23"],
   alt_labels: [
     {

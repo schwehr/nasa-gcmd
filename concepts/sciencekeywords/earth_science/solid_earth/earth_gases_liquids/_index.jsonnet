@@ -7,7 +7,9 @@ gcmd.concept({
   pref_label: "EARTH GASES/LIQUIDS",
   modified: "2024-10-03 10:43:53.0",
   reference: "NASA GCMD",
-  definition: "Properties and characteristics related to the gases and liquids within the solid earth.",
+  definition: |||-
+    Properties and characteristics related to the gases and liquids within the solid earth.
+  |||,
   broader: ["2b9ad978-d986-4d63-b477-0f5efc8ace72"],
   alt_labels: [
     {

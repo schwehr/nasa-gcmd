@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2014-05-30",
   modified: "2024-11-19 09:19:52.0",
   reference: "https://disc.gsfc.nasa.gov/datasets/NLDAS_MOS0125_MC_002/summary",
-  definition: "The Mosaic Land Surface Model is a data set that contains a series of land surface parameters. It is available in both hourly and monthly formats.",
+  definition: |||-
+    The Mosaic Land Surface Model is a data set that contains a series of land surface parameters.
+    It is available in both hourly and monthly formats.
+  |||,
   broader: ["0a184cdc-c074-4946-90a6-02f03c686341"],
   alt_labels: [
     {

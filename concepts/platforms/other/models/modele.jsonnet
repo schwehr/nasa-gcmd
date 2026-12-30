@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2018-08-09",
   modified: "2018-08-09 13:50:02.0",
   reference: "https://www.giss.nasa.gov/tools/modelE/",
-  definition: "The current incarnation of the GISS series of coupled atmosphere-ocean models is available here. Called ModelE, it provides the ability to simulate many different configurations of Earth System Models — including interactive atmospheric chemistry, aerosols, carbon cycle and other tracers, as well as the standard atmosphere, ocean, sea ice and land surface components.",
+  definition: |||-
+    The current incarnation of the GISS series of coupled atmosphere-ocean models is available here.
+    Called ModelE, it provides the ability to simulate many different configurations of Earth System
+    Models — including interactive atmospheric chemistry, aerosols, carbon cycle and other tracers,
+    as well as the standard atmosphere, ocean, sea ice and land surface components.
+  |||,
   broader: ["0a184cdc-c074-4946-90a6-02f03c686341"],
   alt_labels: [
     {

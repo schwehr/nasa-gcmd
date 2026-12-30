@@ -10,7 +10,9 @@ gcmd.concept({
   definition: |||-
     Radio Occultation Sounder for Atmospheric Studies (ROSA)
 
-    ROSA is a new GPS occultation receiver provided by ASI (Italian Space Agency). The objective is to characterize the lower atmosphere and the ionosphere, opening the possibilities for the development of several scientific activities exploiting these new radio occultation data sets.
+    ROSA is a new GPS occultation receiver provided by ASI (Italian Space Agency). The objective is
+    to characterize the lower atmosphere and the ionosphere, opening the possibilities for the
+    development of several scientific activities exploiting these new radio occultation data sets.
   |||,
   broader: ["9fd01f99-1b20-4a7c-aca8-4ac5d539195f"],
   alt_labels: [

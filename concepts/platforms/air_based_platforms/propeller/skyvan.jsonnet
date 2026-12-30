@@ -6,7 +6,12 @@ gcmd.concept({
   scheme: "platforms",
   pref_label: "SKYVAN",
   modified: "2022-02-17 12:48:07.0",
-  definition: "The Skyvan is a 19-seater twin turboprop aircraft manufactured by Short Brothers, at the time Short Brothers & Harland Ltd, and used mainly for short-haul freight and skydiving.The Skyvan is a high wing twin engined all-metal monoplane with a high cantilever tailplane with twin rudders. The first flight of the Skyvan, the Skyvan 1, was on 17 January 1963.",
+  definition: |||-
+    The Skyvan is a 19-seater twin turboprop aircraft manufactured by Short Brothers, at the time
+    Short Brothers & Harland Ltd, and used mainly for short-haul freight and skydiving.The Skyvan is
+    a high wing twin engined all-metal monoplane with a high cantilever tailplane with twin rudders.
+    The first flight of the Skyvan, the Skyvan 1, was on 17 January 1963.
+  |||,
   broader: ["6175c78e-432c-4254-b442-40d3cf0f6b34"],
   resources: [
     {

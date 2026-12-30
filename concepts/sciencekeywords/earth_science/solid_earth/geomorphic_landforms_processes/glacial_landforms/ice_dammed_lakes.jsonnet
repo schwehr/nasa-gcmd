@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2024-10-30 15:47:03.0",
   reference: "PhysicalGeography.net",
-  definition: "In geology, a proglacial lake is a lake formed either by the damming action of a moraine or ice dam during the retreat of a melting glacier, or by meltwater trapped against an ice sheet due to isostatic depression of the crust around the ice.",
+  definition: |||-
+    In geology, a proglacial lake is a lake formed either by the damming action of a moraine or ice
+    dam during the retreat of a melting glacier, or by meltwater trapped against an ice sheet due to
+    isostatic depression of the crust around the ice.
+  |||,
   broader: ["3c78951a-0293-4fb0-baff-ec7372fe784d"],
   related: ["86c6042a-b7ca-4d97-b9d7-db22b1560810"],
 })

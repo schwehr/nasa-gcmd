@@ -8,6 +8,12 @@ gcmd.concept({
   created: "2021-10-20",
   modified: "2021-10-20 15:06:05.0",
   reference: "https://www.ndbc.noaa.gov/waveobs.shtml",
-  definition: "The estimated average height of the highest one-third of the swells.  It is estimated from determining how the wave energy is distributed among various periods (frequencies), determining if a separate swell energy peak exists, and then, picking a frequency to separate swell and wind-waves. The swell height is calculated from the wave energies below the separation frequency.",
+  definition: |||-
+    The estimated average height of the highest one-third of the swells.  It is estimated from
+    determining how the wave energy is distributed among various periods (frequencies), determining
+    if a separate swell energy peak exists, and then, picking a frequency to separate swell and
+    wind-waves. The swell height is calculated from the wave energies below the separation
+    frequency.
+  |||,
   broader: ["4e4d3c18-cdd4-474a-a936-6e127ec526f7"],
 })

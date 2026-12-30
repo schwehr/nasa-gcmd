@@ -7,7 +7,9 @@ gcmd.concept({
   pref_label: "VORTICITY",
   modified: "2024-10-23 12:21:53.0",
   reference: "Glossary of Meteorology, American Meteorological Society",
-  definition: "Random and continuously changing air motions that are superposed on the mean motion of the air.",
+  definition: |||-
+    Random and continuously changing air motions that are superposed on the mean motion of the air.
+  |||,
   broader: ["492ffe26-8fbe-4d7d-a537-495fb96bdcce"],
   related: ["253ccaf2-dd4c-4fc1-923d-1aea542a51b0"],
 })

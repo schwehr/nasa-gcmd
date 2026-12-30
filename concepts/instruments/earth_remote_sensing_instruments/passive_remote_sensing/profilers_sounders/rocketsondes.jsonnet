@@ -5,7 +5,12 @@ gcmd.concept({
   uuid: "528c5616-a58a-4589-ad13-6833e329e6a3",
   scheme: "instruments",
   pref_label: "ROCKETSONDES",
-  definition: "ROCKETSONDES are meteorological instrument packages that measurevertical profiles of atmospheric winds and either temperature ordensity upon descent after ejection from a rocket at or nearapogee (point in an orbit when the orbiting object is farthestaway from the central object); reach altitudes above thosetypical for a balloon-borne radiosonde.",
+  definition: |||-
+    ROCKETSONDES are meteorological instrument packages that measurevertical profiles of atmospheric
+    winds and either temperature ordensity upon descent after ejection from a rocket at or
+    nearapogee (point in an orbit when the orbiting object is farthestaway from the central object);
+    reach altitudes above thosetypical for a balloon-borne radiosonde.
+  |||,
   broader: ["4190ebdc-e89a-4f3f-bc74-b2af4c68d009"],
   is_on_platform: [
     "3b3bc1cb-312d-448c-8cdf-a8de43bb540a",

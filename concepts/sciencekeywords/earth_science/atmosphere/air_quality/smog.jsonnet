@@ -6,6 +6,8 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SMOG",
   reference: "Glossary of Weather and Climate, American Meteorological Society, 1996.",
-  definition: "A natural fog contaminated by industrial pollutants, literally, a mixtureof smoke and fog.",
+  definition: |||-
+    A natural fog contaminated by industrial pollutants, literally, a mixtureof smoke and fog.
+  |||,
   broader: ["77397026-09c9-44e0-b85f-77b2bc9b1630"],
 })

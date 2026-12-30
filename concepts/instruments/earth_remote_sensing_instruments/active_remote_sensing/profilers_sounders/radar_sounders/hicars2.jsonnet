@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "HiCARS2",
   created: "2013-11-19",
   modified: "2017-07-28 09:59:32.0",
-  definition: "HiCARS is a VHF ice-penetrating radar which operates in frequency-chirped mode from 52.5 to 67.5 MHz.",
+  definition: |||-
+    HiCARS is a VHF ice-penetrating radar which operates in frequency-chirped mode from 52.5 to 67.5
+    MHz.
+  |||,
   broader: ["6c5ca722-0bc7-4ccd-ad24-39b9d8710140"],
   alt_labels: [
     {

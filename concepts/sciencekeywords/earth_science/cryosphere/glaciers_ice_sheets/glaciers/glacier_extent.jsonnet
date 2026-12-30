@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2021-08-05",
   modified: "2021-08-05 15:27:26.0",
   reference: "https://globalcryospherewatch.org/reference/glossary_docs/glossary_of_glacier_mass_balance_UNESCO.pdf",
-  definition: "Glacier extent is a glacier outline in horizontal space separating the glacier from unglacierized terrain or, at divides, from contiguous glaciers.",
+  definition: |||-
+    Glacier extent is a glacier outline in horizontal space separating the glacier from
+    unglacierized terrain or, at divides, from contiguous glaciers.
+  |||,
   broader: ["68eed887-8008-4352-b420-949457ab59ab"],
 })

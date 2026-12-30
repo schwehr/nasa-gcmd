@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "AEROSOL SINGLE SCATTERING ALBEDO",
   modified: "2025-08-13T13:23:48.375Z",
   reference: "https://gml.noaa.gov/grad/about/aero_term.html",
-  definition: "Ratio of scattering aerosol optical thickness to total aerosol optical thickness, this describes the relative contributions of scattering and absorption to the total light extinction.",
+  definition: |||-
+    Ratio of scattering aerosol optical thickness to total aerosol optical thickness, this describes
+    the relative contributions of scattering and absorption to the total light extinction.
+  |||,
   broader: ["2e5a401b-1507-4f57-82b8-36557c13b154"],
 })

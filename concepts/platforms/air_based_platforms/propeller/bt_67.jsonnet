@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "platforms",
   pref_label: "BT-67",
   modified: "2022-02-17 11:34:40.0",
-  definition: "The BT-67 is a world-class transport aircraft with an impressive resume of performance. Its robust airframe and state-of-the-art components stand ready to deliver a range of special mission capabilities that will provide unlimited opportunities.",
+  definition: |||-
+    The BT-67 is a world-class transport aircraft with an impressive resume of performance. Its
+    robust airframe and state-of-the-art components stand ready to deliver a range of special
+    mission capabilities that will provide unlimited opportunities.
+  |||,
   broader: ["6175c78e-432c-4254-b442-40d3cf0f6b34"],
   related: ["22020da0-c608-4c34-80b5-fd85eb6a1ba7"],
   has_instrument: [

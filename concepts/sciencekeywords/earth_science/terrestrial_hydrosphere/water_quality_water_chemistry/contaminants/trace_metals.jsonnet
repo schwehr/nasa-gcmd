@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "TRACE METALS",
   modified: "2018-03-07 09:59:48.0",
   reference: "Environmental Protection Agency",
-  definition: "Metals in extremely small quantities, almost at the molecular level, that reside in or are present in animal and plant cells and tissue.",
+  definition: |||-
+    Metals in extremely small quantities, almost at the molecular level, that reside in or are
+    present in animal and plant cells and tissue.
+  |||,
   broader: ["42c6d91b-afef-4638-95c5-0d130828b2e7"],
 })

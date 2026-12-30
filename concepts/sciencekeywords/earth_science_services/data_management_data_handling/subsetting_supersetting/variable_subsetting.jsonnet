@@ -6,6 +6,8 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "VARIABLE SUBSETTING",
   created: "2020-05-21",
-  definition: "The process of selecting features of an object based on the variable parameters of the data.",
+  definition: |||-
+    The process of selecting features of an object based on the variable parameters of the data.
+  |||,
   broader: ["cc9e67fc-eafa-43cc-879f-0cb56b25bc39"],
 })

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-08-05",
   modified: "2013-08-16 14:40:55.0",
   reference: "PhysicalGeography.net",
-  definition: "Sedimentary structures (i.e. bedforms of the lower flow regime) and indicate agitation by water (current or waves) or wind.",
+  definition: |||-
+    Sedimentary structures (i.e. bedforms of the lower flow regime) and indicate agitation by water
+    (current or waves) or wind.
+  |||,
   broader: ["ed75fb8f-cb96-448e-ada5-dc48fbd0ebb1"],
 })

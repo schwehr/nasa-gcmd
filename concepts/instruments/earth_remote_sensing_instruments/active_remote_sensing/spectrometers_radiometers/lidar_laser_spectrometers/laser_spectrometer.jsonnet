@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "LASER SPECTROMETER",
   modified: "2021-08-04 17:28:39.0",
-  definition: "LASER SPECTROMETER are spectrometers with the added feature oflaser technology to improve spectrometer?s capabilities.",
+  definition: |||-
+    LASER SPECTROMETER are spectrometers with the added feature oflaser technology to improve
+    spectrometer?s capabilities.
+  |||,
   broader: ["46238695-5577-4fad-91bf-0a2fdf8a9b19"],
   is_on_platform: [
     "a790e30f-5a13-4188-befb-2647a884034b",

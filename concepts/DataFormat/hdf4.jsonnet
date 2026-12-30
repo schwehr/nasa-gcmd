@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2020-03-13",
   modified: "2020-06-18 13:26:05.0",
   reference: "https://www.hdfgroup.org/solutions/hdf4/",
-  definition: "HDF4 is a library and multi-object file format for storing and managing data between machines. HDF4 is a very different technology than HDF5. The HDF Group recommends that, other than for working with existing HDF4 data, new applications use HDF5 since HDF5 addresses important deficiencies of HDF4.",
+  definition: |||-
+    HDF4 is a library and multi-object file format for storing and managing data between machines.
+    HDF4 is a very different technology than HDF5. The HDF Group recommends that, other than for
+    working with existing HDF4 data, new applications use HDF5 since HDF5 addresses important
+    deficiencies of HDF4.
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
   alt_labels: [
     {

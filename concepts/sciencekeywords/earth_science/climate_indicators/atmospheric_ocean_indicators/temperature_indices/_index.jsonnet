@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2024-09-23 11:15:22.0",
   reference: "https://eustaceproject.org/users/use-if-temperature-data/temperature-indices/",
-  definition: "Are simple diagnostic quantities that are used to characterize an aspect of temperature based on a time series of air temperature (minimum, average and maximum; daily values).",
+  definition: |||-
+    Are simple diagnostic quantities that are used to characterize an aspect of temperature based on
+    a time series of air temperature (minimum, average and maximum; daily values).
+  |||,
   broader: ["5273c8c2-d30b-4666-b2d5-0388ce2741d0"],
 })

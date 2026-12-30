@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2016-06-15",
   modified: "2016-06-15 07:43:50.0",
   reference: "Merriam-Webster Dictionary",
-  definition: "Pertaining to a plot of ground where herbs, fruits, flowers, or vegetables are cultivated.",
+  definition: |||-
+    Pertaining to a plot of ground where herbs, fruits, flowers, or vegetables are cultivated.
+  |||,
   broader: ["3e59af3d-500b-4c66-a9a1-76db5cf4a00b"],
 })

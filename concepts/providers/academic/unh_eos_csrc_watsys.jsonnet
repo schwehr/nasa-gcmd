@@ -7,7 +7,15 @@ gcmd.concept({
   pref_label: "UNH/EOS/CSRC/WATSYS",
   modified: "2025-01-02 15:24:34.0",
   reference: "Summary provided by the University of New Hampshire, Website: https://wsag.unh.edu/",
-  definition: "The Water Systems Analysis Group was founded at the University of New Hampshirein 1999, with its mission to: To serve as a research and advanced trainingfacility for analyzing the global water system, the critical global changeissue of its alteration through anthropogenic activities, and the impacts of achanging water system on society.The Water Systems Analysis Group seeks to position the University of NewHampshire at the forefront of an emerging scientific field which recognizesthat integrative study of hydrology, biogeochemistry, and human-waterinteractions is necessary to analyze the full dimension of this change atlocal, regional, and global scales.",
+  definition: |||-
+    The Water Systems Analysis Group was founded at the University of New Hampshirein 1999, with its
+    mission to: To serve as a research and advanced trainingfacility for analyzing the global water
+    system, the critical global changeissue of its alteration through anthropogenic activities, and
+    the impacts of achanging water system on society.The Water Systems Analysis Group seeks to
+    position the University of NewHampshire at the forefront of an emerging scientific field which
+    recognizesthat integrative study of hydrology, biogeochemistry, and human-waterinteractions is
+    necessary to analyze the full dimension of this change atlocal, regional, and global scales.
+  |||,
   broader: ["7700280b-68ee-4644-bf5e-84e7a6adf897"],
   alt_labels: [
     {

@@ -7,7 +7,16 @@ gcmd.concept({
   pref_label: "JP/METI/AIST/JSS/GDS",
   created: "2016-12-01",
   modified: "2023-05-24 12:30:48.0",
-  definition: "The objectives of Japan Space Systems (hereinafter 'J-spacesystems') are to ensure the national safety and security, the sound expansion of national economy, and the contribution for the global society by research, development, global cooperation, popularization and education, personnel training in the area of 'space systems'; satellite systems, launching systems, facilities for satellite operations, remote sensing technologies by satellites, and space environment utilization in order to promote the development of pioneering technologies in space and the utilization of the space technologies, and to contribute the promotion of preserving the earth's environment, resources, and energy, developing space industries.",
+  definition: |||-
+    The objectives of Japan Space Systems (hereinafter 'J-spacesystems') are to ensure the national
+    safety and security, the sound expansion of national economy, and the contribution for the
+    global society by research, development, global cooperation, popularization and education,
+    personnel training in the area of 'space systems'; satellite systems, launching systems,
+    facilities for satellite operations, remote sensing technologies by satellites, and space
+    environment utilization in order to promote the development of pioneering technologies in space
+    and the utilization of the space technologies, and to contribute the promotion of preserving the
+    earth's environment, resources, and energy, developing space industries.
+  |||,
   broader: ["f5d1252b-e0cd-4c19-9c43-69c7ea65e14d"],
   alt_labels: [
     {

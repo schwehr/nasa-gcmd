@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2013-03-14 14:24:26.0",
   reference: "NASA GCMD",
-  definition: "An analysis of the composition and texture of metamorphic rocks within the solid Earth.",
+  definition: |||-
+    An analysis of the composition and texture of metamorphic rocks within the solid Earth.
+  |||,
   broader: ["2d38e7c6-8169-49e9-ab9d-0d0f690cce04"],
 })

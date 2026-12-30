@@ -7,7 +7,12 @@ gcmd.concept({
   pref_label: "EPA/CEP",
   created: "2013-06-03",
   modified: "2013-06-03 09:14:42.0",
-  definition: "EPA’s Clean Energy Programs are working with state policy makers, electric and gas utilities, energy customers, and other key stakeholders to identify, design and implement clean energy policy and technology solutions. These programs provide useful, objective information and technical assistance for available clean energy technologies.",
+  definition: |||-
+    EPA’s Clean Energy Programs are working with state policy makers, electric and gas utilities,
+    energy customers, and other key stakeholders to identify, design and implement clean energy
+    policy and technology solutions. These programs provide useful, objective information and
+    technical assistance for available clean energy technologies.
+  |||,
   broader: ["782baf09-4a51-4245-b913-40008bde17dd"],
   alt_labels: [
     {

@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "Passive Acoustic Recorder",
   created: "2017-05-31",
   modified: "2017-05-31 12:08:07.0",
-  definition: "A self-contained audio recording device that is deployed in marine or terrestrial environments for bioacoustical monitoring. It typically consists of 1 or more microphones plus accompanying electronics, software, and digital storage systems.",
+  definition: |||-
+    A self-contained audio recording device that is deployed in marine or terrestrial environments
+    for bioacoustical monitoring. It typically consists of 1 or more microphones plus accompanying
+    electronics, software, and digital storage systems.
+  |||,
   broader: ["ebfff02c-2e5a-476e-aafb-c00167bf2daa"],
 })

@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2016-09-21",
   modified: "2023-08-17 15:26:09.0",
   reference: "NASA EOSDIS Standard Processing Levels: https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-information-policy/data-levels",
-  definition: "Model output or results from analyses of lower-level data (e.g., variables derived from multiple measurements).",
+  definition: |||-
+    Model output or results from analyses of lower-level data (e.g., variables derived from multiple
+    measurements).
+  |||,
   broader: ["6eb7a3bb-2330-4086-9a77-79e46470f1e6"],
   alt_labels: [
     {

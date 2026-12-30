@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "GLACIERS",
   modified: "2024-10-02 09:15:34.0",
   reference: "American Meteorological Society Glossary of Meteorology. 'http://amsglossary.allenpress.com/glossary/'",
-  definition: "A mass of land ice, formed by the further recrystallization of firn, flowingcontinuously from higher to lower elevations.",
+  definition: |||-
+    A mass of land ice, formed by the further recrystallization of firn, flowingcontinuously from
+    higher to lower elevations.
+  |||,
   broader: ["099ab1ae-f4d2-48cc-be2f-86bd58ffc4ca"],
   related: ["68eed887-8008-4352-b420-949457ab59ab"],
 })

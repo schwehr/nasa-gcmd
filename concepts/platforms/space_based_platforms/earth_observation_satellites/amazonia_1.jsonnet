@@ -8,7 +8,16 @@ gcmd.concept({
   created: "2024-04-26",
   modified: "2024-04-26 11:23:56.0",
   reference: "https://www.eoportal.org/satellite-missions/amazonia-1",
-  definition: "Amazonia-1 is an Earth observation minisatellite mission of the Brazilian Space Agency (AEB), developed at the National Institute for Space Research (INPE) in Brazil. Launched in February 2021, its main goal is to monitor global deforestation, with a focus on the Brazilian Amazon rainforest.OVERVIEWMission type: EOAgency: INPEMission status: Operational (nominal)Launch date: 28 Feb 2021Measurement domain: LandMeasurement category: Multi-purpose imagery (land), Vegetation, Albedo and reflectanceMeasurement detailed: Land surface imagery, Vegetation type, Earth surface albedoInstruments: WFI (Amazonia-1)Instrument type: Imaging multi-spectral radiometers (vis/IR)",
+  definition: |||-
+    Amazonia-1 is an Earth observation minisatellite mission of the Brazilian Space Agency (AEB),
+    developed at the National Institute for Space Research (INPE) in Brazil. Launched in February
+    2021, its main goal is to monitor global deforestation, with a focus on the Brazilian Amazon
+    rainforest.OVERVIEWMission type: EOAgency: INPEMission status: Operational (nominal)Launch date:
+    28 Feb 2021Measurement domain: LandMeasurement category: Multi-purpose imagery (land),
+    Vegetation, Albedo and reflectanceMeasurement detailed: Land surface imagery, Vegetation type,
+    Earth surface albedoInstruments: WFI (Amazonia-1)Instrument type: Imaging multi-spectral
+    radiometers (vis/IR)
+  |||,
   broader: ["3466eed1-2fbb-49bf-ab0b-dc08731d502b"],
   alt_labels: [
     {

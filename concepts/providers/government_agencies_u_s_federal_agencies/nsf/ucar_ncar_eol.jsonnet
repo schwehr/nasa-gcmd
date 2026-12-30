@@ -6,7 +6,15 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "UCAR/NCAR/EOL",
   modified: "2019-10-07 16:14:07.0",
-  definition: "The Atmospheric Technology Division (ATD) is one of nine researchdivisions at the National Center for Atmospheric Research (NCAR). NCARis managed by the University Corporation for Atmospheric Research(UCAR) and its more than 60 member universities through the UCAR Boardof Trustees. NCAR's primary sponsor is the National ScienceFoundation(NSF).The ATD provies state-of-the-art atmospheric observing systems andsupport services to the university-based research community forclimate and weather research.Website: 'http://www.atd.ucar.edu/'[Summary provided by UCAR.]",
+  definition: |||-
+    The Atmospheric Technology Division (ATD) is one of nine researchdivisions at the National
+    Center for Atmospheric Research (NCAR). NCARis managed by the University Corporation for
+    Atmospheric Research(UCAR) and its more than 60 member universities through the UCAR Boardof
+    Trustees. NCAR's primary sponsor is the National ScienceFoundation(NSF).The ATD provies
+    state-of-the-art atmospheric observing systems andsupport services to the university-based
+    research community forclimate and weather research.Website: 'http://www.atd.ucar.edu/'[Summary
+    provided by UCAR.]
+  |||,
   broader: ["13215210-664a-4636-96a8-cf8713e94c76"],
   alt_labels: [
     {

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2020-07-24",
   modified: "2020-07-24 08:16:12.0",
   reference: "https://oceanexplorer.noaa.gov/explorations/19express/background/rov/rov.html",
-  definition: "Guru is a 1500m rated remotely operated camera platform owned and operated by the Global Foundation for Ocean Exploration.",
+  definition: |||-
+    Guru is a 1500m rated remotely operated camera platform owned and operated by the Global
+    Foundation for Ocean Exploration.
+  |||,
   broader: ["31eb34c8-016e-48c4-9404-7d94ee66cfde"],
 })

@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "ORBITAL CHARACTERISTICS",
   reference: "Mission to Planet Earth, Glossary of Terms, 1994.",
-  definition: "Those properties which describe a satellite in its  periodic revolution.These consist of the satellite's altitude, orbital  inclination (anglewith respect to the equator, thus a polar orbit is  near 90 degrees, whilean equatorial orbit is near 0 degrees), orbital period, etc.",
+  definition: |||-
+    Those properties which describe a satellite in its  periodic revolution.These consist of the
+    satellite's altitude, orbital  inclination (anglewith respect to the equator, thus a polar orbit
+    is  near 90 degrees, whilean equatorial orbit is near 0 degrees), orbital period, etc.
+  |||,
   broader: ["cda9b483-8711-42b8-82f9-e7d22ce9c62c"],
 })

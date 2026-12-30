@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "platforms",
   pref_label: "Water-based Platforms",
   modified: "2026-01-26T13:28:24.499Z",
-  definition: "Platforms used for scientific observation that are based in the water such as a buoy, boat, or submarine.",
+  definition: |||-
+    Platforms used for scientific observation that are based in the water such as a buoy, boat, or
+    submarine.
+  |||,
   broader: ["d93ffd52-5072-4736-b16a-cc4e5113e8b2"],
 })

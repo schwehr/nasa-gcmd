@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "AIR QUALITY",
   reference: "<i>Glossary of Weather and Climate</i>, American Meteorological Society, 1996",
-  definition: "Reports providing information on the cleanliness of air described in terms oflevels of contaminants in air especially with regard to their potential effectson human health.",
+  definition: |||-
+    Reports providing information on the cleanliness of air described in terms oflevels of
+    contaminants in air especially with regard to their potential effectson human health.
+  |||,
   broader: ["89554e78-d69d-4a38-b7f1-78d9e1e4aa57"],
 })

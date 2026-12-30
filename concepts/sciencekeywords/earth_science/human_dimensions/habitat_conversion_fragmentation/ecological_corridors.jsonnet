@@ -7,7 +7,9 @@ gcmd.concept({
   pref_label: "ECOLOGICAL CORRIDORS",
   created: "2019-07-15",
   reference: "USGCRP Glossary (https://www.globalchange.gov/climate-change/glossary)",
-  definition: "An area of habitat connecting wildlife populations separated by humanactivities or structures.",
+  definition: |||-
+    An area of habitat connecting wildlife populations separated by humanactivities or structures.
+  |||,
   broader: ["f1682ed1-2d9c-41ec-9553-49b9ab55df9b"],
   alt_labels: [
     {

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2012-07-10 11:09:00.0",
   reference: "Goudie, Andrew. 1997. The Encyclopedic Dictionary of Physical Geography. Blackwell Publishing, Malden, Massachusetts.",
-  definition: "Pertaining to the measurement and geographic extent of ice thickness on the continental land masses.",
+  definition: |||-
+    Pertaining to the measurement and geographic extent of ice thickness on the continental land
+    masses.
+  |||,
   broader: ["76b8c21c-c221-4724-86ef-c07222cb152b"],
 })

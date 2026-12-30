@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2013-03-22 08:34:07.0",
   reference: "Tulane University",
-  definition: "The ability of a mineral to remain unaltered over a stated range of pressure and temperature.",
+  definition: |||-
+    The ability of a mineral to remain unaltered over a stated range of pressure and temperature.
+  |||,
   broader: ["42424cb5-aa02-4e7e-b164-b2a3324285c6"],
 })

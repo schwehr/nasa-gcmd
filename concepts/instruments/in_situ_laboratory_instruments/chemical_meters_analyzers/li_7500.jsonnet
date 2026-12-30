@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2021-08-09",
   modified: "2021-08-09 07:59:12.0",
   reference: "https://www.licor.com/documents/ij79q7adnx7ozr1r1yil",
-  definition: "The LI-7500 is a high performance, non-dispersive, open path infrared CO2/H2O analyzer designed for use in eddy covariance flux measurement systems.",
+  definition: |||-
+    The LI-7500 is a high performance, non-dispersive, open path infrared CO2/H2O analyzer designed
+    for use in eddy covariance flux measurement systems.
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   alt_labels: [
     {

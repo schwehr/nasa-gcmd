@@ -8,7 +8,14 @@ gcmd.concept({
   created: "2013-08-05",
   modified: "2024-11-06 11:02:16.0",
   reference: "PhysicalGeography.net",
-  definition: "Radially symmetrical, star dunes are pyramidal sand mounds with slipfaces on three or more arms that radiate from the high center of the mound. They tend to accumulate in areas with multidirectional wind regimes. Star dunes grow upward rather than laterally. They dominate the Grand Erg Oriental of the Sahara. In other deserts, they occur around the margins of the sand seas, particularly near topographic barriers. In the southeast Badain Jaran Desert of China, the star dunes are up to 500 metres tall and may be the tallest dunes on Earth.",
+  definition: |||-
+    Radially symmetrical, star dunes are pyramidal sand mounds with slipfaces on three or more arms
+    that radiate from the high center of the mound. They tend to accumulate in areas with
+    multidirectional wind regimes. Star dunes grow upward rather than laterally. They dominate the
+    Grand Erg Oriental of the Sahara. In other deserts, they occur around the margins of the sand
+    seas, particularly near topographic barriers. In the southeast Badain Jaran Desert of China, the
+    star dunes are up to 500 metres tall and may be the tallest dunes on Earth.
+  |||,
   broader: ["416221ec-04e1-4913-aacb-9045551949c4"],
   related: [
     "5a271522-fee4-4646-9c9a-a99385f00d9f",

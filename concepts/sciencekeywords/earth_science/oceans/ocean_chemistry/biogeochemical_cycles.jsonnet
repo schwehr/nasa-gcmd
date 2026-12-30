@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "BIOGEOCHEMICAL CYCLES",
   reference: "Libes, S. 1992. An Introduction to Marine Biogeochemistry. John Wiley and Sons. p. 689.",
-  definition: "The transport of materials on the Earth, as a result of biological,geological, and chemical processes.",
+  definition: |||-
+    The transport of materials on the Earth, as a result of biological,geological, and chemical
+    processes.
+  |||,
   broader: ["6eb3919b-85ce-4988-8b78-9d0018fd8089"],
 })

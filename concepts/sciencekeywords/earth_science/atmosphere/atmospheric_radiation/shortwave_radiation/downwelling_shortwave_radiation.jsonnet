@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2021-05-12",
   modified: "2021-05-12 15:57:23.0",
   reference: "Adapted from the American Meteorological Society Glossary of Meteorology. http://amsglossary.allenpress.com/",
-  definition: "Downward portion of shortwave radiation. Shortwave radiation is typically solar in origin and has wavelengths shorter than 4 microns.",
+  definition: |||-
+    Downward portion of shortwave radiation. Shortwave radiation is typically solar in origin and
+    has wavelengths shorter than 4 microns.
+  |||,
   broader: ["a8f5c969-34e9-4284-afb5-ff2113f5f881"],
 })

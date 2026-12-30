@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2025-06-16",
   modified: "2025-06-16 12:14:37.0",
   reference: "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100MOXD.TXT",
-  definition: "The CairClip Sensor Network supports the CairClip Sensor, which is a lightweight portable sensor for measuring ozone and nitrogen dioxide is applications such as personal exposure and indoor and outdoor aur quality monitoring.",
+  definition: |||-
+    The CairClip Sensor Network supports the CairClip Sensor, which is a lightweight portable sensor
+    for measuring ozone and nitrogen dioxide is applications such as personal exposure and indoor
+    and outdoor aur quality monitoring.
+  |||,
   broader: ["0ec10fd9-492c-498a-b6d8-e2840cc3643b"],
   alt_labels: [
     {

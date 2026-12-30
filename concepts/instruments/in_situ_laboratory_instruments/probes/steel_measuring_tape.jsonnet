@@ -6,7 +6,9 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "STEEL MEASURING TAPE",
   modified: "2021-08-05 17:31:30.0",
-  definition: "Steel Measuring Tape is an instrument used for measuring lenght.[Summary provided by ORNL DAAC]",
+  definition: |||-
+    Steel Measuring Tape is an instrument used for measuring lenght.[Summary provided by ORNL DAAC]
+  |||,
   broader: ["def72d78-3c2f-4f46-91e7-259a0e63e2de"],
   alt_labels: [
     {

@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SPECIES COMPETITION",
   reference: "Krebs, Charles K. Ecology - 4th ed. 1994.  HarperCollins College Publishers, New York, New York.",
-  definition: "Competition is the interaction of two species where they both use thesame limited resource or harm one another while seeking a resource.",
+  definition: |||-
+    Competition is the interaction of two species where they both use thesame limited resource or
+    harm one another while seeking a resource.
+  |||,
   broader: ["58f39353-7e1c-4884-9501-376cd0377fbf"],
 })

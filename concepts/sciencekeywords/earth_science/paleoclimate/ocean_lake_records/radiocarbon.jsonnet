@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "RADIOCARBON",
   modified: "2024-10-24 12:37:49.0",
   reference: "Jackson, J.A., ed. 1997. Glossary of Geology, 4th edition. American Geological Institute.",
-  definition: "Radiocarbon refers to radioactive carbon especially carbon-14, but alsocarbon-10 and carbon-12. Carbon-14 is a heavy radioactive isotope of Carbonhaving a mass of 14 and a half-life of 5730 +/-40 years. Carbon-14 is useful indating organic materials during the last 50,000 years.",
+  definition: |||-
+    Radiocarbon refers to radioactive carbon especially carbon-14, but alsocarbon-10 and carbon-12.
+    Carbon-14 is a heavy radioactive isotope of Carbonhaving a mass of 14 and a half-life of 5730
+    +/-40 years. Carbon-14 is useful indating organic materials during the last 50,000 years.
+  |||,
   broader: ["45325a01-2522-48d3-bffa-0edf1a934d48"],
   related: [
     "23822618-39a2-4b2b-9162-37bb0651c118",

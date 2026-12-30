@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "RAY-FINNED FISHES",
   modified: "2020-05-07 14:35:16.0",
   reference: "http://eol.org/pages/1905/overview",
-  definition: "Phylum Chordata. Class Actinopterygii. Ray-finned fish are distinguished by spines in their fins.",
+  definition: |||-
+    Phylum Chordata. Class Actinopterygii. Ray-finned fish are distinguished by spines in their
+    fins.
+  |||,
   broader: ["ea855d4c-f132-44f9-b31c-447e1101684d"],
 })

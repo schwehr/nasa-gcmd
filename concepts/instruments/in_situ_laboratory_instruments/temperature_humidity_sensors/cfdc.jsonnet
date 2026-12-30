@@ -5,7 +5,11 @@ gcmd.concept({
   uuid: "4dbc32a5-26a6-4f09-a889-8948152f38c6",
   scheme: "instruments",
   pref_label: "CFDC",
-  definition: "A Continuous Flow Diffusion Chamber (CFDC) is intended to exposeaerosol particles to well-defined conditions of temperature andwater vapor content in order to effect and study phase changes.",
+  definition: |||-
+    A Continuous Flow Diffusion Chamber (CFDC) is intended to exposeaerosol particles to
+    well-defined conditions of temperature andwater vapor content in order to effect and study phase
+    changes.
+  |||,
   broader: ["bb5a51d9-0ded-40ed-9bfd-7cb0e788f1a5"],
   is_on_platform: [
     "701c4a38-b7f2-41de-ab5f-d1c8ad76a717",

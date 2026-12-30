@@ -6,7 +6,13 @@ gcmd.concept({
   scheme: "platforms",
   pref_label: "WC-130J",
   modified: "2022-02-17 14:56:41.0",
-  definition: "The WC-130 Hercules is a high-wing, medium-range aircraft used in weather reconnaissance missions. This plane is a C-130 transport configured with palletized weather instrumentation for penetration of tropical disturbances and storms, hurricanes and winter storms to obtain data on movement, size and intensity. The WC-130 is the weather data collection platform for the 53rd Weather Reconnaissance Squadron.",
+  definition: |||-
+    The WC-130 Hercules is a high-wing, medium-range aircraft used in weather reconnaissance
+    missions. This plane is a C-130 transport configured with palletized weather instrumentation for
+    penetration of tropical disturbances and storms, hurricanes and winter storms to obtain data on
+    movement, size and intensity. The WC-130 is the weather data collection platform for the 53rd
+    Weather Reconnaissance Squadron.
+  |||,
   broader: ["6175c78e-432c-4254-b442-40d3cf0f6b34"],
   has_instrument: [
     "195f58c2-8ba2-4bcd-87e4-2c8d26997b3f",

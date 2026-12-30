@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2013-08-06",
   modified: "2013-08-20 10:03:25.0",
   reference: "PhysicalGeography.net",
-  definition: "A heterogeneous fluid containing solid particles that are sufficiently large for sedimentation.",
+  definition: |||-
+    A heterogeneous fluid containing solid particles that are sufficiently large for sedimentation.
+  |||,
   broader: ["e26803a0-82ea-40c4-a41a-9e222c9bd09a"],
 })

@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "DIGITIZER",
   modified: "2021-08-05 11:29:47.0",
-  definition: "A Digitizer converts an image file showing a graph or a map into numbers.[Summary provided by Sourceforge]",
+  definition: |||-
+    A Digitizer converts an image file showing a graph or a map into numbers.[Summary provided by
+    Sourceforge]
+  |||,
   broader: ["ebfff02c-2e5a-476e-aafb-c00167bf2daa"],
   alt_labels: [
     {

@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2021-11-18",
   modified: "2022-02-18 12:33:00.0",
   reference: "NASA",
-  definition: "A 'living platform' such as a bird, whale, turtle, fish, caribou, wolf, or other animal where they are used to hold GPS units to track movement or migration. Cameras can also be attached to the animals for scientists to observe their habitat, eating, and behavioral habits.",
+  definition: |||-
+    A 'living platform' such as a bird, whale, turtle, fish, caribou, wolf, or other animal where
+    they are used to hold GPS units to track movement or migration. Cameras can also be attached to
+    the animals for scientists to observe their habitat, eating, and behavioral habits.
+  |||,
   broader: ["2385b75c-6ff2-41f8-9cd8-9b5225e4a862"],
 })

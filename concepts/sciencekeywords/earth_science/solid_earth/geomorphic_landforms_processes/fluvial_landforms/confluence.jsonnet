@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2013-04-01 08:34:02.0",
   reference: "PhysicalGeography.net",
-  definition: "The merger or meeting of two or more objects (or subjects) that seem to inseparably bind their respective forces or attributes into a point of junction.",
+  definition: |||-
+    The merger or meeting of two or more objects (or subjects) that seem to inseparably bind their
+    respective forces or attributes into a point of junction.
+  |||,
   broader: ["cb5193ab-2d7a-4b35-b7ec-f16ce78ae270"],
 })

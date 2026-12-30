@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2017-07-28",
   modified: "2024-12-13 14:35:35.0",
   reference: "https://icebridge.gsfc.nasa.gov/?page_id=176",
-  definition: "An ice-penetrating radar operated by the University of Texas Institute for Geophysics’ (UTIG). With this instrument, researchers can build profiles of ice sheets that show the ice surface, internal layers and the bedrock. HiCARS has been used extensively in Antarctica.",
+  definition: |||-
+    An ice-penetrating radar operated by the University of Texas Institute for Geophysics’ (UTIG).
+    With this instrument, researchers can build profiles of ice sheets that show the ice surface,
+    internal layers and the bedrock. HiCARS has been used extensively in Antarctica.
+  |||,
   broader: ["6c5ca722-0bc7-4ccd-ad24-39b9d8710140"],
   alt_labels: [
     {

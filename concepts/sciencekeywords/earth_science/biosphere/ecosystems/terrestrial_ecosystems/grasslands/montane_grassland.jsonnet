@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2016-07-12",
   modified: "2016-07-12 09:45:00.0",
   reference: "World Wildlife Fund",
-  definition: "a biome defined by the World Wildlife Fund. The biome includes high altitude grasslands and shrublands around the world. The term 'montane' in the name of the biome refers to 'high altitude', rather than the ecological term which denotes the region below treeline.",
+  definition: |||-
+    a biome defined by the World Wildlife Fund. The biome includes high altitude grasslands and
+    shrublands around the world. The term 'montane' in the name of the biome refers to 'high
+    altitude', rather than the ecological term which denotes the region below treeline.
+  |||,
   broader: ["142ea0c1-b77f-44da-8c64-ac7ee13fd5f6"],
 })

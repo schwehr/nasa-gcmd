@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "GELBSTOFF",
   reference: "Adapted from: Open University. 1989. Seawater: its composition, properties and behaviour. Pergamon Press. p. 69.",
-  definition: "Dissolved organic matter (DOM) produced by the decomposition of plantmaterial and the metabolism of plankton, originating in the ocean orbrought to the ocean by rivers, and producing a distinctive yellow-brownto yellow-red coloration of the water.",
+  definition: |||-
+    Dissolved organic matter (DOM) produced by the decomposition of plantmaterial and the metabolism
+    of plankton, originating in the ocean orbrought to the ocean by rivers, and producing a
+    distinctive yellow-brownto yellow-red coloration of the water.
+  |||,
   broader: ["457883c4-b30c-4d26-bed8-6c2887ebbc90"],
 })

@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "THERMOMETERS",
   modified: "2021-08-05 17:50:54.0",
-  definition: "THERMOMETERS are instruments for measuring temperature byutilizing the variation of the physical properties of substancesaccording to their thermal states; can be classified as gas,liquid-in-gas, deformation, electrical, liquid-in-metal, andsonic thermometers.",
+  definition: |||-
+    THERMOMETERS are instruments for measuring temperature byutilizing the variation of the physical
+    properties of substancesaccording to their thermal states; can be classified as
+    gas,liquid-in-gas, deformation, electrical, liquid-in-metal, andsonic thermometers.
+  |||,
   broader: ["84496caa-d54c-491a-8ff7-fe0e54851341"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

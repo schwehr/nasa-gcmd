@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2019-08-05",
   modified: "2019-08-05 11:08:43.0",
   reference: "Foner, Simon (1959). 'Versatile and Sensitive Vibrating-Sample Magnetometer'. Rev. Sci. Instrum. 30 (7): 548–557. Bibcode:1959RScI...30..548F. doi:10.1063/1.1716679.",
-  definition: "A vibrating-sample magnetometer (VSM) (also referred to as a Foner magnetometer) is a scientific instrument that measures magnetic properties.",
+  definition: |||-
+    A vibrating-sample magnetometer (VSM) (also referred to as a Foner magnetometer) is a scientific
+    instrument that measures magnetic properties.
+  |||,
   broader: ["deac2632-5c17-4d15-ae92-c61ebc5a405a"],
   alt_labels: [
     {

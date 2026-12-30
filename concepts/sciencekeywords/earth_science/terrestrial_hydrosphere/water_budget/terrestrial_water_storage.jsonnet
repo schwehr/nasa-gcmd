@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2021-05-17",
   modified: "2021-05-21 08:46:49.0",
   reference: "https://podaac.jpl.nasa.gov/dataset/TELLUS_GRAC_L3_JPL_RL06_LND_v03",
-  definition: "The summation of all water on the land surface and in the subsurface. It includes surface soil moisture, root zone soil moisture, groundwater, snow, ice, water stored in the vegetation, rivers and lakes.",
+  definition: |||-
+    The summation of all water on the land surface and in the subsurface. It includes surface soil
+    moisture, root zone soil moisture, groundwater, snow, ice, water stored in the vegetation,
+    rivers and lakes.
+  |||,
   broader: ["f8702aed-a0ae-46f0-89eb-abde858bc6ac"],
 })

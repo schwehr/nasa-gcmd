@@ -5,7 +5,11 @@ gcmd.concept({
   uuid: "68e079d2-303e-408c-932b-d98d2a3385e7",
   scheme: "instruments",
   pref_label: "DROPSONDES",
-  definition: "DROPSONDES are radiosondes with a parachute dropped form anairplane carrying receiving equipment for the purpose ofobtaining an upper-air sounding during descent; also called aparachute radiosonde.",
+  definition: |||-
+    DROPSONDES are radiosondes with a parachute dropped form anairplane carrying receiving equipment
+    for the purpose ofobtaining an upper-air sounding during descent; also called aparachute
+    radiosonde.
+  |||,
   broader: ["4190ebdc-e89a-4f3f-bc74-b2af4c68d009"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

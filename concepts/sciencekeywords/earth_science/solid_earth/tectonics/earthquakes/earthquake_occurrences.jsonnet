@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "EARTHQUAKE OCCURRENCES",
   modified: "2017-03-10 11:12:45.0",
   reference: "NASA GCMD",
-  definition: "Pertaining to the the mapping of locations of earthquake epicenters and their intensity.",
+  definition: |||-
+    Pertaining to the the mapping of locations of earthquake epicenters and their intensity.
+  |||,
   broader: ["601d36fc-8171-475c-a1c5-84802aecb77e"],
 })

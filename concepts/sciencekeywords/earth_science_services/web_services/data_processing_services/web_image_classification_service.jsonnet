@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "WEB IMAGE CLASSIFICATION SERVICE",
   reference: "Open Geospatial Consortium (OGC)",
-  definition: "Performs classification of digital images, using a client-selected supervised orunsupervised image classification method.",
+  definition: |||-
+    Performs classification of digital images, using a client-selected supervised orunsupervised
+    image classification method.
+  |||,
   broader: ["431eca76-9d34-4f86-b1d3-a0b40221e905"],
 })

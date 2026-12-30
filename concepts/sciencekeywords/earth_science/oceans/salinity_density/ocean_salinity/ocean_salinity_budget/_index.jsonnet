@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2020-08-17",
   modified: "2021-10-22 09:57:25.0",
   reference: "https://www.noaa.gov/",
-  definition: "Refers to the balance and process of salt in the Earth's oceans and the salt gains and losses due to evaporation, diffusion, precipitation, and other factors.",
+  definition: |||-
+    Refers to the balance and process of salt in the Earth's oceans and the salt gains and losses
+    due to evaporation, diffusion, precipitation, and other factors.
+  |||,
   broader: ["1a4e5774-7d4a-4ce7-9a4c-e2c72c8c377f"],
 })

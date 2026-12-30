@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "DOI/USFWS",
   created: "2018-03-13",
   modified: "2018-03-13 08:08:04.0",
-  definition: "The U.S. Fish and Wildlife Service (USFWS) is dedicated to the conservation, protection and enhancement of fish, wildlife and plants, and their habitats.",
+  definition: |||-
+    The U.S. Fish and Wildlife Service (USFWS) is dedicated to the conservation, protection and
+    enhancement of fish, wildlife and plants, and their habitats.
+  |||,
   broader: ["0111fbd3-e6ec-464a-bc65-2323c2328e7c"],
   alt_labels: [
     {

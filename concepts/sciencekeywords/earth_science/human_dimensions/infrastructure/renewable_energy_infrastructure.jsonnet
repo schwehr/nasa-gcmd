@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "RENEWABLE ENERGY INFRASTRUCTURE",
   modified: "2026-02-18T14:01:46.915Z",
   reference: "https://www.energy.gov/eere/energy-reliability-and-resilience  https://www.pnnl.gov/explainer-articles/renewable-integration",
-  definition: "Facilities or equipment used to generate, deliver, process, or produce renewable energy.",
+  definition: |||-
+    Facilities or equipment used to generate, deliver, process, or produce renewable energy.
+  |||,
   broader: ["d4313915-2d24-424c-a171-30ee9a6f4bb5"],
 })

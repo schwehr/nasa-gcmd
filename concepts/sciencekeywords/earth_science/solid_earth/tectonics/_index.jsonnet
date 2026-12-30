@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "TECTONICS",
   modified: "2017-03-10 11:06:14.0",
   reference: "McGraw-Hill Dictionary of Earth Science.1997.",
-  definition: "Branch of geology that deals with regional structure and deformational features of the Earth's crust.",
+  definition: |||-
+    Branch of geology that deals with regional structure and deformational features of the Earth's
+    crust.
+  |||,
   broader: ["2b9ad978-d986-4d63-b477-0f5efc8ace72"],
 })

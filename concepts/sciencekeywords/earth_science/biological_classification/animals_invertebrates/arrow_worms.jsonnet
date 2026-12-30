@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "ARROW WORMS",
   modified: "2017-03-09 15:45:37.0",
   reference: "marinespecies.org",
-  definition: "Common name for Chaetognaths. Marine worms with a bilaterally symmetrical, mostly transparent soft body.",
+  definition: |||-
+    Common name for Chaetognaths. Marine worms with a bilaterally symmetrical, mostly transparent
+    soft body.
+  |||,
   broader: ["abc6f016-d1f0-4725-b847-639de054d13f"],
 })

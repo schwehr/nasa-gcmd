@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "FIRE WEATHER INDEX",
   reference: "American Meteorological Society. 2000. Glossary of Meteorology, Second Edition. Boston, MA: American Meteorological Society.",
-  definition: "A fire weather index relates wind, temperature, relative humidity, andprecipitation, to indicate conditions that influence fire starts, firebehavior, or fire suppression.",
+  definition: |||-
+    A fire weather index relates wind, temperature, relative humidity, andprecipitation, to indicate
+    conditions that influence fire starts, firebehavior, or fire suppression.
+  |||,
   broader: ["112e71ec-c0a1-49a8-82d7-bcb317b45860"],
 })

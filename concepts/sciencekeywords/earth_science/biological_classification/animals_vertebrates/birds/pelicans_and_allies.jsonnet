@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "PELICANS AND ALLIES",
   modified: "2017-03-15 09:23:03.0",
   reference: "marinebio.org",
-  definition: "Phylum Chordata. Class Aves. Order Pelecaniformes. Pelicans are large water birds characterized by totipalmate feet and a distinct bill with a pouch of skin used for catching prey.",
+  definition: |||-
+    Phylum Chordata. Class Aves. Order Pelecaniformes. Pelicans are large water birds characterized
+    by totipalmate feet and a distinct bill with a pouch of skin used for catching prey.
+  |||,
   broader: ["1bf8f27a-d6ff-4cb6-acb7-7e5cce11e029"],
 })

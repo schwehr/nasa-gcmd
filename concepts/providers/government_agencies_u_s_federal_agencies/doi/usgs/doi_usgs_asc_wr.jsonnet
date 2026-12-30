@@ -6,7 +6,13 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "DOI/USGS/ASC/WR",
   modified: "2014-03-26 14:55:52.0",
-  definition: "Welcome to the U.S. Geological Survey (USGS) Web page for the water resources of Alaska; this is your direct link to all kinds of water-resource information. Here you'll find information on Alaska's rivers and streams, ground water, water quality, and many other topics. The USGS operates the most extensive satellite network of stream-gaging stations in the state, many of which form the backbone of flood-warning systems.",
+  definition: |||-
+    Welcome to the U.S. Geological Survey (USGS) Web page for the water resources of Alaska; this is
+    your direct link to all kinds of water-resource information. Here you'll find information on
+    Alaska's rivers and streams, ground water, water quality, and many other topics. The USGS
+    operates the most extensive satellite network of stream-gaging stations in the state, many of
+    which form the backbone of flood-warning systems.
+  |||,
   broader: ["5fea4160-25a7-44b5-bfba-ef140fdffaf4"],
   alt_labels: [
     {

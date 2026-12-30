@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2024-10-31 09:24:57.0",
   reference: "PhysicalGeography.net",
-  definition: "A bend in a river, also known as an oxbow loop. This usage derives from the name of the Maeander River in Turkey.",
+  definition: |||-
+    A bend in a river, also known as an oxbow loop. This usage derives from the name of the Maeander
+    River in Turkey.
+  |||,
   broader: ["cb5193ab-2d7a-4b35-b7ec-f16ce78ae270"],
   related: ["b976b8e5-01b9-4bb3-ba4c-308f8fa0fb97"],
 })

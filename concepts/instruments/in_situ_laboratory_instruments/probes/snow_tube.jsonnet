@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "SNOW TUBE",
   modified: "2021-08-05 17:11:40.0",
-  definition: "A SNOW TUBE also known as a snow sampler is a hollow tube forcollecting a sample of snow in situ.",
+  definition: |||-
+    A SNOW TUBE also known as a snow sampler is a hollow tube forcollecting a sample of snow in
+    situ.
+  |||,
   broader: ["def72d78-3c2f-4f46-91e7-259a0e63e2de"],
   alt_labels: [
     {

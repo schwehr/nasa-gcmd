@@ -13,7 +13,9 @@ gcmd.concept({
     Principal Investigators: NASA Headquarters / John Arvesen
     Aircraft: NASA 426 P3-B Orion (Wallops Flight Facility)
     Additional Sensors: ATM, AirGrav, KT-19, KU/Snow/Accumulation, Magnetometer, MCoRDS
-    Objective: Operation IceBridge, a multi-year NASA field campaign, is the largest airborne survey of Earth's polar ice ever flown. It will yield an unprecedented three-dimensional view of Arctic and Antarctic ice sheets, ice shelves and sea ice.
+    Objective: Operation IceBridge, a multi-year NASA field campaign, is the largest airborne survey
+    of Earth's polar ice ever flown. It will yield an unprecedented three-dimensional view of Arctic
+    and Antarctic ice sheets, ice shelves and sea ice.
   |||,
   broader: ["0c89f3f4-7ab1-43ce-89ee-795d35f0e30a"],
   alt_labels: [

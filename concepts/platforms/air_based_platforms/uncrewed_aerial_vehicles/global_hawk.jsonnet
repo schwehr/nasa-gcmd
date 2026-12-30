@@ -7,7 +7,17 @@ gcmd.concept({
   pref_label: "GLOBAL HAWK",
   modified: "2022-03-24 07:59:45.0",
   reference: "http://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk",
-  definition: "The Northrop Grumman (formerly Ryan Aeronautical) RQ-4 Global Hawk (known as Tier II+ during development) is an unmanned aerial vehicle (UAV) used by the United States Air Force and Navy as a surveillance aircraft.In role and operational design, the Global Hawk is similar to the Lockheed U-2, the venerable 1950s spy plane. It is a theater commander's asset to provide a broad overview and systematic target surveillance. For this purpose, the Global Hawk is able to provide high resolution Synthetic Aperture Radar (SAR)—that can penetrate cloud-cover and sandstorms— and Electro-Optical/Infrared (EO/IR) imagery at long range with long loiter times over target areas. It can survey as much as 40,000 square miles (103,600 square kilometers) of terrain a day.",
+  definition: |||-
+    The Northrop Grumman (formerly Ryan Aeronautical) RQ-4 Global Hawk (known as Tier II+ during
+    development) is an unmanned aerial vehicle (UAV) used by the United States Air Force and Navy as
+    a surveillance aircraft.In role and operational design, the Global Hawk is similar to the
+    Lockheed U-2, the venerable 1950s spy plane. It is a theater commander's asset to provide a
+    broad overview and systematic target surveillance. For this purpose, the Global Hawk is able to
+    provide high resolution Synthetic Aperture Radar (SAR)—that can penetrate cloud-cover and
+    sandstorms— and Electro-Optical/Infrared (EO/IR) imagery at long range with long loiter times
+    over target areas. It can survey as much as 40,000 square miles (103,600 square kilometers) of
+    terrain a day.
+  |||,
   broader: ["841ec82d-fdea-466c-8436-68ed93d6d6de"],
   has_instrument: [
     "0982484f-4bb9-41dd-8841-931435cc138d",

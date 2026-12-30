@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "MARSHES",
   modified: "2017-03-15 11:40:56.0",
   reference: "Nebel, Bernard J. Nebel and Richard T. Wright. Environmental Science-the Way the World Works. 1998. Prentice-Hall, Inc. Upper Saddle River, New Jersey.",
-  definition: "Type of wetland, featuring grasses, rushes, reeds, typhas, sedges, and other herbaceous plants (possibly with low-growing woody plants) in a context of shallow water.",
+  definition: |||-
+    Type of wetland, featuring grasses, rushes, reeds, typhas, sedges, and other herbaceous plants
+    (possibly with low-growing woody plants) in a context of shallow water.
+  |||,
   broader: ["b72c49a1-8276-4753-8c88-894bc7bbf60d"],
 })

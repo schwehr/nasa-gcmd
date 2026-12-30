@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2020-09-22",
   modified: "2020-09-22 18:00:55.0",
   reference: "https://espo.nasa.gov/arise",
-  definition: "Overall Objective:Acquire well calibrated data sets using aircraft and surface-based sensors to support the use of NASA satellite and other assets for developing a quantitative process level understanding of the relationship between changes in Arctic ice and regional energy budgets as influenced by clouds.",
+  definition: |||-
+    Overall Objective:Acquire well calibrated data sets using aircraft and surface-based sensors to
+    support the use of NASA satellite and other assets for developing a quantitative process level
+    understanding of the relationship between changes in Arctic ice and regional energy budgets as
+    influenced by clouds.
+  |||,
   broader: ["0c89f3f4-7ab1-43ce-89ee-795d35f0e30a"],
   alt_labels: [
     {

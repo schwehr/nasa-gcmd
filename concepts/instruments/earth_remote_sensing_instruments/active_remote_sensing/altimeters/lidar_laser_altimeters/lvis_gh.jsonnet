@@ -7,7 +7,18 @@ gcmd.concept({
   pref_label: "LVIS-GH",
   created: "2013-10-18",
   modified: "2015-06-25 19:26:22.0",
-  definition: "LVIS-GH(NASA Global Hawk)A smaller version of the LVIS instrument, known as LVIS-GH, is under development for use in NASA's Global Hawk unpiloted aircraft system.For info about LVIS: http://lvis.gsfc.nasa.govGroup: Instrument_Details   Entry_ID: LVIS-GH   Group: Instrument_Identification      Instrument_Category: Earth Remote Sensing Instruments      Instrument_Class: Active Remote Sensing      Instrument_Type: Altimeters      Instrument_Subtype: Lidar/Laser Altimeters      Short_Name: LVIS-GH      Long_Name: Laser Vegetation Imaging Sensor - Global Hawk   End_Group   Group: Instrument_Associated_Sensors      Short_Name: LVIS   End_Group   Online_Resource: http://www.nasa.gov/mission_pages/icebridge/instruments/lvis.html#.UmFsvxZ8a25   Creation_Date: 2013-10-18End_Group",
+  definition: |||-
+    LVIS-GH(NASA Global Hawk)A smaller version of the LVIS instrument, known as LVIS-GH, is under
+    development for use in NASA's Global Hawk unpiloted aircraft system.For info about LVIS:
+    http://lvis.gsfc.nasa.govGroup: Instrument_Details   Entry_ID: LVIS-GH   Group:
+    Instrument_Identification      Instrument_Category: Earth Remote Sensing Instruments
+    Instrument_Class: Active Remote Sensing      Instrument_Type: Altimeters
+    Instrument_Subtype: Lidar/Laser Altimeters      Short_Name: LVIS-GH      Long_Name: Laser
+    Vegetation Imaging Sensor - Global Hawk   End_Group   Group: Instrument_Associated_Sensors
+    Short_Name: LVIS   End_Group   Online_Resource:
+    http://www.nasa.gov/mission_pages/icebridge/instruments/lvis.html#.UmFsvxZ8a25   Creation_Date:
+    2013-10-18End_Group
+  |||,
   broader: ["ec76ff59-7450-48a0-9152-7c3531e609fd"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

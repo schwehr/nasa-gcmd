@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "projects",
   pref_label: "WATOX",
   modified: "2013-06-23 22:20:30.0",
-  definition: "The Western Atlantic Ocean Experiment (WATOX) was a series of experiments conducted off of the east coast of the United States and in Bermuda from February 1985 to July 1988 to study the transport of pollutants over the Western Atlantic.",
+  definition: |||-
+    The Western Atlantic Ocean Experiment (WATOX) was a series of experiments conducted off of the
+    east coast of the United States and in Bermuda from February 1985 to July 1988 to study the
+    transport of pollutants over the Western Atlantic.
+  |||,
   broader: ["c8e3dd70-6b82-4034-9e23-b892b302d8b4"],
   alt_labels: [
     {

@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2024-11-06 14:54:59.0",
   reference: "Fluorescent Mineral Society",
-  definition: "The emission of “cold light” from minerals. There are several varieties of luminescence, each named according to the source of energy, or the trigger for the luminescence.",
+  definition: |||-
+    The emission of “cold light” from minerals. There are several varieties of luminescence, each
+    named according to the source of energy, or the trigger for the luminescence.
+  |||,
   broader: ["1f76b928-d41a-4fbd-9da7-b8602f0183bd"],
   related: [
     "307f8625-b4cf-4856-9d62-b200e94429a2",

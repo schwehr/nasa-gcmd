@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2017-06-28",
   modified: "2025-05-28 18:38:55.0",
   reference: "http://www.goes-r.gov/spacesegment/abi.html",
-  definition: "The Advanced Baseline Imager is the primary instrument on the GOES-R series for imaging Earth’s weather, oceans and environment. ABI will view the Earth with 16 different spectral bands (compared to five on current GOES), including two visible channels, four near-infrared channels, and ten infrared channels.",
+  definition: |||-
+    The Advanced Baseline Imager is the primary instrument on the GOES-R series for imaging Earth’s
+    weather, oceans and environment. ABI will view the Earth with 16 different spectral bands
+    (compared to five on current GOES), including two visible channels, four near-infrared channels,
+    and ten infrared channels.
+  |||,
   broader: ["944b7691-af37-4fb4-9393-c114e7997829"],
   is_on_platform: [
     "4b0e1c87-a60a-400e-807b-4603754925f9",

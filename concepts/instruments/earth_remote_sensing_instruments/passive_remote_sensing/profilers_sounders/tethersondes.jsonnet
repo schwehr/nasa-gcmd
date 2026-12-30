@@ -6,7 +6,12 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "TETHERSONDES",
   modified: "2021-08-05 17:46:08.0",
-  definition: "TETHERSONDES are radiosondes attached to a fixed or tetheredballoon that is usually larger than the balloons used forupper-air soundings; the tether limits the sounding to theboundary layer and the radiosonde moves up and down the tetherto get multiple, high resolution profiles of the boundary layer.",
+  definition: |||-
+    TETHERSONDES are radiosondes attached to a fixed or tetheredballoon that is usually larger than
+    the balloons used forupper-air soundings; the tether limits the sounding to theboundary layer
+    and the radiosonde moves up and down the tetherto get multiple, high resolution profiles of the
+    boundary layer.
+  |||,
   broader: ["4190ebdc-e89a-4f3f-bc74-b2af4c68d009"],
   is_on_platform: [
     "9b6da136-51c7-4941-8023-5826be7a9273",

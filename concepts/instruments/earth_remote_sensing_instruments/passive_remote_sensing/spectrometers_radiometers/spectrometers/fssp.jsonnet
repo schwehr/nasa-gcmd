@@ -5,7 +5,11 @@ gcmd.concept({
   uuid: "ea9c102c-6987-445e-a869-c853d2d8e912",
   scheme: "instruments",
   pref_label: "FSSP",
-  definition: "The Forward Scattering Spectrometer Probe (FSSP), Model 300(FSSP-300) Aerosol Spectrometer sizes particles by measuring thelight intensity scattered forward from the angles of 4 degreesto 12 degrees by aerosol, and cloud particles that pass througha focused laser beam.[Source: NASA]",
+  definition: |||-
+    The Forward Scattering Spectrometer Probe (FSSP), Model 300(FSSP-300) Aerosol Spectrometer sizes
+    particles by measuring thelight intensity scattered forward from the angles of 4 degreesto 12
+    degrees by aerosol, and cloud particles that pass througha focused laser beam.[Source: NASA]
+  |||,
   broader: ["055a79c7-61db-4250-abad-f1e09909f14c"],
   related: ["a805fcaf-f9c2-4bca-8496-4b0dc032c016"],
   is_on_platform: [

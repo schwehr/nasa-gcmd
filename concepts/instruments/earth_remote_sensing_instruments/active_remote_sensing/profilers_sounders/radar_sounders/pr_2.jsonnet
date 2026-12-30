@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2016-09-09",
   modified: "2016-09-09 15:54:14.0",
   reference: "Definition provided by GHRC DAAC.",
-  definition: "The Second Generation Precipitation Radar (PR-2) is a dual-frequency, Doppler, dual-polarization radar system that includes digital, real-time pulse compression, extremely compact RF electronics, and a large deployable dual-frequency cylindrical parabolic antenna subsystem.",
+  definition: |||-
+    The Second Generation Precipitation Radar (PR-2) is a dual-frequency, Doppler, dual-polarization
+    radar system that includes digital, real-time pulse compression, extremely compact RF
+    electronics, and a large deployable dual-frequency cylindrical parabolic antenna subsystem.
+  |||,
   broader: ["6c5ca722-0bc7-4ccd-ad24-39b9d8710140"],
   alt_labels: [
     {

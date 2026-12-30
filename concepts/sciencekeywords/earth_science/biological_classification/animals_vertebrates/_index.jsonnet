@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "ANIMALS/VERTEBRATES",
   modified: "2021-10-06 11:43:22.0",
   reference: "Starr, C. and R.Taggart. 1998. Biology: the unity and diversity of life. Wadsworth Publishing Company. Belmont, California.",
-  definition: "Vertebrates are chordates with a backbone, either of cartilage or bone, and abrain located inside a protective chamber of skull bones.",
+  definition: |||-
+    Vertebrates are chordates with a backbone, either of cartilage or bone, and abrain located
+    inside a protective chamber of skull bones.
+  |||,
   broader: ["fbec5145-79e6-4ed0-a804-6228aa6daba5"],
 })

@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2013-08-05",
   modified: "2024-10-31 09:20:55.0",
   reference: "PhysicalGeography.net",
-  definition: "Also called a lava field or lava bed, is a large expanse of nearly flat-lying lava flows. Such features are generally composed of highly-fluid basalt lava, and can extend for tens or even hundreds of miles across the underlying terrain.",
+  definition: |||-
+    Also called a lava field or lava bed, is a large expanse of nearly flat-lying lava flows. Such
+    features are generally composed of highly-fluid basalt lava, and can extend for tens or even
+    hundreds of miles across the underlying terrain.
+  |||,
   broader: ["9673dc0b-89c0-4f0c-b378-f1c8cb267c8f"],
   related: ["dc18db4d-2184-453e-ba0a-86c83a9bede0"],
 })

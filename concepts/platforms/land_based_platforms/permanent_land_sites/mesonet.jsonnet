@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "platforms",
   pref_label: "MESONET",
   modified: "2022-02-11 09:01:07.0",
-  definition: "Mesoscale Meteorological Network (MESONET) are world-class network of environmental monitoring stations that gather current meteorological observations and send the data to their corresponding centers.",
+  definition: |||-
+    Mesoscale Meteorological Network (MESONET) are world-class network of environmental monitoring
+    stations that gather current meteorological observations and send the data to their
+    corresponding centers.
+  |||,
   broader: ["0ec10fd9-492c-498a-b6d8-e2840cc3643b"],
   alt_labels: [
     {

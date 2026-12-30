@@ -6,6 +6,8 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "REFERENCE AND INFORMATION SERVICES",
   reference: "'Reference Services and Information Access.' Encyclopedia of Communication and Information.",
-  definition: "Refers to electronic resources and digitized materials that provider information to users.",
+  definition: |||-
+    Refers to electronic resources and digitized materials that provider information to users.
+  |||,
   broader: ["894f9116-ae3c-40b6-981d-5113de961710"],
 })

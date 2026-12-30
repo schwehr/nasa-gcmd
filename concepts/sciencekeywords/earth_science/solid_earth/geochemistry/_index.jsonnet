@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "GEOCHEMISTRY",
   modified: "2013-03-22 09:03:27.0",
   reference: "Dictionary of Geology & Mineralogy",
-  definition: "Pertaining to the study of the chemical composition of the various phases of the earth, and the physical and chemical processes which have produced the observed distribution of the elements and the nuclides in these phases.",
+  definition: |||-
+    Pertaining to the study of the chemical composition of the various phases of the earth, and the
+    physical and chemical processes which have produced the observed distribution of the elements
+    and the nuclides in these phases.
+  |||,
   broader: ["2b9ad978-d986-4d63-b477-0f5efc8ace72"],
 })

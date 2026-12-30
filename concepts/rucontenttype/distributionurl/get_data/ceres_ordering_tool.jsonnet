@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "CERES Ordering Tool",
   created: "2021-06-02",
   reference: "https://ceres-tool.larc.nasa.gov/ord-tool/",
-  definition: "The URL for accessing a tool which allows for visualizing, subsetting, and ordering CERES data.",
+  definition: |||-
+    The URL for accessing a tool which allows for visualizing, subsetting, and ordering CERES data.
+  |||,
   broader: ["750f6c61-0f15-4185-94d8-c029dec04bc5"],
 })

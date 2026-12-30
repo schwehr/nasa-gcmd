@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2016-06-15",
   modified: "2016-06-15 08:02:50.0",
   reference: "Anderson et al. 1976",
-  definition: "Pertaining to artificial impoundments of water used for irrigation, flood control, municipal water supplies, and other human activities.",
+  definition: |||-
+    Pertaining to artificial impoundments of water used for irrigation, flood control, municipal
+    water supplies, and other human activities.
+  |||,
   broader: ["8f109871-e6ff-4cef-a5f8-5a3ad981923e"],
 })

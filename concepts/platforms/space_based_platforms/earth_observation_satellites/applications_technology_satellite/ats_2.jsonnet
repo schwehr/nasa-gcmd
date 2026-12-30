@@ -7,7 +7,13 @@ gcmd.concept({
   pref_label: "ATS-2",
   modified: "2024-11-08 10:33:43.0",
   reference: "https://science.nasa.gov/mission/ats/",
-  definition: "Applications Technology Satellite-2 objectives were to test the experimental geostationary techniques of satellite orbit and motion; measure the orbital environment at 23,000 miles above the Earth's surface; transmit meteorological information (imagery and data) to surface ground stations. The spacecraft failed to reach its intended orbit and was deactivated after the second stage of the Atlas rocket failed.",
+  definition: |||-
+    Applications Technology Satellite-2 objectives were to test the experimental geostationary
+    techniques of satellite orbit and motion; measure the orbital environment at 23,000 miles above
+    the Earth's surface; transmit meteorological information (imagery and data) to surface ground
+    stations. The spacecraft failed to reach its intended orbit and was deactivated after the second
+    stage of the Atlas rocket failed.
+  |||,
   broader: ["14b369b6-19d4-41fe-b1bc-27807ecb666d"],
   has_instrument: [
     "184150ce-100e-485b-87db-839615af3d1a",

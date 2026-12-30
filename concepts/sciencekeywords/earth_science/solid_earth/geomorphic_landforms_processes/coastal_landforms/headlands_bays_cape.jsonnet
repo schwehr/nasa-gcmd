@@ -8,6 +8,11 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2013-03-29 10:28:24.0",
   reference: "PhysicalGeography.net",
-  definition: "Headlands and bays are often found together on the same stretch of coastline. A bay is surrounded by land on three sides, whereas a headland is surrounded by water on three sides. Headlands are characterized by high, breaking waves, rocky shores, intense erosion, and steep sea cliffs.",
+  definition: |||-
+    Headlands and bays are often found together on the same stretch of coastline. A bay is
+    surrounded by land on three sides, whereas a headland is surrounded by water on three sides.
+    Headlands are characterized by high, breaking waves, rocky shores, intense erosion, and steep
+    sea cliffs.
+  |||,
   broader: ["c58320e6-3f1d-4c36-9bee-6bad73404c21"],
 })

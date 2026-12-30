@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "EUTROPHICATION",
   modified: "2012-07-11 10:11:34.0",
   reference: "Chiras, Daniel D. 1998. Environmental Science. A Systems Approach to Sustainable Development. Wadsworth Publishing Company. Belmont, California.",
-  definition: "Eutrophication is the accumulation of nutrients in a lake or pond due to human intervention (cultural eutrophication) or natural causes (natural eutrophication).",
+  definition: |||-
+    Eutrophication is the accumulation of nutrients in a lake or pond due to human intervention
+    (cultural eutrophication) or natural causes (natural eutrophication).
+  |||,
   broader: ["f1682ed1-2d9c-41ec-9553-49b9ab55df9b"],
 })

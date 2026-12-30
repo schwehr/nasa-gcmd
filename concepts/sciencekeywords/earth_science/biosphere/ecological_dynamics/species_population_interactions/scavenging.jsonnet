@@ -6,6 +6,8 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SCAVENGING",
   reference: "Hickman, C. and L. Roberts. 1995. Animal Diversity. William C. Brown Publishers. Dubuque, Iowa.",
-  definition: "Scavenging is the manner of feeding where the animal feeds on dead animaland plant matter.",
+  definition: |||-
+    Scavenging is the manner of feeding where the animal feeds on dead animaland plant matter.
+  |||,
   broader: ["58f39353-7e1c-4884-9501-376cd0377fbf"],
 })

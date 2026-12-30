@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2024-10-11 12:07:16.0",
   reference: "The Dictionary of Physical Geography",
-  definition: "The process by which surface sediment is incorporated into a fluid flow (such as air, water or even ice ) as part of the operation of erosion.",
+  definition: |||-
+    The process by which surface sediment is incorporated into a fluid flow (such as air, water or
+    even ice ) as part of the operation of erosion.
+  |||,
   broader: ["6f47ae88-f28f-43e3-be6a-34f86b15fe19"],
   related: [
     "10ec2826-c4ac-4373-ad05-9bb4eb35b360",

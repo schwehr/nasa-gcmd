@@ -5,7 +5,10 @@ gcmd.concept({
   uuid: "212f750c-5342-44a8-8dcd-fe9dc4d98a19",
   scheme: "instruments",
   pref_label: "VHRR",
-  definition: "The Very High Resolution Radiometer is capable of imaging theearth in the visible, thermal infrared and water vapor bands ofthe electromagnetic spectrum.",
+  definition: |||-
+    The Very High Resolution Radiometer is capable of imaging theearth in the visible, thermal
+    infrared and water vapor bands ofthe electromagnetic spectrum.
+  |||,
   broader: ["944b7691-af37-4fb4-9393-c114e7997829"],
   is_on_platform: [
     "3e1c1312-4559-4318-a64f-d7aafd08550b",

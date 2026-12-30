@@ -6,7 +6,21 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "POLDER-1",
   modified: "2014-02-26 12:37:57.0",
-  definition: "The POLDER instrument is a camera composed of a two-dimensional CCD detector array, wide field of view telecentric optics and a rotating wheel carrying spectral and polarized filters.[https://polder-mission.cnes.fr/en/POLDER/GP_instrument.htm]Group: Instrument_Details   Entry_ID: POLDER-1   Group: Instrument_Identification      Instrument_Category: Earth Remote Sensing Instruments      Instrument_Class: Passive Remote Sensing      Instrument_Type: Spectrometers/Radiometers      Instrument_Subtype: Imaging Spectrometers/Radiometers      Short_Name: POLDER-1      Long_Name: Polarization/Directionality of the Earth's Reflectance-1   End_Group   Group: Associated_Platforms      Short_Name: PARASOL      Short_Name: ADEOS-I   End_Group   Group: Spectral_Frequency_Information      Wavelength_Keyword: Near Infrared   End_Group   Group: Spectral_Frequency_Information      Wavelength_Keyword: Visible   End_Group   Online_Resource: https://polder-mission.cnes.fr/en/POLDER/GP_instrument.htm   Sample_Image: http://smsc.cnes.fr/IcPOLDER/P27110p.gif   Creation_Date: 2007-05-22   Group: Instrument_Logistics      Data_Rate: 882 kbps      Instrument_Owner: CNES   End_GroupEnd_Group",
+  definition: |||-
+    The POLDER instrument is a camera composed of a two-dimensional CCD detector array, wide field
+    of view telecentric optics and a rotating wheel carrying spectral and polarized
+    filters.[https://polder-mission.cnes.fr/en/POLDER/GP_instrument.htm]Group: Instrument_Details
+    Entry_ID: POLDER-1   Group: Instrument_Identification      Instrument_Category: Earth Remote
+    Sensing Instruments      Instrument_Class: Passive Remote Sensing      Instrument_Type:
+    Spectrometers/Radiometers      Instrument_Subtype: Imaging Spectrometers/Radiometers
+    Short_Name: POLDER-1      Long_Name: Polarization/Directionality of the Earth's Reflectance-1
+    End_Group   Group: Associated_Platforms      Short_Name: PARASOL      Short_Name: ADEOS-I
+    End_Group   Group: Spectral_Frequency_Information      Wavelength_Keyword: Near Infrared
+    End_Group   Group: Spectral_Frequency_Information      Wavelength_Keyword: Visible   End_Group
+    Online_Resource: https://polder-mission.cnes.fr/en/POLDER/GP_instrument.htm   Sample_Image:
+    http://smsc.cnes.fr/IcPOLDER/P27110p.gif   Creation_Date: 2007-05-22   Group:
+    Instrument_Logistics      Data_Rate: 882 kbps      Instrument_Owner: CNES   End_GroupEnd_Group
+  |||,
   broader: ["944b7691-af37-4fb4-9393-c114e7997829"],
   is_on_platform: [
     "06e037ed-f463-4fa3-a23e-8f694b321eb1",

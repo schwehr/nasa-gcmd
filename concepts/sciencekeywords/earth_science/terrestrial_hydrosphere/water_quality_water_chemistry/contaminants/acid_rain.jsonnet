@@ -7,6 +7,11 @@ gcmd.concept({
   pref_label: "ACID RAIN",
   modified: "2018-03-12 09:45:52.0",
   reference: "https://www.epa.gov/acidrain/what-acid-rain",
-  definition: "Acid rain results when sulfur dioxide (SO2) and nitrogen oxides (NOX) are emitted into the atmosphere and transported by wind and air currents. The SO2 and NOX react with water, oxygen and other chemicals to form sulfuric and nitric acids. These then mix with water and other materials before falling to the ground.",
+  definition: |||-
+    Acid rain results when sulfur dioxide (SO2) and nitrogen oxides (NOX) are emitted into the
+    atmosphere and transported by wind and air currents. The SO2 and NOX react with water, oxygen
+    and other chemicals to form sulfuric and nitric acids. These then mix with water and other
+    materials before falling to the ground.
+  |||,
   broader: ["42c6d91b-afef-4638-95c5-0d130828b2e7"],
 })

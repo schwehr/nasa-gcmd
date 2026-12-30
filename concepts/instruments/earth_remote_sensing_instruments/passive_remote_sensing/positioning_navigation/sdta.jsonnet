@@ -7,7 +7,12 @@ gcmd.concept({
   pref_label: "SDTA",
   modified: "2025-03-06 14:52:05.0",
   reference: "https://www.nasa.gov/directorates/stmd/space-tech-research-grants/a-drag-device-and-control-algorithm-for-spacecraft-attitude-stabilization-and-de-orbit-point-targeting-using-aerodynamic-drag/",
-  definition: "A system designed to monitor and measure the aerodynamic drag experienced by a satellite in orbit, typically by analyzing its orbital changes over time, which can be used to infer information about atmospheric conditions at the satellite's altitude, especially in low Earth orbit (LEO).",
+  definition: |||-
+    A system designed to monitor and measure the aerodynamic drag experienced by a satellite in
+    orbit, typically by analyzing its orbital changes over time, which can be used to infer
+    information about atmospheric conditions at the satellite's altitude, especially in low Earth
+    orbit (LEO).
+  |||,
   broader: ["596a5700-b3fd-4261-b8f8-a054d052e3fe"],
   is_on_platform: ["4ccfdd4d-3ec2-412d-b49e-fccf2cdc7c35"],
   alt_labels: [

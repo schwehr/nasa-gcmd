@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2013-03-22 08:46:51.0",
   reference: "University of Maryland",
-  definition: "In mineralogy the property of matter commonly described as the resistance of a substance to being scratched by another substance.",
+  definition: |||-
+    In mineralogy the property of matter commonly described as the resistance of a substance to
+    being scratched by another substance.
+  |||,
   broader: ["609aeae6-388f-41a1-8813-a2e760e8fdb7"],
 })

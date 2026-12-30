@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2013-03-29 10:36:20.0",
   reference: "PhysicalGeography.net",
-  definition: "An environment in the upper coastal intertidal zone between land and salty or brackish water, dominated by dense stands of halophytic  (salt-tolerant) plants such as herbs, grasses, or low shrubs.",
+  definition: |||-
+    An environment in the upper coastal intertidal zone between land and salty or brackish water,
+    dominated by dense stands of halophytic  (salt-tolerant) plants such as herbs, grasses, or low
+    shrubs.
+  |||,
   broader: ["c58320e6-3f1d-4c36-9bee-6bad73404c21"],
 })

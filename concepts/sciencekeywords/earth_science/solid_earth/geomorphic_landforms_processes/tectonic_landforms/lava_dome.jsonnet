@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2024-10-31 09:18:58.0",
   reference: "PhysicalGeography.net",
-  definition: "Roughly circular mound-shaped protrusion resulting from the slow extrusion of viscous lava from a volcano. The geochemistry of lava domes can vary from basalt to rhyolite although most preserved domes tend to have high silica content.",
+  definition: |||-
+    Roughly circular mound-shaped protrusion resulting from the slow extrusion of viscous lava from
+    a volcano. The geochemistry of lava domes can vary from basalt to rhyolite although most
+    preserved domes tend to have high silica content.
+  |||,
   broader: ["46172bbe-8bf0-49a0-848f-129c089aeb8e"],
   related: ["78200b25-8c91-4f1b-82cc-ed79764cd647"],
 })

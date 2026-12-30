@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "LIQUID CHROMATOGRAPHS",
   modified: "2021-08-05 12:39:44.0",
-  definition: "LIQUID CHROMATOGRAPHS are sensors that study or collect datafrom the liquid layers of the chromatosphere (solar atmosphereabove the PHOTOSPHERE and beneath the transition region and theCORONA).",
+  definition: |||-
+    LIQUID CHROMATOGRAPHS are sensors that study or collect datafrom the liquid layers of the
+    chromatosphere (solar atmosphereabove the PHOTOSPHERE and beneath the transition region and
+    theCORONA).
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   is_on_platform: ["06e037ed-f463-4fa3-a23e-8f694b321eb1"],
   alt_labels: [

@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "IMPORTANCE VALUE",
   reference: "Krebs, C. 1994. Ecology. HarperCollins. New York, New York.",
-  definition: "The importance value is the sum of relative density, relative dominance,and relative frequency for a species in the community. The larger theimportance value, the more dominant a species is in the particularcommunity.",
+  definition: |||-
+    The importance value is the sum of relative density, relative dominance,and relative frequency
+    for a species in the community. The larger theimportance value, the more dominant a species is
+    in the particularcommunity.
+  |||,
   broader: ["c7b5c02c-724d-4a19-b824-98180f3900c9"],
 })

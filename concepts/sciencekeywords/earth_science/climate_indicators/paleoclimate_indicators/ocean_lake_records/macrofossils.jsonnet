@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2024-10-24 09:23:17.0",
   reference: "Jackson, J.A., ed. 1997. Glossary of Geology. American Geological Institute Bradley, R.S., K.R. Briffa, J. Cole, M.K. Hughes, and T.J. Osborn. 2002. The Climate of the Last Millenium. In, Alverson, K.D., et al., eds. Paleoclimate, Global Change and the Future, IGBP Series PAGES, Springer-Verlag: New York",
-  definition: "Macrofossils are fossils large enough to be studied without the aid of a microscope. Macrofossils can indicate the range of plant or animal species in the past.",
+  definition: |||-
+    Macrofossils are fossils large enough to be studied without the aid of a microscope.
+    Macrofossils can indicate the range of plant or animal species in the past.
+  |||,
   broader: ["5237fae3-c98e-4d4a-9013-d7c824b3862b"],
   related: [
     "14c78811-5296-4095-9c44-26362914e798",

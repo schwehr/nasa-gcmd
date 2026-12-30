@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2019-06-24",
   modified: "2019-06-24 12:52:36.0",
   reference: "NSIDC",
-  definition: "'SMART-R is a mobile Doppler weather radar platform operated and created by the University of Oklahoma with aide from Texas A&M and Texas Tech University in 2001.'",
+  definition: |||-
+    'SMART-R is a mobile Doppler weather radar platform operated and created by the University of
+    Oklahoma with aide from Texas A&M and Texas Tech University in 2001.'
+  |||,
   broader: ["ffa3a835-903a-462a-adfb-fc0d25ba07d0"],
   related: ["c76b3744-6047-4ba9-9364-ebe1a0e3c502"],
   alt_labels: [

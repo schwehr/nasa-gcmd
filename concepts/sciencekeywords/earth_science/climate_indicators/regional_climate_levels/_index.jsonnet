@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2020-05-11",
   modified: "2020-05-11 15:38:50.0",
   reference: "NOAA",
-  definition: "Refers to several levels of regional climates that are used to describe the immutable characteristics of an area.",
+  definition: |||-
+    Refers to several levels of regional climates that are used to describe the immutable
+    characteristics of an area.
+  |||,
   broader: ["23703b6b-ee15-4512-b5b2-f441547e2edf"],
 })

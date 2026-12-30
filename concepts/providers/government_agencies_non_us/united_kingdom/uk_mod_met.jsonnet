@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "UK/MOD/MET",
   modified: "2014-04-30 09:15:54.0",
-  definition: "The key principles which provide the basis of work for Defence.    * Defending the United Kingdom and its interests    * Strengthening international peace and stability Summary Provided By:http://www.mod.uk/DefenceInternet/home",
+  definition: |||-
+    The key principles which provide the basis of work for Defence.    * Defending the United
+    Kingdom and its interests    * Strengthening international peace and stability Summary Provided
+    By:http://www.mod.uk/DefenceInternet/home
+  |||,
   broader: ["d241896a-ffa0-4dda-a4d9-d14a962509b6"],
   alt_labels: [
     {

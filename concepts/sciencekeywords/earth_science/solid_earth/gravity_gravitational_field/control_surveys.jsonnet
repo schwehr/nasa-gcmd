@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "CONTROL SURVEYS",
   modified: "2017-03-10 10:42:01.0",
   reference: "http://www.dictionary.com",
-  definition: "Pertaining to the base surveys run in order to normalize data collected in later surveys so that gravitational anomalies can be found.",
+  definition: |||-
+    Pertaining to the base surveys run in order to normalize data collected in later surveys so that
+    gravitational anomalies can be found.
+  |||,
   broader: ["221386f6-ef9b-4990-82b3-f990b0fe39fa"],
 })

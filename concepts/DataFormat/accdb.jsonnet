@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2020-06-17",
   modified: "2020-09-10 12:59:14.0",
   reference: "https://fileinfo.com/extension/accdb",
-  definition: "An ACCDB file is a database created with Microsoft Access 2007 or later. It typically contains data organized into tables and fields and may also include custom forms, SQL queries, and other data. ACCDB files replaced .MDB files.",
+  definition: |||-
+    An ACCDB file is a database created with Microsoft Access 2007 or later. It typically contains
+    data organized into tables and fields and may also include custom forms, SQL queries, and other
+    data. ACCDB files replaced .MDB files.
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
   alt_labels: [
     {

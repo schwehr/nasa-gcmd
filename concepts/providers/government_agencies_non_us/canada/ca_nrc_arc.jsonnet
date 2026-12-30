@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "CA/NRC/ARC",
   modified: "2026-09-11T14:24:11.624Z",
-  definition: "The NRC's Aerospace Research Centre is a pillar of Canada's aerospace industry, with a track record of successful collaborations with Canadian and international organizations.",
+  definition: |||-
+    The NRC's Aerospace Research Centre is a pillar of Canada's aerospace industry, with a track
+    record of successful collaborations with Canadian and international organizations.
+  |||,
   broader: ["b301e170-c91e-4275-9858-d7720fb93416"],
   alt_labels: [
     {

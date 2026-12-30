@@ -6,7 +6,13 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "CEILOMETERS",
   modified: "2021-08-04 17:59:16.0",
-  definition: "Ceilometers are devices using a laser or other light source todetermine the height of a cloud base. An optical ceilometer usestriangulation to determine the height of a spot of lightprojected onto the base of the cloud; a laser ceilometerdetermines the height by measuring the time required for a pulseof light to be scattered back from the cloud base.Additional information available at'http://www.wikipedia.org/wiki/Ceilometer'",
+  definition: |||-
+    Ceilometers are devices using a laser or other light source todetermine the height of a cloud
+    base. An optical ceilometer usestriangulation to determine the height of a spot of
+    lightprojected onto the base of the cloud; a laser ceilometerdetermines the height by measuring
+    the time required for a pulseof light to be scattered back from the cloud base.Additional
+    information available at'http://www.wikipedia.org/wiki/Ceilometer'
+  |||,
   broader: ["72227178-bb4c-4ff5-98a3-f976aa3f3714"],
   is_on_platform: [
     "2516981b-e560-479d-ba96-f8edfb54efe9",

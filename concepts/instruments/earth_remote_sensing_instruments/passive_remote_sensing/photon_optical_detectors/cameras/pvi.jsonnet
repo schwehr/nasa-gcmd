@@ -7,7 +7,17 @@ gcmd.concept({
   pref_label: "PVI",
   created: "2014-06-17",
   modified: "2014-06-17 21:31:59.0",
-  definition: "PVI is an instrument designed by Dr. Larry Bliven at NASA Wallops Flight Facility. Its high-frame-rate records of grey-scale images is able to determine particle size in both rain and snow. A description of PVI, also called Snowflake Video Imager, is documented in Newman, A.J., Kucera, P.A. and Bliven, L.F. 2009. 'Presenting the Snowflake Video Imager (SVI).' Journal of Atmospheric and Ocean Technology,  26, pp 167-179. Group: Instrument_Details   Entry_ID: PVI   Group: Instrument_Identification      Instrument_Category: Earth Remote Sensing Instruments      Instrument_Class: Passive Remote Sensing      Instrument_Type: Photon/Optical Detectors      Instrument_Subtype: Cameras      Short_Name: PVI   End_Group   Creation_Date: 2014-06-17End_Group",
+  definition: |||-
+    PVI is an instrument designed by Dr. Larry Bliven at NASA Wallops Flight Facility. Its
+    high-frame-rate records of grey-scale images is able to determine particle size in both rain and
+    snow. A description of PVI, also called Snowflake Video Imager, is documented in Newman, A.J.,
+    Kucera, P.A. and Bliven, L.F. 2009. 'Presenting the Snowflake Video Imager (SVI).' Journal of
+    Atmospheric and Ocean Technology,  26, pp 167-179. Group: Instrument_Details   Entry_ID: PVI
+    Group: Instrument_Identification      Instrument_Category: Earth Remote Sensing Instruments
+    Instrument_Class: Passive Remote Sensing      Instrument_Type: Photon/Optical Detectors
+    Instrument_Subtype: Cameras      Short_Name: PVI   End_Group   Creation_Date:
+    2014-06-17End_Group
+  |||,
   broader: ["d322ae9d-bde0-448f-948d-777aef096eb6"],
   alt_labels: [
     {

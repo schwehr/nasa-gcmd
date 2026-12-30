@@ -8,7 +8,9 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2024-10-29 10:25:46.0",
   reference: "PhysicalGeography.net",
-  definition: "The act of depositing material, especially by a natural  process; the resultant deposit.",
+  definition: |||-
+    The act of depositing material, especially by a natural  process; the resultant deposit.
+  |||,
   broader: ["672d6958-4bbc-4b33-adc8-927e4348908b"],
   related: ["8b99d6c3-1751-43e6-81d1-92a7618cadb3"],
 })

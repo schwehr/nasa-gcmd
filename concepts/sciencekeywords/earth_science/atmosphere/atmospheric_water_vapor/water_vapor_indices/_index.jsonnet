@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2017-04-20",
   modified: "2017-04-21 12:54:21.0",
   reference: "Glossary of Meteorology, American Meteorological Society",
-  definition: "Indices developed to quantify atmospheric water vapor over a given area and timescale.",
+  definition: |||-
+    Indices developed to quantify atmospheric water vapor over a given area and timescale.
+  |||,
   broader: ["286d2ae0-9d86-4ef0-a2b4-014843a98532"],
 })

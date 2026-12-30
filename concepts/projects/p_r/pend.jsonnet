@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "PEND",
   created: "2022-01-14",
   reference: "https://sedac.ciesin.columbia.edu/data/collection/pend",
-  definition: "This collection includes a data set of natural disasters by country for 1960-2018 and a separate set of data and maps showing the pre-disaster characteristics of populations most directly affected by Hurricanes Katrina and Rita in 2005.",
+  definition: |||-
+    This collection includes a data set of natural disasters by country for 1960-2018 and a separate
+    set of data and maps showing the pre-disaster characteristics of populations most directly
+    affected by Hurricanes Katrina and Rita in 2005.
+  |||,
   broader: ["6e0ee015-7fde-40bf-af5a-5b95ad966e32"],
   alt_labels: [
     {

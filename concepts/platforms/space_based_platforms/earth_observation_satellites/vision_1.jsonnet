@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2022-03-28",
   modified: "2022-03-28 13:23:27.0",
   reference: "https://earth.esa.int/eogateway/vision-1-overview?text=vision-1+overview",
-  definition: "Vision-1 provides complementary imaging capacity to the existing Airbus Earth Observation constellation, delivering orthorectified optical data with resolution up to 87cm as standard.",
+  definition: |||-
+    Vision-1 provides complementary imaging capacity to the existing Airbus Earth Observation
+    constellation, delivering orthorectified optical data with resolution up to 87cm as standard.
+  |||,
   broader: ["3466eed1-2fbb-49bf-ab0b-dc08731d502b"],
   alt_labels: [
     {

@@ -5,7 +5,10 @@ gcmd.concept({
   uuid: "4ddc6f63-c206-4ed1-9312-d61c03f96d4b",
   scheme: "instruments",
   pref_label: "RADIO BURST RECEIVERS",
-  definition: "RADIO BURST RECEIVERS receive radio or TV signals but in smalltiny waves or fluxes (bursts as in energy).",
+  definition: |||-
+    RADIO BURST RECEIVERS receive radio or TV signals but in smalltiny waves or fluxes (bursts as in
+    energy).
+  |||,
   broader: ["7561d126-2baf-4583-a6cc-f8159ebf8e94"],
   is_on_platform: [
     "080e9bc1-058f-4eab-b7ce-009b323299ca",

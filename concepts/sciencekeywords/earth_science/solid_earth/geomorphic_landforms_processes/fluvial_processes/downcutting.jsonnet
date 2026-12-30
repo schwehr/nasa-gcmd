@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2013-04-01 09:29:42.0",
   reference: "PhysicalGeography.net",
-  definition: "Erosional downcutting or downward erosion or vertical erosion is a geological process that deepens the channel of a stream or valley by removing material from the stream's bed or the valley's floor.",
+  definition: |||-
+    Erosional downcutting or downward erosion or vertical erosion is a geological process that
+    deepens the channel of a stream or valley by removing material from the stream's bed or the
+    valley's floor.
+  |||,
   broader: ["6f47ae88-f28f-43e3-be6a-34f86b15fe19"],
 })

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2017-04-20",
   modified: "2017-04-21 13:22:58.0",
   reference: "Glossary of Meteorology, American Meteorological Society",
-  definition: "In a system of moist air, the ratio of the mass of water vapor present to the volume occupied by the mixture; that is, the density of the water vapor component.",
+  definition: |||-
+    In a system of moist air, the ratio of the mass of water vapor present to the volume occupied by
+    the mixture; that is, the density of the water vapor component.
+  |||,
   broader: ["427e5121-a142-41cb-a8e9-a70b7f98eb6a"],
 })

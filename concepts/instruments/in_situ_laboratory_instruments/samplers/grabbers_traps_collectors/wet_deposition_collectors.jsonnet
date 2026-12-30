@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "WET DEPOSITION COLLECTORS",
   modified: "2025-03-07 09:30:31.0",
   reference: "https://nadp.slh.wisc.edu/siteops/collectors/",
-  definition: "Devices that capture wet precipitation like rain, sleet, snow, or fog. These devices can be used to monitor air quality and pollution levels.",
+  definition: |||-
+    Devices that capture wet precipitation like rain, sleet, snow, or fog. These devices can be used
+    to monitor air quality and pollution levels.
+  |||,
   broader: ["70815ca9-3685-4e93-a6c5-55ef53d6080c"],
 })

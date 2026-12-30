@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2019-10-09",
   modified: "2019-10-11 14:42:32.0",
   reference: "International Commission on Stratigraphy (http://www.stratigraphy.org/)",
-  definition: "In the geologic timescale, the Bajocian is an age and stage in the Middle Jurassic. It lasted from approximately 170.3 Ma to around 168.3 Ma (million years ago). The Bajocian age succeeds the Aalenian age and precedes the Bathonian age.",
+  definition: |||-
+    In the geologic timescale, the Bajocian is an age and stage in the Middle Jurassic. It lasted
+    from approximately 170.3 Ma to around 168.3 Ma (million years ago). The Bajocian age succeeds
+    the Aalenian age and precedes the Bathonian age.
+  |||,
   broader: ["2df3bf58-8e9d-4c08-8370-3678b7bc94f6"],
 })

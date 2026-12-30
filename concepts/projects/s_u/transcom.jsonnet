@@ -7,7 +7,12 @@ gcmd.concept({
   pref_label: "TransCom",
   created: "2013-11-20",
   modified: "2017-06-14 16:48:24.0",
-  definition: "The Atmospheric Tracer Transport Model Intercomparison Project (TransCom), aims to quantify and diagnose the uncertainty in inversion calculations of the global carbon budget that result from errors in simulated atmospheric transport. TransCom consists of four phases, each with unique sets of experiments.",
+  definition: |||-
+    The Atmospheric Tracer Transport Model Intercomparison Project (TransCom), aims to quantify and
+    diagnose the uncertainty in inversion calculations of the global carbon budget that result from
+    errors in simulated atmospheric transport. TransCom consists of four phases, each with unique
+    sets of experiments.
+  |||,
   broader: ["4eb1894b-35b4-406b-8864-944a42bc7702"],
   alt_labels: [
     {

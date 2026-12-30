@@ -5,7 +5,12 @@ gcmd.concept({
   uuid: "abbbe80b-be42-436f-a387-a5368aca9121",
   scheme: "instruments",
   pref_label: "MMS",
-  definition: "The Meteorological Measurement System (MMS) is a proveninstrument to measure accurate, high resolution in situ airbornestate measurements. Accurate measurements of these quantitiesrequire judicious choices of sensor locations, repeatedlaboratory calibrations, and proper corrections forcompressibility, adiabatic heating and flow distortion.",
+  definition: |||-
+    The Meteorological Measurement System (MMS) is a proveninstrument to measure accurate, high
+    resolution in situ airbornestate measurements. Accurate measurements of these quantitiesrequire
+    judicious choices of sensor locations, repeatedlaboratory calibrations, and proper corrections
+    forcompressibility, adiabatic heating and flow distortion.
+  |||,
   broader: ["ebfff02c-2e5a-476e-aafb-c00167bf2daa"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

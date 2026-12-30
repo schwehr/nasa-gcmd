@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "HELICOPTER",
   modified: "2022-02-17 15:31:31.0",
   reference: "The American Heritage Dictionary of the English Language, Fourth Edition Copyright 2000 by Houghton Mifflin",
-  definition: "An aircraft that derives its lift from blades that rotate about an approximately vertical central axis.",
+  definition: |||-
+    An aircraft that derives its lift from blades that rotate about an approximately vertical
+    central axis.
+  |||,
   broader: ["610cd524-ed33-44c2-811c-66bd27b9b3ea"],
   has_instrument: [
     "01cc0beb-7c9a-40ed-ad86-0661b41aee53",

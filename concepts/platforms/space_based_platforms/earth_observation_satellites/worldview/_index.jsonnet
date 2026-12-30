@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2021-11-30",
   modified: "2022-03-04 13:54:45.0",
   reference: "https://earth.esa.int/eogateway/missions/worldview",
-  definition: "The WorldView series consists of high resolution commercial Earth imaging satellites. Owned by MAXAR, the first three satellites in the series are currently operational, and they have been supplying imagery since 2007.",
+  definition: |||-
+    The WorldView series consists of high resolution commercial Earth imaging satellites. Owned by
+    MAXAR, the first three satellites in the series are currently operational, and they have been
+    supplying imagery since 2007.
+  |||,
   broader: ["3466eed1-2fbb-49bf-ab0b-dc08731d502b"],
 })

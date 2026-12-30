@@ -5,7 +5,23 @@ gcmd.concept({
   uuid: "b16010e6-c7ea-4c98-929e-3f844ca2f2c2",
   scheme: "platforms",
   pref_label: "NASA ER-2",
-  definition: "The ER-2 is a civilian version of the Air Force's U2-S reconnaissance platform. These high-altitude aircraft are used as platforms for investigations that cannot be accomplished by sensor platforms of the private sector. Aircraft and spacecraft have proven to be excellent platforms for remote and in situ sensing. The ER-2, flying at the edge of space, can scan shorelines, measure water levels, help fight forest fires, profile the atmosphere, assess flood damage, and sample the stratosphere.[Text and Photo provided by: http://www.nasa.gov/centers/dryden/research/AirSci/ER-2/ ]Group: Platform_Details   Entry_ID: NASA ER-2   Group: Platform_Identification      Platform_Category: Aircraft      Short_Name: NASA ER-2      Long_Name: NASA Earth Resources-2   End_Group   Group: Platform_Associated_Instruments      Short_Name: COSMIR      Short_Name: NAST-MTS      Short_Name: NAST-M      Short_Name: NAST-I   End_Group   Creation_Date: 2008-07-14   Online_Resource: http://www.nasa.gov/centers/dryden/research/AirSci/ER-2/   Online_Resource: http://www.nasa.gov/centers/dryden/news/FactSheets/FS-046-DFRC.html   Sample_Image: http://www.nasa.gov/centers/dryden/images/content/85208main_EC99-45225-2.jpg   Group: Platform_Logistics      Primary_Sponsor: USA/NASA   End_GroupEnd_Group",
+  definition: |||-
+    The ER-2 is a civilian version of the Air Force's U2-S reconnaissance platform. These
+    high-altitude aircraft are used as platforms for investigations that cannot be accomplished by
+    sensor platforms of the private sector. Aircraft and spacecraft have proven to be excellent
+    platforms for remote and in situ sensing. The ER-2, flying at the edge of space, can scan
+    shorelines, measure water levels, help fight forest fires, profile the atmosphere, assess flood
+    damage, and sample the stratosphere.[Text and Photo provided by:
+    http://www.nasa.gov/centers/dryden/research/AirSci/ER-2/ ]Group: Platform_Details   Entry_ID:
+    NASA ER-2   Group: Platform_Identification      Platform_Category: Aircraft      Short_Name:
+    NASA ER-2      Long_Name: NASA Earth Resources-2   End_Group   Group:
+    Platform_Associated_Instruments      Short_Name: COSMIR      Short_Name: NAST-MTS
+    Short_Name: NAST-M      Short_Name: NAST-I   End_Group   Creation_Date: 2008-07-14
+    Online_Resource: http://www.nasa.gov/centers/dryden/research/AirSci/ER-2/   Online_Resource:
+    http://www.nasa.gov/centers/dryden/news/FactSheets/FS-046-DFRC.html   Sample_Image:
+    http://www.nasa.gov/centers/dryden/images/content/85208main_EC99-45225-2.jpg   Group:
+    Platform_Logistics      Primary_Sponsor: USA/NASA   End_GroupEnd_Group
+  |||,
   broader: ["5b8e4067-db4e-42d4-b4a5-7de5e683125d"],
   related: ["b80a7d46-989b-41df-a0c2-f294f72e5a6e"],
   has_instrument: [

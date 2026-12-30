@@ -8,7 +8,14 @@ gcmd.concept({
   created: "2024-09-27",
   modified: "2024-09-30 11:46:48.0",
   reference: "LI-7000 Instruction Manual, https://licor.app.boxenterprise.net/s/bhbnl1exblejzxi2n2d3",
-  definition: "The LI-7000 is a high speed precision differential infrared gasanalyzer designed for applications requiring high data outputspeeds. A unique, user-cleanable optical cell allows simultaneousmeasurements of CO 2 and H 2 O concentrations in differential andabsolute modes, even when the reference gas concentration isunknown. Data are output via fully linearized Digital-to-Analog-Converters (DACs) with an update rate of 600 Hz, with the RS-232port at speeds up to 50 Hz, or with the USB port at up to 50 Hz.",
+  definition: |||-
+    The LI-7000 is a high speed precision differential infrared gasanalyzer designed for
+    applications requiring high data outputspeeds. A unique, user-cleanable optical cell allows
+    simultaneousmeasurements of CO 2 and H 2 O concentrations in differential andabsolute modes,
+    even when the reference gas concentration isunknown. Data are output via fully linearized
+    Digital-to-Analog-Converters (DACs) with an update rate of 600 Hz, with the RS-232port at speeds
+    up to 50 Hz, or with the USB port at up to 50 Hz.
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   alt_labels: [
     {

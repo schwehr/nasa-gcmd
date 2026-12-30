@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2020-08-12",
   modified: "2020-08-12 15:34:09.0",
   reference: "https://ui.adsabs.harvard.edu/abs/2016AGUFM.A34B..01N/abstract",
-  definition: "The Geostationary Trace gas and Aerosol Sensor Optimization (GeoTASO) and the GEO-CAPE Airborne Simulator (GCAS) instruments are pushbroom sensors capable of making remote sensing measurements of air quality and ocean color.",
+  definition: |||-
+    The Geostationary Trace gas and Aerosol Sensor Optimization (GeoTASO) and the GEO-CAPE Airborne
+    Simulator (GCAS) instruments are pushbroom sensors capable of making remote sensing measurements
+    of air quality and ocean color.
+  |||,
   broader: ["ecd58f82-8f96-45e1-9547-dd4a02291bd9"],
   alt_labels: [
     {

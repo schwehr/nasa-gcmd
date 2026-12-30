@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2025-02-25 10:02:52.0",
   reference: "NOAA National Geodetic Survey",
-  definition: "The scientific discipline that deals with the measurement and representation of the earth, its gravitational field and geodynamic phenomena (polar motion, earth tides, and tectonic motion) in three-dimensional, time-varying space.",
+  definition: |||-
+    The scientific discipline that deals with the measurement and representation of the earth, its
+    gravitational field and geodynamic phenomena (polar motion, earth tides, and tectonic motion) in
+    three-dimensional, time-varying space.
+  |||,
   broader: ["2b9ad978-d986-4d63-b477-0f5efc8ace72"],
 })

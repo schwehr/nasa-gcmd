@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "STRATIGRAPHIC SEQUENCE",
   modified: "2025-01-06 08:31:41.0",
   reference: "Dictionary of Geological Terms, American Geological Institute, 1984.",
-  definition: "A chronological succession of sedimentary rocks from older to younger above; essentially without interruption.",
+  definition: |||-
+    A chronological succession of sedimentary rocks from older to younger above; essentially without
+    interruption.
+  |||,
   broader: ["a246a8cf-e3f9-4045-af9f-dc97f6fe019a"],
   related: [
     "103f1165-1008-4caa-bf77-5259ae1a7a36",

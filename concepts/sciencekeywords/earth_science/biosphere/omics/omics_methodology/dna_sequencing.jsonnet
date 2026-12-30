@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2024-02-28",
   modified: "2024-02-28 12:18:54.0",
   reference: "https://www.genome.gov/genetics-glossary/DNA-Sequencing",
-  definition: "DNA sequencing refers to the general laboratory technique for determining the exact sequence of nucleotides, or bases, in a DNA molecule.",
+  definition: |||-
+    DNA sequencing refers to the general laboratory technique for determining the exact sequence of
+    nucleotides, or bases, in a DNA molecule.
+  |||,
   broader: ["d2f152e1-7398-44ad-b0a4-77ee6ef5bd6c"],
 })

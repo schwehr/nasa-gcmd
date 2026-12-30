@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "LEAF CHARACTERISTICS",
   modified: "2016-06-15 08:53:50.0",
   reference: "Colorado State University",
-  definition: "Pertain to the general characteristics of leaves including leaf structure, arrangement, leaf shape, and leaf margin.",
+  definition: |||-
+    Pertain to the general characteristics of leaves including leaf structure, arrangement, leaf
+    shape, and leaf margin.
+  |||,
   broader: ["c7b5c02c-724d-4a19-b824-98180f3900c9"],
 })

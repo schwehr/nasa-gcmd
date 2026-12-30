@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2019-08-26",
   modified: "2024-10-03 09:44:10.0",
   reference: "Ginny Catania, University of Texas, Austin",
-  definition: "Optical imagery is classified into three main surface categories: (1) Snow and bare ice, (2) melt ponds and submerged ice, and (3) ocean. The snow and ice category is further split into two subcategories based on melt state and/or ice thickness: (1a) Snow and bright ice, and (1b) dark or thin ice.",
+  definition: |||-
+    Optical imagery is classified into three main surface categories: (1) Snow and bare ice, (2)
+    melt ponds and submerged ice, and (3) ocean. The snow and ice category is further split into two
+    subcategories based on melt state and/or ice thickness: (1a) Snow and bright ice, and (1b) dark
+    or thin ice.
+  |||,
   broader: ["d73e969a-4b66-4713-8d63-fa3cbb1e25e3"],
   related: ["7a55ceba-057a-408f-924f-9ea1d4675f26"],
 })

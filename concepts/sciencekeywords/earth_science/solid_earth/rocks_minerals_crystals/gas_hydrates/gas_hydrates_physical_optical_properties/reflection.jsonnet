@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2024-11-06 15:01:03.0",
   reference: "Sheriff, R. E., Geldart, L. P., (1995), 2nd Edition. Exploration Seismology. Cambridge University Press",
-  definition: "A method of exploration geophysics that uses the principles of seismology to estimate of the properties of the Earth's subsurface from reflected seismic waves. This measurement is also known as seismic reflection.",
+  definition: |||-
+    A method of exploration geophysics that uses the principles of seismology to estimate of the
+    properties of the Earth's subsurface from reflected seismic waves. This measurement is also
+    known as seismic reflection.
+  |||,
   broader: ["1f76b928-d41a-4fbd-9da7-b8602f0183bd"],
   related: [
     "19791e07-39bf-4635-b695-a819e38e20ca",

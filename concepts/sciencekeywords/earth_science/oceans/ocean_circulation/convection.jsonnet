@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "CONVECTION",
   reference: "Oceanography: Perspectives on a Fluid Earth, Steve Neshyba, John Wiley & Sons, 1987.",
-  definition: "The circulatory vertical motion in a fluid medium (ocean water) owing tothe variation of its density and the action of gravity.",
+  definition: |||-
+    The circulatory vertical motion in a fluid medium (ocean water) owing tothe variation of its
+    density and the action of gravity.
+  |||,
   broader: ["a031952d-9f00-4ba5-9966-5f87ab9dfdd4"],
 })

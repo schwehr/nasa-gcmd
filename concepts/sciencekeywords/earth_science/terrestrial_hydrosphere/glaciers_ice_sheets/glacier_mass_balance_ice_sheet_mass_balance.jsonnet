@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "GLACIER MASS BALANCE/ICE SHEET MASS BALANCE",
   modified: "2024-10-02 10:17:44.0",
   reference: "USGS/Cascades Volcano Observatory Glossary of Selected Glacier and Related Terminology, http://vulcan.wr.usgs.gov/Glossary/Glaciers/glacier_terminology.html",
-  definition: "Mass balance describes the net gain or loss of snow and ice through a givenyear. It is usually expressed in terms of water gain or loss.",
+  definition: |||-
+    Mass balance describes the net gain or loss of snow and ice through a givenyear. It is usually
+    expressed in terms of water gain or loss.
+  |||,
   broader: ["099ab1ae-f4d2-48cc-be2f-86bd58ffc4ca"],
   related: [
     "6095d796-68e0-4c7d-aa4f-f2e5bd8c4916",

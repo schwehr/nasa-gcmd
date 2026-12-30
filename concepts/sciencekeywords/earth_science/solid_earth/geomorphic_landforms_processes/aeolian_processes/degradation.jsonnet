@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2024-10-10 13:27:59.0",
   reference: "Harvard University",
-  definition: "The lowering of a fluvial surface, such as a stream bed or floodplain, through erosional processes",
+  definition: |||-
+    The lowering of a fluvial surface, such as a stream bed or floodplain, through erosional
+    processes
+  |||,
   broader: ["f15b2ad3-f658-420b-99b4-41588646d9b7"],
   related: [
     "2f5ceedb-afb6-47e6-8eac-8f220ef0b564",

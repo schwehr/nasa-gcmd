@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "REFLECTANCE",
   modified: "2021-03-04 07:57:21.0",
   reference: "CEOS Glossary of Remote Sensing Terms, 'http://ceos.cnes.fr:8100/cdrom-00b2/ceos1/science/glossary/gloss.htm'",
-  definition: "Ratio of the intensity of reflected radiation to that of the incident radiation on a surface.",
+  definition: |||-
+    Ratio of the intensity of reflected radiation to that of the incident radiation on a surface.
+  |||,
   broader: ["4ad0c52d-6449-48ff-8678-adc6b2cebcb7"],
 })

@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "ECOSYSTEM FUNCTIONS",
   modified: "2020-05-08 14:21:16.0",
   reference: "Arturo Restrepo",
-  definition: "Ecosystem functions are the physical, chemical, biological, and man-madeprocesses that contribute to the self-maintenance of an ecosystem.",
+  definition: |||-
+    Ecosystem functions are the physical, chemical, biological, and man-madeprocesses that
+    contribute to the self-maintenance of an ecosystem.
+  |||,
   broader: ["6bef0291-a9ca-4832-bbb4-80459dc1493f"],
 })

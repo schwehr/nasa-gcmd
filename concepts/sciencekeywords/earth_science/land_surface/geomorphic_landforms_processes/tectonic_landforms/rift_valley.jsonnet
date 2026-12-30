@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2013-08-05",
   modified: "2013-08-16 10:23:53.0",
   reference: "PhysicalGeography.net",
-  definition: "A linear-shaped lowland between highlands or mountain ranges created by the action of a geologic rift or fault. This action is manifest as crustal extension, a spreading apart of the surface which is subsequently further deepened by the forces of erosion.",
+  definition: |||-
+    A linear-shaped lowland between highlands or mountain ranges created by the action of a geologic
+    rift or fault. This action is manifest as crustal extension, a spreading apart of the surface
+    which is subsequently further deepened by the forces of erosion.
+  |||,
   broader: ["9673dc0b-89c0-4f0c-b378-f1c8cb267c8f"],
 })

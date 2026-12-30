@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2025-02-20",
   modified: "2025-02-20 14:23:56.0",
   reference: "https://satcorps.larc.nasa.gov/indexV2.html",
-  definition: "The Satellite ClOud and Radiation Property retrieval System (SatCORPS) applies advanced methods for interpreting satellite observations to provide data products on clouds, radiation, atmospheric thermodynamics, winds, hazardous weather, and satellite calibrations that enable climate, weather, and environmental research and applications.",
+  definition: |||-
+    The Satellite ClOud and Radiation Property retrieval System (SatCORPS) applies advanced methods
+    for interpreting satellite observations to provide data products on clouds, radiation,
+    atmospheric thermodynamics, winds, hazardous weather, and satellite calibrations that enable
+    climate, weather, and environmental research and applications.
+  |||,
   broader: ["4eb1894b-35b4-406b-8864-944a42bc7702"],
   alt_labels: [
     {

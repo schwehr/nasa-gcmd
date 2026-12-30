@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "WEB-BASED",
   reference: "NASA GCMD",
-  definition: "Web-based programs are interactive programs that educators and students can access via the Internet.",
+  definition: |||-
+    Web-based programs are interactive programs that educators and students can access via the
+    Internet.
+  |||,
   broader: ["247b151a-2f56-41f9-8a19-51e34a64d61e"],
 })

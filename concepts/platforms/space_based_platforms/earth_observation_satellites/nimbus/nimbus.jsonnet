@@ -6,7 +6,26 @@ gcmd.concept({
   scheme: "platforms",
   pref_label: "Nimbus",
   modified: "2015-05-12 12:55:35.0",
-  definition: "The Nimbus Technology satellite program was initiated by NASA in the early1960's to develop an observational system capable of meeting the research anddevelopment needs of Earth scientists.  The objectives of the program were to:develop advanced passive radiometric and spectrometric sensors for surveillanceof the atmosphere and oceans; develop and evaluate new active and passivesensors for sounding the atmosphere and for mapping surface characteristics;develop advaced space technology and ground data processing techniques formeteorological and scientific research; and participate in global observationprograms such as the World Weather Watch (WWW).  Eight spacecraft were built, ofwhich 7 were launched, with one failure, between 1964 and 1978.  The Nimbussatellites were placed in polar orbits and acquired global data twice every 24hours.-----------------Entry taken from:Rao, P.K., S.J. Holmes, R.K. Anderson, J.S. Winston, and P.E. Lehr, WeatherSatellites: Systems, Data, and Environmental Applications, AmericanMeteorological Society, Boston, 1990.  ISBN 0-933876-66-1Group: Platform_Details   Entry_ID: NIMBUS   Group: Platform_Identification      Platform_Category: Earth Observation Satellites      Platform_Series_or_Entity: NIMBUS      Short_Name: NIMBUS   End_Group   Group: Synonymous_Platform_Names      Short_Name: NIMBUS   End_Group   Creation_Date: 2007-10-11   Online_Resource: http://nssdc.gsfc.nasa.gov/earth/nimbus.html   Online_Resource: http://nasascience.nasa.gov/missions/nimbus   Group: Platform_Logistics      Primary_Sponsor: USA/NASA   End_GroupEnd_Group",
+  definition: |||-
+    The Nimbus Technology satellite program was initiated by NASA in the early1960's to develop an
+    observational system capable of meeting the research anddevelopment needs of Earth scientists.
+    The objectives of the program were to:develop advanced passive radiometric and spectrometric
+    sensors for surveillanceof the atmosphere and oceans; develop and evaluate new active and
+    passivesensors for sounding the atmosphere and for mapping surface characteristics;develop
+    advaced space technology and ground data processing techniques formeteorological and scientific
+    research; and participate in global observationprograms such as the World Weather Watch (WWW).
+    Eight spacecraft were built, ofwhich 7 were launched, with one failure, between 1964 and 1978.
+    The Nimbussatellites were placed in polar orbits and acquired global data twice every
+    24hours.-----------------Entry taken from:Rao, P.K., S.J. Holmes, R.K. Anderson, J.S. Winston,
+    and P.E. Lehr, WeatherSatellites: Systems, Data, and Environmental Applications,
+    AmericanMeteorological Society, Boston, 1990.  ISBN 0-933876-66-1Group: Platform_Details
+    Entry_ID: NIMBUS   Group: Platform_Identification      Platform_Category: Earth Observation
+    Satellites      Platform_Series_or_Entity: NIMBUS      Short_Name: NIMBUS   End_Group   Group:
+    Synonymous_Platform_Names      Short_Name: NIMBUS   End_Group   Creation_Date: 2007-10-11
+    Online_Resource: http://nssdc.gsfc.nasa.gov/earth/nimbus.html   Online_Resource:
+    http://nasascience.nasa.gov/missions/nimbus   Group: Platform_Logistics      Primary_Sponsor:
+    USA/NASA   End_GroupEnd_Group
+  |||,
   broader: ["f91ad0ef-29bd-4594-a843-60beaaf858ca"],
   has_instrument: [
     "0a387f6a-9281-4ece-a2d9-79fc462638e0",

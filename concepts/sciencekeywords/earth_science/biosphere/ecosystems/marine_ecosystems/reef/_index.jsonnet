@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "REEF",
   modified: "2016-07-12 10:00:02.0",
   reference: "Adapted from Matthew Lerman, Marine Biology, 1986, The Benjamin/Cummings Publishing Company, Inc., Menlo Park, California.",
-  definition: "The coral reef habitat is a unique shallow water community of organisms living on limestone rock that was built by some of the reef organisms.",
+  definition: |||-
+    The coral reef habitat is a unique shallow water community of organisms living on limestone rock
+    that was built by some of the reef organisms.
+  |||,
   broader: ["f6350232-b1c7-458c-bc43-bda357ebb6db"],
 })

@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "CLOUD MASS FLUX",
   reference: "Robert Lucchesi, NASA GSFC Data Assimilation Office",
-  definition: "The transport of mass by vertical motion within clouds. Mass in thiscontext is defined as the mass of dry air plus the mass of water vapor,excluding the mass of any liquid water.",
+  definition: |||-
+    The transport of mass by vertical motion within clouds. Mass in thiscontext is defined as the
+    mass of dry air plus the mass of water vapor,excluding the mass of any liquid water.
+  |||,
   broader: ["0cfcbaa7-727b-4199-8cca-93824b427e9b"],
 })

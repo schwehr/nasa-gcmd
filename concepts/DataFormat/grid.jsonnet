@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2019-10-28",
   modified: "2022-08-10 11:41:42.0",
   reference: "https://help.arcgis.com/en/arcgisdesktop/10.0/help/index.html#//009t0000000w000000",
-  definition: "An Esri grid is a raster GIS file format developed by Esri, which has two formats: A proprietary binary format, also known as an ARC/INFO GRID, ARC GRID and many other variations. A non-proprietary ASCII format, also known as an ARC/INFO ASCII GRID.",
+  definition: |||-
+    An Esri grid is a raster GIS file format developed by Esri, which has two formats: A proprietary
+    binary format, also known as an ARC/INFO GRID, ARC GRID and many other variations. A
+    non-proprietary ASCII format, also known as an ARC/INFO ASCII GRID.
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
   alt_labels: [
     {

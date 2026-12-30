@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "REFERENCE FIELDS",
   modified: "2017-03-10 10:38:59.0",
   reference: "NASA Space Science",
-  definition: "Pertaining to the baseline state of the Earth's magnetic field used to base all other measurements from.",
+  definition: |||-
+    Pertaining to the baseline state of the Earth's magnetic field used to base all other
+    measurements from.
+  |||,
   broader: ["910013d7-1e6a-4d1a-9921-be32d792a290"],
 })

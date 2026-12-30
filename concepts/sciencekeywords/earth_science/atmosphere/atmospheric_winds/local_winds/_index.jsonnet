@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2017-04-20",
   modified: "2017-04-21 11:06:16.0",
   reference: "Glossary of Meteorology, American Meteorological Society",
-  definition: "Winds that, over a small area, differ from those that would be appropriate to the general large-scale pressure distribution, or that possess some other peculiarity.",
+  definition: |||-
+    Winds that, over a small area, differ from those that would be appropriate to the general
+    large-scale pressure distribution, or that possess some other peculiarity.
+  |||,
   broader: ["df160e31-ae45-41a4-9093-a80fe5303cea"],
 })

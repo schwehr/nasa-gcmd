@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "HYDROMETERS",
   modified: "2021-08-05 12:18:45.0",
-  definition: "HYDROMETERS are instruments used for measuring the specific gravity of aliquid. http://amsglossary.allenpress.com/glossary",
+  definition: |||-
+    HYDROMETERS are instruments used for measuring the specific gravity of aliquid.
+    http://amsglossary.allenpress.com/glossary
+  |||,
   broader: ["c848a856-6210-47c4-b8e3-97427f04a035"],
   alt_labels: [
     {

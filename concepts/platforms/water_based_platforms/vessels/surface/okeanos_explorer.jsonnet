@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2019-08-28",
   modified: "2019-11-19 15:57:24.0",
   reference: "https://oceanexplorer.noaa.gov/okeanos/welcome.html",
-  definition: "NOAA Ship Okeanos Explorer is the only federal vessel dedicated to exploring our largely unknown ocean for the purpose of discovery and the advancement of knowledge about the deep ocean.",
+  definition: |||-
+    NOAA Ship Okeanos Explorer is the only federal vessel dedicated to exploring our largely unknown
+    ocean for the purpose of discovery and the advancement of knowledge about the deep ocean.
+  |||,
   broader: ["59b97a6c-385e-40a2-8422-ecbdb6023c4c"],
   alt_labels: [
     {

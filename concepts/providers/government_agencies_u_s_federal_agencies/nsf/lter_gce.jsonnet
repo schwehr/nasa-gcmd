@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "LTER/GCE",
   modified: "2018-07-05 14:00:05.0",
   reference: "Summary provided by Georgia LTER",
-  definition: "The Georgia Coastal Ecosystems LTER Project involves studying the role of water transport in the ecological linkages between upland areas and the coastal zone in central Georgia.Website: http://gce-lter.marsci.uga.edu",
+  definition: |||-
+    The Georgia Coastal Ecosystems LTER Project involves studying the role of water transport in the
+    ecological linkages between upland areas and the coastal zone in central Georgia.Website:
+    http://gce-lter.marsci.uga.edu
+  |||,
   broader: ["13215210-664a-4636-96a8-cf8713e94c76"],
   alt_labels: [
     {

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2018-10-19",
   modified: "2018-10-22 16:22:17.0",
   reference: "https://www.iso.org/standard/57104.html",
-  definition: "ISO 19139-2:2012 defines Geographic Metadata for imagery and gridded data (gmi) encoding. This is an XML Schema implementation derived from ISO 19115-2.",
+  definition: |||-
+    ISO 19139-2:2012 defines Geographic Metadata for imagery and gridded data (gmi) encoding. This
+    is an XML Schema implementation derived from ISO 19115-2.
+  |||,
   broader: ["ec1a1350-be24-42e6-a5cc-ccb806793def"],
 })

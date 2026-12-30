@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2013-03-22 08:45:24.0",
   reference: "NASA GCMD",
-  definition: "An analysis of the composition and texture of sedimentary rocks within the solid Earth.",
+  definition: |||-
+    An analysis of the composition and texture of sedimentary rocks within the solid Earth.
+  |||,
   broader: ["609aeae6-388f-41a1-8813-a2e760e8fdb7"],
 })

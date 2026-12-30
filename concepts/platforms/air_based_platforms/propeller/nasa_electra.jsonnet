@@ -7,7 +7,33 @@ gcmd.concept({
   pref_label: "NASA ELECTRA",
   modified: "2022-02-17 12:41:34.0",
   reference: "NASA",
-  definition: "Lockheed's Electra provided a number of airlines with their introduction to turbine powered aircraft. Today it remains popular with freight operators.The Lockheed L-188 Electra was developed to meet a 1954 American Airlines requirement for a domestic short to medium range 75 to 100 seat airliner. In June 1955 American awarded Lockheed an order for 35 such aircraft. Lockheed's design, the L-188, was a low wing, four turboprop powered aircraft. Many other airlines shared American's interest in the L-188, and by the time the first prototype flew on December 6 1957, the order book stood at 144. Service entry was with Eastern Airlines (due to a pilot's strike at American) on January 12 1959.However, any optimism Lockheed felt about a strong sales future would have been short lived, as a number of crashes in 1959 and 1960 (two of which where the aircraft broke up in flight) contributed to a number of order cancellations.As an interim measure following the crashes, speed restrictions were imposed on Electras. Investigations uncovered a design defect with the engine mountings where the wing would shake and eventually break up. Lockheed undertook a significant modification program where the nacelles, nacelle mountings and wing structure were strengthened, and the speed restrictions were eventually lifted in 1961. After that the Electra proved reliable and popular in service, but the damage had been done and production wound up in 1961 after 170 had been built.Lockheed built two basic versions of the Electra. The L-188A was the basic production aircraft, and accounted for most Electra sales. The L-188C entered service with KLM in 1959 and had greater fuel capacity and higher weights, and thus improved payload range performance.The Electra also forms the basis for the hugely successful P-3 Orion long range maritime surveillance aircraft of which more than 600 have been built.Most Electras currently in service are configured as freighters. From 1967 Lockheed converted 41 Electras to freighters or convertible freighter/passenger aircraft, fitting a strengthened floor and a large cargo door forward of the wing on the left side. Other companies have also converted Electras to freighters. However, a small number remain in passenger service.",
+  definition: |||-
+    Lockheed's Electra provided a number of airlines with their introduction to turbine powered
+    aircraft. Today it remains popular with freight operators.The Lockheed L-188 Electra was
+    developed to meet a 1954 American Airlines requirement for a domestic short to medium range 75
+    to 100 seat airliner. In June 1955 American awarded Lockheed an order for 35 such aircraft.
+    Lockheed's design, the L-188, was a low wing, four turboprop powered aircraft. Many other
+    airlines shared American's interest in the L-188, and by the time the first prototype flew on
+    December 6 1957, the order book stood at 144. Service entry was with Eastern Airlines (due to a
+    pilot's strike at American) on January 12 1959.However, any optimism Lockheed felt about a
+    strong sales future would have been short lived, as a number of crashes in 1959 and 1960 (two of
+    which where the aircraft broke up in flight) contributed to a number of order cancellations.As
+    an interim measure following the crashes, speed restrictions were imposed on Electras.
+    Investigations uncovered a design defect with the engine mountings where the wing would shake
+    and eventually break up. Lockheed undertook a significant modification program where the
+    nacelles, nacelle mountings and wing structure were strengthened, and the speed restrictions
+    were eventually lifted in 1961. After that the Electra proved reliable and popular in service,
+    but the damage had been done and production wound up in 1961 after 170 had been built.Lockheed
+    built two basic versions of the Electra. The L-188A was the basic production aircraft, and
+    accounted for most Electra sales. The L-188C entered service with KLM in 1959 and had greater
+    fuel capacity and higher weights, and thus improved payload range performance.The Electra also
+    forms the basis for the hugely successful P-3 Orion long range maritime surveillance aircraft of
+    which more than 600 have been built.Most Electras currently in service are configured as
+    freighters. From 1967 Lockheed converted 41 Electras to freighters or convertible
+    freighter/passenger aircraft, fitting a strengthened floor and a large cargo door forward of the
+    wing on the left side. Other companies have also converted Electras to freighters. However, a
+    small number remain in passenger service.
+  |||,
   broader: ["6175c78e-432c-4254-b442-40d3cf0f6b34"],
   has_instrument: [
     "055a79c7-61db-4250-abad-f1e09909f14c",

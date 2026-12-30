@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "BRISTLE WORMS",
   modified: "2017-03-09 15:49:36.0",
   reference: "Reefcorner.com",
-  definition: "Free-living segmented worms classified with an elongated body and pair of appendages and setae (tufts of bristles) on each segment.",
+  definition: |||-
+    Free-living segmented worms classified with an elongated body and pair of appendages and setae
+    (tufts of bristles) on each segment.
+  |||,
   broader: ["ab1952ae-de34-4299-ad10-9c9b2baf87f5"],
 })

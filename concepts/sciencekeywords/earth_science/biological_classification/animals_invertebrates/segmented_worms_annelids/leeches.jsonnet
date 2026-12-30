@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "LEECHES",
   modified: "2017-03-13 14:13:12.0",
   reference: "iaszoology.com",
-  definition: "Class Hirudinea, Phylum Annelida, similar to oligochaetes but are characterized by lack of bristles and two suckers",
+  definition: |||-
+    Class Hirudinea, Phylum Annelida, similar to oligochaetes but are characterized by lack of
+    bristles and two suckers
+  |||,
   broader: ["ab1952ae-de34-4299-ad10-9c9b2baf87f5"],
 })

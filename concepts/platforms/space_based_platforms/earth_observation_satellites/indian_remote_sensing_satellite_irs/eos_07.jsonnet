@@ -10,8 +10,10 @@ gcmd.concept({
   definition: |||-
     Mission Objectives
     Design and develop a micro satellite as a payload for SSLV-D2 Launch Vehicle.
-    Design and develop payload instruments compatible to micro satellite bus and with new technologies that are required for future operational satellites.
-    Design and develop a micro satellite accommodating new technology Payloads in a quick turn-around time.
+    Design and develop payload instruments compatible to micro satellite bus and with new
+    technologies that are required for future operational satellites.
+    Design and develop a micro satellite accommodating new technology Payloads in a quick
+    turn-around time.
     Spacecraft Configuration: -
 
     Mission Parameter:
@@ -20,13 +22,16 @@ gcmd.concept({
     Mission Life ~ 1 year
 
     Structure:
-    Cuboid consists of 6 Aluminum Honeycomb Decks. Top and Bottom decks are connected with 4 staggered cross ribs and 4 closing vertical decks.
+    Cuboid consists of 6 Aluminum Honeycomb Decks. Top and Bottom decks are connected with 4
+    staggered cross ribs and 4 closing vertical decks.
 
     Structure:
-    Cuboid consists of 6 Aluminum Honeycomb Decks. Top and Bottom decks are connected with 4 staggered cross ribs and 4 closing vertical decks.
+    Cuboid consists of 6 Aluminum Honeycomb Decks. Top and Bottom decks are connected with 4
+    staggered cross ribs and 4 closing vertical decks.
 
     Thermal Control:
-    Passive thermal control with Optical Solar Reflector, Multi-Layer Insulation, Thermal interface material, etc.
+    Passive thermal control with Optical Solar Reflector, Multi-Layer Insulation, Thermal interface
+    material, etc.
 
     Mechanism:
     Frangi bolt actuator based Solar Panel deployment Propulsion:
@@ -53,7 +58,8 @@ gcmd.concept({
     Drift rate – 7.5e-4°/s
 
     Onboard Computer:
-    Telecommand and house-keeping Telemetry, Sensors Processing Electronics, Attitude and Orbit Control and Thermal Management.
+    Telecommand and house-keeping Telemetry, Sensors Processing Electronics, Attitude and Orbit
+    Control and Thermal Management.
     MIL STD 1553B protocol for interfacing with other sub-systems.
 
     RF System:

@@ -7,7 +7,9 @@ gcmd.concept({
   pref_label: "ACM",
   created: "2017-06-12",
   modified: "2017-06-12 16:37:18.0",
-  definition: "Datawell Waverider DWR4 wave buoy that includes an ACM for measuring surface currents.",
+  definition: |||-
+    Datawell Waverider DWR4 wave buoy that includes an ACM for measuring surface currents.
+  |||,
   broader: ["b56d53ea-511f-486f-b917-26000794ab51"],
   alt_labels: [
     {

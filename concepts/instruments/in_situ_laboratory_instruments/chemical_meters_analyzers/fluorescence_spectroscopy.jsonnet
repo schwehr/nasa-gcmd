@@ -6,7 +6,15 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "FLUORESCENCE SPECTROSCOPY",
   modified: "2021-08-05 11:54:10.0",
-  definition: "Among instrumental techniques, fluorescence spectroscopy isrecognized as one of the more sensitive. In fluorescence, theintensity of the emission of the sample is measured. The reasonfor the high sensitivity of fluorescence techniques is that theemission signal is measured above a low background level. Thisis inherently more sensitive than comparing two relatively largesignals as in absorption spectroscopy. The sensitivity offluorescence techniques is as much as 1000 times more sensitivethan absorption spectroscopy.Additional information available at'http://www.pti-nj.com/tech_3.html'",
+  definition: |||-
+    Among instrumental techniques, fluorescence spectroscopy isrecognized as one of the more
+    sensitive. In fluorescence, theintensity of the emission of the sample is measured. The
+    reasonfor the high sensitivity of fluorescence techniques is that theemission signal is measured
+    above a low background level. Thisis inherently more sensitive than comparing two relatively
+    largesignals as in absorption spectroscopy. The sensitivity offluorescence techniques is as much
+    as 1000 times more sensitivethan absorption spectroscopy.Additional information available
+    at'http://www.pti-nj.com/tech_3.html'
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

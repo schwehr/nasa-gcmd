@@ -6,6 +6,8 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "EXOTIC SPECIES",
   reference: "Nebel, Bernard J.and Richard T. Wright. 1998. Environmental Science-the Way the World Works. Prentice-Hall, Inc. Upper Saddle River, New Jersey.",
-  definition: "Exotic species are those that are introduced to a geographical area wherethey are not native.",
+  definition: |||-
+    Exotic species are those that are introduced to a geographical area wherethey are not native.
+  |||,
   broader: ["58f39353-7e1c-4884-9501-376cd0377fbf"],
 })

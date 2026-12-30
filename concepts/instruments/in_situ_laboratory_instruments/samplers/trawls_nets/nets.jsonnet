@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "NETS",
   modified: "2025-03-07 09:41:54.0",
   reference: "Merriam-Webster Dictionary",
-  definition: "A length of open-meshed material made of twine, cord, rope, or something similar, used typically for catching fish or other animals.",
+  definition: |||-
+    A length of open-meshed material made of twine, cord, rope, or something similar, used typically
+    for catching fish or other animals.
+  |||,
   broader: ["eceec9a6-1311-4028-8433-1f6d21b62d4d"],
   alt_labels: [
     {

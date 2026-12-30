@@ -8,7 +8,15 @@ gcmd.concept({
   created: "2021-06-08",
   modified: "2021-06-08 09:20:29.0",
   reference: "http://www.opticalscientific.com/wp-content/uploads/OWI430_BR170725.pdf",
-  definition: "The OWI-430 DSP-WIVIS is the most advanced present weather and  visibility sensor ever made. The fully automated  instrument  provides accurate  visibility, present  weather and  precipitation  measurement in  a single  sensor. This  next  generation  intelligent  sensor uses  all  digital  signal  processing (DSP) for no-drift high-accuracy results. OSi’s  patented  environmentally adaptive algorithms use artificial-intelligence technology derived from over 100 million field hours of real-world data from our sensors installed around the  world. The result is the most advanced weather sensor in the world.",
+  definition: |||-
+    The OWI-430 DSP-WIVIS is the most advanced present weather and  visibility sensor ever made. The
+    fully automated  instrument  provides accurate  visibility, present  weather and  precipitation
+    measurement in  a single  sensor. This  next  generation  intelligent  sensor uses  all  digital
+    signal  processing (DSP) for no-drift high-accuracy results. OSi’s  patented  environmentally
+    adaptive algorithms use artificial-intelligence technology derived from over 100 million field
+    hours of real-world data from our sensors installed around the  world. The result is the most
+    advanced weather sensor in the world.
+  |||,
   broader: ["8143e95e-a438-4a2a-82b2-6d7ae079fba7"],
   alt_labels: [
     {

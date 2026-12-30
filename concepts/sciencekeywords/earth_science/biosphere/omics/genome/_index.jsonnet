@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2024-03-01",
   modified: "2024-03-01 12:37:16.0",
   reference: "https://www.genome.gov/genetics-glossary/Genome",
-  definition: "The genome is the entire set of DNA instructions found in a cell. A genome contains all the information needed for an individual to develop and function.",
+  definition: |||-
+    The genome is the entire set of DNA instructions found in a cell. A genome contains all the
+    information needed for an individual to develop and function.
+  |||,
   broader: ["8eb84f36-f355-458b-889f-b37cfa120654"],
 })

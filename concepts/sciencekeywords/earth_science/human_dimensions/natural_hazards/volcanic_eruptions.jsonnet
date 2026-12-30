@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2012-06-27",
   modified: "2012-07-02 08:31:10.0",
   reference: "The Dictionary of Physical Geography",
-  definition: "Explosions or emissions of lava, ashes and toxic gases from deep inside the earth, through volcanoes.",
+  definition: |||-
+    Explosions or emissions of lava, ashes and toxic gases from deep inside the earth, through
+    volcanoes.
+  |||,
   broader: ["ec0e2762-f57a-4fdc-b395-c8d7d5590d18"],
 })

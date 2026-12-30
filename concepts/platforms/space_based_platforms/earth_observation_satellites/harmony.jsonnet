@@ -8,7 +8,13 @@ gcmd.concept({
   created: "2024-06-03",
   modified: "2024-06-03 16:15:22.0",
   reference: "https://www.eoportal.org/satellite-missions/harmony#eop-quick-facts-section",
-  definition: "Harmony is a constellation of two SAR (Synthetic Aperture Radar) equipped satellites operated by the European Space Agency (ESA) as an Earth Explorer mission, which will run in tandem with a Sentinel-1 satellite. Until their design life of five years comes to an end, they will monitor changes in the Earth’s surface, as well as monitor ocean surface conditions such as wind, currents, and temperature.",
+  definition: |||-
+    Harmony is a constellation of two SAR (Synthetic Aperture Radar) equipped satellites operated by
+    the European Space Agency (ESA) as an Earth Explorer mission, which will run in tandem with a
+    Sentinel-1 satellite. Until their design life of five years comes to an end, they will monitor
+    changes in the Earth’s surface, as well as monitor ocean surface conditions such as wind,
+    currents, and temperature.
+  |||,
   broader: ["3466eed1-2fbb-49bf-ab0b-dc08731d502b"],
   alt_labels: [
     {

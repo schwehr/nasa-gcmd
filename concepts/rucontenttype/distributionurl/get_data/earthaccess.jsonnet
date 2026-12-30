@@ -6,6 +6,8 @@ gcmd.concept({
   scheme: "rucontenttype",
   pref_label: "earthaccess",
   modified: "2025-10-10T16:14:55.145Z",
-  definition: "A Python library to search and access NASA Earth science data with just a few lines of code. ",
+  definition: |||-
+    A Python library to search and access NASA Earth science data with just a few lines of code. 
+  |||,
   broader: ["750f6c61-0f15-4185-94d8-c029dec04bc5"],
 })

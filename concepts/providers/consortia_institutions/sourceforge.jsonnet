@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "SOURCEFORGE",
   modified: "2018-01-24 09:18:26.0",
-  definition: "SourceForge.net is the world's largest Open Source software development web site. SourceForge.net provides free hosting to Open Source software development projects with a centralized resource for managing projects, issues, communications, and code.",
+  definition: |||-
+    SourceForge.net is the world's largest Open Source software development web site.
+    SourceForge.net provides free hosting to Open Source software development projects with a
+    centralized resource for managing projects, issues, communications, and code.
+  |||,
   broader: ["aef2fc80-def0-46a4-9259-9dc37e80ed08"],
   alt_labels: [
     {

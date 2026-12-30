@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2013-04-01 13:40:27.0",
   reference: "PhysicalGeography.net",
-  definition: "A pit like hole found in areas of karst. These features are caused by the weathering of limestone or dolomite by subsurface drainage.",
+  definition: |||-
+    A pit like hole found in areas of karst. These features are caused by the weathering of
+    limestone or dolomite by subsurface drainage.
+  |||,
   broader: ["ac2d1035-1896-42c1-861b-042a917b6889"],
 })

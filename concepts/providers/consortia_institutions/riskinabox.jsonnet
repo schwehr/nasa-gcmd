@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "Riskinabox",
   created: "2013-11-20",
   modified: "2013-11-20 09:08:02.0",
-  definition: "Risk in a Box is the name of a concept aimed at producing realistic natural disaster scenarios for better planning and preparedness.",
+  definition: |||-
+    Risk in a Box is the name of a concept aimed at producing realistic natural disaster scenarios
+    for better planning and preparedness.
+  |||,
   broader: ["aef2fc80-def0-46a4-9259-9dc37e80ed08"],
   alt_labels: [
     {

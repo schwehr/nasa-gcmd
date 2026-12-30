@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "IGNEOUS ROCKS",
   modified: "2013-04-04 14:22:50.0",
-  definition: "Pertaining to the composition, texture, formation, location, extent, etc. ofrocks formed through igneous processes.",
+  definition: |||-
+    Pertaining to the composition, texture, formation, location, extent, etc. ofrocks formed through
+    igneous processes.
+  |||,
   broader: ["ba8d7f68-ad3a-4874-bc75-312b24b1b1ac"],
 })

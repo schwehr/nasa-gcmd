@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2016-06-28",
   modified: "2016-06-28 14:25:45.0",
   reference: "Glossary of Meteorology, American Meteorological Society, 2016.",
-  definition: "A strong wind characterized by a sudden onset, a duration of the order of minutes, and then a rather sudden decrease in speed.",
+  definition: |||-
+    A strong wind characterized by a sudden onset, a duration of the order of minutes, and then a
+    rather sudden decrease in speed.
+  |||,
   broader: ["c40071d2-6478-4edf-80bb-95c3886533b9"],
 })

@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "PUBLIC HEALTH",
   modified: "2019-07-15 11:20:22.0",
   reference: "Center for Disease Control and Prevention",
-  definition: "The science and art of preventing disease, prolonging life and promoting health through the organized efforts and informed choices of society, organizations, public and private, communities and individuals.",
+  definition: |||-
+    The science and art of preventing disease, prolonging life and promoting health through the
+    organized efforts and informed choices of society, organizations, public and private,
+    communities and individuals.
+  |||,
   broader: ["fb93d937-c17c-45d0-a9e3-ca5c8a800ca8"],
   alt_labels: [
     {

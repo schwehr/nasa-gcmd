@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "HEAT FLUX",
   reference: "Hall, D.K. and J. Martinec. 1985. Remote Sensing of Ice and Snow, Chapman and Hall. London.",
-  definition: "The measurement of the heat flux or heat loss from open ocean areas withinthe sea ice pack is important for the study of energy balance in the polarregions and local and regional climatology. Heat loss through the openwater is 100 times more than through thick ice.",
+  definition: |||-
+    The measurement of the heat flux or heat loss from open ocean areas withinthe sea ice pack is
+    important for the study of energy balance in the polarregions and local and regional
+    climatology. Heat loss through the openwater is 100 times more than through thick ice.
+  |||,
   broader: ["d73e969a-4b66-4713-8d63-fa3cbb1e25e3"],
 })

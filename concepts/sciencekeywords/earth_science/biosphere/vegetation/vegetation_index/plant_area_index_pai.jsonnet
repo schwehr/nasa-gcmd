@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2024-10-25",
   modified: "2024-10-28 14:04:46.0",
   reference: "https://amapvox.org/reference/plantAreaIndex.html",
-  definition: "Plant area index (PAI) is the amount of plant area (m^2) per unit ground surface area (m^2).",
+  definition: |||-
+    Plant area index (PAI) is the amount of plant area (m^2) per unit ground surface area (m^2).
+  |||,
   broader: ["b7812c71-4b9e-4016-b4ba-dfcdb7e62365"],
 })

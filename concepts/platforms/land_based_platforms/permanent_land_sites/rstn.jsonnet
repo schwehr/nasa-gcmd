@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "platforms",
   pref_label: "RSTN",
   modified: "2022-02-11 09:16:21.0",
-  definition: "The Radio Solar Telescope Network (RSTN) is a network of solar observatories maintained and operated by the U.S. Air Force Weather Agency. The RSTN consists of ground-based observatories in Australia, Italy, Massachusetts, New Mexico and Hawaii.",
+  definition: |||-
+    The Radio Solar Telescope Network (RSTN) is a network of solar observatories maintained and
+    operated by the U.S. Air Force Weather Agency. The RSTN consists of ground-based observatories
+    in Australia, Italy, Massachusetts, New Mexico and Hawaii.
+  |||,
   broader: ["0ec10fd9-492c-498a-b6d8-e2840cc3643b"],
   alt_labels: [
     {

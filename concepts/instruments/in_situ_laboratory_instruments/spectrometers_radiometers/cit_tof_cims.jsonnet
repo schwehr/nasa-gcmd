@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2020-04-14",
   modified: "2020-04-14 14:09:48.0",
   reference: "https://www.aerodyne.com/product/chemical-ionization-time-flight-mass-spectrometer-tof-cims/",
-  definition: "The Aerodyne  ToF-CIMS combines chemical ionization with high-resolution time-of-flight mass spectrometry for sensitive, real-time identification and quantification of gas-phase compounds in sampled air.",
+  definition: |||-
+    The Aerodyne  ToF-CIMS combines chemical ionization with high-resolution time-of-flight mass
+    spectrometry for sensitive, real-time identification and quantification of gas-phase compounds
+    in sampled air.
+  |||,
   broader: ["ecd58f82-8f96-45e1-9547-dd4a02291bd9"],
   alt_labels: [
     {

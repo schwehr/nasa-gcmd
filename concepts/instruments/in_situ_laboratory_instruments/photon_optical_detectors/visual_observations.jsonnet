@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "VISUAL OBSERVATIONS",
   modified: "2021-08-05 17:58:37.0",
-  definition: "VISUAL OBSERVATIONS are the act of making and recording ameasurement by visually looking at it with the eyes.",
+  definition: |||-
+    VISUAL OBSERVATIONS are the act of making and recording ameasurement by visually looking at it
+    with the eyes.
+  |||,
   broader: ["8143e95e-a438-4a2a-82b2-6d7ae079fba7"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "URBAN LANDS",
   modified: "2016-06-15 07:44:20.0",
   reference: "Glossary of Soil Science Terms",
-  definition: "Areas that have been altered or obstructed by humans, especially by structures relating to cities.",
+  definition: |||-
+    Areas that have been altered or obstructed by humans, especially by structures relating to
+    cities.
+  |||,
   broader: ["c4a619e9-88ba-4dc6-91a6-5f95284d6f80"],
 })

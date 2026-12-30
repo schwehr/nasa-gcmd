@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2022-05-13",
   modified: "2022-05-13 08:21:37.0",
   reference: "https://www.seabird.com/eBooks/CTDs-Explained-Sea-Bird-Scientific",
-  definition: "A CTD —  an acronym for Conductivity, Temperature, and Depth — is the primary tool for determining essential physical properties of sea water.",
+  definition: |||-
+    A CTD —  an acronym for Conductivity, Temperature, and Depth — is the primary tool for
+    determining essential physical properties of sea water.
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
   alt_labels: [
     {

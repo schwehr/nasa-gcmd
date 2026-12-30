@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2020-06-23",
   modified: "2022-08-11 09:32:39.0",
   reference: "https://mpeg.chiariglione.org/standards/mpeg-4",
-  definition: "MPEG-4 is a method of defining compression of audio and visual digital data. It was introduced in late 1998 and designated a standard for a group of audio and video coding formats and related technology.",
+  definition: |||-
+    MPEG-4 is a method of defining compression of audio and visual digital data. It was introduced
+    in late 1998 and designated a standard for a group of audio and video coding formats and related
+    technology.
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
   alt_labels: [
     {

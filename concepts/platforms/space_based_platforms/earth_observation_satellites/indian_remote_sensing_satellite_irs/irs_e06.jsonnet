@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2024-04-08",
   modified: "2024-04-08 19:53:52.0",
   reference: "ISRO IRS E06: https://www.isro.gov.in/EOS_06.html",
-  definition: "E06 OCM-3 has been used for a variety of geophysical and biological applications, including forecasting Potential Fishing Zones (PFZs), estimating primary productivity, studying coastal processes, calculating aerosol radiative forcing, and studying physical-biological coupled processes etc.",
+  definition: |||-
+    E06 OCM-3 has been used for a variety of geophysical and biological applications, including
+    forecasting Potential Fishing Zones (PFZs), estimating primary productivity, studying coastal
+    processes, calculating aerosol radiative forcing, and studying physical-biological coupled
+    processes etc.
+  |||,
   broader: ["3e8bc0c6-f599-4e23-9535-449af00edd61"],
   alt_labels: [
     {

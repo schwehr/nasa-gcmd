@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "DHHS/CDC/EPR",
   modified: "2025-03-07 16:37:52.0",
   reference: "https://www.cdc.gov/emergency/",
-  definition: "This site is intended to increase the nation&#039;s ability to prepare for and respond to public health emergencies.",
+  definition: |||-
+    This site is intended to increase the nation&#039;s ability to prepare for and respond to public
+    health emergencies.
+  |||,
   broader: ["0894a8e3-71f9-402f-a7e7-3d6f201ce6c9"],
   alt_labels: [
     {

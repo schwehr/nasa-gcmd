@@ -7,7 +7,12 @@ gcmd.concept({
   pref_label: "DOC/NOAA/NESDIS/CWP",
   modified: "2022-11-03 16:59:02.0",
   reference: "https://coastwatch.noaa.gov/cw/",
-  definition: "The CoastWatch mission is to provide and ensure timely access to near real-time satellite data to protect, restore, and manage U.S. coastal ocean resources, and understand climate variability and change to further enhance society&#039;s quality of life. Our primary users include Federal, State, and local marine scientists, coastal resource managers, and the general public.",
+  definition: |||-
+    The CoastWatch mission is to provide and ensure timely access to near real-time satellite data
+    to protect, restore, and manage U.S. coastal ocean resources, and understand climate variability
+    and change to further enhance society&#039;s quality of life. Our primary users include Federal,
+    State, and local marine scientists, coastal resource managers, and the general public.
+  |||,
   broader: ["c9003d36-020d-4e86-995a-498945576c23"],
   alt_labels: [
     {

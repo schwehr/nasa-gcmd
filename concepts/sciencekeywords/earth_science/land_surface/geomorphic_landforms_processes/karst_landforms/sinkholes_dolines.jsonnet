@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-08-05",
   modified: "2013-08-20 10:35:09.0",
   reference: "PhysicalGeography.net",
-  definition: "A shallow usually funnel-shaped depression of the ground surface formed by solution in limestone regions.",
+  definition: |||-
+    A shallow usually funnel-shaped depression of the ground surface formed by solution in limestone
+    regions.
+  |||,
   broader: ["590aa85e-bbce-40b2-8ffb-53d80a61c51a"],
 })

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-08-05",
   modified: "2013-08-16 12:06:34.0",
   reference: "PhysicalGeography.net",
-  definition: "Refers to upheavals or depressions of land exhibiting long wavelengths  and little folding apart from broad undulations.",
+  definition: |||-
+    Refers to upheavals or depressions of land exhibiting long wavelengths  and little folding apart
+    from broad undulations.
+  |||,
   broader: ["99b4792a-9ea3-4756-a4dc-b1b30c946b54"],
 })

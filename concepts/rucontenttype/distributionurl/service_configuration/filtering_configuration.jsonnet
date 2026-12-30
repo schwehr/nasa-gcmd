@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "rucontenttype",
   pref_label: "FILTERING CONFIGURATION",
   modified: "2026-09-10T16:23:37.660Z",
-  definition: "A config file containing variable- or product-specific filtering rules used by the Filtering Service.",
+  definition: |||-
+    A config file containing variable- or product-specific filtering rules used by the Filtering
+    Service.
+  |||,
   broader: ["33496e16-e72d-4da5-9d0c-c3c7242722d7"],
 })

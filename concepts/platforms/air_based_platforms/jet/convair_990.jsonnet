@@ -6,7 +6,15 @@ gcmd.concept({
   scheme: "platforms",
   pref_label: "CONVAIR-990",
   modified: "2022-02-17 08:55:03.0",
-  definition: "he Convair 990 Coronado was an enhanced version of the Convair 880. Specifically, it was 10 feet longer, could hold as many as 39 more passengers, and has anti-shock bodies extending back from the trailing edge of the wing (see picture below).General Dynamics, the parent company of Convair, was the third American aerospace company to enter the jet race behind Boeing with its 707 and Douglas with its DC-9. Being third was a distinct disadvantage as most airlines had already purchased jets before the first Convair ever flew. However, Convair believed it could win with a jet that would be the fastest civilian aircraft in the skies.",
+  definition: |||-
+    he Convair 990 Coronado was an enhanced version of the Convair 880. Specifically, it was 10 feet
+    longer, could hold as many as 39 more passengers, and has anti-shock bodies extending back from
+    the trailing edge of the wing (see picture below).General Dynamics, the parent company of
+    Convair, was the third American aerospace company to enter the jet race behind Boeing with its
+    707 and Douglas with its DC-9. Being third was a distinct disadvantage as most airlines had
+    already purchased jets before the first Convair ever flew. However, Convair believed it could
+    win with a jet that would be the fastest civilian aircraft in the skies.
+  |||,
   broader: ["5b8e4067-db4e-42d4-b4a5-7de5e683125d"],
   has_instrument: [
     "055a79c7-61db-4250-abad-f1e09909f14c",

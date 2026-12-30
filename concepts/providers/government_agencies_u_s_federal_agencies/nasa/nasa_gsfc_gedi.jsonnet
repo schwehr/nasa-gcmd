@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2018-08-29",
   modified: "2024-01-05 17:40:23.0",
   reference: "https://science.nasa.gov/mission/gedi/, https://gedi.umd.edu/",
-  definition: "The NASA Goddard Space Flight Center Global Ecosystem Dynamics Investigation, or GEDI, team generates Level 0 through Level 2 GEDI science products.",
+  definition: |||-
+    The NASA Goddard Space Flight Center Global Ecosystem Dynamics Investigation, or GEDI, team
+    generates Level 0 through Level 2 GEDI science products.
+  |||,
   broader: ["4fd0aa9d-1a80-4dde-8452-c69b5c4d08cc"],
   alt_labels: [
     {

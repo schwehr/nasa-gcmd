@@ -9,7 +9,8 @@ gcmd.concept({
   definition: |||-
     A massive piece of ice of greatly varying shape, protruding more than 5m above
     sea-level, which has broken away from a glacier, and which may be afloat or
-    aground. Icebergs may be described as tabular, dome-shaped, sloping, pinnacled,weathered or glacier bergs.
+    aground. Icebergs may be described as tabular, dome-shaped, sloping, pinnacled,weathered or
+    glacier bergs.
   |||,
   broader: ["860e2af9-ce29-4f3f-b027-ae3747eb3e01"],
 })

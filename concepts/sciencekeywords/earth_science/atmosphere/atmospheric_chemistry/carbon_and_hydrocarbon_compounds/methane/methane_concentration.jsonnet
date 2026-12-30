@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "METHANE CONCENTRATION",
   modified: "2026-02-18T13:04:15.254Z",
   reference: "https://gml.noaa.gov/ccgg/trends_ch4/",
-  definition: "Atmospheric methane abundance, defined as the number of molecules of methane divided by the total number of molecules in the sample.",
+  definition: |||-
+    Atmospheric methane abundance, defined as the number of molecules of methane divided by the
+    total number of molecules in the sample.
+  |||,
   broader: ["7c892333-f4c4-4f81-b825-d6a86e107e9f"],
 })

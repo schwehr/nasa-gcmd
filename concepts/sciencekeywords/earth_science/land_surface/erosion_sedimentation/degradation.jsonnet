@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "DEGRADATION",
   modified: "2017-03-10 08:48:36.0",
   reference: "Dictionary of Geological Terms, American Geological Institute, 1984.",
-  definition: "The general lowering of the surface of the land by erosive processes, especially by the removal of material through erosion and transportation by flowing water.",
+  definition: |||-
+    The general lowering of the surface of the land by erosive processes, especially by the removal
+    of material through erosion and transportation by flowing water.
+  |||,
   broader: ["a246a8cf-e3f9-4045-af9f-dc97f6fe019a"],
 })

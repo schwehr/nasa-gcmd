@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2013-04-01 10:30:43.0",
   reference: "PhysicalGeography.net",
-  definition: "Parallel ridges of debris deposited along the sides of a glacier. The unconsolidated debris can be deposited on top of the glacier by frost shattering of the valley walls and from tributary streams flowing into the valley.",
+  definition: |||-
+    Parallel ridges of debris deposited along the sides of a glacier. The unconsolidated debris can
+    be deposited on top of the glacier by frost shattering of the valley walls and from tributary
+    streams flowing into the valley.
+  |||,
   broader: ["4f590d94-110c-4762-9171-aba6d24af6a0"],
 })

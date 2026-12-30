@@ -8,6 +8,12 @@ gcmd.concept({
   created: "2021-12-02",
   modified: "2022-02-28 09:12:02.0",
   reference: "https://earth.esa.int/eogateway/missions/cosmo-skymed",
-  definition: "An Italian Earth-imaging constellation consisting of four identical satellites, which launched between 2007 and 2010, and all remain operational. COSMO-SkyMed stands for 'COnstellation of small Satellites for the Mediterranean basin Observation'. The mission is owned and operated by ASI (Agenzia Spaziale Italiana) and is funded by the Italian Ministry of Research and the Italian Ministry of Defense.",
+  definition: |||-
+    An Italian Earth-imaging constellation consisting of four identical satellites, which launched
+    between 2007 and 2010, and all remain operational. COSMO-SkyMed stands for 'COnstellation of
+    small Satellites for the Mediterranean basin Observation'. The mission is owned and operated by
+    ASI (Agenzia Spaziale Italiana) and is funded by the Italian Ministry of Research and the
+    Italian Ministry of Defense.
+  |||,
   broader: ["3466eed1-2fbb-49bf-ab0b-dc08731d502b"],
 })

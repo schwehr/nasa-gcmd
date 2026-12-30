@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "NASA/GSFC/ESPD/ESMO/EDOS",
   modified: "2025-10-07T15:28:36.999Z",
-  definition: "This Data Center provides NSIDC with ICESat-2 L0 data sets (restricted to broader public but archived internally as they’re used to generate downstream ICESat-2 products).",
+  definition: |||-
+    This Data Center provides NSIDC with ICESat-2 L0 data sets (restricted to broader public but
+    archived internally as they’re used to generate downstream ICESat-2 products).
+  |||,
   broader: ["4fd0aa9d-1a80-4dde-8452-c69b5c4d08cc"],
   resources: [
     {

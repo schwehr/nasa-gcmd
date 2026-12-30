@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "CHANGE DETECTION SERVICES",
   reference: "Open Geospatial Consortium (OGC)",
-  definition: "Services to find differences between two data sets that represent the samegeographical area at different times.",
+  definition: |||-
+    Services to find differences between two data sets that represent the samegeographical area at
+    different times.
+  |||,
   broader: ["431eca76-9d34-4f86-b1d3-a0b40221e905"],
 })

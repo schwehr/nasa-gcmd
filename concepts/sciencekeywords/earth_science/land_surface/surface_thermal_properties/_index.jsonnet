@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "SURFACE THERMAL PROPERTIES",
   modified: "2022-08-11 12:12:57.0",
   reference: "Mission to Planet Earth Glossary of Terms",
-  definition: "Refers to the measurements of any sort related to the amount of heat on the surface of the land.",
+  definition: |||-
+    Refers to the measurements of any sort related to the amount of heat on the surface of the land.
+  |||,
   broader: ["6a426480-c58f-4b6b-8e35-0975b7f6edb5"],
 })

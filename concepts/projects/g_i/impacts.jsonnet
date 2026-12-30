@@ -8,7 +8,16 @@ gcmd.concept({
   created: "2020-01-02",
   modified: "2020-01-02 13:53:42.0",
   reference: "https://espo.nasa.gov/impacts/content/IMPACTS",
-  definition: "Winter snowstorms are frequent on the eastern seaboard and cause major disruptions to transportation, commerce, and public safety. Snowfall within these storms is frequently organized in banded structures that are poorly understood by scientists and poorly predicted by current numerical models. Since that last study on snowstorms, the capabilities of remote sensing technologies and numerical weather prediction models have advanced significantly, making now an ideal time to conduct a well-equipped study to identify key processes and improve remote sensing and forecasting of snowfall.More Information: https://espo.nasa.gov/impacts/content/IMPACTS",
+  definition: |||-
+    Winter snowstorms are frequent on the eastern seaboard and cause major disruptions to
+    transportation, commerce, and public safety. Snowfall within these storms is frequently
+    organized in banded structures that are poorly understood by scientists and poorly predicted by
+    current numerical models. Since that last study on snowstorms, the capabilities of remote
+    sensing technologies and numerical weather prediction models have advanced significantly, making
+    now an ideal time to conduct a well-equipped study to identify key processes and improve remote
+    sensing and forecasting of snowfall.More Information:
+    https://espo.nasa.gov/impacts/content/IMPACTS
+  |||,
   broader: ["af0968ce-ffe3-44a0-86de-2ec9b9a8fa5d"],
   alt_labels: [
     {

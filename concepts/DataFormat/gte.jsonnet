@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2020-06-18",
   modified: "2020-06-24 07:39:08.0",
   reference: "https://www-air.larc.nasa.gov/pub/GTE_FMT.html",
-  definition: "The GTE Data Archive Format is intended to satisfy both the data archive and data exchange requirements of the GTE field expeditions.",
+  definition: |||-
+    The GTE Data Archive Format is intended to satisfy both the data archive and data exchange
+    requirements of the GTE field expeditions.
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
   alt_labels: [
     {

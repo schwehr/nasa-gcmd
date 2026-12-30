@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2021-02-26",
   modified: "2021-03-04 09:17:46.0",
   reference: "https://www.esrl.noaa.gov/gmd/ccgg/ggrn.php https://www.esrl.noaa.gov/gmd/ccgg/aircore/",
-  definition: "Used in long-term monitoring of ozone chemistryCollected by the Global Greenhouse Gas Reference Network (GGGRN)",
+  definition: |||-
+    Used in long-term monitoring of ozone chemistryCollected by the Global Greenhouse Gas Reference
+    Network (GGGRN)
+  |||,
   broader: ["3a79e7ec-4ab3-44c6-84bd-d0a67788453f"],
 })

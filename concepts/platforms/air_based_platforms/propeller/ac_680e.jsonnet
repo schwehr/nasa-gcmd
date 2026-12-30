@@ -7,7 +7,12 @@ gcmd.concept({
   pref_label: "AC-680E",
   modified: "2022-02-17 09:46:49.0",
   reference: "https://en.wikipedia.org/wiki/Aero_Commander_500_family",
-  definition: "The Aero Commander 500 is the first in a series of light twin-engined aircraft originally built by the Aero Design and Engineering Company in the late 1940s. It later became the Aero Commander division of Rockwell International. The initial production version was the Aero Commander 520. Versions manufactured after 1967 are known as the Shrike Commander.",
+  definition: |||-
+    The Aero Commander 500 is the first in a series of light twin-engined aircraft originally built
+    by the Aero Design and Engineering Company in the late 1940s. It later became the Aero Commander
+    division of Rockwell International. The initial production version was the Aero Commander 520.
+    Versions manufactured after 1967 are known as the Shrike Commander.
+  |||,
   broader: ["6175c78e-432c-4254-b442-40d3cf0f6b34"],
   has_instrument: [
     "686f0f1d-ed3c-4510-8bee-224f195013ab",

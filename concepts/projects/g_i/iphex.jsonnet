@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2017-08-10",
   modified: "2017-08-10 15:41:46.0",
   reference: "https://ghrc.nsstc.nasa.gov/home/field-campaigns/iphex",
-  definition: "The Integrated Precipitation and Hydrology Experiment (IPHEx) field campaign was conducted in North Carolina during the months of April thru June 2014. IPHEx sought to characterize warm season orographic precipitation regimes, and the relationship between precipitation regimes and hydrologic processes in regions of complex terrain.",
+  definition: |||-
+    The Integrated Precipitation and Hydrology Experiment (IPHEx) field campaign was conducted in
+    North Carolina during the months of April thru June 2014. IPHEx sought to characterize warm
+    season orographic precipitation regimes, and the relationship between precipitation regimes and
+    hydrologic processes in regions of complex terrain.
+  |||,
   broader: ["af0968ce-ffe3-44a0-86de-2ec9b9a8fa5d"],
   alt_labels: [
     {

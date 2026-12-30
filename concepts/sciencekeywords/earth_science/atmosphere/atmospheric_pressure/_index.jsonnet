@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "ATMOSPHERIC PRESSURE",
   modified: "2021-02-16 07:50:43.0",
   reference: "Glossary of Meteorology, American Meteorological Society, 2000.",
-  definition: "The pressure exerted by the atmosphere as a consequence of gravitationalattraction exerted upon the 'column' of air lying directly above the pointin question.",
+  definition: |||-
+    The pressure exerted by the atmosphere as a consequence of gravitationalattraction exerted upon
+    the 'column' of air lying directly above the pointin question.
+  |||,
   broader: ["c47f6052-634e-40ef-a5ac-13f69f6f4c2a"],
 })

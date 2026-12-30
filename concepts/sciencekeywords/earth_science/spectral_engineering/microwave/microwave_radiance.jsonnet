@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "MICROWAVE RADIANCE",
   reference: "Glossary of Meteorology, American Meteorological Society, 1998.<BR> Remote Sensing: Optics and Optical Systems, Philip N. Slatter, 1980.",
-  definition: "In radiometery, a measure of the intrinsic radiant intensity emitted bya radiator in a given direction. Radiance is measured in watts per squaremeter and steradian.",
+  definition: |||-
+    In radiometery, a measure of the intrinsic radiant intensity emitted bya radiator in a given
+    direction. Radiance is measured in watts per squaremeter and steradian.
+  |||,
   broader: ["66700628-2b62-4466-999e-faeb15ca4da5"],
 })

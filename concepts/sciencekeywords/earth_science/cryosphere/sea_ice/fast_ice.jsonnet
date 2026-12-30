@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2024-08-09",
   modified: "2024-08-09 11:59:28.0",
   reference: "https://nsidc.org/learn/cryosphere-glossary",
-  definition: "Ice that is anchored to the shore or ocean bottom, typically over shallow ocean shelves at continental margins. Fast ice does not move with the winds or currents. Also known as landfast ice.",
+  definition: |||-
+    Ice that is anchored to the shore or ocean bottom, typically over shallow ocean shelves at
+    continental margins. Fast ice does not move with the winds or currents. Also known as landfast
+    ice.
+  |||,
   broader: ["860e2af9-ce29-4f3f-b027-ae3747eb3e01"],
 })

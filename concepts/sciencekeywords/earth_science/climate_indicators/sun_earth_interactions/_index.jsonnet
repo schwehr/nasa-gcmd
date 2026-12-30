@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2012-06-27",
   modified: "2012-07-26 15:12:52.0",
   reference: "UCAR: http://www.ucar.edu/res_sci/sun-earth.html",
-  definition: "Sun-Earth Interactions: The effects of the sun's variability are evident in a variety of physical and chemical processes in the upper layers of the earth's atmosphere.",
+  definition: |||-
+    Sun-Earth Interactions: The effects of the sun's variability are evident in a variety of
+    physical and chemical processes in the upper layers of the earth's atmosphere.
+  |||,
   broader: ["23703b6b-ee15-4512-b5b2-f441547e2edf"],
 })

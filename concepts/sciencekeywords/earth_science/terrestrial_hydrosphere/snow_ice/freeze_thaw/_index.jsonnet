@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "FREEZE/THAW",
   modified: "2024-10-02 09:35:55.0",
   reference: "Goudie, Andrew. 1997. The Encyclopedic Dictionary of Physical Geography. Blackwell Publishing, Malden, Massachusetts.",
-  definition: "Pertaining to the measurement, rates, geographical extent of freezing,and melting of snow and ice cover.",
+  definition: |||-
+    Pertaining to the measurement, rates, geographical extent of freezing,and melting of snow and
+    ice cover.
+  |||,
   broader: ["50b8fe04-9149-4b7f-a8b2-b33b1e3aa192"],
   related: [
     "24b052b6-5996-496d-9e91-1fdbda5897da",

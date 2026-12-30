@@ -5,7 +5,10 @@ gcmd.concept({
   uuid: "298cf686-6365-4f47-b0c7-9619865cd8ab",
   scheme: "instruments",
   pref_label: "ALIAS",
-  definition: "Aircraft Laser Infrared Absorption Spectrometer (ALIAS) is usedfor N2O, CH4, CO, HCl, NO2, and Water Isotopes H216O, HDO,H217O, and H218O on the ER-2 and WB-57 Aircraft.",
+  definition: |||-
+    Aircraft Laser Infrared Absorption Spectrometer (ALIAS) is usedfor N2O, CH4, CO, HCl, NO2, and
+    Water Isotopes H216O, HDO,H217O, and H218O on the ER-2 and WB-57 Aircraft.
+  |||,
   broader: ["46238695-5577-4fad-91bf-0a2fdf8a9b19"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

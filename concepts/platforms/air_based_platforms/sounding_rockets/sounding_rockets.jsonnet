@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "SOUNDING ROCKETS",
   modified: "2022-02-20 12:32:47.0",
   reference: "Penn State Department of Astronomy and Astrophysics",
-  definition: "Sounding rockets are sub-orbital rockets that carry a payload above the Earth's atmosphere for period of up to 15 minutes, but which do not place the payload into orbit around the Earth.",
+  definition: |||-
+    Sounding rockets are sub-orbital rockets that carry a payload above the Earth's atmosphere for
+    period of up to 15 minutes, but which do not place the payload into orbit around the Earth.
+  |||,
   broader: ["db2063ed-c27a-41e2-9e40-9f2f7e63f94b"],
   has_instrument: [
     "06079669-cd05-4ccc-a635-0fa7785d6ac8",

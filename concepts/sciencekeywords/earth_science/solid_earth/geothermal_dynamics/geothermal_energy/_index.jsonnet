@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "GEOTHERMAL ENERGY",
   modified: "2013-03-11 15:31:25.0",
   reference: "Natsource",
-  definition: "Heat transferred from the earth's molten core to under-ground deposits of dry steam (steam with no water droplets), wet steam (a mixture of steam and water droplets), hot water, or rocks lying fairly close to the earth's surface.",
+  definition: |||-
+    Heat transferred from the earth's molten core to under-ground deposits of dry steam (steam with
+    no water droplets), wet steam (a mixture of steam and water droplets), hot water, or rocks lying
+    fairly close to the earth's surface.
+  |||,
   broader: ["ec2bf43d-2525-439e-bbbe-0db758e71965"],
 })

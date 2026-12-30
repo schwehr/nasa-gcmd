@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2013-08-05",
   modified: "2013-08-15 13:54:56.0",
   reference: "PhysicalGeography.net",
-  definition: "A form of erosion caused by the force of moving water currents rushing into a crack in the rockface.It is strong enough to loosen sediment along the river bed and banks. The water compresses the air in the crack, pushing it right to the back.",
+  definition: |||-
+    A form of erosion caused by the force of moving water currents rushing into a crack in the
+    rockface.It is strong enough to loosen sediment along the river bed and banks. The water
+    compresses the air in the crack, pushing it right to the back.
+  |||,
   broader: ["4b982bef-56fe-41e9-a131-af575a8fec6a"],
 })

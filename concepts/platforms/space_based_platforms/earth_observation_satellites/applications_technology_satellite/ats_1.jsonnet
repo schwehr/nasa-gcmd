@@ -7,7 +7,15 @@ gcmd.concept({
   pref_label: "ATS-1",
   modified: "2024-11-08 10:30:51.0",
   reference: "https://science.nasa.gov/mission/ats/",
-  definition: "The ATS 1 spacecraft shows its Syncom heritage, but at 351.5 kg (775 lb) on-orbit, with a length of 1.5 m (54 inches), was a larger and a much more capable satellite than its predecessor. In addition to a C-band transponder, ATS-1 carried a VHF experiment for communications with aircraft, ships, meteorological remote terminals, and to evaluate VHF satellite navigation. It used an eight-element phased array antenna with a 5 Watt transmitter for each element. The spacecraft was spin stabilized and had solar cells mounted around the barrel shaped body to provide 175 Watts of electrical power.",
+  definition: |||-
+    The ATS 1 spacecraft shows its Syncom heritage, but at 351.5 kg (775 lb) on-orbit, with a length
+    of 1.5 m (54 inches), was a larger and a much more capable satellite than its predecessor. In
+    addition to a C-band transponder, ATS-1 carried a VHF experiment for communications with
+    aircraft, ships, meteorological remote terminals, and to evaluate VHF satellite navigation. It
+    used an eight-element phased array antenna with a 5 Watt transmitter for each element. The
+    spacecraft was spin stabilized and had solar cells mounted around the barrel shaped body to
+    provide 175 Watts of electrical power.
+  |||,
   broader: ["14b369b6-19d4-41fe-b1bc-27807ecb666d"],
   alt_labels: [
     {

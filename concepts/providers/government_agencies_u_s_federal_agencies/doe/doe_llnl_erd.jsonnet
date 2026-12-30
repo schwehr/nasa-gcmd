@@ -7,7 +7,14 @@ gcmd.concept({
   pref_label: "DOE/LLNL/ERD",
   modified: "2024-12-19 18:45:43.0",
   reference: "https://erd.llnl.gov/",
-  definition: "The Environmental Restoration Division (ERD) at the Lawrence LivermoreNational Laboratory (LLNL) investigates and cleans up soil and groundwater contaminated by past activities of Lawrence Livermore and itspredecessors at its Livermore and Site 300 facilities.Our mission is to protect human health, the environment and thebeneficial uses of natural resources by conducting cost-effective,science-based, state-of-the-art environmental restoration worthy of aNational Laboratory.Website: https://erd.llnl.gov/[Summary provided by LLNR.]",
+  definition: |||-
+    The Environmental Restoration Division (ERD) at the Lawrence LivermoreNational Laboratory (LLNL)
+    investigates and cleans up soil and groundwater contaminated by past activities of Lawrence
+    Livermore and itspredecessors at its Livermore and Site 300 facilities.Our mission is to protect
+    human health, the environment and thebeneficial uses of natural resources by conducting
+    cost-effective,science-based, state-of-the-art environmental restoration worthy of aNational
+    Laboratory.Website: https://erd.llnl.gov/[Summary provided by LLNR.]
+  |||,
   broader: ["af895532-1c2c-4270-b498-671114aab9d8"],
   alt_labels: [
     {

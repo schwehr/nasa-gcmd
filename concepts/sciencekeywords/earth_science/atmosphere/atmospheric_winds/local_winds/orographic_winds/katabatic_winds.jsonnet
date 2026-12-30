@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2017-04-20",
   modified: "2017-04-21 12:33:56.0",
   reference: "Glossary of Meteorology, American Meteorological Society",
-  definition: "Most widely used in mountain meteorology to denote a downslope flow driven by cooling at the slope surface during periods of light larger-scale winds; the nocturnal component of the along-slope wind systems.",
+  definition: |||-
+    Most widely used in mountain meteorology to denote a downslope flow driven by cooling at the
+    slope surface during periods of light larger-scale winds; the nocturnal component of the
+    along-slope wind systems.
+  |||,
   broader: ["a1df1d50-dd2b-4944-bda5-0cf1127e2f49"],
 })

@@ -6,7 +6,15 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "MAGNETOMETERS",
   modified: "2021-08-06 08:22:43.0",
-  definition: "MAGNETOMETERS measure the Earth's magnetic field intensity. Group: Instrument_Details   Entry_ID: MAGNETOMETERS   Group: Instrument_Identification      Instrument_Category: Earth Remote Sensing Instruments      Instrument_Class: Passive Remote Sensing      Instrument_Type: Magnetic Field/Electric Field Instruments      Short_Name: MAGNETOMETERS   End_Group   Group: Associated_Platforms      Short_Name: GRACE      Short_Name: SUNSAT   End_Group   Online_Resource: http://en.wikipedia.org/wiki/Magnetometer   Group: Instrument_Logistics      Instrument_Owner: USA/NASA   End_GroupEnd_Group",
+  definition: |||-
+    MAGNETOMETERS measure the Earth's magnetic field intensity. Group: Instrument_Details
+    Entry_ID: MAGNETOMETERS   Group: Instrument_Identification      Instrument_Category: Earth
+    Remote Sensing Instruments      Instrument_Class: Passive Remote Sensing      Instrument_Type:
+    Magnetic Field/Electric Field Instruments      Short_Name: MAGNETOMETERS   End_Group   Group:
+    Associated_Platforms      Short_Name: GRACE      Short_Name: SUNSAT   End_Group
+    Online_Resource: http://en.wikipedia.org/wiki/Magnetometer   Group: Instrument_Logistics
+    Instrument_Owner: USA/NASA   End_GroupEnd_Group
+  |||,
   broader: ["449b7d65-85e6-43a5-b87b-1071dc9936b2"],
   is_on_platform: [
     "06e037ed-f463-4fa3-a23e-8f694b321eb1",

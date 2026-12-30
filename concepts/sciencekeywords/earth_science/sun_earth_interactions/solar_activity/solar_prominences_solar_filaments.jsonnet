@@ -10,7 +10,8 @@ gcmd.concept({
     A term identifying cloud-like features in the solar atmosphere. The
     features appear as bright structures in the corona above the solar limb
     and as dark filaments when seen projected against the solar disk. 
-    Solar filaments are also known as prominences, can appear as arcs andproperties can vary with the solar cycle.
+    Solar filaments are also known as prominences, can appear as arcs andproperties can vary with
+    the solar cycle.
   |||,
   broader: ["2e83362e-d8f8-4bca-83fd-bae360ebe94b"],
 })

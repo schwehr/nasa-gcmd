@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2019-11-21",
   modified: "2019-12-17 12:23:02.0",
   reference: "International Commission on Stratigraphy (http://www.stratigraphy.org/)",
-  definition: "The Ludlow epoch (from 427.4 ± 0.5 million years ago to 423.0 ± 2.3 million years ago) occurred during the Silurian period, after the end of the Homerian age.",
+  definition: |||-
+    The Ludlow epoch (from 427.4 ± 0.5 million years ago to 423.0 ± 2.3 million years ago) occurred
+    during the Silurian period, after the end of the Homerian age.
+  |||,
   broader: ["3be2d037-28aa-40c7-8877-530fbcaa2c03"],
 })

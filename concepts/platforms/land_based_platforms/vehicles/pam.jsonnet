@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "platforms",
   pref_label: "PAM",
   modified: "2022-02-08 14:43:42.0",
-  definition: "Portable Automated Mesonet (PAM) is a network of portable surface meteorological stations designed to support observational field research projects of the atmospheric science community.",
+  definition: |||-
+    Portable Automated Mesonet (PAM) is a network of portable surface meteorological stations
+    designed to support observational field research projects of the atmospheric science community.
+  |||,
   broader: ["8dc44d7b-e349-42ab-860e-18f5acfc1b28"],
   alt_labels: [
     {

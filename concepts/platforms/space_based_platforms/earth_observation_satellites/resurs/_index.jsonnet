@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2021-12-01",
   modified: "2022-03-04 10:50:55.0",
   reference: "Zak, Anatoly. 'Resurs-P remote-sensing satellite'. RussianSpaceWeb.",
-  definition: "A series of Russian commercial Earth observation satellites capable of acquiring high-resolution imagery (resolution up to 1.0 m). The spacecraft is operated by Roscosmos as a replacement of the Resurs-DK No.1 satellite.",
+  definition: |||-
+    A series of Russian commercial Earth observation satellites capable of acquiring high-resolution
+    imagery (resolution up to 1.0 m). The spacecraft is operated by Roscosmos as a replacement of
+    the Resurs-DK No.1 satellite.
+  |||,
   broader: ["3466eed1-2fbb-49bf-ab0b-dc08731d502b"],
 })

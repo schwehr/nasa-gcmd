@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "DEBRIS THICKNESS",
   created: "2020-12-22",
   reference: "https://link.springer.com/referenceworkentry/10.1007%2F978-90-481-2642-2_99",
-  definition: "Thickness of unconsolidated sediment of boulder (clast) fragments, predominantly originating from physical weathering.",
+  definition: |||-
+    Thickness of unconsolidated sediment of boulder (clast) fragments, predominantly originating
+    from physical weathering.
+  |||,
   broader: ["68eed887-8008-4352-b420-949457ab59ab"],
 })

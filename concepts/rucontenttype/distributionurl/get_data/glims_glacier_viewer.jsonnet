@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "GLIMS Glacier Viewer",
   modified: "2026-11-13T18:12:04.460Z",
   reference: "https://www.glims.org/glacierdata/",
-  definition: "Visualize and download data from the GLIMS Glacier Database using a map-based interface.",
+  definition: |||-
+    Visualize and download data from the GLIMS Glacier Database using a map-based interface.
+  |||,
   broader: ["750f6c61-0f15-4185-94d8-c029dec04bc5"],
 })

@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2021-07-08",
   modified: "2021-07-08 13:02:15.0",
   reference: "http://content.satimagingcorp.com.s3.amazonaws.com/media/pdf/Dove-PDF-Download",
-  definition: "PS1 features the same optical system as PS0, aligned and mounted in an isolated carbon fiber/titanium telescope. This telescope is matched with an 11MP CCD detector.",
+  definition: |||-
+    PS1 features the same optical system as PS0, aligned and mounted in an isolated carbon
+    fiber/titanium telescope. This telescope is matched with an 11MP CCD detector.
+  |||,
   broader: ["7502f18e-f489-49f5-b879-27d5407df7ec"],
   alt_labels: [
     {

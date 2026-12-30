@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "Spectrometers",
   modified: "2025-06-05 16:20:18.0",
-  definition: "A scientific instrument used to separate and measure spectral components of a physical phenomenon. Spectrometer is a broad term often used to describe instruments that measure a continuous variable of a phenomenon where the spectral components are somehow mixed.",
+  definition: |||-
+    A scientific instrument used to separate and measure spectral components of a physical
+    phenomenon. Spectrometer is a broad term often used to describe instruments that measure a
+    continuous variable of a phenomenon where the spectral components are somehow mixed.
+  |||,
   broader: ["2e38423f-a5e6-411a-88d3-8fdc00aaf30a"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

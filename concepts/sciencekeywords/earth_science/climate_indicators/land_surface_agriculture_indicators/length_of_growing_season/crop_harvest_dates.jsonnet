@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2024-10-08 13:20:23.0",
   reference: "https://agriculture.gov.tt/publications/how-and-when-to-harvest-crops/",
-  definition: "Refers to the time of year when crops are harvested depends on the type of crop and the location.",
+  definition: |||-
+    Refers to the time of year when crops are harvested depends on the type of crop and the
+    location.
+  |||,
   broader: ["ed8797be-661a-48c9-a7fe-2600b6c7c067"],
 })

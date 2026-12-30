@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "FEATURE GENERALIZATION SERVICES",
   reference: "Open Geospatial Consortium (OGC)",
-  definition: "Service that reduces spatial variation in a feature collection to counteract the undesirable effects of scale reduction.",
+  definition: |||-
+    Service that reduces spatial variation in a feature collection to counteract the undesirable
+    effects of scale reduction.
+  |||,
   broader: ["431eca76-9d34-4f86-b1d3-a0b40221e905"],
 })

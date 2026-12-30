@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2024-02-28",
   modified: "2024-02-28 12:31:29.0",
   reference: "https://www.sciencedirect.com/science/article/abs/pii/B9780128022344000021",
-  definition: "Sanger sequencing, also known as the chain termination method, is a technique for DNA sequencing based upon the selective incorporation of chain-terminating dideoxynucleotides (ddNTPs) by DNA polymerase during in vitro DNA replication.",
+  definition: |||-
+    Sanger sequencing, also known as the chain termination method, is a technique for DNA sequencing
+    based upon the selective incorporation of chain-terminating dideoxynucleotides (ddNTPs) by DNA
+    polymerase during in vitro DNA replication.
+  |||,
   broader: ["d2f152e1-7398-44ad-b0a4-77ee6ef5bd6c"],
 })

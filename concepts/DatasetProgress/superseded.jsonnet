@@ -6,6 +6,8 @@ gcmd.concept({
   scheme: "DatasetProgress",
   pref_label: "SUPERSEDED",
   modified: "2025-09-23T19:35:22.834Z",
-  definition: "Refers to datasets which remain publicly available, but for which a newer version is available.",
+  definition: |||-
+    Refers to datasets which remain publicly available, but for which a newer version is available.
+  |||,
   broader: ["1638caf0-d46c-4858-8916-ec14d82cb44c"],
 })

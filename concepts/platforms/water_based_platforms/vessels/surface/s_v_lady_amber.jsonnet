@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "S/V Lady Amber",
   modified: "2026-09-08T18:20:51.018Z",
   reference: "https://impact.earthdata.nasa.gov/casei/platform/Lady%20Amber/",
-  definition: "S/V Lady Amber is a 20-meter schooner-rigged research sailing vessel operated by Explorer's Trust since 2009.",
+  definition: |||-
+    S/V Lady Amber is a 20-meter schooner-rigged research sailing vessel operated by Explorer's
+    Trust since 2009.
+  |||,
   broader: ["59b97a6c-385e-40a2-8422-ecbdb6023c4c"],
   alt_labels: [
     {

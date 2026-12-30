@@ -5,7 +5,11 @@ gcmd.concept({
   uuid: "b0a177e3-51c0-40c5-b31a-d64743ee0170",
   scheme: "providers",
   pref_label: "USDA/ARS/SPARC/APMU",
-  definition: "The mission of the Area Wide Pest Management Research Unit is to develop,integrate, and evaluate multiple strategies and technologies into systemapproaches for management of field and food crop insect pests.Website: 'http://apmru.usda.gov/'[Summary provided by the USDA.]",
+  definition: |||-
+    The mission of the Area Wide Pest Management Research Unit is to develop,integrate, and evaluate
+    multiple strategies and technologies into systemapproaches for management of field and food crop
+    insect pests.Website: 'http://apmru.usda.gov/'[Summary provided by the USDA.]
+  |||,
   broader: ["90bb0b25-358d-4f12-afca-fc54e99379ff"],
   alt_labels: [
     {

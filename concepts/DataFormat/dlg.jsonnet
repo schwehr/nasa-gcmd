@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2020-06-17",
   modified: "2020-06-17 14:46:31.0",
   reference: "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-digital-line-graphs-dlgs-large-scale?qt-science_center_objects=0#qt-science_center_objects",
-  definition: "Digital Line Graphs (DLGs) are digital vector representations of cartographic information derived from USGS maps and related sources.",
+  definition: |||-
+    Digital Line Graphs (DLGs) are digital vector representations of cartographic information
+    derived from USGS maps and related sources.
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
   alt_labels: [
     {

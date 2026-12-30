@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2016-06-28",
   modified: "2016-06-28 13:54:58.0",
   reference: "Glossary of Meteorology, American Meteorological Society, 2016.",
-  definition: "Observed geographic or temporal distribution of meteorological observations (tornadoes) over a specified period of time.",
+  definition: |||-
+    Observed geographic or temporal distribution of meteorological observations (tornadoes) over a
+    specified period of time.
+  |||,
   broader: ["a200e677-384a-42d6-8519-1c7735f0adb9"],
 })

@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "Umbra SAR Constellation",
   modified: "2025-12-15T19:55:31.206Z",
   reference: "https://help.umbra.space/product-guide/umbra-products",
-  definition: "Umbra is a commercial satellite constellation developed and operated by Umbra Lab Inc., based in the United States. Umbra’s satellites utilize advanced SAR technology in the X-band, offering sub-meter resolution imagery and wide-area coverage capabilities.",
+  definition: |||-
+    Umbra is a commercial satellite constellation developed and operated by Umbra Lab Inc., based in
+    the United States. Umbra’s satellites utilize advanced SAR technology in the X-band, offering
+    sub-meter resolution imagery and wide-area coverage capabilities.
+  |||,
   broader: ["3466eed1-2fbb-49bf-ab0b-dc08731d502b"],
   alt_labels: [
     {

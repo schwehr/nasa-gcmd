@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2017-04-20",
   modified: "2017-04-21 13:03:31.0",
   reference: "B. Rossow, City College of NY, NASA GISS",
-  definition: "Water Vapor convergence/divergence is the derivative of a flux -- which indicates flow into a volume, which has units kg/m^2/s.",
+  definition: |||-
+    Water Vapor convergence/divergence is the derivative of a flux -- which indicates flow into a
+    volume, which has units kg/m^2/s.
+  |||,
   broader: ["3c4fe00c-6fb1-403e-a053-3a0174a6dfe6"],
 })

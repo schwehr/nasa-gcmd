@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "ABSORPTION",
   reference: "Huschke, R.E., ed. 1959. Glossary of Meteorology. American Meteorological Society, Boston, MA.",
-  definition: "The process by which incident radiant energy is retained by a substance.The absorbed radiation is converted to another form of energy according tothe nature of the absorbing medium.",
+  definition: |||-
+    The process by which incident radiant energy is retained by a substance.The absorbed radiation
+    is converted to another form of energy according tothe nature of the absorbing medium.
+  |||,
   broader: ["4ad0c52d-6449-48ff-8678-adc6b2cebcb7"],
 })

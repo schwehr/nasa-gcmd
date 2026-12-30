@@ -6,7 +6,15 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "TEMPERATURE PROBES",
   modified: "2021-08-05 17:42:30.0",
-  definition: "A Temperature Probe is a device used to directly measure the temperature in a substance, be it soil, water or air. Temperature probes are used on aircraft to measure outside air temperature; often in conjunction with other sensors as in Bowen ratio apparatus; or used to determine water temperature. [Source: NASA]Group: Instrument_Details   Entry_ID: TEMPERATURE PROBES   Group: Instrument_Identification      Instrument_Category: In Situ/Laboratory Instruments      Instrument_Class: Probes      Short_Name: TEMPERATURE PROBES   End_Group   Group: Associated_Platforms      Short_Name: DC-8      Short_Name: AIRCRAFT   End_GroupEnd_Group",
+  definition: |||-
+    A Temperature Probe is a device used to directly measure the temperature in a substance, be it
+    soil, water or air. Temperature probes are used on aircraft to measure outside air temperature;
+    often in conjunction with other sensors as in Bowen ratio apparatus; or used to determine water
+    temperature. [Source: NASA]Group: Instrument_Details   Entry_ID: TEMPERATURE PROBES   Group:
+    Instrument_Identification      Instrument_Category: In Situ/Laboratory Instruments
+    Instrument_Class: Probes      Short_Name: TEMPERATURE PROBES   End_Group   Group:
+    Associated_Platforms      Short_Name: DC-8      Short_Name: AIRCRAFT   End_GroupEnd_Group
+  |||,
   broader: ["def72d78-3c2f-4f46-91e7-259a0e63e2de"],
   is_on_platform: [
     "06e037ed-f463-4fa3-a23e-8f694b321eb1",

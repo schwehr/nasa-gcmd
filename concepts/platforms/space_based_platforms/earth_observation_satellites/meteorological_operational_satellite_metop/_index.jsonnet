@@ -6,7 +6,15 @@ gcmd.concept({
   scheme: "platforms",
   pref_label: "Meteorological Operational Satellite (METOP)",
   modified: "2026-03-31T16:55:06.188Z",
-  definition: "The Meteorological Operational satellite programme (MetOp) is a European undertaking providing weather data services to monitor the climate and improve weather forecasts. The programme was jointly established by ESA and the European Organisation for the Exploitation of Meteorological Satellites (Eumetsat), forming the space segment of Eumetsat's Polar System (EPS). The programme also represents the European contribution to a cooperative venture with the United States’ National Oceanic and Atmospheric Administration (NOAA), which for the last 40 years has been delivering meteorological data from polar orbit, free of charge, to users worldwide.",
+  definition: |||-
+    The Meteorological Operational satellite programme (MetOp) is a European undertaking providing
+    weather data services to monitor the climate and improve weather forecasts. The programme was
+    jointly established by ESA and the European Organisation for the Exploitation of Meteorological
+    Satellites (Eumetsat), forming the space segment of Eumetsat's Polar System (EPS). The programme
+    also represents the European contribution to a cooperative venture with the United States’
+    National Oceanic and Atmospheric Administration (NOAA), which for the last 40 years has been
+    delivering meteorological data from polar orbit, free of charge, to users worldwide.
+  |||,
   broader: ["3466eed1-2fbb-49bf-ab0b-dc08731d502b"],
   has_instrument: [
     "1ba9aee0-57c5-482b-b3e6-03d9506642fe",

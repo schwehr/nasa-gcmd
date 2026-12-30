@@ -6,7 +6,13 @@ gcmd.concept({
   scheme: "platforms",
   pref_label: "GEOSTAR",
   modified: "2022-02-20 14:41:19.0",
-  definition: "The Observatory (also named 'Bottom Station') is a four-leg marine aluminium frame (overall dimension 3.50m x 3.50m x 3.30m) supporting all equipment and vessels constituting the scientific and operative payload.In the design of the station particular care is paid to ensure correct installation and positioning of the various sensors, taking into account their specific requirements and sensitivity to interferences, induced noise, correct alignment, etc.",
+  definition: |||-
+    The Observatory (also named 'Bottom Station') is a four-leg marine aluminium frame (overall
+    dimension 3.50m x 3.50m x 3.30m) supporting all equipment and vessels constituting the
+    scientific and operative payload.In the design of the station particular care is paid to ensure
+    correct installation and positioning of the various sensors, taking into account their specific
+    requirements and sensitivity to interferences, induced noise, correct alignment, etc.
+  |||,
   broader: ["0353603c-a179-41d3-bd20-c97c140d2167"],
   alt_labels: [
     {

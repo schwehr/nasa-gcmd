@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "HERBIVORY",
   reference: "Krebs, Charles K. Ecology - 4th ed. 1994.  HarperCollins College Publishers, New York, New York.",
-  definition: "Herbivory is an ecological interaction between two species where onespecies eats part or all of a plant species.",
+  definition: |||-
+    Herbivory is an ecological interaction between two species where onespecies eats part or all of
+    a plant species.
+  |||,
   broader: ["c7b5c02c-724d-4a19-b824-98180f3900c9"],
 })

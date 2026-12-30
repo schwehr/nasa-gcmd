@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2021-05-14",
   modified: "2021-05-20 14:35:58.0",
   reference: "https://podaac.jpl.nasa.gov/dataset/TELLUS_GRAC_L3_JPL_RL06_LND_v03",
-  definition: "The summation of all mass within ~20 km of the Earth’s surface (i.e. groundwater, soil moisture, surface water, snow, atmosphere) expressed on the surface of the Earth.",
+  definition: |||-
+    The summation of all mass within ~20 km of the Earth’s surface (i.e. groundwater, soil moisture,
+    surface water, snow, atmosphere) expressed on the surface of the Earth.
+  |||,
   broader: ["885735f3-121e-4ca0-ac8b-f37dbc972f03"],
 })

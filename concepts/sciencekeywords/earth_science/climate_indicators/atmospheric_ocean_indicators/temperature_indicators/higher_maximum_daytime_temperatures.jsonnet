@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2012-06-25",
   modified: "2024-09-23 11:00:11.0",
   reference: "https://glossary.ametsoc.org/wiki/Maximum_temperature",
-  definition: "Refers to the highest daytime temperature reported for a given location during a given period.",
+  definition: |||-
+    Refers to the highest daytime temperature reported for a given location during a given period.
+  |||,
   broader: ["2dcffd8f-2b01-4c68-a4f2-c4940d2709a3"],
 })

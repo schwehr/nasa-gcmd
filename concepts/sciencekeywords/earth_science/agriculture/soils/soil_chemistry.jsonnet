@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "SOIL CHEMISTRY",
   modified: "2024-09-30 09:08:18.0",
   reference: "Glossary of Soil Science Terms<BR>  'http://www.soils.org/sssagloss/browse.html'",
-  definition: "The branch of soil science that deals with the chemical constitution,chemical properties, and chemical reactions of soils.",
+  definition: |||-
+    The branch of soil science that deals with the chemical constitution,chemical properties, and
+    chemical reactions of soils.
+  |||,
   broader: ["199e3af8-4cf3-48ba-8b28-b9b54756b3db"],
   related: ["e273b634-62f5-4601-8b92-6550f6efeab8"],
 })

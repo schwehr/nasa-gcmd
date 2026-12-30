@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2013-02-21",
   modified: "2024-11-19 09:00:18.0",
   reference: "https://www.ciena.com/insights/what-is/What-is-submarine-networking.html",
-  definition: "Submarine networking is the process by which data is carried on undersea cables to connect continents. Submarine networks carry 99 percent of the world’s intercontinental electronic communications traffic.",
+  definition: |||-
+    Submarine networking is the process by which data is carried on undersea cables to connect
+    continents. Submarine networks carry 99 percent of the world’s intercontinental electronic
+    communications traffic.
+  |||,
   broader: ["0353603c-a179-41d3-bd20-c97c140d2167"],
   alt_labels: [
     {

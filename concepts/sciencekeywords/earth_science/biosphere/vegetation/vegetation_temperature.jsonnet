@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "VEGETATION TEMPERATURE",
   modified: "2025-08-12T17:44:31.043Z",
   reference: "https://www.sciencedirect.com/science/article/abs/pii/S2212095522001225",
-  definition: "Surface temperature of vegetation, which if different than its surroundings can lead to advection of sensible heat.",
+  definition: |||-
+    Surface temperature of vegetation, which if different than its surroundings can lead to
+    advection of sensible heat.
+  |||,
   broader: ["c7b5c02c-724d-4a19-b824-98180f3900c9"],
 })

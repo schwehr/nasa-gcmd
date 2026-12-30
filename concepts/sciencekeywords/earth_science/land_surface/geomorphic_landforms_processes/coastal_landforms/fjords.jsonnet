@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2013-08-06",
   modified: "2024-10-11 12:40:19.0",
   reference: "PhysicalGeography.net",
-  definition: "Formed when a glacier cuts a U-shaped valley by abrasion of the surrounding bedrock. Many such valleys were formed during the recent ice age. Glacial melting is accompanied by rebound of Earth's crust as the ice load and eroded sediment is removed (also called isostasy or glacial rebound).",
+  definition: |||-
+    Formed when a glacier cuts a U-shaped valley by abrasion of the surrounding bedrock. Many such
+    valleys were formed during the recent ice age. Glacial melting is accompanied by rebound of
+    Earth's crust as the ice load and eroded sediment is removed (also called isostasy or glacial
+    rebound).
+  |||,
   broader: ["0cff6e4b-e42a-4565-89ff-350adf41ed69"],
   related: [
     "666d9a2b-aaa8-4789-a9d9-a6774e650fe4",

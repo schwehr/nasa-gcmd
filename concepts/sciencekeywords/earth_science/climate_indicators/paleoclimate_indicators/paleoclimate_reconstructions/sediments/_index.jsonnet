@@ -8,7 +8,15 @@ gcmd.concept({
   created: "2012-06-27",
   modified: "2024-10-24 12:53:12.0",
   reference: "Microbial Life - Montana State University - http://serc.carleton.edu/microbelife/topics/proxies/paleoclimate.html",
-  definition: "Sediment - can be analyzed in many ways. Sediment laminations, or layers, can indicate sedimentation rate through time. Charcoal trapped in sediments can indicate past fire events. Remains of microorganisms such as diatoms, foraminifera, microbiota, and pollen within sediment can indicate changes in past climate, since each species has a limited range of habitable conditions. When these organisms and pollen sink to the bottom of a lake or ocean, they can become buried within the sediment. Thus, climate change can be inferred by species composition within the sediment.",
+  definition: |||-
+    Sediment - can be analyzed in many ways. Sediment laminations, or layers, can indicate
+    sedimentation rate through time. Charcoal trapped in sediments can indicate past fire events.
+    Remains of microorganisms such as diatoms, foraminifera, microbiota, and pollen within sediment
+    can indicate changes in past climate, since each species has a limited range of habitable
+    conditions. When these organisms and pollen sink to the bottom of a lake or ocean, they can
+    become buried within the sediment. Thus, climate change can be inferred by species composition
+    within the sediment.
+  |||,
   broader: ["6f6423e8-ab4e-4572-8982-d9c40f64e28b"],
   related: [
     "0960827a-ecdb-40a0-babc-fbd6df27bb53",

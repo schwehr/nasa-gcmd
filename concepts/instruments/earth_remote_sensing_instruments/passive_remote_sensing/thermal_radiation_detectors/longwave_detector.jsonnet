@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2023-01-05",
   modified: "2023-02-01 15:54:33.0",
   reference: "https://www.cs.odu.edu/~mln/ltrs-pdfs/NASA-95-rp1376vol2.pdf",
-  definition: "The longwave detector was used to measure longwave radiances from the integrating sphere. The properly corrected differences between the total and longwave detector measurements were used to characterize the shortwave radiances from the integrating sphere.",
+  definition: |||-
+    The longwave detector was used to measure longwave radiances from the integrating sphere. The
+    properly corrected differences between the total and longwave detector measurements were used to
+    characterize the shortwave radiances from the integrating sphere.
+  |||,
   broader: ["5440f386-8dac-4779-91a6-e610a06ab6f5"],
   alt_labels: [
     {

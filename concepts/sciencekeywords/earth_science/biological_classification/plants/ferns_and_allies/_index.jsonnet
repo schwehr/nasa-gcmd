@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "FERNS AND ALLIES",
   modified: "2017-03-15 11:13:59.0",
   reference: "theplantlist.org",
-  definition: "Pteridophytes, commonly called Ferns and fern allies, are vascular plants with fronds, roots and sometimes true stems.",
+  definition: |||-
+    Pteridophytes, commonly called Ferns and fern allies, are vascular plants with fronds, roots and
+    sometimes true stems.
+  |||,
   broader: ["0b4081fa-5233-4484-bc82-706976defa0e"],
 })

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2017-08-14",
   modified: "2017-08-15 10:36:07.0",
   reference: "http://qzss.go.jp/en/",
-  definition: "QZSS is a three-satellite regional positioning and time transfer system and satellite-based augmentation system for GPS receivable within Japan.",
+  definition: |||-
+    QZSS is a three-satellite regional positioning and time transfer system and satellite-based
+    augmentation system for GPS receivable within Japan.
+  |||,
   broader: ["596a5700-b3fd-4261-b8f8-a054d052e3fe"],
 })

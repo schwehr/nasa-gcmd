@@ -8,6 +8,12 @@ gcmd.concept({
   created: "2018-03-07",
   modified: "2018-03-07 12:58:49.0",
   reference: "http://bcn.boulder.co.us/basin/watershed/wqi_nsf.html",
-  definition: "A water quality index developed by the National Sanitation Foundation (NSF) in 1970 which provides a standardized method for comparing the water quality of various bodies of water. There are nine water quality parameters included in the index: dissolved oxygen (DO), fecal coliform, pH, biochemical oxygen demand (BOD) (5-day), temperature change (from 1 mile upstream), total phosphate, nitrate, turbidity, total solids.",
+  definition: |||-
+    A water quality index developed by the National Sanitation Foundation (NSF) in 1970 which
+    provides a standardized method for comparing the water quality of various bodies of water. There
+    are nine water quality parameters included in the index: dissolved oxygen (DO), fecal coliform,
+    pH, biochemical oxygen demand (BOD) (5-day), temperature change (from 1 mile upstream), total
+    phosphate, nitrate, turbidity, total solids.
+  |||,
   broader: ["f2130ca3-3587-4312-b6d4-138456b5ea78"],
 })

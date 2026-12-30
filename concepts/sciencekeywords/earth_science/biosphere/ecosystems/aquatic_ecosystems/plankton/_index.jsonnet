@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "PLANKTON",
   modified: "2016-07-12 10:15:37.0",
   reference: "Starr, C. and R. Taggart. 1998. Biology: the unity and diversity of life. Wadsworth Publishing Company. Belmont, California.",
-  definition: "Plankton refers to any community of floating or weakly swimming organism;mostly microscopic, living in freshwater and saltwater habitats.",
+  definition: |||-
+    Plankton refers to any community of floating or weakly swimming organism;mostly microscopic,
+    living in freshwater and saltwater habitats.
+  |||,
   broader: ["c6455081-132d-4661-bb5f-22edf2f90800"],
 })

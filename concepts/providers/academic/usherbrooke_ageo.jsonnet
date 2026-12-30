@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "USHERBROOKE/AGEO",
   created: "2018-04-05",
   modified: "2018-04-05 07:25:12.0",
-  definition: "The Department of Applied Geomatics has renowned faculty in a variety of fields. They specialize mainly in remote sensing and geographic information system (GIS). In addition, they have acquired a solid reputation in various fields of application.",
+  definition: |||-
+    The Department of Applied Geomatics has renowned faculty in a variety of fields. They specialize
+    mainly in remote sensing and geographic information system (GIS). In addition, they have
+    acquired a solid reputation in various fields of application.
+  |||,
   broader: ["7700280b-68ee-4644-bf5e-84e7a6adf897"],
   alt_labels: [
     {

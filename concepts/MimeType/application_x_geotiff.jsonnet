@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2024-03-29",
   modified: "2024-03-29 17:44:17.0",
   reference: "NASA Earthdata, https://www.earthdata.nasa.gov/esdis/esco/standards-and-practices/geotiff",
-  definition: "OGC GeoTIFF Standard is an OGC® Implementation Standard. GeoTIFF is based on the TIFF format and is used as an interchange format for georeferenced raster imagery. GeoTIFF is in wide use in NASA Earth science data systems.",
+  definition: |||-
+    OGC GeoTIFF Standard is an OGC® Implementation Standard. GeoTIFF is based on the TIFF format and
+    is used as an interchange format for georeferenced raster imagery. GeoTIFF is in wide use in
+    NASA Earth science data systems.
+  |||,
   broader: ["ec1a1350-be24-42e6-a5cc-ccb806793def"],
 })

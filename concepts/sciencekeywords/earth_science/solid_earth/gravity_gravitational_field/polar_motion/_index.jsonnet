@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "POLAR MOTION",
   modified: "2017-03-10 10:51:06.0",
   reference: "Boston University Department of Physics",
-  definition: "Pertaining to the measurement, tracking, and gravitational effects of the various phases of polar motion/variation.",
+  definition: |||-
+    Pertaining to the measurement, tracking, and gravitational effects of the various phases of
+    polar motion/variation.
+  |||,
   broader: ["221386f6-ef9b-4990-82b3-f990b0fe39fa"],
 })

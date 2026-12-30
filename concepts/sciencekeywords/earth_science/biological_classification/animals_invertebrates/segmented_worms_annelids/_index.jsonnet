@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SEGMENTED WORMS (ANNELIDS)",
   reference: "Starr, C. and R.Taggart. 1998. Biology: the unity and diversity of life. Wadsworth Publishing Company. Belmont, California.",
-  definition: "Segmented Worms are worms that have a repeating series of body units thatmay or may not be similar to one another.",
+  definition: |||-
+    Segmented Worms are worms that have a repeating series of body units thatmay or may not be
+    similar to one another.
+  |||,
   broader: ["abc6f016-d1f0-4725-b847-639de054d13f"],
 })

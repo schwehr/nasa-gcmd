@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "DOPPLER RADAR",
   modified: "2021-08-04 17:13:29.0",
-  definition: "A DOPPLER RADAR is a measuring instrument in which the echo of apulse of microwave radiation is used to detect and locatedistant objects; used for weather forecasting and observation ofweather patterns.",
+  definition: |||-
+    A DOPPLER RADAR is a measuring instrument in which the echo of apulse of microwave radiation is
+    used to detect and locatedistant objects; used for weather forecasting and observation ofweather
+    patterns.
+  |||,
   broader: ["6c5ca722-0bc7-4ccd-ad24-39b9d8710140"],
   related: ["a805fcaf-f9c2-4bca-8496-4b0dc032c016"],
   is_on_platform: [

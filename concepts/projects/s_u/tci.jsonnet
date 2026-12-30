@@ -8,7 +8,13 @@ gcmd.concept({
   created: "2021-08-27",
   modified: "2021-08-30 08:30:51.0",
   reference: "https://data.eol.ucar.edu/project/TCI",
-  definition: "Tropical cyclone (TC) outflow and its relationship to TC intensity change and structure were investigated in the Office of Naval Research Tropical Cyclone Intensity (TCI) field program during 2015 using dropsondes deployed from the innovative new HDSS (High Definition Sounding System) and remotely sensed observations from HIRAD (Hurricane Imaging Radiometer), both onboard the NASA WB-57 that flew in the lower stratosphere.",
+  definition: |||-
+    Tropical cyclone (TC) outflow and its relationship to TC intensity change and structure were
+    investigated in the Office of Naval Research Tropical Cyclone Intensity (TCI) field program
+    during 2015 using dropsondes deployed from the innovative new HDSS (High Definition Sounding
+    System) and remotely sensed observations from HIRAD (Hurricane Imaging Radiometer), both onboard
+    the NASA WB-57 that flew in the lower stratosphere.
+  |||,
   broader: ["4eb1894b-35b4-406b-8864-944a42bc7702"],
   alt_labels: [
     {

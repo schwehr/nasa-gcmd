@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2021-08-04",
   modified: "2021-08-04 10:02:29.0",
   reference: "https://www.cloudeo.group/",
-  definition: "cloudeo provides technical support for all offered products and services with contact persons from the remote sensing field and without a call center environment.",
+  definition: |||-
+    cloudeo provides technical support for all offered products and services with contact persons
+    from the remote sensing field and without a call center environment.
+  |||,
   broader: ["aef2fc80-def0-46a4-9259-9dc37e80ed08"],
   alt_labels: [
     {

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2013-04-02 08:27:06.0",
   reference: "PhysicalGeography.net",
-  definition: "An area of highland, usually consisting of relatively flat terrain. A highly eroded plateau is called a dissected plateau. A volcanic plateau is a plateau produced by volcanic activity.",
+  definition: |||-
+    An area of highland, usually consisting of relatively flat terrain. A highly eroded plateau is
+    called a dissected plateau. A volcanic plateau is a plateau produced by volcanic activity.
+  |||,
   broader: ["46172bbe-8bf0-49a0-848f-129c089aeb8e"],
 })

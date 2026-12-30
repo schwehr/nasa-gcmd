@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2019-11-19",
   modified: "2019-12-17 08:47:55.0",
   reference: "International Commission on Stratigraphy (http://www.stratigraphy.org/)",
-  definition: "The Sakmarian is an age or stage of the Permian. It is a subdivision of the Cisuralian epoch or series. The Sakmarian lasted between 295 and 290.1 million years ago (Ma). It was preceded by the Asselian and followed by the Artinskian.",
+  definition: |||-
+    The Sakmarian is an age or stage of the Permian. It is a subdivision of the Cisuralian epoch or
+    series. The Sakmarian lasted between 295 and 290.1 million years ago (Ma). It was preceded by
+    the Asselian and followed by the Artinskian.
+  |||,
   broader: ["7cf7423c-bc51-44ae-bccd-d0cffa85bed9"],
 })

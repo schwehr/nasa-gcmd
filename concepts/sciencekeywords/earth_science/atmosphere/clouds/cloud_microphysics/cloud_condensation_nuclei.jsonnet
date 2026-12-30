@@ -6,6 +6,8 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "CLOUD CONDENSATION NUCLEI",
   reference: "Glossary of Weather and Climate, American Meteorological Society, 1996.",
-  definition: "Small aerosols that serve as the sites upon which water vapor condenses inthe atmosphere.",
+  definition: |||-
+    Small aerosols that serve as the sites upon which water vapor condenses inthe atmosphere.
+  |||,
   broader: ["0cfcbaa7-727b-4199-8cca-93824b427e9b"],
 })

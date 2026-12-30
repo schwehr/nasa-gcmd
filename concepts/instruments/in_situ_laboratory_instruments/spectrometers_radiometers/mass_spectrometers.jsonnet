@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "MASS SPECTROMETERS",
   modified: "2021-08-05 12:42:51.0",
-  definition: "MASS SPECTROMETERS are spectrometers that deal mainly with massor quantitative amount such as weight in a gravitational field.",
+  definition: |||-
+    MASS SPECTROMETERS are spectrometers that deal mainly with massor quantitative amount such as
+    weight in a gravitational field.
+  |||,
   broader: ["ecd58f82-8f96-45e1-9547-dd4a02291bd9"],
   is_on_platform: [
     "04da5a44-7299-4d07-b85f-26db1552d00a",

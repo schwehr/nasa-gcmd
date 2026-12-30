@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "ICE TEMPERATURE",
   reference: "Hall, D.K. and J. Martinec. 1985. Remote Sensing of Ice and Snow, Chapman and Hall, London.",
-  definition: "Measurements of the temperature of the sea ice and surrounding seasurface temperature. These measurements are usually obtained from remotesensing satellites.",
+  definition: |||-
+    Measurements of the temperature of the sea ice and surrounding seasurface temperature. These
+    measurements are usually obtained from remotesensing satellites.
+  |||,
   broader: ["860e2af9-ce29-4f3f-b027-ae3747eb3e01"],
 })

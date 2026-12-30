@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "TOTAL DISSOLVED SOLIDS",
   modified: "2018-03-07 09:10:10.0",
   reference: "Adapted from: Dictionary of Earth Science, 5th ed.. 1997.  Sybil Parker, ed. in chief. McGraw-Hill.",
-  definition: "Materials less than 0.45 micrometer in length, as distinguished from suspended solids and other particulate matter, which are greater than 0.45 micrometer in length.",
+  definition: |||-
+    Materials less than 0.45 micrometer in length, as distinguished from suspended solids and other
+    particulate matter, which are greater than 0.45 micrometer in length.
+  |||,
   broader: ["fad79bec-0672-4c71-8910-174c8985a1b9"],
 })

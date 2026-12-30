@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "OCEANS",
   modified: "2022-08-12 12:29:27.0",
   reference: "dictionary.com",
-  definition: "Ocean is a very large expanse of sea, in particular, each of the main areas into which the sea is divided geographically.",
+  definition: |||-
+    Ocean is a very large expanse of sea, in particular, each of the main areas into which the sea
+    is divided geographically.
+  |||,
   broader: ["e9f67a66-e9fc-435c-b720-ae32a2c3d8f5"],
 })

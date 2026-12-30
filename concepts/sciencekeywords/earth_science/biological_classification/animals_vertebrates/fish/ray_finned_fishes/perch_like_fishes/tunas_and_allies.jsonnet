@@ -6,6 +6,8 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "TUNAS AND ALLIES",
   created: "2013-12-31",
-  definition: "Members of the Family Scombridae, including tunas, albacores, bonitos, and mackerels",
+  definition: |||-
+    Members of the Family Scombridae, including tunas, albacores, bonitos, and mackerels
+  |||,
   broader: ["85b2ba83-b81c-45a6-98d1-07b36040fe45"],
 })

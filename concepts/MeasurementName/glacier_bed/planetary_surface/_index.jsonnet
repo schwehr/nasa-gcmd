@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2019-10-30",
   modified: "2020-12-21 12:40:23.0",
   reference: "http://purl.obolibrary.org/obo/ENVO_01000324",
-  definition: "A planetary surface is a surface layer where the solid or liquid material of a planet comes into contact with an atmosphere or outer space.",
+  definition: |||-
+    A planetary surface is a surface layer where the solid or liquid material of a planet comes into
+    contact with an atmosphere or outer space.
+  |||,
   broader: ["d0572455-42fa-4690-806c-40b552e0aff8"],
 })

@@ -8,7 +8,13 @@ gcmd.concept({
   created: "2024-09-19",
   modified: "2024-09-20 14:45:09.0",
   reference: "https://cce.nasa.gov/biodiversity/",
-  definition: "The ORNL DAAC archives Biological Diversity datasets from research that contribute to the understanding of the complexity, structure, function, and interactions within and among species, ecosystems, and genetic variations, and how and why they are changing. These datasets help explore how biodiversity contributes to ecosystem health, stability, and services, as well as threats due to human activities and environmental changes.",
+  definition: |||-
+    The ORNL DAAC archives Biological Diversity datasets from research that contribute to the
+    understanding of the complexity, structure, function, and interactions within and among species,
+    ecosystems, and genetic variations, and how and why they are changing. These datasets help
+    explore how biodiversity contributes to ecosystem health, stability, and services, as well as
+    threats due to human activities and environmental changes.
+  |||,
   broader: ["0c89f3f4-7ab1-43ce-89ee-795d35f0e30a"],
   alt_labels: [
     {

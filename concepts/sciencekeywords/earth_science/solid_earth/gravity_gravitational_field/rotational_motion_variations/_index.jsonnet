@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "ROTATIONAL MOTION/VARIATIONS",
   modified: "2017-03-10 10:52:13.0",
   reference: "Boston University Department of Physics",
-  definition: "Pertaining to the measurement, and effects of variations in the Earth's rotation about its axis, and variations in the Earth's orbit around the sun.",
+  definition: |||-
+    Pertaining to the measurement, and effects of variations in the Earth's rotation about its axis,
+    and variations in the Earth's orbit around the sun.
+  |||,
   broader: ["221386f6-ef9b-4990-82b3-f990b0fe39fa"],
 })

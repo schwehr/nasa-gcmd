@@ -13,7 +13,8 @@ gcmd.concept({
     briefly in an excited energy level and makes a transition to a lower energy
     level accompanied by emission of a gamma ray photon with energy equal to the
     difference between the energies of the initial and final levels. Gamma ray
-    energies from radioactive decay lie in the approximate range 10 keV6 MeV. Gammarays are also emitted in nuclear reactions. The boundary between x-rays and
+    energies from radioactive decay lie in the approximate range 10 keV6 MeV. Gammarays are also
+    emitted in nuclear reactions. The boundary between x-rays and
     gamma rays is fuzzy, the latter term being most often used for electromagnetic
     radiation of nuclear origin.
   |||,

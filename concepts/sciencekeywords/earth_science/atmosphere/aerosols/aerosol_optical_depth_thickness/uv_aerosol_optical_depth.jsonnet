@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "UV AEROSOL OPTICAL DEPTH",
   modified: "2025-08-13T13:21:40.635Z",
   reference: "https://www.earthdata.nasa.gov/topics/atmosphere/uv-aerosol-index",
-  definition: "The degree to which aerosols prevent ultraviolet radiation from passing through due to scattering or absorption.",
+  definition: |||-
+    The degree to which aerosols prevent ultraviolet radiation from passing through due to
+    scattering or absorption.
+  |||,
   broader: ["61c3b720-abc8-4430-866c-f1da35d2cd0b"],
 })

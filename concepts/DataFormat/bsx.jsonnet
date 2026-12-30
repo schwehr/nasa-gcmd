@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2024-03-04",
   modified: "2024-03-05 09:36:24.0",
   reference: "https://files.igs.org/pub/data/format/sinex_bias_100.pdf",
-  definition: "The proposed format is based on syntax elements of the SINEX Format [SINEX2.02]. The following (general)  format blocks were taken over from [SINEX2.02].",
+  definition: |||-
+    The proposed format is based on syntax elements of the SINEX Format [SINEX2.02]. The following
+    (general)  format blocks were taken over from [SINEX2.02].
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
   alt_labels: [
     {

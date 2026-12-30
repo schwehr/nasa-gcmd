@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "TOOTHED WHALES",
   modified: "2017-03-15 10:44:04.0",
   reference: "marinebio.org",
-  definition: "Phylum Chordata. Class Mammalia. Order Artiodactyla. Odontocetes, commonly called Toothed Whales, are distinguished by their conical teeth.",
+  definition: |||-
+    Phylum Chordata. Class Mammalia. Order Artiodactyla. Odontocetes, commonly called Toothed
+    Whales, are distinguished by their conical teeth.
+  |||,
   broader: ["7f066677-c0f8-4bb1-91de-13954494a927"],
 })

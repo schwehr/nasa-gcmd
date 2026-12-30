@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2022-07-25",
   modified: "2022-07-27 12:33:23.0",
   reference: "Encyclopedia of Machine Learning and Data Science: https://doi.org/10.1007/978-1-4899-7502-7",
-  definition: "A modeling process where multiple diverse models are created to predict an outcome, either by using many different modeling algorithms or using different training data sets.",
+  definition: |||-
+    A modeling process where multiple diverse models are created to predict an outcome, either by
+    using many different modeling algorithms or using different training data sets.
+  |||,
   broader: ["fe4392b0-13a9-43ff-bacc-f44a65aed4fa"],
 })

@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2016-09-21",
   modified: "2023-08-17 15:25:30.0",
   reference: "NASA EOSDIS Standard Processing Levels: https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-information-policy/data-levels",
-  definition: "Variables mapped on uniform space-time grid scales, usually with some completeness and consistency.",
+  definition: |||-
+    Variables mapped on uniform space-time grid scales, usually with some completeness and
+    consistency.
+  |||,
   broader: ["6eb7a3bb-2330-4086-9a77-79e46470f1e6"],
   alt_labels: [
     {

@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2019-10-28",
   modified: "2020-06-18 13:30:32.0",
   reference: "https://www.hdfgroup.org/solutions/hdf5",
-  definition: "HDF5 is a high performance data software library and file format to manage, process, and store your heterogeneous data. HDF5 is built for fast I/O processing and storage.",
+  definition: |||-
+    HDF5 is a high performance data software library and file format to manage, process, and store
+    your heterogeneous data. HDF5 is built for fast I/O processing and storage.
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
   alt_labels: [
     {

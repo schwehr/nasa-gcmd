@@ -7,7 +7,14 @@ gcmd.concept({
   pref_label: "CRYOSAT-1",
   modified: "2025-09-29T14:16:41.617Z",
   reference: "https://earth.esa.int/web/guest/missions/esa-operational-eo-missions/cryosat",
-  definition: "Europe's first ice mission is an advanced radar altimeter specifically designed to monitor the most dynamic sections of Earth's cryosphere. It borrows synthetic aperture radar and interferometry techniques from standard imaging radar missions to sharpen its accuracy over rugged ice sheet margins and sea ice in polar waters. CryoSat-2 measures 'freeboard' - the difference in height between sea ice and adjacent water - as well as ice sheet altitude, tracking changes in ice thickness.",
+  definition: |||-
+    Europe's first ice mission is an advanced radar altimeter specifically designed to monitor the
+    most dynamic sections of Earth's cryosphere. It borrows synthetic aperture radar and
+    interferometry techniques from standard imaging radar missions to sharpen its accuracy over
+    rugged ice sheet margins and sea ice in polar waters. CryoSat-2 measures 'freeboard' - the
+    difference in height between sea ice and adjacent water - as well as ice sheet altitude,
+    tracking changes in ice thickness.
+  |||,
   broader: ["fe9b35e7-6243-44bb-ac42-ce8350e7a86f"],
   has_instrument: [
     "30787b9f-a407-47a5-b69b-5b9e1d1b1144",

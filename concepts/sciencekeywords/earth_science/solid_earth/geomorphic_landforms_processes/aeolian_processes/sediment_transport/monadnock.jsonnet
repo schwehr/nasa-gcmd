@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2024-11-06 09:40:48.0",
   reference: "PhysicalGeography.net",
-  definition: "An isolated rock hill, knob, ridge, or small mountain that rises abruptly from a gently sloping or virtually level surrounding plain.",
+  definition: |||-
+    An isolated rock hill, knob, ridge, or small mountain that rises abruptly from a gently sloping
+    or virtually level surrounding plain.
+  |||,
   broader: ["fe2d9f93-ee9c-4d1e-af28-0c15ee762019"],
   related: ["abe3a81a-3bac-450b-8006-304bee055289"],
 })

@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "GINKGO",
   modified: "2017-03-15 11:14:25.0",
   reference: "ucmp.berkeley.edu",
-  definition: "Ginkgo are dioecious trees, with flagellated sperm inside a pollen grain dispersed by wind. Ginkgo leaves are unique among Gymnosperms as they are broad, flat, lobed, fan-shaped with dichotomous veins",
+  definition: |||-
+    Ginkgo are dioecious trees, with flagellated sperm inside a pollen grain dispersed by wind.
+    Ginkgo leaves are unique among Gymnosperms as they are broad, flat, lobed, fan-shaped with
+    dichotomous veins
+  |||,
   broader: ["566e22da-d72e-4663-89d2-ced5aea948ea"],
 })

@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "CHEMICAL SPILLS",
   modified: "2012-07-11 09:51:31.0",
   reference: "United States Environmental Protection Agency (U.S. EPA)",
-  definition: "The release into the environment of any solid, liquid, or gaseous material that may pose substantial hazard to human health, to property, and to the environment.",
+  definition: |||-
+    The release into the environment of any solid, liquid, or gaseous material that may pose
+    substantial hazard to human health, to property, and to the environment.
+  |||,
   broader: ["3f4cfc81-7745-43d9-b313-f68cdf72359b"],
 })

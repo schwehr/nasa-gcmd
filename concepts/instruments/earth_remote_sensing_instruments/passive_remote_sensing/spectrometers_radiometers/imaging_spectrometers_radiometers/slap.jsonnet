@@ -7,7 +7,12 @@ gcmd.concept({
   pref_label: "SLAP",
   created: "2017-10-19",
   modified: "2017-10-19 11:48:03.0",
-  definition: "The SLAP instrument on Langley’s King Air aircraft is an aircraft scale simulator of the instruments that were planned to be mounted on NASA’s upcoming Soil Moisture Active Passive (SMAP) mission, which collects soil moisture measurements for ground validation. SLAP has both passive (radiometer) and active (radar) microwave L-band imaging capabilities, just as SMAP.",
+  definition: |||-
+    The SLAP instrument on Langley’s King Air aircraft is an aircraft scale simulator of the
+    instruments that were planned to be mounted on NASA’s upcoming Soil Moisture Active Passive
+    (SMAP) mission, which collects soil moisture measurements for ground validation. SLAP has both
+    passive (radiometer) and active (radar) microwave L-band imaging capabilities, just as SMAP.
+  |||,
   broader: ["944b7691-af37-4fb4-9393-c114e7997829"],
   alt_labels: [
     {

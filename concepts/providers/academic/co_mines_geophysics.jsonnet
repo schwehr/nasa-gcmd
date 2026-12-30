@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2024-10-16",
   modified: "2024-10-16 16:25:45.0",
   reference: "https://geophysics.mines.edu/",
-  definition: "The Department of Geophysics has an international reputation for excellence in applied geophysics. It is the oldest and broadest program of applied geophysics in North America, was the first U.S. university to offer a bachelor’s degree in geophysical engineering and is evenly balanced between undergraduate and graduate students and between research and teaching.",
+  definition: |||-
+    The Department of Geophysics has an international reputation for excellence in applied
+    geophysics. It is the oldest and broadest program of applied geophysics in North America, was
+    the first U.S. university to offer a bachelor’s degree in geophysical engineering and is evenly
+    balanced between undergraduate and graduate students and between research and teaching.
+  |||,
   broader: ["7700280b-68ee-4644-bf5e-84e7a6adf897"],
   alt_labels: [
     {

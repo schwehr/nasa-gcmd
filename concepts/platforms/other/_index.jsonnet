@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "Other",
   modified: "2025-09-10T00:50:40.844Z",
   reference: "NASA",
-  definition: "Refers to other types of non-traditional platforms categories used in Earth Science data analysis and include charts, maps, models, photographs, and reports.",
+  definition: |||-
+    Refers to other types of non-traditional platforms categories used in Earth Science data
+    analysis and include charts, maps, models, photographs, and reports.
+  |||,
   broader: ["f3261de5-34c1-4980-af22-f9d7e7206d12"],
 })

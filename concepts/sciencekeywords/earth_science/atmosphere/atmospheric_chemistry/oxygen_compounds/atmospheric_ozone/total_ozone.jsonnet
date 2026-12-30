@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2021-02-26",
   modified: "2021-03-03 09:05:03.0",
   reference: "https://glossary.ametsoc.org/wiki/Total_ozone",
-  definition: "The total amount of ozone present in a column of the earth's atmosphere, often expressed in Dobson units.",
+  definition: |||-
+    The total amount of ozone present in a column of the earth's atmosphere, often expressed in
+    Dobson units.
+  |||,
   broader: ["dd316647-9043-40c3-9329-f22f9215fefa"],
 })

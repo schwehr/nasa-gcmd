@@ -7,7 +7,12 @@ gcmd.concept({
   pref_label: "DOE/NREL/PSEC/TGIG",
   created: "2013-09-22",
   modified: "2013-12-27 12:15:20.0",
-  definition: "The Transmission and Grid Integration group, managed by Erik Ela, collaborates with utility and industry partners and provides data, analysis, and techniques to increase utility understanding of integration issues and confidence in the reliability of emerging renewable energy applications.[Summary provided by NREL's Power Systems Engineering Center.]",
+  definition: |||-
+    The Transmission and Grid Integration group, managed by Erik Ela, collaborates with utility and
+    industry partners and provides data, analysis, and techniques to increase utility understanding
+    of integration issues and confidence in the reliability of emerging renewable energy
+    applications.[Summary provided by NREL's Power Systems Engineering Center.]
+  |||,
   broader: ["af895532-1c2c-4270-b498-671114aab9d8"],
   alt_labels: [
     {

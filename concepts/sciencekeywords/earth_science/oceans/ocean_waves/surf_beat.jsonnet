@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SURF BEAT",
   reference: "Garrison, T. 1993. Oceanography, an Invitation to Marine Science. Wadsworth Publishing Co. p. 527.",
-  definition: "The pattern of constructive and destructive interference thatcauses successive breaking waves to grow, shrink, and grow again over afew minutes' time.",
+  definition: |||-
+    The pattern of constructive and destructive interference thatcauses successive breaking waves to
+    grow, shrink, and grow again over afew minutes' time.
+  |||,
   broader: ["a04804d5-1064-48fd-a7a7-8da8e10399e1"],
 })

@@ -5,7 +5,10 @@ gcmd.concept({
   uuid: "874099d6-64f7-422a-acbf-8d44dc133f56",
   scheme: "instruments",
   pref_label: "SOUNDERS",
-  definition: "SOUNDERS are instruments that acquire multispectral measurementsfrom which vertical profiles of atmospheric temperature andhumidity can be derived.",
+  definition: |||-
+    SOUNDERS are instruments that acquire multispectral measurementsfrom which vertical profiles of
+    atmospheric temperature andhumidity can be derived.
+  |||,
   broader: ["4190ebdc-e89a-4f3f-bc74-b2af4c68d009"],
   is_on_platform: [
     "b16010e6-c7ea-4c98-929e-3f844ca2f2c2",

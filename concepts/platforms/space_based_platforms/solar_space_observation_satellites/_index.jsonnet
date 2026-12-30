@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "Solar/Space Observation Satellites",
   modified: "2025-05-29 09:35:50.0",
   reference: "NASA",
-  definition: "Satellites that observe the Earth's sun and the physical universe beyond  the Earth's atmosphere.",
+  definition: |||-
+    Satellites that observe the Earth's sun and the physical universe beyond  the Earth's
+    atmosphere.
+  |||,
   broader: ["b39a69b4-c3b9-4a94-b296-bbbbe5e4c847"],
 })

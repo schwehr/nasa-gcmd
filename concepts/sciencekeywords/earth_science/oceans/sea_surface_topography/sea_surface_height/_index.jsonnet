@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SEA SURFACE HEIGHT",
   modified: "2021-01-11 12:14:19.0",
-  definition: "The height of the ocean surface above a datum, such as a vertical datumfor sea level measurements, or a reference ellipsoid for satellitealtimetric measurements.",
+  definition: |||-
+    The height of the ocean surface above a datum, such as a vertical datumfor sea level
+    measurements, or a reference ellipsoid for satellitealtimetric measurements.
+  |||,
   broader: ["68f93a0c-1525-4f5a-9545-5d94191a3dbf"],
 })

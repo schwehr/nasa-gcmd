@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "GROUNDING LINE",
   created: "2020-01-14",
   reference: "National Snow and Ice Data Center (NSIDC)",
-  definition: "Marks the locations where said glaciers become anchored on bedrock (i.e., the estimated coastline underneath the ice).",
+  definition: |||-
+    Marks the locations where said glaciers become anchored on bedrock (i.e., the estimated
+    coastline underneath the ice).
+  |||,
   broader: ["68eed887-8008-4352-b420-949457ab59ab"],
 })

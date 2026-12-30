@@ -6,7 +6,9 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "IN/ISRO/NRSC/NOEDA",
   created: "2012-10-03",
-  definition: "NRSC/ISRO Open data and product archive facilitates the user to select, browse and download data",
+  definition: |||-
+    NRSC/ISRO Open data and product archive facilitates the user to select, browse and download data
+  |||,
   broader: ["3929201b-7949-49dc-83c6-60f3bcf56a63"],
   resources: [
     {

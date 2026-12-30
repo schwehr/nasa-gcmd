@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2018-03-07",
   modified: "2024-10-01 09:54:39.0",
   reference: "Princeton University",
-  definition: "Refers to the nitrogen particles that come from industrial manufacturing which cause contamination to water resources.",
+  definition: |||-
+    Refers to the nitrogen particles that come from industrial manufacturing which cause
+    contamination to water resources.
+  |||,
   broader: ["f7e97dc3-1181-41b5-8b90-946eb2504110"],
   related: ["644e0f53-98a2-4512-a228-00f5e61fd93d"],
 })

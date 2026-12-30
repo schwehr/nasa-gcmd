@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "rucontenttype",
   pref_label: "Data Access Tool",
   modified: "2025-10-10T16:10:00.522Z",
-  definition: "Search data by spatial and/or temporal ranges or file name. Choose from various download options, including a Python script.",
+  definition: |||-
+    Search data by spatial and/or temporal ranges or file name. Choose from various download
+    options, including a Python script.
+  |||,
   broader: ["750f6c61-0f15-4185-94d8-c029dec04bc5"],
 })

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2017-04-20",
   modified: "2017-04-21 12:51:43.0",
   reference: "NOAA National Weather Service Glossary",
-  definition: "(Winds) measured relative to a moving thunderstorm, usually referring to winds, wind shear, or helicity.",
+  definition: |||-
+    (Winds) measured relative to a moving thunderstorm, usually referring to winds, wind shear, or
+    helicity.
+  |||,
   broader: ["592d49c4-e8ae-4ab4-bf24-ae4a896d0637"],
 })

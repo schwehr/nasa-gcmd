@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2019-10-07",
   modified: "2019-10-07 12:39:43.0",
   reference: "http://www.riegl.com/nc/products/airborne-scanning/",
-  definition: "Riegl airborne laser scanner series are based on innovativeWaveform-Light Detection and Ranging (LiDAR) technology and provide ahigh-density point cloud suited for vegetation and mapping applications.",
+  definition: |||-
+    Riegl airborne laser scanner series are based on innovativeWaveform-Light Detection and Ranging
+    (LiDAR) technology and provide ahigh-density point cloud suited for vegetation and mapping
+    applications.
+  |||,
   broader: ["ec76ff59-7450-48a0-9152-7c3531e609fd"],
   alt_labels: [
     {

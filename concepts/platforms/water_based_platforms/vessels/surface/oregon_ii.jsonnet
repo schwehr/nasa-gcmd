@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2020-07-07",
   modified: "2020-07-07 16:32:36.0",
   reference: "https://www.omao.noaa.gov/learn/marine-operations/ships/oregon-ii",
-  definition: "Homeported in Pascagoula, Mississippi, NOAA Ship Oregon II conducts a variety of fisheries, plankton and marine mammal surveys in the Gulf of Mexico, Atlantic Ocean and Caribbean Sea.More information: https://www.omao.noaa.gov/learn/marine-operations/ships/oregon-ii",
+  definition: |||-
+    Homeported in Pascagoula, Mississippi, NOAA Ship Oregon II conducts a variety of fisheries,
+    plankton and marine mammal surveys in the Gulf of Mexico, Atlantic Ocean and Caribbean Sea.More
+    information: https://www.omao.noaa.gov/learn/marine-operations/ships/oregon-ii
+  |||,
   broader: ["59b97a6c-385e-40a2-8422-ecbdb6023c4c"],
   alt_labels: [
     {

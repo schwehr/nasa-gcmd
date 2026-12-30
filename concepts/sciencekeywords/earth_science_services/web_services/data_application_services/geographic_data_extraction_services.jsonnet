@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "GEOGRAPHIC DATA EXTRACTION SERVICES",
   reference: "Open Geospatial Consortium (OGC)",
-  definition: "Services that allow a user to extract and edit feature data, interacting withimages and feature data.",
+  definition: |||-
+    Services that allow a user to extract and edit feature data, interacting withimages and feature
+    data.
+  |||,
   broader: ["12a00b9e-52b3-44d0-bbfc-d8bb74173323"],
 })

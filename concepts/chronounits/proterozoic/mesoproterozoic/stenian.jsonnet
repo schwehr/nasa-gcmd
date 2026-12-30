@@ -8,6 +8,11 @@ gcmd.concept({
   created: "2019-11-13",
   modified: "2019-11-19 08:28:48.0",
   reference: "International Commission on Stratigraphy (http://www.stratigraphy.org/)",
-  definition: "The Stenian Period is the final geologic period in the Mesoproterozoic Era and lasted from 1200 Mya to 1000 Mya (million years ago). The name derives from narrow polymetamorphic belts formed over this period. The supercontinent Rodinia assembled during the Stenian. It would last into the Tonian period. This period includes the formation of the Keweenawan Rift at about 1100 Mya.",
+  definition: |||-
+    The Stenian Period is the final geologic period in the Mesoproterozoic Era and lasted from 1200
+    Mya to 1000 Mya (million years ago). The name derives from narrow polymetamorphic belts formed
+    over this period. The supercontinent Rodinia assembled during the Stenian. It would last into
+    the Tonian period. This period includes the formation of the Keweenawan Rift at about 1100 Mya.
+  |||,
   broader: ["17813394-7d77-4d08-857a-d3b045d49600"],
 })

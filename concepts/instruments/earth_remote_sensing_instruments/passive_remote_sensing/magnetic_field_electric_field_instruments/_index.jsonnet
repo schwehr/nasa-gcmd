@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "Magnetic Field/Electric Field Instruments",
   modified: "2024-12-13 10:52:05.0",
   reference: "https://earth.esa.int/eogateway/instruments/efi/description",
-  definition: "Specialized devices that measure electric fields in space, particularly in plasma environments. They are used to study the interactions between charged particles and electromagnetic fields.",
+  definition: |||-
+    Specialized devices that measure electric fields in space, particularly in plasma environments.
+    They are used to study the interactions between charged particles and electromagnetic fields.
+  |||,
   broader: ["4f81c61c-f100-4bc4-9664-d9b70d2f162f"],
 })

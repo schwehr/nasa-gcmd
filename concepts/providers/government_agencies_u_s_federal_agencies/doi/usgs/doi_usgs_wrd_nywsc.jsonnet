@@ -6,7 +6,15 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "DOI/USGS/WRD/NYWSC",
   modified: "2014-03-27 14:54:16.0",
-  definition: "Welcome to the U.S. Geological Survey (USGS) Web page for the water resources of New York; this is your direct link to all kinds of water-resource information. Here you'll find information on New York's rivers, lakes, and estuaries. You'll also find information about ground water , water quality, and many other topics. The USGS operates the most extensive satellite network of stream- and tide-gaging stations in the state, many of which form the backbone of flood-warning systems. The USGS provides current ('real-time') stream stage and surface-water, water-quality, and groundwater levels for over 300 sites in New York.",
+  definition: |||-
+    Welcome to the U.S. Geological Survey (USGS) Web page for the water resources of New York; this
+    is your direct link to all kinds of water-resource information. Here you'll find information on
+    New York's rivers, lakes, and estuaries. You'll also find information about ground water , water
+    quality, and many other topics. The USGS operates the most extensive satellite network of
+    stream- and tide-gaging stations in the state, many of which form the backbone of flood-warning
+    systems. The USGS provides current ('real-time') stream stage and surface-water, water-quality,
+    and groundwater levels for over 300 sites in New York.
+  |||,
   broader: ["5fea4160-25a7-44b5-bfba-ef140fdffaf4"],
   alt_labels: [
     {

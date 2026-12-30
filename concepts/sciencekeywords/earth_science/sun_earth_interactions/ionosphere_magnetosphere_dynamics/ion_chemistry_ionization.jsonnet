@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "ION CHEMISTRY/IONIZATION",
   reference: "http://www-istp.gsfc.nasa.gov/Education/gloss.html",
   definition: |||-
-    The process in which a neutral atom or molecule is given a net electricalcharge. The atomic process in which ions are produced by removing one or moreelectrons from an atom, ion, or molecule, typically be collisions with atoms orelectrons (collisional ionization), or by interaction with electromagneticradiation (photo-ionization).
+    The process in which a neutral atom or molecule is given a net electricalcharge. The atomic
+    process in which ions are produced by removing one or moreelectrons from an atom, ion, or
+    molecule, typically be collisions with atoms orelectrons (collisional ionization), or by
+    interaction with electromagneticradiation (photo-ionization).
     Reference: the Cambridge Encyclopedia od the Sun, The Cambridge UniversityPress 
     Cambridge, CB2, 2RU, UK, 2001.
   |||,

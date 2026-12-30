@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "LIGHTNING",
   reference: "Glossary of Weather and Climate, American Meteorological Society, 1996.",
-  definition: "Generally, any and all of the various forms of visibleelectrical discharge produced by thunderstorms.",
+  definition: |||-
+    Generally, any and all of the various forms of visibleelectrical discharge produced by
+    thunderstorms.
+  |||,
   broader: ["0af72e0e-52a5-4695-9eaf-d6fbb7991039"],
 })

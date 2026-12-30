@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-08-06",
   modified: "2013-08-26 09:20:10.0",
   reference: "PhysicalGeography.net",
-  definition: "The tendency for particles in suspension to settle out of the fluid in which they are entrained, and come to rest against a barrier.",
+  definition: |||-
+    The tendency for particles in suspension to settle out of the fluid in which they are entrained,
+    and come to rest against a barrier.
+  |||,
   broader: ["b409a30b-0e3f-4592-bec9-7d371797b4a9"],
 })

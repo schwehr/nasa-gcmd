@@ -5,7 +5,14 @@ gcmd.concept({
   uuid: "5b12e8dc-d093-47f5-b041-d8fb93bbe458",
   scheme: "instruments",
   pref_label: "DROPWINDSONDES",
-  definition: "A Dropwindsonde is an instrument package that contains atemperature sensor, a moisture sensor (hygrometer) and a GPSreceiver that determines the position of the package in time and3 dimensional space. Upon release, the dropwindsonde transmitsdata to the releasing aircraft (DC-8, WC-130, WP-3) where thedata is collected and saved. When subsequently analysed, theresultant sounding yields temperature, dew point and wind speedobserved by the instrument.[Source: NASA]",
+  definition: |||-
+    A Dropwindsonde is an instrument package that contains atemperature sensor, a moisture sensor
+    (hygrometer) and a GPSreceiver that determines the position of the package in time and3
+    dimensional space. Upon release, the dropwindsonde transmitsdata to the releasing aircraft
+    (DC-8, WC-130, WP-3) where thedata is collected and saved. When subsequently analysed,
+    theresultant sounding yields temperature, dew point and wind speedobserved by the
+    instrument.[Source: NASA]
+  |||,
   broader: ["4190ebdc-e89a-4f3f-bc74-b2af4c68d009"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

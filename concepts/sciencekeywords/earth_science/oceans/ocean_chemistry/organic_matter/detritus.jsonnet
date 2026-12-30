@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "DETRITUS",
   modified: "2026-02-18T14:42:49.907Z",
   reference: "https://www.researchgate.net/publication/261661126_Detritus_in_the_pelagic_ocean",
-  definition: "Nonliving particulate matter, a heterogeneous class of marine particles including \"\"dead\"\" phytoplankton, fecal pellets, molts, dead organisms, aggregates, and terrigenous material.",
+  definition: |||-
+    Nonliving particulate matter, a heterogeneous class of marine particles including ""dead""
+    phytoplankton, fecal pellets, molts, dead organisms, aggregates, and terrigenous material.
+  |||,
   broader: ["b2bdeb71-81b5-43e6-a8b1-b09c215c8d1a"],
 })

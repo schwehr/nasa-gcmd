@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2021-04-30",
   modified: "2021-04-30 13:35:10.0",
   reference: "https://fedeo.spacebel.be/thesaurus/en/page/gems",
-  definition: "Geostationary Environment Monitoring Spectrometer is a geostationary scanning ultraviolet-visible spectrometer.",
+  definition: |||-
+    Geostationary Environment Monitoring Spectrometer is a geostationary scanning
+    ultraviolet-visible spectrometer.
+  |||,
   broader: ["d0341489-930a-4aa8-a3d3-ab851816058c"],
   is_on_platform: ["20950d05-0365-4984-9d9c-2c7845b4611a"],
   alt_labels: [

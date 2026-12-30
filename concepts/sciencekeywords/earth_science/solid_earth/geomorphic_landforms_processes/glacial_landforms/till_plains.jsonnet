@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2013-04-01 10:37:10.0",
   reference: "PhysicalGeography.net",
-  definition: "An extensive flat plain of glacial till that forms when a sheet of ice becomes detached from the main body of a glacier and melts in place depositing the sediments it carried. A till plain with irregular topography is referred to as a ground moraine.",
+  definition: |||-
+    An extensive flat plain of glacial till that forms when a sheet of ice becomes detached from the
+    main body of a glacier and melts in place depositing the sediments it carried. A till plain with
+    irregular topography is referred to as a ground moraine.
+  |||,
   broader: ["3c78951a-0293-4fb0-baff-ec7372fe784d"],
 })

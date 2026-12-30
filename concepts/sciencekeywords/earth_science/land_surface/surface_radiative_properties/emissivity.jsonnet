@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "EMISSIVITY",
   modified: "2013-08-16 09:31:22.0",
   reference: "Glossary of Remote Sensing Terms, Natural Resources Canada",
-  definition: "The ratio of the radiation emitted by a surface to the radiation emitted by a perfect blackbody radiator at the same temperature.",
+  definition: |||-
+    The ratio of the radiation emitted by a surface to the radiation emitted by a perfect blackbody
+    radiator at the same temperature.
+  |||,
   broader: ["cb5cc628-a1b5-459e-934f-881153a937b8"],
 })

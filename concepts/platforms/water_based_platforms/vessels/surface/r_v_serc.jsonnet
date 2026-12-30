@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2023-06-15",
   modified: "2023-06-15 14:27:34.0",
   reference: "https://serc.si.edu/facilities",
-  definition: "SERC has a fleet of research vessels and small open boats for research and education programs on the Chesapeake Bay and its tributaries. Since SERC is located on the Rhode River, our private research dock provides easy access to the river and the mainstem of the Chesapeake Bay.",
+  definition: |||-
+    SERC has a fleet of research vessels and small open boats for research and education programs on
+    the Chesapeake Bay and its tributaries. Since SERC is located on the Rhode River, our private
+    research dock provides easy access to the river and the mainstem of the Chesapeake Bay.
+  |||,
   broader: ["59b97a6c-385e-40a2-8422-ecbdb6023c4c"],
   alt_labels: [
     {

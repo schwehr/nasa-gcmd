@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "ROCKETS",
   modified: "2022-02-17 15:05:11.0",
   reference: "The American Heritage Dictionary of the English Language, Fourth Edition Copyright 2000 by Houghton Mifflin Company",
-  definition: "A vehicle or device propelled by one or more rocket engines, especially such a vehicle designed to travel through space.",
+  definition: |||-
+    A vehicle or device propelled by one or more rocket engines, especially such a vehicle designed
+    to travel through space.
+  |||,
   broader: ["812304fb-2eaf-4ce8-ac49-2de68c025927"],
   has_instrument: [
     "528c5616-a58a-4589-ad13-6833e329e6a3",

@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SEA STATE",
   reference: "Neshyba, S. 1987. Oceanography, Perspectives on a Fluid Earth. John Wiley and Sons, Inc. p. 488.",
-  definition: "A measure of the roughness of the sea surface; a scale of surfacewave conditions related to the speed of wind.",
+  definition: |||-
+    A measure of the roughness of the sea surface; a scale of surfacewave conditions related to the
+    speed of wind.
+  |||,
   broader: ["a04804d5-1064-48fd-a7a7-8da8e10399e1"],
 })

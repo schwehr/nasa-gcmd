@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "CSR",
   modified: "2024-12-13 11:58:07.0",
   reference: "https://certifiedmtp.com/concrete-compressive-strength-testing-machine/",
-  definition: "A device that measures the compressive strength of materials like concrete, bricks, rocks, and metals.",
+  definition: |||-
+    A device that measures the compressive strength of materials like concrete, bricks, rocks, and
+    metals.
+  |||,
   broader: ["ebfff02c-2e5a-476e-aafb-c00167bf2daa"],
   alt_labels: [
     {

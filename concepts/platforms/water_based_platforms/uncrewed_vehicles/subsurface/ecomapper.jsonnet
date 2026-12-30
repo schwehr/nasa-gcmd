@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "Ecomapper",
   modified: "2026-09-30T18:36:28.734Z",
   reference: "https://uop.whoi.edu/projects/SPURS/spurs1data.html",
-  definition: "The EcoMapper (also known as IVER) is a portable autonomous underwater vehicle (AUV) operated by researchers from the Woods Hole Oceanographic Institution (WHOI). ",
+  definition: |||-
+    The EcoMapper (also known as IVER) is a portable autonomous underwater vehicle (AUV) operated by
+    researchers from the Woods Hole Oceanographic Institution (WHOI). 
+  |||,
   broader: ["31eb34c8-016e-48c4-9404-7d94ee66cfde"],
   alt_labels: [
     {

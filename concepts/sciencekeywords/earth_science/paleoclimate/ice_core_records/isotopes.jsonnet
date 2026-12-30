@@ -7,7 +7,19 @@ gcmd.concept({
   pref_label: "ISOTOPES",
   modified: "2024-10-24 08:54:28.0",
   reference: "GISP2 Ice core (Greenland) and Climate Change: http://www.gisp2.sr.unh.edu/GISP2/MoreInfo/Ice_Cores_Past.html",
-  definition: "The isotopic record found in ice cores reveal direct information about the pastclimate. d18O (delta oxygen-18), 16O and 18O are isotopes of oxygen with slightdifferences in atomic weight. Depending on the temperature of evaporation andhow far the water has had to travel before it fell as snow, the ratio of 18O to16O will vary. This ratio, known as d18O, can be measured very accurately usinga mass spectrometer. Over short time scales the change in temperature fromsummer to winter produces a very clear oscillation in the 18O/16O ratio. Thisoscillation is used to determine the age of the core at different depths,simply by counting the oscillations. Over longer time periods, this ratioindicates the average temperature of the regions between the evaporation siteand the coring site. Investigators in Greenland and Antarctica are alsoanalyzing for the ratio of 1H/2H (Hydrogen to deuterium) which will allow evenfiner detail about source temperature and condensation history to be obtained.",
+  definition: |||-
+    The isotopic record found in ice cores reveal direct information about the pastclimate. d18O
+    (delta oxygen-18), 16O and 18O are isotopes of oxygen with slightdifferences in atomic weight.
+    Depending on the temperature of evaporation andhow far the water has had to travel before it
+    fell as snow, the ratio of 18O to16O will vary. This ratio, known as d18O, can be measured very
+    accurately usinga mass spectrometer. Over short time scales the change in temperature fromsummer
+    to winter produces a very clear oscillation in the 18O/16O ratio. Thisoscillation is used to
+    determine the age of the core at different depths,simply by counting the oscillations. Over
+    longer time periods, this ratioindicates the average temperature of the regions between the
+    evaporation siteand the coring site. Investigators in Greenland and Antarctica are alsoanalyzing
+    for the ratio of 1H/2H (Hydrogen to deuterium) which will allow evenfiner detail about source
+    temperature and condensation history to be obtained.
+  |||,
   broader: ["dba19648-3f52-48ba-b00b-8527d44c4d74"],
   related: [
     "441ce068-91f2-4412-8893-c0096d8f9079",

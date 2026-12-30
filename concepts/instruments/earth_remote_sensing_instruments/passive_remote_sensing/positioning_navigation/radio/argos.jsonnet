@@ -6,7 +6,26 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "ARGOS",
   modified: "2019-02-22 13:12:31.0",
-  definition: "The Argos DCS is another data collection relay system that addsthe benefits of providing global coverage and platformlocation. The Argos program is administered under a jointagreement between the National Oceanic and AtmosphericAdministration (NOAA) and the French space agency, CentreNational dýEtudes Spatiales (CNES).The system consists of in-situ data collection platformsequipped with sensors and transmitters and the Argos instrumentaboard the NOAA Polar-orbiting Operational EnvironmentalSatellites (POES). The global environmental data sets arecollected at telemetry ground stations in Fairbanks, Alaska;Wallops Island, Virginia; and Lannion, France; and pre-processedby the National Environmental Satellite, Data, and InformationService (NESDIS) in Suitland Maryland.Worldwide coverage is provided by this system. Additionally,incorporating the Argos instrument on a moving satellite allowsfor locating an in-situ platform using Doppler shiftcalculations. This positioning capability permits applicationssuch as monitoring drifting ocean buoys and studying wildlifemigration paths.For additional information,link to http://noaasis.noaa.gov/ARGOS/[Summary provided by NOAA]Group: Instrument_Details   Entry_ID: ARGOS   Group: Instrument_Identification      Instrument_Category: Earth Remote Sensing Instruments      Instrument_Class: Passive Remote Sensing      Instrument_Type: Positioning/Navigation      Instrument_Subtype: Radio      Short_Name: ARGOS      Long_Name: ARGOS Data Collection and Position Location System   End_Group   Group: Associated_Platforms      Short_Name: METOP-B   End_GroupEnd_Group",
+  definition: |||-
+    The Argos DCS is another data collection relay system that addsthe benefits of providing global
+    coverage and platformlocation. The Argos program is administered under a jointagreement between
+    the National Oceanic and AtmosphericAdministration (NOAA) and the French space agency,
+    CentreNational dýEtudes Spatiales (CNES).The system consists of in-situ data collection
+    platformsequipped with sensors and transmitters and the Argos instrumentaboard the NOAA
+    Polar-orbiting Operational EnvironmentalSatellites (POES). The global environmental data sets
+    arecollected at telemetry ground stations in Fairbanks, Alaska;Wallops Island, Virginia; and
+    Lannion, France; and pre-processedby the National Environmental Satellite, Data, and
+    InformationService (NESDIS) in Suitland Maryland.Worldwide coverage is provided by this system.
+    Additionally,incorporating the Argos instrument on a moving satellite allowsfor locating an
+    in-situ platform using Doppler shiftcalculations. This positioning capability permits
+    applicationssuch as monitoring drifting ocean buoys and studying wildlifemigration paths.For
+    additional information,link to http://noaasis.noaa.gov/ARGOS/[Summary provided by NOAA]Group:
+    Instrument_Details   Entry_ID: ARGOS   Group: Instrument_Identification
+    Instrument_Category: Earth Remote Sensing Instruments      Instrument_Class: Passive Remote
+    Sensing      Instrument_Type: Positioning/Navigation      Instrument_Subtype: Radio
+    Short_Name: ARGOS      Long_Name: ARGOS Data Collection and Position Location System   End_Group
+    Group: Associated_Platforms      Short_Name: METOP-B   End_GroupEnd_Group
+  |||,
   broader: ["7561d126-2baf-4583-a6cc-f8159ebf8e94"],
   is_on_platform: [
     "19ca6acd-5a83-4f3c-8237-fd3178dad1af",

@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "DUST/ASH/SMOKE",
   reference: "Huschke, R.E., ed. 1959. Glossary of Meteorology, American Meteorological Society, Boston, MA.",
-  definition: "Solid materials suspended in the atmosphere in the form of small,irregular particules, many of which are microscopic in size. Dust and Ashare due to biogenic and anthropogenic sources such as volcanic eruptions,salt spray, plant pollen, smoke, industrial processes, etc.",
+  definition: |||-
+    Solid materials suspended in the atmosphere in the form of small,irregular particules, many of
+    which are microscopic in size. Dust and Ashare due to biogenic and anthropogenic sources such as
+    volcanic eruptions,salt spray, plant pollen, smoke, industrial processes, etc.
+  |||,
   broader: ["2e5a401b-1507-4f57-82b8-36557c13b154"],
 })

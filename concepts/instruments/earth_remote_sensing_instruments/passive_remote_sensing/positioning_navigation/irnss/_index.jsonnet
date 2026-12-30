@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2017-08-14",
   modified: "2017-08-15 10:43:36.0",
   reference: "http://www.isro.gov.in/irnss-programme",
-  definition: "IRNSS is a regional navigation satellite system  developed in India and consisting of seven satellites. IRNSS provides a standard positioning service to all users and a restricted service to authorized users.",
+  definition: |||-
+    IRNSS is a regional navigation satellite system  developed in India and consisting of seven
+    satellites. IRNSS provides a standard positioning service to all users and a restricted service
+    to authorized users.
+  |||,
   broader: ["596a5700-b3fd-4261-b8f8-a054d052e3fe"],
 })

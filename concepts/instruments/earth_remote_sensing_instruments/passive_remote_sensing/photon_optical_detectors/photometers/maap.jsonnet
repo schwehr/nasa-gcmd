@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2020-04-15",
   modified: "2020-04-15 09:31:52.0",
   reference: "http://tools.thermofisher.com/content/sfs/manuals/EPM-manual-Model%205012%20MAAP.pdf",
-  definition: "The Model 5012 Multi Angle Absorption Photometer (MAAP) black carbon monitor measures ambient and source black carbon (BC) concentrations and aerosol light absorption properties.  The Model 5012 combines proven detection technology, easy to use menu-driven software, and advanced diagnostics to offer unsurpassed flexibility and reliability.",
+  definition: |||-
+    The Model 5012 Multi Angle Absorption Photometer (MAAP) black carbon monitor measures ambient
+    and source black carbon (BC) concentrations and aerosol light absorption properties.  The Model
+    5012 combines proven detection technology, easy to use menu-driven software, and advanced
+    diagnostics to offer unsurpassed flexibility and reliability.
+  |||,
   broader: ["f66daf4f-4d71-49a0-9d3d-205dc7f1faed"],
   alt_labels: [
     {

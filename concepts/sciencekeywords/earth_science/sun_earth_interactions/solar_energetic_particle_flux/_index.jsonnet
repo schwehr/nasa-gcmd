@@ -6,6 +6,12 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SOLAR ENERGETIC PARTICLE FLUX",
   reference: "http://www-istp.gsfc.nasa.gov/Education/gloss.html",
-  definition: "Solar energetic particles are high energy particles occasionally emitted fromactive areas on the Sun, associated with solar flares and coronal massejections. The Earth¿s magnetic field keeps them out of regions close to Earth(except for the polar caps) but they can pose a hazard to space travelers farfrom Earth. Solar energetic particles are somtimes referred to as solar cosmicrays.",
+  definition: |||-
+    Solar energetic particles are high energy particles occasionally emitted fromactive areas on the
+    Sun, associated with solar flares and coronal massejections. The Earth¿s magnetic field keeps
+    them out of regions close to Earth(except for the polar caps) but they can pose a hazard to
+    space travelers farfrom Earth. Solar energetic particles are somtimes referred to as solar
+    cosmicrays.
+  |||,
   broader: ["57383ac5-614c-4b84-9202-e137b000422b"],
 })

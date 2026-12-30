@@ -8,6 +8,11 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2013-03-11 14:54:46.0",
   reference: "NOAA",
-  definition: "A daily and half daily index of geomagnetic activity determined from the k indexes scaled at two nearly antipodal stations at invariant magnetic latitude 50 degrees (Hartland, England, and Canberra, Australia). The aa values are in units of 1 nT. The index is available back to 1868, and is provided by the Institut de Physique du Globe de Paris, France.",
+  definition: |||-
+    A daily and half daily index of geomagnetic activity determined from the k indexes scaled at two
+    nearly antipodal stations at invariant magnetic latitude 50 degrees (Hartland, England, and
+    Canberra, Australia). The aa values are in units of 1 nT. The index is available back to 1868,
+    and is provided by the Institut de Physique du Globe de Paris, France.
+  |||,
   broader: ["ae35f430-6534-49de-8b4c-edfc1e98870a"],
 })

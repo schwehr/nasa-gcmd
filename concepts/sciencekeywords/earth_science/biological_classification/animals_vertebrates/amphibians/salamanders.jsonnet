@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "SALAMANDERS",
   modified: "2017-03-15 09:42:45.0",
   reference: "animaldiversity.org",
-  definition: "Phylum Chordata. Class Amphibia. Salamanders have elongated cylindrical bodies and distinguished by presence of a tail in all life stages, limbs are right angles.",
+  definition: |||-
+    Phylum Chordata. Class Amphibia. Salamanders have elongated cylindrical bodies and distinguished
+    by presence of a tail in all life stages, limbs are right angles.
+  |||,
   broader: ["a27837ae-62f7-4931-9da1-0bf63f4755fc"],
 })

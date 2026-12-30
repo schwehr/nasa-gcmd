@@ -6,7 +6,14 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "DOI/USGS/WRD/NMWSC",
   modified: "2014-03-27 14:30:03.0",
-  definition: "Welcome to the U.S. Geological Survey (USGS) Web page for the water resources of New Mexico; this is your direct link to all kinds of water-resource information. Here you'll find information on New Mexico's rivers and streams. You'll also find information about ground water, water quality, and many other topics. The USGS operates the most extensive satellite network of stream-gaging stations in the state, many of which form the backbone of flood-warning systems.Summary Provided By:http://nm.water.usgs.gov/",
+  definition: |||-
+    Welcome to the U.S. Geological Survey (USGS) Web page for the water resources of New Mexico;
+    this is your direct link to all kinds of water-resource information. Here you'll find
+    information on New Mexico's rivers and streams. You'll also find information about ground water,
+    water quality, and many other topics. The USGS operates the most extensive satellite network of
+    stream-gaging stations in the state, many of which form the backbone of flood-warning
+    systems.Summary Provided By:http://nm.water.usgs.gov/
+  |||,
   broader: ["5fea4160-25a7-44b5-bfba-ef140fdffaf4"],
   alt_labels: [
     {

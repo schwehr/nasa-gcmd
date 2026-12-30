@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "TOTAL TOTALS INDEX (TT)",
   created: "2017-07-14",
   reference: "NOAA NCEI",
-  definition: "Total Totals Index = Index in units of degrees Celsius (°C) isindicative of severe weather potential.",
+  definition: |||-
+    Total Totals Index = Index in units of degrees Celsius (°C) isindicative of severe weather
+    potential.
+  |||,
   broader: ["7844ae66-f542-442f-8359-05014bc19831"],
 })

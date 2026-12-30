@@ -6,6 +6,8 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "NON-METALLIC MINERALS",
   modified: "2013-03-05 13:21:42.0",
-  definition: "Pertaining to the location, mining, production, or uses of non-metal bearingore minerals.",
+  definition: |||-
+    Pertaining to the location, mining, production, or uses of non-metal bearingore minerals.
+  |||,
   broader: ["ba8d7f68-ad3a-4874-bc75-312b24b1b1ac"],
 })

@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "CRYPTOMONADS",
   modified: "2017-03-15 11:10:33.0",
   reference: "lifeofplant.com",
-  definition: "Phylum Cryotophyta. Group of motile, unicellular algae, flattened with an anterior groove or pocket with two unequal flagella characterized by extrusomes with two ribbons held under tension",
+  definition: |||-
+    Phylum Cryotophyta. Group of motile, unicellular algae, flattened with an anterior groove or
+    pocket with two unequal flagella characterized by extrusomes with two ribbons held under tension
+  |||,
   broader: ["d3594523-ba0d-4275-b121-95039f905058"],
 })

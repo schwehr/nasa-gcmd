@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "CANOPY CHARACTERISTICS",
   modified: "2022-09-23 11:06:25.0",
-  definition: "Canopy characteristics refer to Global Change Master Directorydetailed variables under the variable, Canopy Characteristics: canopyheight, canopy position, canopy reflectance, canopy resistance, and canopytemperature.",
+  definition: |||-
+    Canopy characteristics refer to Global Change Master Directorydetailed variables under the
+    variable, Canopy Characteristics: canopyheight, canopy position, canopy reflectance, canopy
+    resistance, and canopytemperature.
+  |||,
   broader: ["c7b5c02c-724d-4a19-b824-98180f3900c9"],
 })

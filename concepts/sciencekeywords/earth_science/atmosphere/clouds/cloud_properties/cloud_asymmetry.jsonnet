@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "CLOUD ASYMMETRY",
   reference: "NASA Langley Atmospheric Science Data Center Staff",
-  definition: "The difference in scattering due to cloud hydrometeors between theforward and backward directions.",
+  definition: |||-
+    The difference in scattering due to cloud hydrometeors between theforward and backward
+    directions.
+  |||,
   broader: ["c9e429cb-eff0-4dd3-9eca-527e0081f65c"],
 })

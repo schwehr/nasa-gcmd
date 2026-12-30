@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "ANISOTROPY",
   modified: "2013-08-16 09:30:38.0",
   reference: "Glossary of Remote Sensing Terms, Natural Resources Canada",
-  definition: "The characteristic of a surface for which a physical property, such as reflectivity, varies in value with the direction in or along which the measurement is made.",
+  definition: |||-
+    The characteristic of a surface for which a physical property, such as reflectivity, varies in
+    value with the direction in or along which the measurement is made.
+  |||,
   broader: ["cb5cc628-a1b5-459e-934f-881153a937b8"],
 })

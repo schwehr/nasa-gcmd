@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2024-04-05",
   modified: "2024-04-05 09:11:19.0",
   reference: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4850886/",
-  definition: "The comprehensive analysis of metabolites in a biological specimen which can provide detailed characterization of metabolic phenotypes.",
+  definition: |||-
+    The comprehensive analysis of metabolites in a biological specimen which can provide detailed
+    characterization of metabolic phenotypes.
+  |||,
   broader: ["8eb84f36-f355-458b-889f-b37cfa120654"],
 })

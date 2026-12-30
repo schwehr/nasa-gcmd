@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "LICOR SOIL GAS CHAMBER",
   modified: "2021-08-05 12:38:47.0",
-  definition: "The LICOR Soil Gas Chamber measures soil CO2 flux. The chamber has infrared analyzers built into the sensor head.See:http://www.licor.com/env/Products/li6400/6400_soil.jsp",
+  definition: |||-
+    The LICOR Soil Gas Chamber measures soil CO2 flux. The chamber has infrared analyzers built into
+    the sensor head.See:http://www.licor.com/env/Products/li6400/6400_soil.jsp
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   alt_labels: [
     {

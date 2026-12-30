@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "LANDSLIDES",
   modified: "2024-10-03 10:30:24.0",
   reference: "Dictionary of Geological Terms, American Geological Institute, 1984.",
-  definition: "A general term for a wide variety of processes and landforms involving the downslope movement, under gravity, of masses of soil and rock material.",
+  definition: |||-
+    A general term for a wide variety of processes and landforms involving the downslope movement,
+    under gravity, of masses of soil and rock material.
+  |||,
   broader: ["a246a8cf-e3f9-4045-af9f-dc97f6fe019a"],
   related: [
     "36bdce45-37df-4475-9eed-73469a594edb",

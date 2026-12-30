@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "LAND TENURE",
   modified: "2012-07-11 08:45:26.0",
   reference: "British Columbia Ministry of Forests",
-  definition: "The holding, particularly as to manner or term (i.e., period of time), of a property. Land tenure may be broadly categorized into private lands, federal lands, and state lands.",
+  definition: |||-
+    The holding, particularly as to manner or term (i.e., period of time), of a property. Land
+    tenure may be broadly categorized into private lands, federal lands, and state lands.
+  |||,
   broader: ["2be0af28-a6b8-4fce-82e4-1ad86788a4d5"],
 })

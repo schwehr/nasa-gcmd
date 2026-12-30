@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "GEOGRAPHIC DATA DISCOVERY SERVICES",
   reference: "Open Geospatial Consortium (OGC)",
-  definition: "Services that allow a user to locate and browse metadata about geographic data, interacting with a catalog.",
+  definition: |||-
+    Services that allow a user to locate and browse metadata about geographic data, interacting with
+    a catalog.
+  |||,
   broader: ["12a00b9e-52b3-44d0-bbfc-d8bb74173323"],
 })

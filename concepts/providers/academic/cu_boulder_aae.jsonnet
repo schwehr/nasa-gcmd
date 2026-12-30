@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "CU-Boulder/AAE",
   modified: "2026-09-10T13:37:52.916Z",
-  definition: "Our students and faculty are pushing the limits of aeronautics and astronautics research, designing next generation uncrewed aircraft, expanding the possibilities of remote sensing, and building space instruments and satellites for orbit around Earth and beyond.",
+  definition: |||-
+    Our students and faculty are pushing the limits of aeronautics and astronautics research,
+    designing next generation uncrewed aircraft, expanding the possibilities of remote sensing, and
+    building space instruments and satellites for orbit around Earth and beyond.
+  |||,
   broader: ["7700280b-68ee-4644-bf5e-84e7a6adf897"],
   alt_labels: [
     {

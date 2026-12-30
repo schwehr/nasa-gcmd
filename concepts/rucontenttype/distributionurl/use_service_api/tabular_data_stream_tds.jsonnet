@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2018-03-07",
   modified: "2018-03-12 12:39:45.0",
   reference: "https://msdn.microsoft.com/en-us/library/dd357628.aspx",
-  definition: "The URL for leveraging the Tabular Data Stream (TDS) API. The Tabular Data Stream (TDS) Protocol is an application-level protocol used for the transfer of requests and responses between clients and database server systems.",
+  definition: |||-
+    The URL for leveraging the Tabular Data Stream (TDS) API. The Tabular Data Stream (TDS) Protocol
+    is an application-level protocol used for the transfer of requests and responses between clients
+    and database server systems.
+  |||,
   broader: ["d117cf5c-8d23-4662-be62-7b883cecb219"],
 })

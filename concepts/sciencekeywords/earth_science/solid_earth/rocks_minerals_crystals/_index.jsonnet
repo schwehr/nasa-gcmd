@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "ROCKS/MINERALS/CRYSTALS",
   modified: "2013-03-13 12:56:26.0",
   reference: "Geology.com",
-  definition: "A naturally occurring solid aggregate of one or more minerals that make up the solid earth.",
+  definition: |||-
+    A naturally occurring solid aggregate of one or more minerals that make up the solid earth.
+  |||,
   broader: ["2b9ad978-d986-4d63-b477-0f5efc8ace72"],
 })

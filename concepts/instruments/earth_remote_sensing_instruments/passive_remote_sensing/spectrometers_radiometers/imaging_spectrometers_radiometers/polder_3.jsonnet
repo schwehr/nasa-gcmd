@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "POLDER-3",
   created: "2015-12-04",
   modified: "2015-12-04 10:46:14.0",
-  definition: "The POLDER instrument is a camera composed of a two-dimensional CCD detector array, wide field of view telecentric optics and a rotating wheel carrying spectral and polarized filters.[https://polder-mission.cnes.fr/en/POLDER/GP_instrument.htm]",
+  definition: |||-
+    The POLDER instrument is a camera composed of a two-dimensional CCD detector array, wide field
+    of view telecentric optics and a rotating wheel carrying spectral and polarized
+    filters.[https://polder-mission.cnes.fr/en/POLDER/GP_instrument.htm]
+  |||,
   broader: ["944b7691-af37-4fb4-9393-c114e7997829"],
   alt_labels: [
     {

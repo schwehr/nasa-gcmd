@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-03-07",
   modified: "2013-04-02 09:50:27.0",
   reference: "Florida International University",
-  definition: "Scientific and engineering approach to forecasting catastrophic events, such as volcano eruption.",
+  definition: |||-
+    Scientific and engineering approach to forecasting catastrophic events, such as volcano
+    eruption.
+  |||,
   broader: ["1faaede0-2cd6-4447-b28b-0a28d9e2d067"],
 })

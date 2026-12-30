@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-08-05",
   modified: "2013-08-20 10:33:42.0",
   reference: "PhysicalGeography.net",
-  definition: "A valley-scale, mid-size, closed depression otherwise meeting the definition of a sinkhole but also enclosing more than one smaller sinkhole and sinking stream.",
+  definition: |||-
+    A valley-scale, mid-size, closed depression otherwise meeting the definition of a sinkhole but
+    also enclosing more than one smaller sinkhole and sinking stream.
+  |||,
   broader: ["590aa85e-bbce-40b2-8ffb-53d80a61c51a"],
 })

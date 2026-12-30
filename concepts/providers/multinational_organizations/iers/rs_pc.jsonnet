@@ -6,7 +6,14 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "RS/PC",
   modified: "2025-02-20 10:44:44.0",
-  definition: "The IERS Rapid Service/Prediction Center (RS/PC) is a product center of the International Earth Rotation and Reference Systems Service (IERS), responsible for providing daily Earth Orientation Parameters (EOPs) to the International community. This service is primarily intended for real-time users and others needing the highest quality EOP information prior to the availability of the IERS final series, Bulletin B, published by the IERS Earth Orientation Center based at the Observatoire de Paris.",
+  definition: |||-
+    The IERS Rapid Service/Prediction Center (RS/PC) is a product center of the International Earth
+    Rotation and Reference Systems Service (IERS), responsible for providing daily Earth Orientation
+    Parameters (EOPs) to the International community. This service is primarily intended for
+    real-time users and others needing the highest quality EOP information prior to the availability
+    of the IERS final series, Bulletin B, published by the IERS Earth Orientation Center based at
+    the Observatoire de Paris.
+  |||,
   broader: ["ad296f85-c3a6-4652-999e-fdd521d95df2"],
   alt_labels: [
     {

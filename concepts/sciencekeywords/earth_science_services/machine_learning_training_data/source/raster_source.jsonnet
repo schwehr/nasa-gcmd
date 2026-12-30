@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2022-07-25",
   modified: "2022-07-27 08:36:40.0",
   reference: "Encyclopedia of Machine Learning and Data Science: https://doi.org/10.1007/978-1-4899-7502-7",
-  definition: "A raster source is a type of source data with gridded representation, where each pixel value represents information in a two-dimensional matrix.",
+  definition: |||-
+    A raster source is a type of source data with gridded representation, where each pixel value
+    represents information in a two-dimensional matrix.
+  |||,
   broader: ["41191de9-be66-45e2-b4de-95d5090df8d8"],
 })

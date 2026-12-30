@@ -8,7 +8,16 @@ gcmd.concept({
   created: "2017-06-05",
   modified: "2017-06-05 14:07:35.0",
   reference: "https://earthdata.nasa.gov/about/daacs/daac-obdaac",
-  definition: "The Ocean Biology Distributed Active Archive Center (OB.DAAC) is part of the Global Change Data Center at NASA Goddard Space Flight Center in Greenbelt, MD. OB.DAAC serves as the DAAC for satellite ocean biology data produced or collected under EOSDIS including those from historical missions and partner space organizations. Ocean color data are important in studying the biology and hydrology of coastal zones, changes in the diversity and geographical distribution of coastal marine habitats, biogeochemical fluxes and their influence in Earth's oceans and climate over time, and finally the impact of climate and environmental variability and change on ocean ecosystems and the biodiversity they support.",
+  definition: |||-
+    The Ocean Biology Distributed Active Archive Center (OB.DAAC) is part of the Global Change Data
+    Center at NASA Goddard Space Flight Center in Greenbelt, MD. OB.DAAC serves as the DAAC for
+    satellite ocean biology data produced or collected under EOSDIS including those from historical
+    missions and partner space organizations. Ocean color data are important in studying the biology
+    and hydrology of coastal zones, changes in the diversity and geographical distribution of
+    coastal marine habitats, biogeochemical fluxes and their influence in Earth's oceans and climate
+    over time, and finally the impact of climate and environmental variability and change on ocean
+    ecosystems and the biodiversity they support.
+  |||,
   broader: ["4fd0aa9d-1a80-4dde-8452-c69b5c4d08cc"],
   alt_labels: [
     {

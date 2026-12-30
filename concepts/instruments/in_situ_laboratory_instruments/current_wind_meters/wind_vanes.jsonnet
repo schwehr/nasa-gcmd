@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "WIND VANES",
   modified: "2021-08-05 18:04:22.0",
-  definition: "WIND VANES are instruments used to indicate or measure winddirection; consists of an asymmetrical, elongated object mountedat its center of gravity about a vertical axis; wind directionis determined by visual reference to an attached orientedcompass rose.",
+  definition: |||-
+    WIND VANES are instruments used to indicate or measure winddirection; consists of an
+    asymmetrical, elongated object mountedat its center of gravity about a vertical axis; wind
+    directionis determined by visual reference to an attached orientedcompass rose.
+  |||,
   broader: ["1b41692e-c7fe-4567-bed9-b938a7400462"],
   is_on_platform: [
     "2516981b-e560-479d-ba96-f8edfb54efe9",

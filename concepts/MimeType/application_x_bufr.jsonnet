@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2017-11-09",
   modified: "2017-11-15 14:53:35.0",
   reference: "https://en.wikipedia.org/wiki/BUFR",
-  definition: "MIME Type for BUFR files.The Binary Universal Form for the Representation of meteorological data (BUFR) is a binary data format maintained by the World Meteorological Organization (WMO). The latest version is BUFR Edition 4. BUFR Edition 3 is also considered current for operational use.",
+  definition: |||-
+    MIME Type for BUFR files.The Binary Universal Form for the Representation of meteorological data
+    (BUFR) is a binary data format maintained by the World Meteorological Organization (WMO). The
+    latest version is BUFR Edition 4. BUFR Edition 3 is also considered current for operational use.
+  |||,
   broader: ["ec1a1350-be24-42e6-a5cc-ccb806793def"],
 })

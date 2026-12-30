@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2013-03-29 10:09:48.0",
   reference: "PhysicalGeography.net",
-  definition: "Shaped mounds are generally wider than they are long. The slipfaces are on the concave sides of the dunes. These dunes form under winds that blow consistently from one direction, and they also are known as barchans, or transverse dunes.",
+  definition: |||-
+    Shaped mounds are generally wider than they are long. The slipfaces are on the concave sides of
+    the dunes. These dunes form under winds that blow consistently from one direction, and they also
+    are known as barchans, or transverse dunes.
+  |||,
   broader: ["0c279e58-9ad3-4748-816a-de8cabeaf0c4"],
 })

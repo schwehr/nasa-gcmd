@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "FORMAT CONVERSION SERVICES",
   reference: "Open Geospatial Consortium (OGC)",
-  definition: "Service that converts data from one format to another, including data compression and decompression.",
+  definition: |||-
+    Service that converts data from one format to another, including data compression and
+    decompression.
+  |||,
   broader: ["431eca76-9d34-4f86-b1d3-a0b40221e905"],
 })

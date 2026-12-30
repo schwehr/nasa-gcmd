@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2013-03-11 14:27:31.0",
   reference: "Swedish Institute of Space Physics",
-  definition: "Natural variations in the geomagnetic field classified into quiet, unsettled, active, and geomagnetic storm levels.",
+  definition: |||-
+    Natural variations in the geomagnetic field classified into quiet, unsettled, active, and
+    geomagnetic storm levels.
+  |||,
   broader: ["02290e22-24ae-40f6-96f1-0c6c76a145af"],
 })

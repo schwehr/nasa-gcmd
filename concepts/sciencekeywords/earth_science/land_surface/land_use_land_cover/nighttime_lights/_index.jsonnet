@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "NIGHTTIME LIGHTS",
   modified: "2026-11-24T14:27:30.906Z",
   reference: "https://www.earthdata.nasa.gov/news/blog/announcing-viirs-nighttime-imagery-day-night-band",
-  definition: "This imagery shows the earth’s surface and atmosphere using a sensor designed to capture low-light emission sources, under varying illumination conditions.",
+  definition: |||-
+    This imagery shows the earth’s surface and atmosphere using a sensor designed to capture
+    low-light emission sources, under varying illumination conditions.
+  |||,
   broader: ["e5815f58-8232-4c7f-b50d-ea71d73891a9"],
 })

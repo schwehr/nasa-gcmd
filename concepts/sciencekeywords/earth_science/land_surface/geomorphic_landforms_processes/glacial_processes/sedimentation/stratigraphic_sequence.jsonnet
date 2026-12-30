@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2013-08-06",
   modified: "2025-01-06 09:35:57.0",
   reference: "Adapted from: Press, F. and Siever, R. 1986. Earth. W.H. Freeman and Company. Fourth Edition. p. 645.",
-  definition: "A set of deposited sedimentary beds that reflects the depositional environment of those beds and the geologic history of a region. A stratigraphic sequence is a chronologic succession of sedimentary rocks from older below to younger above without interruption.",
+  definition: |||-
+    A set of deposited sedimentary beds that reflects the depositional environment of those beds and
+    the geologic history of a region. A stratigraphic sequence is a chronologic succession of
+    sedimentary rocks from older below to younger above without interruption.
+  |||,
   broader: ["b609e525-db71-4634-b569-f8aab5ad544e"],
   related: [
     "103f1165-1008-4caa-bf77-5259ae1a7a36",

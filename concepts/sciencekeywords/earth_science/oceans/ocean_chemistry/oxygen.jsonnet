@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "OXYGEN",
   reference: "Adapted from:  <ul> <li>Porteous, A. 1996. Dictionary of Environmental Science and Technology. John Wiley and Sons. p. 392.  <li>Websters College Dictionary. 1991. Random House.  </ul>",
-  definition: "A colorless, odorless, gaseous element, constituting 21 percent of thevolume of the atmsophere, and essential for aerobic forms of life. Gaseousoxygen has a chemical forumla of O2. Dissolved oxygen is included as adetailed variable under Oxygen.",
+  definition: |||-
+    A colorless, odorless, gaseous element, constituting 21 percent of thevolume of the atmsophere,
+    and essential for aerobic forms of life. Gaseousoxygen has a chemical forumla of O2. Dissolved
+    oxygen is included as adetailed variable under Oxygen.
+  |||,
   broader: ["6eb3919b-85ce-4988-8b78-9d0018fd8089"],
 })

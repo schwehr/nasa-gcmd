@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "EUPHAUSIIDS (KRILL)",
   modified: "2017-03-13 14:06:57.0",
   reference: "marinebio.org",
-  definition: "Order Euphasiacea, commonly referred to as Krill, are small shrimp like crustaceans with a hard exoskeleton divided into cephalon, thorax and abdomen with biramous appendages and a flattened tail fin called a telson",
+  definition: |||-
+    Order Euphasiacea, commonly referred to as Krill, are small shrimp like crustaceans with a hard
+    exoskeleton divided into cephalon, thorax and abdomen with biramous appendages and a flattened
+    tail fin called a telson
+  |||,
   broader: ["f2044dcf-40da-4fcc-97ab-914343d885a5"],
 })

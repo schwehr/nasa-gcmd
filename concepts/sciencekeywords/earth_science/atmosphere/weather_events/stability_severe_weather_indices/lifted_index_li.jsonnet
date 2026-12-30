@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "LIFTED INDEX (LI)",
   created: "2017-07-14",
   reference: "NOAA NCEI",
-  definition: "Lifted Index = in units of degrees Celsius (°C) provides estimationsof the atmospheric stability in cloud-free areas.",
+  definition: |||-
+    Lifted Index = in units of degrees Celsius (°C) provides estimationsof the atmospheric stability
+    in cloud-free areas.
+  |||,
   broader: ["7844ae66-f542-442f-8359-05014bc19831"],
 })

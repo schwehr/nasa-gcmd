@@ -8,7 +8,14 @@ gcmd.concept({
   created: "2021-05-11",
   modified: "2021-05-11 07:57:45.0",
   reference: "https://www.thermofisher.com/order/catalog/product/42ITL#/42ITL",
-  definition: "Measure the amount of nitrogen oxides in the air from sub-ppb levels up to 1000 ppb using chemiluminescence with the Thermo Scientific™ Model 42i-TL TRACE Level NOx Analyzer. The Model 42i-TL is a single chamber, single photomultiplier tube design that cycles between the NO, NOx, and Zero modes. The addition of the Zero mode provides for excellent long term stability and extremely low minimum detectable limits. The 42i-TL has independent outputs for NO, NO2, and NOx and each can be calibrated independently.",
+  definition: |||-
+    Measure the amount of nitrogen oxides in the air from sub-ppb levels up to 1000 ppb using
+    chemiluminescence with the Thermo Scientific™ Model 42i-TL TRACE Level NOx Analyzer. The Model
+    42i-TL is a single chamber, single photomultiplier tube design that cycles between the NO, NOx,
+    and Zero modes. The addition of the Zero mode provides for excellent long term stability and
+    extremely low minimum detectable limits. The 42i-TL has independent outputs for NO, NO2, and NOx
+    and each can be calibrated independently.
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   alt_labels: [
     {

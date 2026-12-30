@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2022-07-25",
   modified: "2022-07-27 08:32:38.0",
   reference: "Encyclopedia of Machine Learning and Data Science: https://doi.org/10.1007/978-1-4899-7502-7",
-  definition: "Labels are target variables in a machine learning workflow and part of the training dataset.",
+  definition: |||-
+    Labels are target variables in a machine learning workflow and part of the training dataset.
+  |||,
   broader: ["676bb4aa-1452-4527-aa05-83233ad5d01d"],
 })

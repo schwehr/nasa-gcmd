@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "AVALANCHE",
   modified: "2024-10-01 15:57:17.0",
-  definition: "Pertaining to the measuerment of a large mass of snow, ice, soil, rock,falling rapidly from heights far above a lowland area.",
+  definition: |||-
+    Pertaining to the measuerment of a large mass of snow, ice, soil, rock,falling rapidly from
+    heights far above a lowland area.
+  |||,
   broader: ["aa35a52f-e3d9-41bd-abd2-ec7e1a8101d1"],
   related: ["2565d1be-7468-4969-9367-e21719c006a1"],
 })

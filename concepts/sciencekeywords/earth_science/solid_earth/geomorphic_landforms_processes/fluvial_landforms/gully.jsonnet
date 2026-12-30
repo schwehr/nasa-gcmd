@@ -8,7 +8,9 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2024-10-30 09:51:46.0",
   reference: "PhysicalGeography.net",
-  definition: "A landform created by running water eroding sharply into soil, typically on a hillside.",
+  definition: |||-
+    A landform created by running water eroding sharply into soil, typically on a hillside.
+  |||,
   broader: ["cb5193ab-2d7a-4b35-b7ec-f16ce78ae270"],
   related: ["b9b85df8-3b95-4baf-bd32-8bacd35dc9b5"],
 })

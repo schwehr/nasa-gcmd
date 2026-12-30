@@ -7,7 +7,12 @@ gcmd.concept({
   pref_label: "DMI/COI",
   created: "2013-06-10",
   modified: "2013-06-10 11:21:42.0",
-  definition: "DMI is an institution under the Ministry of Climate and EnergyThe Centre for Ocean and Ice is DMI's department for marine information and  consultancy. Our main activities are storm surge warning, ice charting, waves, ocean currents, ocean monitoring by satellite, the climate of the ocean and marine data.",
+  definition: |||-
+    DMI is an institution under the Ministry of Climate and EnergyThe Centre for Ocean and Ice is
+    DMI's department for marine information and  consultancy. Our main activities are storm surge
+    warning, ice charting, waves, ocean currents, ocean monitoring by satellite, the climate of the
+    ocean and marine data.
+  |||,
   broader: ["75225b4b-26dd-4165-8e7d-f8ae69f36544"],
   alt_labels: [
     {

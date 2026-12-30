@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "NOAA CLASS",
   modified: "2018-03-12 11:00:56.0",
   reference: "https://www.class.ngdc.noaa.gov/saa/products/welcome",
-  definition: "The URL for accessing data sets via the NOAA Comprehensive Large Array-data Stewardship System (CLASS).",
+  definition: |||-
+    The URL for accessing data sets via the NOAA Comprehensive Large Array-data Stewardship System
+    (CLASS).
+  |||,
   broader: ["750f6c61-0f15-4185-94d8-c029dec04bc5"],
 })

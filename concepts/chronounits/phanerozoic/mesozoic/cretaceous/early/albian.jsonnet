@@ -8,6 +8,11 @@ gcmd.concept({
   created: "2019-10-09",
   modified: "2019-10-09 10:06:13.0",
   reference: "International Commission on Stratigraphy (http://www.stratigraphy.org/)",
-  definition: "The Albian is both an age of the geologic timescale and a stage in the stratigraphic column. It is the youngest or uppermost subdivision of the Early/Lower Cretaceous epoch/series. Its approximate time range is 113.0 ± 1.0 Ma to 100.5 ± 0.9 Ma (million years ago). The Albian is preceded by the Aptian and followed by the Cenomanian.",
+  definition: |||-
+    The Albian is both an age of the geologic timescale and a stage in the stratigraphic column. It
+    is the youngest or uppermost subdivision of the Early/Lower Cretaceous epoch/series. Its
+    approximate time range is 113.0 ± 1.0 Ma to 100.5 ± 0.9 Ma (million years ago). The Albian is
+    preceded by the Aptian and followed by the Cenomanian.
+  |||,
   broader: ["db06b2a9-4ed5-4222-8533-fbf3ed3bdc23"],
 })

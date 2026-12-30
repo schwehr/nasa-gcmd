@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2019-10-09",
   modified: "2019-10-09 10:40:19.0",
   reference: "https://airbornescience.nasa.gov/instrument/CFSTGC",
-  definition: "Developed by Droplet Measurement Technologies, the CFSTGC is based on a concept by Roberts and Nenes [2005]. The instrument counts the fraction of aerosol particles that become droplets when exposed to a given water vapor supersaturation (RH > 100%).Additional Information: https://airbornescience.nasa.gov/instrument/CFSTGC",
+  definition: |||-
+    Developed by Droplet Measurement Technologies, the CFSTGC is based on a concept by Roberts and
+    Nenes [2005]. The instrument counts the fraction of aerosol particles that become droplets when
+    exposed to a given water vapor supersaturation (RH > 100%).Additional Information:
+    https://airbornescience.nasa.gov/instrument/CFSTGC
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   alt_labels: [
     {

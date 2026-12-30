@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "CROP TYPE",
   modified: "2025-08-14T12:34:07.002Z",
   reference: "https://education.nationalgeographic.org/resource/crop/",
-  definition: "A plant or plant product grown and harvested, often falling into one or more categories including food crops, feed crops, fiber crops, oil crops, ornamental crops, and industrial crops. ",
+  definition: |||-
+    A plant or plant product grown and harvested, often falling into one or more categories
+    including food crops, feed crops, fiber crops, oil crops, ornamental crops, and industrial
+    crops. 
+  |||,
   broader: ["25be3b9a-9d4c-4b5b-8d24-b1f519913d90"],
 })

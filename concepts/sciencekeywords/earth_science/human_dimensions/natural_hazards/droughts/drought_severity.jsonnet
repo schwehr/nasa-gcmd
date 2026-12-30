@@ -8,7 +8,15 @@ gcmd.concept({
   created: "2019-09-17",
   modified: "2024-10-23 09:33:27.0",
   reference: "Adapted from the National Drought Mitigation Center and the United States Drought Monitor",
-  definition: "Drought severity is a relative term that broadly refers to how intense a drought is considered to be. Drought severity can be measured through any number of physical indicators, such as rainfall or streamflow, but it can also be assessed through impacts to other interdependent systems given that drought affects water supply,agriculture, wildfire, and more. Drought frequency, duration, and severity are often used together as a means to describe and evaluate drought conditions in a given area (i.e., how often an area is affected bydrought, how long is it affected, and how severely it is affected).",
+  definition: |||-
+    Drought severity is a relative term that broadly refers to how intense a drought is considered
+    to be. Drought severity can be measured through any number of physical indicators, such as
+    rainfall or streamflow, but it can also be assessed through impacts to other interdependent
+    systems given that drought affects water supply,agriculture, wildfire, and more. Drought
+    frequency, duration, and severity are often used together as a means to describe and evaluate
+    drought conditions in a given area (i.e., how often an area is affected bydrought, how long is
+    it affected, and how severely it is affected).
+  |||,
   broader: ["115d340f-cb5e-4436-bfa4-04a740988bf7"],
   related: [
     "1a6b76b0-6c03-4021-92fb-66552edcf845",

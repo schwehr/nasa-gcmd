@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "GEOGRAPHIC DATA MANAGEMENT SERVICES",
   reference: "Open Geospatial Consortium (OGC)",
-  definition: "Services that allow a user to manage geospatial data input and retirement,interacting with Information Management Services.",
+  definition: |||-
+    Services that allow a user to manage geospatial data input and retirement,interacting with
+    Information Management Services.
+  |||,
   broader: ["12a00b9e-52b3-44d0-bbfc-d8bb74173323"],
 })

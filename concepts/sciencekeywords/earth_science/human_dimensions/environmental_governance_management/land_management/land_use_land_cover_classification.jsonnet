@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "LAND USE/LAND COVER CLASSIFICATION",
   modified: "2012-07-19 10:26:30.0",
   reference: "European Environmental Agency Glossery",
-  definition: "Corresponds to the description of areas and the Earth's surface as it relates to areas used for residential, industrial or commercial purposes, for farming or forestry, for recreational or conservation purposes, etc.",
+  definition: |||-
+    Corresponds to the description of areas and the Earth's surface as it relates to areas used for
+    residential, industrial or commercial purposes, for farming or forestry, for recreational or
+    conservation purposes, etc.
+  |||,
   broader: ["2be0af28-a6b8-4fce-82e4-1ad86788a4d5"],
 })

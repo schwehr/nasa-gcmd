@@ -8,6 +8,11 @@ gcmd.concept({
   created: "2012-06-25",
   modified: "2024-09-23 11:10:46.0",
   reference: "https://www.ncei.noaa.gov/access/monitoring/global-temperature-anomalies",
-  definition: "Refers to temperature anomalies in the stratosphere. A temperature anomaly means a departure from a reference value or long-term average. A positive anomaly indicates that the observed temperature was warmer than the reference value, while a negative anomaly indicates that the observed temperature was cooler than the reference value.",
+  definition: |||-
+    Refers to temperature anomalies in the stratosphere. A temperature anomaly means a departure
+    from a reference value or long-term average. A positive anomaly indicates that the observed
+    temperature was warmer than the reference value, while a negative anomaly indicates that the
+    observed temperature was cooler than the reference value.
+  |||,
   broader: ["2dcffd8f-2b01-4c68-a4f2-c4940d2709a3"],
 })

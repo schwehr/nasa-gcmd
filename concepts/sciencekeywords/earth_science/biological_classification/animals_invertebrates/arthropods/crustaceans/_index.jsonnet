@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "CRUSTACEANS",
   reference: "A Dictionary of Biology, 1996. Oxford University Press.",
-  definition: "A subphylum or superclass of arthropods containing over 35,000 speciesdistributed  worldwide, mainly in freshwater and marine habitats, where theyconstitute a major component of plankton.",
+  definition: |||-
+    A subphylum or superclass of arthropods containing over 35,000 speciesdistributed  worldwide,
+    mainly in freshwater and marine habitats, where theyconstitute a major component of plankton.
+  |||,
   broader: ["bb87baf5-3844-4a56-865f-ea5ed420db06"],
 })

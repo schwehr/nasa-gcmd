@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2013-08-06",
   modified: "2024-10-31 11:28:08.0",
   reference: "PhysicalGeography.net",
-  definition: "The narrow flat area often found at the base of a sea cliff or along the shoreline of a lake, bay, or sea that was created by the action of waves. Wave-cut platforms are often most obvious at low tide when they become visible as huge areas of flat rock.",
+  definition: |||-
+    The narrow flat area often found at the base of a sea cliff or along the shoreline of a lake,
+    bay, or sea that was created by the action of waves. Wave-cut platforms are often most obvious
+    at low tide when they become visible as huge areas of flat rock.
+  |||,
   broader: ["0cff6e4b-e42a-4565-89ff-350adf41ed69"],
   related: ["ee1d9786-33e9-46dc-b859-25d18e9c8a88"],
 })

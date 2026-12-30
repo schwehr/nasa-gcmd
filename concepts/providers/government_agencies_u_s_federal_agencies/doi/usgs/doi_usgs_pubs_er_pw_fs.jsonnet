@@ -5,7 +5,15 @@ gcmd.concept({
   uuid: "8e2abc52-9e9a-4580-9b93-8298279ee63a",
   scheme: "providers",
   pref_label: "DOI/USGS/PUBS/ER/PW/FS",
-  definition: "U.S. Geological Survey fact sheets present a wide variety of topics, with afocus on USGS science, programs, projects, and data and how they address issuesof public interest. They sometimes may summarize results of previous publishedstudies and their implications or release new information about USGS programsand products. Fact Sheet topics may include progress reports of mission programs, preliminaryreports on topical investigations or catastrophic events, hazard and resourceassessments, and classification procedures.Website: http://pubs.usgs.gov/products/books/factsheet/[Summary provided by the USGS.]",
+  definition: |||-
+    U.S. Geological Survey fact sheets present a wide variety of topics, with afocus on USGS
+    science, programs, projects, and data and how they address issuesof public interest. They
+    sometimes may summarize results of previous publishedstudies and their implications or release
+    new information about USGS programsand products. Fact Sheet topics may include progress reports
+    of mission programs, preliminaryreports on topical investigations or catastrophic events, hazard
+    and resourceassessments, and classification procedures.Website:
+    http://pubs.usgs.gov/products/books/factsheet/[Summary provided by the USGS.]
+  |||,
   broader: ["5fea4160-25a7-44b5-bfba-ef140fdffaf4"],
   alt_labels: [
     {

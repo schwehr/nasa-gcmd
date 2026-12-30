@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "Dark Target Aerosol",
   modified: "2026-11-23T19:28:46.389Z",
   reference: "https://ladsweb.modaps.eosdis.nasa.gov/missions-and-measurements/science-domain/aerosol/",
-  definition: "The Dark Target Aerosol product provides satellite-derived measurements of AOD and their properties over land and ocean, and spectral AOD and their size parameters over oceans, globally.",
+  definition: |||-
+    The Dark Target Aerosol product provides satellite-derived measurements of AOD and their
+    properties over land and ocean, and spectral AOD and their size parameters over oceans,
+    globally.
+  |||,
   broader: ["24cf4b0e-4464-4edb-8f0c-415e851a6d79"],
 })

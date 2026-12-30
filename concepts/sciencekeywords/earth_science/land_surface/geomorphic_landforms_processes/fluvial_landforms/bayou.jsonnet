@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2013-08-05",
   modified: "2024-10-29 08:19:45.0",
   reference: "PhysicalGeography.net",
-  definition: "A body of water typically found in flat, low-lying areas, and can refer either to an extremely slow-moving stream or river (often with a poorly defined shoreline), or to a marshy lake or wetland.",
+  definition: |||-
+    A body of water typically found in flat, low-lying areas, and can refer either to an extremely
+    slow-moving stream or river (often with a poorly defined shoreline), or to a marshy lake or
+    wetland.
+  |||,
   broader: ["bdc0bd86-a3a3-48fa-b1fb-4ca5d13d4dde"],
   related: ["244bd4be-a3d2-4c02-b576-ae9f2f9e544f"],
 })

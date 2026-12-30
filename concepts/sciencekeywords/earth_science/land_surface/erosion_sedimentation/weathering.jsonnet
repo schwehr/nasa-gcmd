@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "WEATHERING",
   modified: "2017-03-10 08:54:04.0",
   reference: "Dictionary of Geological Terms, American Geological Institute, 1984.",
-  definition: "The destructive processes by which rocks are changed on exposure to atmospheric agents at or near the earth's surface, with little or no transport of the loosened or altered material.",
+  definition: |||-
+    The destructive processes by which rocks are changed on exposure to atmospheric agents at or
+    near the earth's surface, with little or no transport of the loosened or altered material.
+  |||,
   broader: ["a246a8cf-e3f9-4045-af9f-dc97f6fe019a"],
 })

@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2023-04-13",
   modified: "2023-04-13 15:33:23.0",
   reference: "https://espoarchive.nasa.gov/instrument/Soluble_Acidic_Gases_and_Aerosols",
-  definition: "As part of the measurement team on the NASA DC-8 we operate two related installations: a mist chamber/ion chromatograph (MC/IC) sampling/analysis system providing near real time results for selected species, and a bulk aerosol system that collects particulates onto filters for subsequent analysis.",
+  definition: |||-
+    As part of the measurement team on the NASA DC-8 we operate two related installations: a mist
+    chamber/ion chromatograph (MC/IC) sampling/analysis system providing near real time results for
+    selected species, and a bulk aerosol system that collects particulates onto filters for
+    subsequent analysis.
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   alt_labels: [
     {

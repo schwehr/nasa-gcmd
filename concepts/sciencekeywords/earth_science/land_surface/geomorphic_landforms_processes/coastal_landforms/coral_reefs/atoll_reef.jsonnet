@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2013-08-06",
   modified: "2024-11-06 09:10:46.0",
   reference: "PhysicalGeography.net",
-  definition: "A ring-shaped coral reef including a coral rim that encircles a lagoon partially or completely. There may be coral islands/cays on the coral rim.",
+  definition: |||-
+    A ring-shaped coral reef including a coral rim that encircles a lagoon partially or completely.
+    There may be coral islands/cays on the coral rim.
+  |||,
   broader: ["c6244bfb-300f-4818-bf45-cf1a15e7e073"],
   related: ["8c89ede4-94d8-4fd4-a3df-f9d42e9835eb"],
 })

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2012-06-29 13:50:28.0",
   reference: "U.S. Department of Energy",
-  definition: "Refers to the production and use of nuclear power for human consumption. Nuclear energy is the energy released by a nuclear reaction.",
+  definition: |||-
+    Refers to the production and use of nuclear power for human consumption. Nuclear energy is the
+    energy released by a nuclear reaction.
+  |||,
   broader: ["b73cee46-8e2c-4df9-b1ed-7f0aa98a04ac"],
 })

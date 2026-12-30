@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2016-06-13",
   modified: "2016-06-13 12:50:13.0",
   reference: "Encyclopedia Britannica",
-  definition: "Pertaining to a low-lying plain that is composed of stream-borne sediments deposited by a river at its mouth.",
+  definition: |||-
+    Pertaining to a low-lying plain that is composed of stream-borne sediments deposited by a river
+    at its mouth.
+  |||,
   broader: ["43d51c24-0523-4b65-919f-17618c7d72b4"],
 })

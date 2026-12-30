@@ -5,7 +5,10 @@ gcmd.concept({
   uuid: "063a8782-b46c-4893-9b90-799b774f070c",
   scheme: "providers",
   pref_label: "CA/NFLD/MTPEARL",
-  definition: "The website on the city of Mount Pearl, Newfoundland Canada providesusers a way to learn more about the growing city.Website: 'http://www.mtpearl.nf.ca/'",
+  definition: |||-
+    The website on the city of Mount Pearl, Newfoundland Canada providesusers a way to learn more
+    about the growing city.Website: 'http://www.mtpearl.nf.ca/'
+  |||,
   broader: ["b301e170-c91e-4275-9858-d7720fb93416"],
   alt_labels: [
     {

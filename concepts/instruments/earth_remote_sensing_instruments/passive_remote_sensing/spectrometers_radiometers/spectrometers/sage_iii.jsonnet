@@ -6,7 +6,19 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "SAGE III",
   modified: "2019-05-31 13:07:40.0",
-  definition: "SAGE III is a fourth generation, satellite-borne instrument and a crucial element in NASA's Earth Observing System (EOS). Its mission is to enhance our understanding of natural and human-derived atmospheric processes by providing accurate long-term measurements of the vertical structure of aerosols, ozone, water vapor, and other important trace gases in the upper troposphere and stratosphere.Group: Instrument_Details   Entry_ID: SAGE III   Group: Instrument_Identification      Instrument_Category: Earth Remote Sensing Instruments      Instrument_Class: Passive Remote Sensing      Instrument_Type: Spectrometers/Radiometers      Instrument_Subtype: Spectrometers      Short_Name: SAGE III      Long_Name: Stratospheric Aerosol and Gas Experiment III   End_Group   Group: Associated_Platforms      Short_Name: METEOR-3M   End_Group   Online_Resource: https://sage.larc.nasa.gov/   Creation_Date: 2009-02-27   Group: Instrument_Logistics      Instrument_Owner: USA/NASA   End_GroupEnd_Group",
+  definition: |||-
+    SAGE III is a fourth generation, satellite-borne instrument and a crucial element in NASA's
+    Earth Observing System (EOS). Its mission is to enhance our understanding of natural and
+    human-derived atmospheric processes by providing accurate long-term measurements of the vertical
+    structure of aerosols, ozone, water vapor, and other important trace gases in the upper
+    troposphere and stratosphere.Group: Instrument_Details   Entry_ID: SAGE III   Group:
+    Instrument_Identification      Instrument_Category: Earth Remote Sensing Instruments
+    Instrument_Class: Passive Remote Sensing      Instrument_Type: Spectrometers/Radiometers
+    Instrument_Subtype: Spectrometers      Short_Name: SAGE III      Long_Name: Stratospheric
+    Aerosol and Gas Experiment III   End_Group   Group: Associated_Platforms      Short_Name:
+    METEOR-3M   End_Group   Online_Resource: https://sage.larc.nasa.gov/   Creation_Date: 2009-02-27
+    Group: Instrument_Logistics      Instrument_Owner: USA/NASA   End_GroupEnd_Group
+  |||,
   broader: ["055a79c7-61db-4250-abad-f1e09909f14c"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

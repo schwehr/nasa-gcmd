@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2019-07-15 08:01:47.0",
   reference: "Princeton University 'About WordNet.' WordNet. Princeton University. 2010. <http://wordnet.princeton.edu>",
-  definition: "biosphere (the regions of the surface and atmosphere of the Earth (or other planet) where living organisms exist)",
+  definition: |||-
+    biosphere (the regions of the surface and atmosphere of the Earth (or other planet) where living
+    organisms exist)
+  |||,
   broader: ["23703b6b-ee15-4512-b5b2-f441547e2edf"],
 })

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2021-11-02",
   modified: "2021-11-02 13:16:54.0",
   reference: "https://journals.ametsoc.org/view/journals/hydr/aop/JHM-D-21-0070.1/JHM-D-21-0070.1.xml",
-  definition: "Describes local to global seasonal snow type for non-ice-covered terrestrial regions of Earth where snow falls.",
+  definition: |||-
+    Describes local to global seasonal snow type for non-ice-covered terrestrial regions of Earth
+    where snow falls.
+  |||,
   broader: ["aa35a52f-e3d9-41bd-abd2-ec7e1a8101d1"],
 })

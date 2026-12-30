@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "PYRHELIOMETERS",
   modified: "2021-08-05 16:54:17.0",
-  definition: "PYRHELIOMETERS are the class of actinometers that measure theintensity of direct solar radiation; consists of a radiationsensing element which is enclosed except for a small section inwhich direct solar rays can enter.",
+  definition: |||-
+    PYRHELIOMETERS are the class of actinometers that measure theintensity of direct solar
+    radiation; consists of a radiationsensing element which is enclosed except for a small section
+    inwhich direct solar rays can enter.
+  |||,
   broader: ["5440f386-8dac-4779-91a6-e610a06ab6f5"],
   is_on_platform: [
     "2516981b-e560-479d-ba96-f8edfb54efe9",

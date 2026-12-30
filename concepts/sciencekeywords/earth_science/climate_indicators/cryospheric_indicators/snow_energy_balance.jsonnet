@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2012-07-10 15:55:30.0",
   reference: "Goudie, Andrew. 1997. The Encyclopedic Dictionary of Physical Geography. Blackwell Publishing, Malden, Massachusetts.",
-  definition: "Pertaining to the net increase, or decrease in energy due to snow formation, melting, evaporation, etc..",
+  definition: |||-
+    Pertaining to the net increase, or decrease in energy due to snow formation, melting,
+    evaporation, etc..
+  |||,
   broader: ["76b8c21c-c221-4724-86ef-c07222cb152b"],
 })

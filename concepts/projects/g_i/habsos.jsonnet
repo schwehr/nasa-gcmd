@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2019-08-14",
   modified: "2019-08-14 07:39:22.0",
   reference: "https://habsos.noaa.gov/",
-  definition: "HABSOS is a data collection and distribution system for harmful algal bloom (HAB) information in the Gulf of Mexico.",
+  definition: |||-
+    HABSOS is a data collection and distribution system for harmful algal bloom (HAB) information in
+    the Gulf of Mexico.
+  |||,
   broader: ["af0968ce-ffe3-44a0-86de-2ec9b9a8fa5d"],
   alt_labels: [
     {

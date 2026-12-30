@@ -7,7 +7,13 @@ gcmd.concept({
   pref_label: "ASOS",
   modified: "2022-02-08 09:30:51.0",
   reference: "NOAA",
-  definition: "The Automated Surface Observing Systems (ASOS) program is a joint effort of the National Weather Service (NWS), the Federal Aviation Administration (FAA), and the Department of Defense (DOD). The ASOS systems serves as the nation's primary surface weather observing network. ASOS is designed to support weather forecast activities and aviation operations and, at the same time, support the needs of the meteorological, hydrological, and climatological research communities.",
+  definition: |||-
+    The Automated Surface Observing Systems (ASOS) program is a joint effort of the National Weather
+    Service (NWS), the Federal Aviation Administration (FAA), and the Department of Defense (DOD).
+    The ASOS systems serves as the nation's primary surface weather observing network. ASOS is
+    designed to support weather forecast activities and aviation operations and, at the same time,
+    support the needs of the meteorological, hydrological, and climatological research communities.
+  |||,
   broader: ["0ec10fd9-492c-498a-b6d8-e2840cc3643b"],
   alt_labels: [
     {

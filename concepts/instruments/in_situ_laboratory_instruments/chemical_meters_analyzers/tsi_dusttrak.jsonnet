@@ -8,7 +8,9 @@ gcmd.concept({
   created: "2021-08-09",
   modified: "2021-08-09 08:52:50.0",
   reference: "https://tsi.com/getmedia/3bfedb88-9b99-47d1-a373-92ce3172e9c9/1980198S-",
-  definition: "The DustTrak Aerosol Monitor measures aerosol contaminants such as dust, smoke, fumes and mists.",
+  definition: |||-
+    The DustTrak Aerosol Monitor measures aerosol contaminants such as dust, smoke, fumes and mists.
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   alt_labels: [
     {

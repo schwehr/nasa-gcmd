@@ -5,7 +5,12 @@ gcmd.concept({
   uuid: "533459d5-e0cc-4692-a30d-517cb271f473",
   scheme: "instruments",
   pref_label: "SOLAR UV SPECTROMETERS",
-  definition: "SOLAR UV SPECTROMETERS are devices that are onboard the SolarMesosphere Explorer (SME) and measure ultraviolet radiation inthe spectral range of 115.5 to 302.5 nm.  Daily averages ofsolar irradiance, adjusted to a solar distance of 1 AU, with aspectral resolution of 1 nm is recorded on tape.",
+  definition: |||-
+    SOLAR UV SPECTROMETERS are devices that are onboard the SolarMesosphere Explorer (SME) and
+    measure ultraviolet radiation inthe spectral range of 115.5 to 302.5 nm.  Daily averages ofsolar
+    irradiance, adjusted to a solar distance of 1 AU, with aspectral resolution of 1 nm is recorded
+    on tape.
+  |||,
   broader: ["b5e4912d-3224-4d7b-924c-a697677775c6"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2013-09-04",
   modified: "2014-04-14 15:24:07.0",
   reference: "National Weather Service Glossary, NOAA, 2009",
-  definition: "The rate of decrease of air temperature with height, usually measured with a radiosonde.",
+  definition: |||-
+    The rate of decrease of air temperature with height, usually measured with a radiosonde.
+  |||,
   broader: ["72304037-ce59-451a-beeb-4258f3db296a"],
 })

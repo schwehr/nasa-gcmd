@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2019-10-30",
   modified: "2020-12-21 12:42:19.0",
   reference: "http://purl.obolibrary.org/obo/ENVO_01001533",
-  definition: "An advective transport process during which a mass of ice is transported from one location to another.",
+  definition: |||-
+    An advective transport process during which a mass of ice is transported from one location to
+    another.
+  |||,
   broader: ["e5fe7cb7-1426-4768-9e91-48c17e532d3a"],
 })

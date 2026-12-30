@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "DIFFERENTIAL PRESSURE",
   reference: "NASA EOSDIS Version 0 Parameter Keyword Definitions",
-  definition: "The difference between static air pressure and the total air pressureproduced by forward motion of an aircraft.",
+  definition: |||-
+    The difference between static air pressure and the total air pressureproduced by forward motion
+    of an aircraft.
+  |||,
   broader: ["08fd82a1-4370-46a2-82ea-94c0f91498a7"],
 })

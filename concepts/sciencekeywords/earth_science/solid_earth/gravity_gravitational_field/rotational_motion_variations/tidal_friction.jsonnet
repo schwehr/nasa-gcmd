@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2013-04-02 10:06:53.0",
   reference: "McGill Department of Physics",
-  definition: "A force between the oceans of Earth and the ocean floors caused by the gravitational attraction of the Moon. The Earth tries to carry the ocean waters round with it, while the Moon tries to keep them heaped up under it and on the far side of the Earth.",
+  definition: |||-
+    A force between the oceans of Earth and the ocean floors caused by the gravitational attraction
+    of the Moon. The Earth tries to carry the ocean waters round with it, while the Moon tries to
+    keep them heaped up under it and on the far side of the Earth.
+  |||,
   broader: ["05225982-60ab-4772-a0b7-f67c3b853ab9"],
 })

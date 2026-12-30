@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SPECIES RECRUITMENT",
   reference: "Nebel, Bernard J. and Richard T. Wright.  Environmental Science:  The Way the World Works, 6th Ed.  Prentice-Hall, Inc.:  Upper Saddle River, NJ.  1998.",
-  definition: "With reference to populations [of species], the maturation and entry ofyoung into the adult breeding population.",
+  definition: |||-
+    With reference to populations [of species], the maturation and entry ofyoung into the adult
+    breeding population.
+  |||,
   broader: ["8fb66b46-b998-4412-a541-d2acabdf484b"],
 })

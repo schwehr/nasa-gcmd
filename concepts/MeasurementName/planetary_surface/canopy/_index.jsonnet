@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2019-10-29",
   modified: "2020-12-21 13:30:58.0",
   reference: "http://purl.obolibrary.org/obo/ENVO_01001242",
-  definition: "A vegetation layer which is formed by a collection of individual plant crowns, themselves constituting part of the aboveground portion of a plant community.",
+  definition: |||-
+    A vegetation layer which is formed by a collection of individual plant crowns, themselves
+    constituting part of the aboveground portion of a plant community.
+  |||,
   broader: ["1048db97-3dae-476f-9a94-277c915213f8"],
 })

@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "GOES-9 Imager",
   created: "2019-02-01",
   modified: "2019-02-01 08:57:01.0",
-  definition: "The GOES-9 Imager is a multi-purpose imagery and wind derivation by tracking clouds and water vapor features using 5 channels covering VIS, MWIR, and TIR.",
+  definition: |||-
+    The GOES-9 Imager is a multi-purpose imagery and wind derivation by tracking clouds and water
+    vapor features using 5 channels covering VIS, MWIR, and TIR.
+  |||,
   broader: ["944b7691-af37-4fb4-9393-c114e7997829"],
   alt_labels: [
     {

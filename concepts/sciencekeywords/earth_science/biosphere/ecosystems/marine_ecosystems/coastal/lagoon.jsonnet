@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2016-06-13",
   modified: "2016-06-13 13:50:18.0",
   reference: "Encyclopedia Britannica",
-  definition: "Pertaining to shallow bodies of water partially or completely separated from the open ocean by barriers of sand or coral.",
+  definition: |||-
+    Pertaining to shallow bodies of water partially or completely separated from the open ocean by
+    barriers of sand or coral.
+  |||,
   broader: ["47be68db-d10d-43e7-b150-61cfd3f06126"],
 })

@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "CLINOMETERS",
   modified: "2021-08-04 18:02:13.0",
-  definition: "CLINOMETERS are instruments for measuring angles of inclination;used with ceiling light to measure cloud height at night.",
+  definition: |||-
+    CLINOMETERS are instruments for measuring angles of inclination;used with ceiling light to
+    measure cloud height at night.
+  |||,
   broader: ["b5f5efbe-5b2a-405d-b1ea-ab6c90028009"],
   alt_labels: [
     {

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2017-04-20",
   modified: "2017-04-21 12:33:12.0",
   reference: "Glossary of Meteorology, American Meteorological Society",
-  definition: "A warm, dry, downslope wind descending the lee side of the Alps as a result of synoptic-scale, cross-barrier flow over the mountain range.",
+  definition: |||-
+    A warm, dry, downslope wind descending the lee side of the Alps as a result of synoptic-scale,
+    cross-barrier flow over the mountain range.
+  |||,
   broader: ["a1df1d50-dd2b-4944-bda5-0cf1127e2f49"],
 })

@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "CHLOROPHYLL",
   reference: "Nebel, Bernard J.and Richard T. Wright. Environmental Science-the Way the World Works. 1998. Prentice-Hall, Inc. Upper Saddle River, New Jersey.",
-  definition: "Chlorophyll is the green pigment in plants responsible for absorbing thelight energy required for photosynthesis.",
+  definition: |||-
+    Chlorophyll is the green pigment in plants responsible for absorbing thelight energy required
+    for photosynthesis.
+  |||,
   broader: ["c7b5c02c-724d-4a19-b824-98180f3900c9"],
 })

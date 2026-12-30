@@ -7,7 +7,9 @@ gcmd.concept({
   pref_label: "GCAS",
   created: "2019-08-26",
   modified: "2019-08-26 15:09:40.0",
-  definition: "GCAS is a hyperspectral pushbroom sensor designed to measurebackscattered solar radiation.",
+  definition: |||-
+    GCAS is a hyperspectral pushbroom sensor designed to measurebackscattered solar radiation.
+  |||,
   broader: ["ecd58f82-8f96-45e1-9547-dd4a02291bd9"],
   is_on_platform: ["b16010e6-c7ea-4c98-929e-3f844ca2f2c2"],
   alt_labels: [

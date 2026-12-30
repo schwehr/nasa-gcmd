@@ -8,7 +8,8 @@ gcmd.concept({
   reference: "http://www-istp.gsfc.nasa.gov/Education/gloss.html",
   definition: |||-
     A plasma is a gas containing ions, electrons, and a magnetic field, andtherefore capable of
-    conducting electric currents. A plasma wave is a set of particles under theinfluence of electromagnetic fields, exhibiting wave-like motions withamplitude and periodicity.
+    conducting electric currents. A plasma wave is a set of particles under theinfluence of
+    electromagnetic fields, exhibiting wave-like motions withamplitude and periodicity.
   |||,
   broader: ["3a942e8a-d2f2-42bf-9e83-b7b3793b100e"],
 })

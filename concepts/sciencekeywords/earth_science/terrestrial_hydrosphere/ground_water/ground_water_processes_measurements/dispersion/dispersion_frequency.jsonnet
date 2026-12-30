@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2016-03-31",
   modified: "2016-03-31 10:05:18.0",
   reference: "http://vro.dpi.vic.gov.au/dpi/vro/vrosite.nsf/pages/soilhealth_soil_structure_dispersion",
-  definition: "The number of clay particles that separate from one other in moist oil in a single period.",
+  definition: |||-
+    The number of clay particles that separate from one other in moist oil in a single period.
+  |||,
   broader: ["d2d4ee50-99ed-4ee7-b957-22271a60c031"],
 })

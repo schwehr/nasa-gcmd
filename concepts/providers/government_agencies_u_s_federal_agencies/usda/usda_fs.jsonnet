@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "USDA/FS",
   modified: "2022-09-26 12:11:40.0",
   reference: "https://www.fs.usda.gov/",
-  definition: "The Forest Service was established in 1905 and is an agency of the U.S. Department of Agriculture. The Forest Service manages public lands in national forests and grasslands, which encompass 193 million acres.Summary provided by: https://www.fs.usda.gov/",
+  definition: |||-
+    The Forest Service was established in 1905 and is an agency of the U.S. Department of
+    Agriculture. The Forest Service manages public lands in national forests and grasslands, which
+    encompass 193 million acres.Summary provided by: https://www.fs.usda.gov/
+  |||,
   broader: ["90bb0b25-358d-4f12-afca-fc54e99379ff"],
   alt_labels: [
     {

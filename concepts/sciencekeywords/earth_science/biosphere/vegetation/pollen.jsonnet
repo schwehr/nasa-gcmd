@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "POLLEN",
   modified: "2017-03-15 11:48:47.0",
   reference: "Allaby, M. 1998. A Dictionary of Ecology. Oxford University Press.  Oxford, New York.",
-  definition: "Pollen is, collectively, the mass of microspores or pollen grains produced within the anthers of a flowering plant or the male cones of a gymnosperm.",
+  definition: |||-
+    Pollen is, collectively, the mass of microspores or pollen grains produced within the anthers of
+    a flowering plant or the male cones of a gymnosperm.
+  |||,
   broader: ["c7b5c02c-724d-4a19-b824-98180f3900c9"],
 })

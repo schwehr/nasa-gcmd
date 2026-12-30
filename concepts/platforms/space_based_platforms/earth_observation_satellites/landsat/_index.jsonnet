@@ -7,7 +7,15 @@ gcmd.concept({
   pref_label: "Landsat",
   modified: "2022-03-03 09:18:45.0",
   reference: "https://landsat.gsfc.nasa.gov/",
-  definition: "The Landsat program is the longest-running enterprise for acquisition of satellite imagery of Earth. It is a joint NASA / USGS program. On 23 July 1972, the Earth Resources Technology Satellite was launched. The instruments on the Landsat satellites have acquired millions of images. The images, archived in the United States and at Landsat receiving stations around the world, are a unique resource for global change research and applications in agriculture, cartography, geology, forestry, regional planning, surveillance and education, and can be viewed through the U.S. Geological Survey (USGS) 'EarthExplorer' website.",
+  definition: |||-
+    The Landsat program is the longest-running enterprise for acquisition of satellite imagery of
+    Earth. It is a joint NASA / USGS program. On 23 July 1972, the Earth Resources Technology
+    Satellite was launched. The instruments on the Landsat satellites have acquired millions of
+    images. The images, archived in the United States and at Landsat receiving stations around the
+    world, are a unique resource for global change research and applications in agriculture,
+    cartography, geology, forestry, regional planning, surveillance and education, and can be viewed
+    through the U.S. Geological Survey (USGS) 'EarthExplorer' website.
+  |||,
   broader: ["3466eed1-2fbb-49bf-ab0b-dc08731d502b"],
   has_instrument: [
     "0c5b0ed1-205b-497d-84b5-9ea87b5ad7b1",

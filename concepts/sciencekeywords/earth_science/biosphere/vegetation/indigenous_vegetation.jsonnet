@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "INDIGENOUS VEGETATION",
   reference: "Allaby, M. 1998. A Dictionary of Ecology. Oxford University Press.  Oxford, New York.",
-  definition: "Indigenous Vegetation or native vegetation is applied to a species thatoccurs naturally in an area, and therefore, one that has not beenintroduced by humans accidentally or intentionally.",
+  definition: |||-
+    Indigenous Vegetation or native vegetation is applied to a species thatoccurs naturally in an
+    area, and therefore, one that has not beenintroduced by humans accidentally or intentionally.
+  |||,
   broader: ["c7b5c02c-724d-4a19-b824-98180f3900c9"],
 })

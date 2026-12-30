@@ -7,6 +7,11 @@ gcmd.concept({
   pref_label: "RESAMPLING",
   created: "2020-05-21",
   reference: "Good, P.I. (2012) Practitioner's Guide to Resampling Methods.",
-  definition: "The method that consists of drawing repeated samples from the original data samples. The method of Resampling is a nonparametric method of statistical inference. In other words, the method of resampling does not involve the utilization of the generic distribution tables (for example, normal distribution tables) in order to compute approximate p probability values.",
+  definition: |||-
+    The method that consists of drawing repeated samples from the original data samples. The method
+    of Resampling is a nonparametric method of statistical inference. In other words, the method of
+    resampling does not involve the utilization of the generic distribution tables (for example,
+    normal distribution tables) in order to compute approximate p probability values.
+  |||,
   broader: ["727a79dd-bef9-40c3-bf85-e152947b8e49"],
 })

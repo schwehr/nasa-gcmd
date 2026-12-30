@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "PYCNOCLINE",
   reference: "Garrison, T. 1993. Oceanography, and Invitation to Marine Science. Wadsworth Publishing Co. p. 525.",
-  definition: "The zone of the ocean in which density increases rapidly withdepth. Temperature falls and salinity rises in this zone.",
+  definition: |||-
+    The zone of the ocean in which density increases rapidly withdepth. Temperature falls and
+    salinity rises in this zone.
+  |||,
   broader: ["a46016d7-e571-403a-ab37-7223fd74e68e"],
 })

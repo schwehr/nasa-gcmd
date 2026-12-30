@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "AMS",
   modified: "2018-02-07 15:07:41.0",
-  definition: "Aerosol Mass Spectrometer (AMS) is an instrument used for measuring aerosol composition and size.",
+  definition: |||-
+    Aerosol Mass Spectrometer (AMS) is an instrument used for measuring aerosol composition and
+    size.
+  |||,
   broader: ["ecd58f82-8f96-45e1-9547-dd4a02291bd9"],
   alt_labels: [
     {

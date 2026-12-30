@@ -8,7 +8,15 @@ gcmd.concept({
   created: "2019-04-25",
   modified: "2019-05-06 10:05:48.0",
   reference: "http://fedeo.spacebel.be/thesaurus/en/page/cassiope",
-  definition: "CASSIOPE (Cascade SmallSat and Ionospheric Polar Explorer)is a new generation of small-satellite and multifunctional platform technology demonstration program of CSA (Canadian Space Agency) with the goal to serve both, namely scientific and commercial support applications in a variety of future Canadian space missions. The science mission, called ePOP (Enhanced Polar Outflow Probe), is comprised of eight instruments. The objective is to measure the interaction of the Earth's upper atmosphere with the solar wind (space weather monitoring with greatly improved prediction capability).",
+  definition: |||-
+    CASSIOPE (Cascade SmallSat and Ionospheric Polar Explorer)is a new generation of small-satellite
+    and multifunctional platform technology demonstration program of CSA (Canadian Space Agency)
+    with the goal to serve both, namely scientific and commercial support applications in a variety
+    of future Canadian space missions. The science mission, called ePOP (Enhanced Polar Outflow
+    Probe), is comprised of eight instruments. The objective is to measure the interaction of the
+    Earth's upper atmosphere with the solar wind (space weather monitoring with greatly improved
+    prediction capability).
+  |||,
   broader: ["3466eed1-2fbb-49bf-ab0b-dc08731d502b"],
   has_instrument: [
     "02a50e11-e6ee-4b05-a157-32cf57a74adf",

@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2013-03-13 14:09:27.0",
   reference: "NASA GCMD",
-  definition: "The study and analysis of the various physical and optical properties of igneous rocks.",
+  definition: |||-
+    The study and analysis of the various physical and optical properties of igneous rocks.
+  |||,
   broader: ["e8d97ffd-2fd2-4989-88a7-9772fc9b7cd8"],
 })

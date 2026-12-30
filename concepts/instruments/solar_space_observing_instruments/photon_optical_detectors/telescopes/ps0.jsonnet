@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2021-07-08",
   modified: "2021-07-08 13:03:31.0",
   reference: "http://content.satimagingcorp.com.s3.amazonaws.com/media/pdf/Dove-PDF-Download",
-  definition: "PS0 features a 2 element Maksutov Cassegrain optical system paired with an 11MP CCD detector. Optical elements are mounted relative to the structure of the spacecraft.",
+  definition: |||-
+    PS0 features a 2 element Maksutov Cassegrain optical system paired with an 11MP CCD detector.
+    Optical elements are mounted relative to the structure of the spacecraft.
+  |||,
   broader: ["7502f18e-f489-49f5-b879-27d5407df7ec"],
   alt_labels: [
     {

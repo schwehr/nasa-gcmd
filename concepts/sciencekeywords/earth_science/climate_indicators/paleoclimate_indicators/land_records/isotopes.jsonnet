@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2024-10-23 15:17:42.0",
   reference: "Eddy, J.A. and H. Oeschger, eds. 1993. Global Changes in the Perspective of the  Past. Dahlem Workshop Reports, Environmental Sciences Research Report 12, J.  Wiley.",
-  definition: "The isotopic record found in various non-marine records reveal direct information about the past climate. d18O (delta oxygen-18), 16O and 18O are isotopes of oxygen with slight differences in atomic weight. Studies using other isotopes such as Carbon-13, Carbon-14 and Hydrogen are widely used. Isotopic analysis is especially important in dendroclimatologic and speleothem analyses.",
+  definition: |||-
+    The isotopic record found in various non-marine records reveal direct information about the past
+    climate. d18O (delta oxygen-18), 16O and 18O are isotopes of oxygen with slight differences in
+    atomic weight. Studies using other isotopes such as Carbon-13, Carbon-14 and Hydrogen are widely
+    used. Isotopic analysis is especially important in dendroclimatologic and speleothem analyses.
+  |||,
   broader: ["2bedb6b3-6e92-42e2-b382-60e2a6aab8e9"],
   related: [
     "096f466a-a86a-42ac-93f7-05a799910817",

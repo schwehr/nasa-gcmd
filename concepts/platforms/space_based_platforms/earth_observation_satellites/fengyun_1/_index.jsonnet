@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "FengYun-1",
   modified: "2024-11-19 10:33:58.0",
   reference: "https://www.eoportal.org/satellite-missions/fy-1",
-  definition: "The first generation of Chinese polar orbiting meteorological satellites, consisting of four satellites. The primary measurements supported include atmosphere, ocean, land, snow, and ice.",
+  definition: |||-
+    The first generation of Chinese polar orbiting meteorological satellites, consisting of four
+    satellites. The primary measurements supported include atmosphere, ocean, land, snow, and ice.
+  |||,
   broader: ["3466eed1-2fbb-49bf-ab0b-dc08731d502b"],
 })

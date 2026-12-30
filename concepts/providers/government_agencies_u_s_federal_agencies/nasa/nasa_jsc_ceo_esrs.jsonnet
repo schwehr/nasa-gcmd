@@ -7,7 +7,14 @@ gcmd.concept({
   pref_label: "NASA/JSC/CEO/ESRS",
   modified: "2025-03-07 17:59:19.0",
   reference: "https://eol.jsc.nasa.gov/",
-  definition: "The Earth Sciences and Image Analysis at NASA's Lyndon B. JohnsonSpace Center supports the Space Shuttle and International SpaceStation Programs by training the astronauts in Earth observationscommunicating with on-orbit astronauts about weather and other Earthprocesses during missions cataloging and archiving the photographsthat astronauts--past, present, and future--take using hand-heldcameras.Website: https://eol.jsc.nasa.gov/[Summary provided by NASA.]",
+  definition: |||-
+    The Earth Sciences and Image Analysis at NASA's Lyndon B. JohnsonSpace Center supports the Space
+    Shuttle and International SpaceStation Programs by training the astronauts in Earth
+    observationscommunicating with on-orbit astronauts about weather and other Earthprocesses during
+    missions cataloging and archiving the photographsthat astronauts--past, present, and
+    future--take using hand-heldcameras.Website: https://eol.jsc.nasa.gov/[Summary provided by
+    NASA.]
+  |||,
   broader: ["4fd0aa9d-1a80-4dde-8452-c69b5c4d08cc"],
   alt_labels: [
     {

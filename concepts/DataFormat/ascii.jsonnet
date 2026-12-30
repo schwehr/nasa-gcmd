@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2019-10-25",
   modified: "2020-06-17 12:41:14.0",
   reference: "http://www.asciitable.com/",
-  definition: "ASCII is a character encoding standard for electronic communication. ASCII codes represent text in computers, telecommunications equipment, and other devices. Most modern character-encoding schemes are based on ASCII, although they support many additional characters.",
+  definition: |||-
+    ASCII is a character encoding standard for electronic communication. ASCII codes represent text
+    in computers, telecommunications equipment, and other devices. Most modern character-encoding
+    schemes are based on ASCII, although they support many additional characters.
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
   alt_labels: [
     {

@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "THERMOHALINE CIRCULATION",
   reference: "Oceanography: Perspectives on a Fluid Earth, Steve Neshyba, John Wiley & Sons, 1987.",
-  definition: "Circulation driven by the unequal heating of earth by the sun, togetherwith surface patterns of evaporation and precipitation.",
+  definition: |||-
+    Circulation driven by the unequal heating of earth by the sun, togetherwith surface patterns of
+    evaporation and precipitation.
+  |||,
   broader: ["a031952d-9f00-4ba5-9966-5f87ab9dfdd4"],
 })

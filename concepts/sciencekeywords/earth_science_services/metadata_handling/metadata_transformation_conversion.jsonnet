@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "METADATA TRANSFORMATION/CONVERSION",
   definition: |||-
-    Metadata Transformation/Conversion services are defined as Metadata HandlingServices that, in the case of transformation, apply an adjustment function tothe original metadata that alters the absolute values of the metadata (e.g.,interpolation, standardization, anomalies). In the case of conversion, theservice is designed to apply a function to the data that transforms therelative value of the data but not the absolute. <br>
+    Metadata Transformation/Conversion services are defined as Metadata HandlingServices that, in
+    the case of transformation, apply an adjustment function tothe original metadata that alters the
+    absolute values of the metadata (e.g.,interpolation, standardization, anomalies). In the case of
+    conversion, theservice is designed to apply a function to the data that transforms therelative
+    value of the data but not the absolute. <br>
     Example: DIF to FGDC
   |||,
   broader: ["a1fedfa9-569f-4313-8ce1-db95513c5469"],

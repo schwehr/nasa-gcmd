@@ -8,6 +8,11 @@ gcmd.concept({
   created: "2016-09-22",
   modified: "2017-11-15 14:57:11.0",
   reference: "https://en.wikipedia.org/wiki/JPEG",
-  definition: "MIME Type for JPEG files.JPEG is a commonly used method of lossy compression for digital images, particularly for those images produced by digital photography. The degree of compression can be adjusted, allowing a selectable tradeoff between storage size and image quality. JPEG typically achieves 10:1 compression with little perceptible loss in image quality.",
+  definition: |||-
+    MIME Type for JPEG files.JPEG is a commonly used method of lossy compression for digital images,
+    particularly for those images produced by digital photography. The degree of compression can be
+    adjusted, allowing a selectable tradeoff between storage size and image quality. JPEG typically
+    achieves 10:1 compression with little perceptible loss in image quality.
+  |||,
   broader: ["ec1a1350-be24-42e6-a5cc-ccb806793def"],
 })

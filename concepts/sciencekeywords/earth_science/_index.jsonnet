@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "EARTH SCIENCE",
   reference: "dictionary.com",
-  definition: "any of various sciences, as geography, geology, or meteorology, that deal with the earth, its composition, or any of its changing aspects.",
+  definition: |||-
+    any of various sciences, as geography, geology, or meteorology, that deal with the earth, its
+    composition, or any of its changing aspects.
+  |||,
   broader: ["1eb0ea0a-312c-4d74-8d42-6f1ad758f999"],
 })

@@ -7,7 +7,12 @@ gcmd.concept({
   pref_label: "GONG NETWORK",
   modified: "2025-03-06 12:33:22.0",
   reference: "https://gong.nso.edu/",
-  definition: "A worldwide network of six identical telescopes, designed to have 24/7 observations of the Sun. The network serves multiple purposes, including the provision of operation data for use in space weather prediction, and the study of solar internal structure and dynamics using helioseismology.",
+  definition: |||-
+    A worldwide network of six identical telescopes, designed to have 24/7 observations of the Sun.
+    The network serves multiple purposes, including the provision of operation data for use in space
+    weather prediction, and the study of solar internal structure and dynamics using
+    helioseismology.
+  |||,
   broader: ["bb175474-5e70-47be-8e1f-8dcd7563cc5b"],
   alt_labels: [
     {

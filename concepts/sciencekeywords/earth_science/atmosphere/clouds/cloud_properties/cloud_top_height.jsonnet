@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-03-21",
   modified: "2017-03-15 17:41:04.0",
   reference: "Glossary of Meteorology, American Meteorological Society, 2017.",
-  definition: "For a given cloud or cloud layer, the highest level in the atmosphere at which the air contains a perceptible quantity of cloud particles.",
+  definition: |||-
+    For a given cloud or cloud layer, the highest level in the atmosphere at which the air contains
+    a perceptible quantity of cloud particles.
+  |||,
   broader: ["c9e429cb-eff0-4dd3-9eca-527e0081f65c"],
 })

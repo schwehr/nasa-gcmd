@@ -6,6 +6,8 @@ gcmd.concept({
   scheme: "DatasetProgress",
   pref_label: "DEPRECATED",
   modified: "2025-09-23T19:31:13.981Z",
-  definition: "Deprecated products have been retired but are still discoverable for historical purposes.",
+  definition: |||-
+    Deprecated products have been retired but are still discoverable for historical purposes.
+  |||,
   broader: ["1638caf0-d46c-4858-8916-ec14d82cb44c"],
 })

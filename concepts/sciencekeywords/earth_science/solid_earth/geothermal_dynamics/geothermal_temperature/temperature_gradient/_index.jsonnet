@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2013-03-11 15:38:05.0",
   reference: "World Meteorological Organization",
-  definition: "A physical quantity that describes in which direction and at what rate the temperature changes the most rapidly around a particular location. The temperature gradient is a dimensional quantity expressed in units of degrees (on a particular temperature scale) per unit length.",
+  definition: |||-
+    A physical quantity that describes in which direction and at what rate the temperature changes
+    the most rapidly around a particular location. The temperature gradient is a dimensional
+    quantity expressed in units of degrees (on a particular temperature scale) per unit length.
+  |||,
   broader: ["cacfd8f0-b83a-46b7-b324-52ce1b55baa9"],
 })

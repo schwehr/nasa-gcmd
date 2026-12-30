@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2024-05-14",
   modified: "2024-05-14 14:46:26.0",
   reference: "https://www.eoportal.org/satellite-missions/enmap",
-  definition: "Environmental Mapping and Analysis Program (EnMAP) is a German satellite mission, seeking to capture hyperspectral image data of the Earth’s atmosphere and surface. Launched  in April 2022, the mission is managed by the German Aerospace Centre (DLR), with the German Research Centre for Geosciences (GFZ) leading the associated scientific research.",
+  definition: |||-
+    Environmental Mapping and Analysis Program (EnMAP) is a German satellite mission, seeking to
+    capture hyperspectral image data of the Earth’s atmosphere and surface. Launched  in April 2022,
+    the mission is managed by the German Aerospace Centre (DLR), with the German Research Centre for
+    Geosciences (GFZ) leading the associated scientific research.
+  |||,
   broader: ["3466eed1-2fbb-49bf-ab0b-dc08731d502b"],
   alt_labels: [
     {

@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2013-09-04",
   modified: "2014-04-14 15:22:44.0",
   reference: "National Weather Service Glossary, NOAA, 2009",
-  definition: "The rate at which the temperature of a parcel of dry air decreases as the parcel is lifted in the atmosphere. The dry adiabatic lapse rate (abbreviated DALR) is 5.5Â°F per 1000 ft or 9.8Â°C per km.",
+  definition: |||-
+    The rate at which the temperature of a parcel of dry air decreases as the parcel is lifted in
+    the atmosphere. The dry adiabatic lapse rate (abbreviated DALR) is 5.5Â°F per 1000 ft or 9.8Â°C
+    per km.
+  |||,
   broader: ["72304037-ce59-451a-beeb-4258f3db296a"],
 })

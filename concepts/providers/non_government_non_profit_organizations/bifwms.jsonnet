@@ -5,7 +5,11 @@ gcmd.concept({
   uuid: "a7609866-fc29-453e-ba44-3c1cbe2af13d",
   scheme: "providers",
   pref_label: "BIFWMS",
-  definition: "The Society raises funds to research forestry and water issues. The Bowen Island Geolibrary CD contains a comprehensive collection of this information ($10 at the Pharmacy). Ongoing projects include mapping watrcourses, wetlands, and hiking trails.",
+  definition: |||-
+    The Society raises funds to research forestry and water issues. The Bowen Island Geolibrary CD
+    contains a comprehensive collection of this information ($10 at the Pharmacy). Ongoing projects
+    include mapping watrcourses, wetlands, and hiking trails.
+  |||,
   broader: ["f8762581-b92f-48f9-b077-964ee6b0c8ee"],
   alt_labels: [
     {

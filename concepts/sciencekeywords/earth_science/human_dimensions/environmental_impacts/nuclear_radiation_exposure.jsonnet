@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "NUCLEAR RADIATION EXPOSURE",
   modified: "2012-06-29 14:46:41.0",
   reference: "Nebel, Bernard J. and Richard T. Wright. 1998. Environmental Science: the Way the World Works.-6th ed. Prentice Hall, Inc. Upper Saddle River, New Jersey.",
-  definition: "Nuclear radiation is a result of nuclear energy, such as uranium, undergoing fission.",
+  definition: |||-
+    Nuclear radiation is a result of nuclear energy, such as uranium, undergoing fission.
+  |||,
   broader: ["3f4cfc81-7745-43d9-b313-f68cdf72359b"],
 })

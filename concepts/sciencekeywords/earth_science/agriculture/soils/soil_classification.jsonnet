@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "SOIL CLASSIFICATION",
   modified: "2024-09-30 09:13:27.0",
   reference: "The Nature and Properties of Soils, Prentice Hall, 1996. <B>",
-  definition: "The systematic arrangement of soils into groups or categories on the basisof their characteristics.",
+  definition: |||-
+    The systematic arrangement of soils into groups or categories on the basisof their
+    characteristics.
+  |||,
   broader: ["199e3af8-4cf3-48ba-8b28-b9b54756b3db"],
   related: ["14e51b6e-9d91-4af5-bb93-22842359d492"],
 })

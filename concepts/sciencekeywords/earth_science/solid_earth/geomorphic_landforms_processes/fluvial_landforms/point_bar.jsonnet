@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2013-04-01 08:54:35.0",
   reference: "PhysicalGeography.net",
-  definition: "A depositional feature of streams. Point bars are found in abundance in mature or meandering streams.",
+  definition: |||-
+    A depositional feature of streams. Point bars are found in abundance in mature or meandering
+    streams.
+  |||,
   broader: ["cb5193ab-2d7a-4b35-b7ec-f16ce78ae270"],
 })

@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "MANGROVES",
   reference: "Adapted from: Garrison, T. 1993. Oceanography, An Invitation to Marine Science. Wadsworth Publishing Co. p. 522.",
-  definition: "Pertaining to the environment of large flowering shrubs or trees growingin dense thickets or forests along muddy or silty tropical coasts.",
+  definition: |||-
+    Pertaining to the environment of large flowering shrubs or trees growingin dense thickets or
+    forests along muddy or silty tropical coasts.
+  |||,
   broader: ["b6fd22ab-dca7-4dfa-8812-913453b5695b"],
 })

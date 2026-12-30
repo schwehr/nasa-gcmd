@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "AGE DETERMINATIONS",
   modified: "2017-03-10 10:57:05.0",
   reference: "USGS",
-  definition: "Pertaining to the methods, results, and studies involved in  determining the age of rock units found in and on the Earth's crust.",
+  definition: |||-
+    Pertaining to the methods, results, and studies involved in  determining the age of rock units
+    found in and on the Earth's crust.
+  |||,
   broader: ["ba8d7f68-ad3a-4874-bc75-312b24b1b1ac"],
 })

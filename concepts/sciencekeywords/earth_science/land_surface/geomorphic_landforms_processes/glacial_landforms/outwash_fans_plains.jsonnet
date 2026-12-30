@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2013-08-06",
   modified: "2013-08-26 08:48:37.0",
   reference: "PhysicalGeography.net",
-  definition: "An outwash fan is a fan-shaped body of sediments deposited by braided streams from a melting glacier. Sediment locked within the ice of the glacier, gets transported by the streams of meltwater, and deposits on the outwash plain, at the terminus of the glacier.",
+  definition: |||-
+    An outwash fan is a fan-shaped body of sediments deposited by braided streams from a melting
+    glacier. Sediment locked within the ice of the glacier, gets transported by the streams of
+    meltwater, and deposits on the outwash plain, at the terminus of the glacier.
+  |||,
   broader: ["b895f4b5-5273-49ef-883f-b67d9f199505"],
 })

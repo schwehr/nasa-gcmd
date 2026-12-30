@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "TOXICITY LEVELS",
   reference: "Nebel, Bernard J.and Richard T. Wright. Environmental Science-the Way the World Works. 1998. Prentice-Hall, Inc. Upper Saddle River, New Jersey.",
-  definition: "A property whereby substances are injurious to health when ingested orinhaled, such as chlorine, ammonia, pesticides, and formaldehyde.",
+  definition: |||-
+    A property whereby substances are injurious to health when ingested orinhaled, such as chlorine,
+    ammonia, pesticides, and formaldehyde.
+  |||,
   broader: ["dd539b52-6de1-4b1b-a60c-fa5782f4d64b"],
 })

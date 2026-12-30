@@ -8,6 +8,11 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2013-04-01 09:46:10.0",
   reference: "PhysicalGeography.net",
-  definition: "Breaking down of Earth's rocks, soils and minerals through direct contact with the planet's atmosphere. Weathering occurs in situ, or 'with no movement', and thus should not be confused with erosion, which involves the movement of rocks and minerals by agents such as water, ice, wind, and gravity.",
+  definition: |||-
+    Breaking down of Earth's rocks, soils and minerals through direct contact with the planet's
+    atmosphere. Weathering occurs in situ, or 'with no movement', and thus should not be confused
+    with erosion, which involves the movement of rocks and minerals by agents such as water, ice,
+    wind, and gravity.
+  |||,
   broader: ["6f47ae88-f28f-43e3-be6a-34f86b15fe19"],
 })

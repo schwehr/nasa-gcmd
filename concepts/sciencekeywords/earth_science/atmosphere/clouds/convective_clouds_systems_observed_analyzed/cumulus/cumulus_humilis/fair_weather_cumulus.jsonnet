@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-02-14",
   modified: "2017-03-16 10:19:56.0",
   reference: "Glossary of Meteorology, American Meteorological Society, 2017.",
-  definition: "A species of cumulus characterized by small vertical development, uniform flat bases and a general similarity among clouds.",
+  definition: |||-
+    A species of cumulus characterized by small vertical development, uniform flat bases and a
+    general similarity among clouds.
+  |||,
   broader: ["6aa7422c-ad66-40b6-90cd-750f9158daee"],
 })

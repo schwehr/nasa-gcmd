@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "TROPOSPHERIC OZONE",
   reference: "Glossary of Meteorology, American Meteorological Society, 1998.",
-  definition: "Ozone (O3) that is measured  in the lowest 10-20 km of the Atmosphere.While the maximum concentration of ozone occurs between 20-25 km, ahigh concentration of ozone close to the Earth's surface is considered apublic health threat.",
+  definition: |||-
+    Ozone (O3) that is measured  in the lowest 10-20 km of the Atmosphere.While the maximum
+    concentration of ozone occurs between 20-25 km, ahigh concentration of ozone close to the
+    Earth's surface is considered apublic health threat.
+  |||,
   broader: ["77397026-09c9-44e0-b85f-77b2bc9b1630"],
 })

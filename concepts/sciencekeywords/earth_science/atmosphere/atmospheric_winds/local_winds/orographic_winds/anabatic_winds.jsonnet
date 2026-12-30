@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2017-04-20",
   modified: "2017-04-21 12:31:20.0",
   reference: "Glossary of Meteorology, American Meteorological Society",
-  definition: "In mountain meteorology, an upslope wind driven by heating (usually daytime insolation) at the slope surface under fair-weather conditions.",
+  definition: |||-
+    In mountain meteorology, an upslope wind driven by heating (usually daytime insolation) at the
+    slope surface under fair-weather conditions.
+  |||,
   broader: ["a1df1d50-dd2b-4944-bda5-0cf1127e2f49"],
 })

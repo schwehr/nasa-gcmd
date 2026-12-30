@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2020-06-18",
   modified: "2022-08-10 11:31:23.0",
   reference: "https://www.nco.ncep.noaa.gov/pmb/docs/grib2/grib2_doc/",
-  definition: "A concise data format commonly used in meteorology to store historical and forecast weather data.",
+  definition: |||-
+    A concise data format commonly used in meteorology to store historical and forecast weather
+    data.
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
   alt_labels: [
     {

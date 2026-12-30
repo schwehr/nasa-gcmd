@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2019-10-28",
   modified: "2022-08-10 09:43:00.0",
   reference: "https://www.microsoft.com/en-us/microsoft-365/excel",
-  definition: "Microsoft Excel is a spreadsheet developed by Microsoft for Windows, macOS, Android and iOS. It features calculation or computation capabilities, graphing tools, pivot tables, and a macro programming language called Visual Basic for Applications. Excel forms part of the Microsoft Office suite of software.",
+  definition: |||-
+    Microsoft Excel is a spreadsheet developed by Microsoft for Windows, macOS, Android and iOS. It
+    features calculation or computation capabilities, graphing tools, pivot tables, and a macro
+    programming language called Visual Basic for Applications. Excel forms part of the Microsoft
+    Office suite of software.
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
   alt_labels: [
     {

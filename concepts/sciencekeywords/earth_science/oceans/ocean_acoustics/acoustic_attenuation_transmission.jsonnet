@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "ACOUSTIC ATTENUATION/TRANSMISSION",
   reference: "Adapted from: Neshyba S. 1987. Oceanography, Perspectives on a Fluid Earth. John Wiley and Sons, Inc. p. 477.",
-  definition: "Attenuation: Diminution of the intensity of acoustical energy propagatingthrough a medium with the distance traveled, through absorption andscattering. Transmission: Propagation or the motion of waves through oralong a medium.",
+  definition: |||-
+    Attenuation: Diminution of the intensity of acoustical energy propagatingthrough a medium with
+    the distance traveled, through absorption andscattering. Transmission: Propagation or the motion
+    of waves through oralong a medium.
+  |||,
   broader: ["0517ae1f-7617-4f3b-80cb-649178032825"],
 })

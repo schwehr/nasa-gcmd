@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "FOREST PRODUCTS/COMMODITIES",
   reference: "Franzese, M.L., T.J. Thompson, and J. McNutt.  1978.  Glossary of forestry related terms.      Potlatch Corporation Internal Report.  Lewiston, ID:Potlatch Corporation.  59p.",
-  definition: "Any measure related to or about the production of lumber, compositeand reconstituted wood, pulp and paper, chemicals from trees, andother miscellaneous forest products.",
+  definition: |||-
+    Any measure related to or about the production of lumber, compositeand reconstituted wood, pulp
+    and paper, chemicals from trees, andother miscellaneous forest products.
+  |||,
   broader: ["22ec2f9b-1f1a-469b-bc09-851d58637ff4"],
 })

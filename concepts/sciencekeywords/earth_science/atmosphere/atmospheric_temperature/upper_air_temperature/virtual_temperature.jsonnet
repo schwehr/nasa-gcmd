@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-09-04",
   modified: "2014-04-14 15:36:40.0",
   reference: "National Weather Service Glossary, NOAA, 2009",
-  definition: "The virtual temperature is the temperature a parcel which contains no moisture would have to equal the density of a parcel at a specific temperature and humidity.",
+  definition: |||-
+    The virtual temperature is the temperature a parcel which contains no moisture would have to
+    equal the density of a parcel at a specific temperature and humidity.
+  |||,
   broader: ["926c1b80-6c11-40eb-ae7f-f5bcfdc43fac"],
 })

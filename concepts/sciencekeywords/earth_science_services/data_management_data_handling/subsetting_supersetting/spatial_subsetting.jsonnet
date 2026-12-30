@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "SPATIAL SUBSETTING",
   created: "2020-05-21",
   reference: "https://geocompr.robinlovelace.net/spatial-operations.html",
-  definition: "The process of selecting features of a spatial object based on whether or not they in some way relate in space to another object.",
+  definition: |||-
+    The process of selecting features of a spatial object based on whether or not they in some way
+    relate in space to another object.
+  |||,
   broader: ["cc9e67fc-eafa-43cc-879f-0cb56b25bc39"],
 })

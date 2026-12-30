@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2019-10-29",
   modified: "2020-12-21 13:57:21.0",
   reference: "http://purl.obolibrary.org/obo/ENVO_01000704",
-  definition: "Hydrological evaporation is the evaporation of water, generally as part of a planetary water cycle.",
+  definition: |||-
+    Hydrological evaporation is the evaporation of water, generally as part of a planetary water
+    cycle.
+  |||,
   broader: ["c052239f-e386-42ff-a8d3-9ca170367d5c"],
 })

@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SEA STATE",
   reference: "Adapted from: 'http://usmilitary.about.com/od/glossarytermss/g/s5566.htm'",
-  definition: "A scale that categorizes the force of progressively higher seas by wave height.This scale is mathematically co-related to the Pierson-Moskowitz scale and therelationship of wind to waves.",
+  definition: |||-
+    A scale that categorizes the force of progressively higher seas by wave height.This scale is
+    mathematically co-related to the Pierson-Moskowitz scale and therelationship of wind to waves.
+  |||,
   broader: ["39f5a91f-c5b6-4aa9-a0c6-05530306f17b"],
 })

@@ -7,7 +7,12 @@ gcmd.concept({
   pref_label: "RECLAMATION/REVEGETATION/RESTORATION",
   modified: "2024-10-03 10:41:21.0",
   reference: "National Research Council. 1992.  Restoration of Aquatic Ecosystems: science, technology, and public policy.   National Academy Press.  Washington, D.C., 1992.",
-  definition: "Reclamation, as used here refers, to putting a natural resource to a newor altered use.  Restoration is the return of an ecosystem to aclose approximation of its condition prior to disturbance. Revegetation isthe planting of vegetation in an area where vegetation has been removed.",
+  definition: |||-
+    Reclamation, as used here refers, to putting a natural resource to a newor altered use.
+    Restoration is the return of an ecosystem to aclose approximation of its condition prior to
+    disturbance. Revegetation isthe planting of vegetation in an area where vegetation has been
+    removed.
+  |||,
   broader: ["25be3b9a-9d4c-4b5b-8d24-b1f519913d90"],
   related: [
     "356a10e1-c81d-44c7-9706-31f7f2642586",

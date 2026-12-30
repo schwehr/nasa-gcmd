@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "HYDROGEN FLUORIDE",
   reference: "From the NASA/GSFC Glossary of Ozone Related Terms http://disc.gsfc.nasa.gov/acdisc/ozone/ozone_glossary.shtml",
-  definition: "Hydrogen Fluoride (HF) is an important fluorine-containing compound formed fromthe breakdown of chlorofluorocarbons. Also a product of volcanic eruption.",
+  definition: |||-
+    Hydrogen Fluoride (HF) is an important fluorine-containing compound formed fromthe breakdown of
+    chlorofluorocarbons. Also a product of volcanic eruption.
+  |||,
   broader: ["d46a5046-e1c6-4a09-a2f1-db6a21eda611"],
 })

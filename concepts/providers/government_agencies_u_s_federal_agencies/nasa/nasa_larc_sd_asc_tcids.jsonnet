@@ -7,7 +7,12 @@ gcmd.concept({
   pref_label: "NASA/LARC/SD/ASC/TCIDS",
   modified: "2025-03-07 17:51:48.0",
   reference: "https://www-air.larc.nasa.gov/",
-  definition: "The Distributed Active Archive Centers (DAACs) are the data management and user services arm of NASA&#039;s EOSDIS. The data centers process, archive, document, and distribute data from NASA&#039;s past and current Earth-observing satellites and field measurement programs. Each center serves a specific Earth system science discipline.",
+  definition: |||-
+    The Distributed Active Archive Centers (DAACs) are the data management and user services arm of
+    NASA&#039;s EOSDIS. The data centers process, archive, document, and distribute data from
+    NASA&#039;s past and current Earth-observing satellites and field measurement programs. Each
+    center serves a specific Earth system science discipline.
+  |||,
   broader: ["4fd0aa9d-1a80-4dde-8452-c69b5c4d08cc"],
   alt_labels: [
     {

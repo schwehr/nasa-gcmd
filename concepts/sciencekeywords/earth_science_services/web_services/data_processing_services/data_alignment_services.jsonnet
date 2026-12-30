@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "DATA ALIGNMENT SERVICES",
   reference: "Open Geospatial Consortium (OGC)",
-  definition: "Service that adjusts sensor geometry models to improve the match of a coverage (or image) with other coverages and/or known ground positions.",
+  definition: |||-
+    Service that adjusts sensor geometry models to improve the match of a coverage (or image) with
+    other coverages and/or known ground positions.
+  |||,
   broader: ["431eca76-9d34-4f86-b1d3-a0b40221e905"],
 })

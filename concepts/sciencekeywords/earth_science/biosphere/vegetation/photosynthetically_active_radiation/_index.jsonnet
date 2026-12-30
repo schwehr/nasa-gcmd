@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "PHOTOSYNTHETICALLY ACTIVE RADIATION",
   modified: "2016-06-15 08:46:28.0",
   reference: "Open University.  1989. Seawater: Its Composition, Properties and Behavior. Pergamon Press. England.",
-  definition: "Photosynthetically Active Radiation is the light in the whole wavelength band from 400 nm (deep violet) to 700 nm (dark red) used by plants in photosynthesis.",
+  definition: |||-
+    Photosynthetically Active Radiation is the light in the whole wavelength band from 400 nm (deep
+    violet) to 700 nm (dark red) used by plants in photosynthesis.
+  |||,
   broader: ["c7b5c02c-724d-4a19-b824-98180f3900c9"],
 })

@@ -6,7 +6,12 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "CA/EC/PYR",
   modified: "2016-11-15 12:13:36.0",
-  definition: "The Environment Canada Pacific and Yukon Region is an Internet      resource for weather and environmental information. The Green      Lane helps connect Canadians, exchange information and share      knowledge for environmental decision-making.            Website: 'http://www.pyr.ec.gc.ca/'            [Summary provided by the Government of Canada.]",
+  definition: |||-
+    The Environment Canada Pacific and Yukon Region is an Internet      resource for weather and
+    environmental information. The Green      Lane helps connect Canadians, exchange information and
+    share      knowledge for environmental decision-making.            Website:
+    'http://www.pyr.ec.gc.ca/'            [Summary provided by the Government of Canada.]
+  |||,
   broader: ["b301e170-c91e-4275-9858-d7720fb93416"],
   alt_labels: [
     {

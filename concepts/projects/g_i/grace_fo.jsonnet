@@ -7,7 +7,12 @@ gcmd.concept({
   pref_label: "GRACE-FO",
   created: "2021-12-08",
   reference: "https://gracefo.jpl.nasa.gov/",
-  definition: "GRACE-FO is a successor to the original GRACE mission. GRACE-FO will continue the work of tracking Earth's water movement to monitor changes in underground water storage, the amount of water in large lakes and rivers, soil moisture, ice sheets and glaciers, and sea level caused by the addition of water to the ocean.",
+  definition: |||-
+    GRACE-FO is a successor to the original GRACE mission. GRACE-FO will continue the work of
+    tracking Earth's water movement to monitor changes in underground water storage, the amount of
+    water in large lakes and rivers, soil moisture, ice sheets and glaciers, and sea level caused by
+    the addition of water to the ocean.
+  |||,
   broader: ["af0968ce-ffe3-44a0-86de-2ec9b9a8fa5d"],
   alt_labels: [
     {

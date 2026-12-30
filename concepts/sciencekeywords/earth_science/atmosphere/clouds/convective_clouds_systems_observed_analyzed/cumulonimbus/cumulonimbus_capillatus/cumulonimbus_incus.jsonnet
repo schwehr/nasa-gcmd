@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2013-02-14",
   modified: "2017-03-16 10:17:36.0",
   reference: "Glossary of Meteorology, American Meteorological Society, 2017.",
-  definition: "The anvil-shaped cloud that comprises the upper portion of mature cumulonimbus clouds; the popular name given to a cumulonimbus capillatus cloud, particularly if it embodies the supplementary feature incus (from the Latin for anvil).",
+  definition: |||-
+    The anvil-shaped cloud that comprises the upper portion of mature cumulonimbus clouds; the
+    popular name given to a cumulonimbus capillatus cloud, particularly if it embodies the
+    supplementary feature incus (from the Latin for anvil).
+  |||,
   broader: ["eec3cec2-1649-4507-b91d-3a25ab2200ee"],
 })

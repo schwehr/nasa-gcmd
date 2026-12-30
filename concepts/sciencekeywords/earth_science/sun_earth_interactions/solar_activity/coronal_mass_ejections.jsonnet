@@ -6,6 +6,11 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "CORONAL MASS EJECTIONS",
   reference: "http://www-istp.gsfc.nasa.gov/Education/gloss.html",
-  definition: "Coronal mass ejection (CME) is a huge cloud of hot plasma, occasionallyexpelled from the Sun. It may accelerate ions and electrons and may travelthrough interplanetary space as far as the Earth¿s orbit and beyond it, oftenpreceded by a shock front. When the shock reaches Earth, a magnetic storm mayresult.",
+  definition: |||-
+    Coronal mass ejection (CME) is a huge cloud of hot plasma, occasionallyexpelled from the Sun. It
+    may accelerate ions and electrons and may travelthrough interplanetary space as far as the
+    Earth¿s orbit and beyond it, oftenpreceded by a shock front. When the shock reaches Earth, a
+    magnetic storm mayresult.
+  |||,
   broader: ["2e83362e-d8f8-4bca-83fd-bae360ebe94b"],
 })

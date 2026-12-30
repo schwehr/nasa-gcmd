@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "RAIN TYPE",
   created: "2019-02-15",
   reference: "Goddard Earth Sciences Data and Information Services Center, https://disc.gsfc.nasa.gov",
-  definition: "Rain Type describes the physical processes creating the precipitation profile. The most important distinction being between convective and stratiform.",
+  definition: |||-
+    Rain Type describes the physical processes creating the precipitation profile. The most
+    important distinction being between convective and stratiform.
+  |||,
   broader: ["d4449cf4-8d4e-4282-b84d-5098715389dd"],
 })

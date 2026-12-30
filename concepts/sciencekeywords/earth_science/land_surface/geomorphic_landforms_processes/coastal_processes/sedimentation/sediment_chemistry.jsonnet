@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "SEDIMENT CHEMISTRY",
   created: "2013-08-06",
   modified: "2013-08-23 12:42:21.0",
-  definition: "Refers to the chemical makeup and characteristics of sediments. In chemistry, sedimentation has been used to measure the size of large molecules (macromolecule), where the force of gravity is augmented with centrifugal force in an ultracentrifuge.",
+  definition: |||-
+    Refers to the chemical makeup and characteristics of sediments. In chemistry, sedimentation has
+    been used to measure the size of large molecules (macromolecule), where the force of gravity is
+    augmented with centrifugal force in an ultracentrifuge.
+  |||,
   broader: ["866aa07b-132c-4b93-9ced-d74b56b3016f"],
 })

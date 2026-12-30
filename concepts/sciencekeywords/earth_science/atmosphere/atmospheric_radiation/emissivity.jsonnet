@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "EMISSIVITY",
   reference: "Huschke, R.E. ed. 1959. Glossary of Meteorology, American Meterological Society, Boston, MA.",
-  definition: "The ratio of the emittance of a given surface at a specified wavelengthand emitting temperature to the emittance of an ideal black body at thesame wavelength and temperature. Emissivity has a value between 0 (least)and one (greatest).",
+  definition: |||-
+    The ratio of the emittance of a given surface at a specified wavelengthand emitting temperature
+    to the emittance of an ideal black body at thesame wavelength and temperature. Emissivity has a
+    value between 0 (least)and one (greatest).
+  |||,
   broader: ["4ad0c52d-6449-48ff-8678-adc6b2cebcb7"],
 })

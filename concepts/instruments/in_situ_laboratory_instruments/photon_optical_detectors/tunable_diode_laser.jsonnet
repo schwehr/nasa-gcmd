@@ -6,7 +6,12 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "TUNABLE DIODE LASER",
   modified: "2021-08-05 17:54:11.0",
-  definition: "A TUNABLE DIODE LASER is a solid-state laser in which as lasingis achieved by passing an injection current through the activeregion of a semiconductor across the p-n junction; tunablemeaning it is used with a technique based upon the measurementof light absorption upon irridating a sample using a tunablelaser source.",
+  definition: |||-
+    A TUNABLE DIODE LASER is a solid-state laser in which as lasingis achieved by passing an
+    injection current through the activeregion of a semiconductor across the p-n junction;
+    tunablemeaning it is used with a technique based upon the measurementof light absorption upon
+    irridating a sample using a tunablelaser source.
+  |||,
   broader: ["8143e95e-a438-4a2a-82b2-6d7ae079fba7"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

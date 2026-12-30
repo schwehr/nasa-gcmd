@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "UNEP/GRID-GENEVA",
   created: "2021-06-21",
-  definition: "GRID-Geneva is part of the Science Division of the UN Environment Programme's global group of environmental information centres, known as the Global Resource Information Database (GRID) network. GRIDs-Geneva and Nairobi were the first centres to be launched in mid-1985.",
+  definition: |||-
+    GRID-Geneva is part of the Science Division of the UN Environment Programme's global group of
+    environmental information centres, known as the Global Resource Information Database (GRID)
+    network. GRIDs-Geneva and Nairobi were the first centres to be launched in mid-1985.
+  |||,
   broader: ["756a90f8-4203-46f1-87e9-9e0d64bdee50"],
   alt_labels: [
     {

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2021-11-16",
   modified: "2022-02-16 13:32:23.0",
   reference: "Penn State Department of Astronomy and Astrophysics",
-  definition: "Sub-orbital rockets that carry a payload above the Earth's atmosphere for period of up to 15 minutes, but which do not place the payload into orbit around the Earth.",
+  definition: |||-
+    Sub-orbital rockets that carry a payload above the Earth's atmosphere for period of up to 15
+    minutes, but which do not place the payload into orbit around the Earth.
+  |||,
   broader: ["ef71c514-0fec-4354-bb1e-6baa5967634f"],
 })

@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "MAMMALS",
   reference: "Burn, David M.  Animal World.  1980.  Octopus Books Ltd.  London.",
-  definition: "The class Mammals are warm-blooded craniates with glandular skin whichis typically hairy; Young are fed on milk secreted by mammary glands.Mammals are mostly terrestrial in all habitats from forest to desert, butsome fly and some inhabit freshwater or the sea.",
+  definition: |||-
+    The class Mammals are warm-blooded craniates with glandular skin whichis typically hairy; Young
+    are fed on milk secreted by mammary glands.Mammals are mostly terrestrial in all habitats from
+    forest to desert, butsome fly and some inhabit freshwater or the sea.
+  |||,
   broader: ["14802b53-b702-438f-8c8a-f51506807ce6"],
 })

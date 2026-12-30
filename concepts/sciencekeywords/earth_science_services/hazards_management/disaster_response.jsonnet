@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "DISASTER RESPONSE",
   reference: "Disaster Resource Guide.  'http://www.disaster-resource.com/articles/97gloss.htm'",
-  definition: "The reaction to an incident or emergency in order to assess the level ofcontainment and control activity required.",
+  definition: |||-
+    The reaction to an incident or emergency in order to assess the level ofcontainment and control
+    activity required.
+  |||,
   broader: ["464de0a5-2bb9-4172-9fd3-1634cbc4e739"],
 })

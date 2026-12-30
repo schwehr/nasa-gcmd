@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "VOLATILE ORGANIC COMPOUNDS",
   reference: "Dictionary of Environmental Science and Technology, John Wiley & Sons,1996.",
-  definition: "Organic compounds (e.g. ethylene, propylene, benzene, styrene, acetone)which evaporate readily and contribute to air pollution directly orthrough chemical or photochemical reactions to produce secondary airpollutants.",
+  definition: |||-
+    Organic compounds (e.g. ethylene, propylene, benzene, styrene, acetone)which evaporate readily
+    and contribute to air pollution directly orthrough chemical or photochemical reactions to
+    produce secondary airpollutants.
+  |||,
   broader: ["77397026-09c9-44e0-b85f-77b2bc9b1630"],
 })

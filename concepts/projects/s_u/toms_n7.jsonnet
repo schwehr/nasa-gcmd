@@ -5,7 +5,31 @@ gcmd.concept({
   uuid: "68e9ba40-40fe-4cbb-9632-0c0d9fc9f833",
   scheme: "projects",
   pref_label: "TOMS-N7",
-  definition: "[Source: National Space Science Data Center (NSSDC), http://nssdc.gsfc.nasa.gov/nmc/masterCatalog.do?sc=1978-098A ]The Nimbus 7 research-and-development satellite served as a stabilized, earth-oriented platform for the testing of advanced systems for sensing and collecting data in the pollution, oceanographic and meteorological disciplines. The polar-orbiting spacecraft consisted of three major structures: (1) a hollow torus-shaped sensor mount, (2) solar paddles, and (3) a control housing unit that was connected to the sensor mount by a tripod truss structure. Configured somewhat like an ocean buoy, Nimbus 7 was nearly 3.04 m tall, 1.52 m in diameter at the base, and about 3.96 m wide with solar paddles extended. The sensor mount that formed the satellite base housed the electronics equipment and battery modules. The lower surface of the torus provided mounting space for sensors and antennas. A box-beam structure mounted within the center of the torus provided support for the larger sensor experiments. Mounted on the control housing unit, which was located on top of the spacecraft, were sun sensors, horizon scanners, and a command antenna. The spacecraft spin axis was pointed at the earth. An advanced attitude-control system permitted the spacecraft's orientation to be controlled to within plus or minus 1 deg in all three axes (pitch, roll, and yaw). Eight experiments were selected: (1) limb infrared monitoring of the stratosphere (LIMS), (2) stratospheric and mesopheric sounder (SAMS), (3) coastal-zone color scanner (CZCS), (4) stratospheric aerosol measurement II (SAM II), (5) earth radiation budget (ERB), (6) scanning multichannel microwave radiometer (SMMR), (7) solar backscatter UV and total ozone mapping spectrometer (SBUV/TOMS), and (8) temperature-humidity infrared radiometer (THIR). These sensors were capable of observing several parameters at and below the mesospheric levels. More details can be found in 'The Nimbus 7 Users' Guide' (TRF B30045) and 'Nimbus-7 Data Product Summary' (NASA RP-1215), available from NSSDC.",
+  definition: |||-
+    [Source: National Space Science Data Center (NSSDC),
+    http://nssdc.gsfc.nasa.gov/nmc/masterCatalog.do?sc=1978-098A ]The Nimbus 7
+    research-and-development satellite served as a stabilized, earth-oriented platform for the
+    testing of advanced systems for sensing and collecting data in the pollution, oceanographic and
+    meteorological disciplines. The polar-orbiting spacecraft consisted of three major structures:
+    (1) a hollow torus-shaped sensor mount, (2) solar paddles, and (3) a control housing unit that
+    was connected to the sensor mount by a tripod truss structure. Configured somewhat like an ocean
+    buoy, Nimbus 7 was nearly 3.04 m tall, 1.52 m in diameter at the base, and about 3.96 m wide
+    with solar paddles extended. The sensor mount that formed the satellite base housed the
+    electronics equipment and battery modules. The lower surface of the torus provided mounting
+    space for sensors and antennas. A box-beam structure mounted within the center of the torus
+    provided support for the larger sensor experiments. Mounted on the control housing unit, which
+    was located on top of the spacecraft, were sun sensors, horizon scanners, and a command antenna.
+    The spacecraft spin axis was pointed at the earth. An advanced attitude-control system permitted
+    the spacecraft's orientation to be controlled to within plus or minus 1 deg in all three axes
+    (pitch, roll, and yaw). Eight experiments were selected: (1) limb infrared monitoring of the
+    stratosphere (LIMS), (2) stratospheric and mesopheric sounder (SAMS), (3) coastal-zone color
+    scanner (CZCS), (4) stratospheric aerosol measurement II (SAM II), (5) earth radiation budget
+    (ERB), (6) scanning multichannel microwave radiometer (SMMR), (7) solar backscatter UV and total
+    ozone mapping spectrometer (SBUV/TOMS), and (8) temperature-humidity infrared radiometer (THIR).
+    These sensors were capable of observing several parameters at and below the mesospheric levels.
+    More details can be found in 'The Nimbus 7 Users' Guide' (TRF B30045) and 'Nimbus-7 Data Product
+    Summary' (NASA RP-1215), available from NSSDC.
+  |||,
   broader: ["4eb1894b-35b4-406b-8864-944a42bc7702"],
   alt_labels: [
     {

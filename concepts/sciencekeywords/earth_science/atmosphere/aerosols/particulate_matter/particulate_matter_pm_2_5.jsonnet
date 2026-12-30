@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2023-02-16",
   modified: "2024-10-23 10:44:17.0",
   reference: "https://oehha.ca.gov/calenviroscreen/indicator/air-quality-pm25",
-  definition: "A type of air pollution that consists of extremely small particles that are 2.5 micrometers or less in diameter. These particles are so small that thousands of them could fit in the period at the end of a sentence. PM2.5 is a mixture of dust, soot, organic chemicals, and metals that can come from a variety of sources, including cars, trucks, factories, and wood burning.",
+  definition: |||-
+    A type of air pollution that consists of extremely small particles that are 2.5 micrometers or
+    less in diameter. These particles are so small that thousands of them could fit in the period at
+    the end of a sentence. PM2.5 is a mixture of dust, soot, organic chemicals, and metals that can
+    come from a variety of sources, including cars, trucks, factories, and wood burning.
+  |||,
   broader: ["548a3f85-bf22-473b-b641-45c32d9c6a0c"],
   related: [
     "52153867-76e4-4beb-8f52-d8a69e90b9a3",

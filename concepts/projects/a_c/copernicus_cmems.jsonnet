@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2018-08-08",
   modified: "2018-08-08 13:39:48.0",
   reference: "http://marine.copernicus.eu/",
-  definition: "The Copernicus Marine Service has been designed to respond to issues emerging in the environmental, business and scientific sectors. Using information from both satellite and in situ observations, it provides state-of-the-art analyses and forecasts daily, which offer an unprecedented capability to observe, understand and anticipate marine environment events.",
+  definition: |||-
+    The Copernicus Marine Service has been designed to respond to issues emerging in the
+    environmental, business and scientific sectors. Using information from both satellite and in
+    situ observations, it provides state-of-the-art analyses and forecasts daily, which offer an
+    unprecedented capability to observe, understand and anticipate marine environment events.
+  |||,
   broader: ["0c89f3f4-7ab1-43ce-89ee-795d35f0e30a"],
   alt_labels: [
     {

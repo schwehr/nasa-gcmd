@@ -8,7 +8,13 @@ gcmd.concept({
   created: "2021-05-12",
   modified: "2021-05-12 09:43:05.0",
   reference: "https://www.vaisala.com/sites/default/files/documents/WEA-MET-ProductSpotlight-HMP155-B212226EN-A.pdf",
-  definition: "The HMP155 Humidity and Temperature Probe provides fast, accurate humidity measurements across a range of conditions including tropical, coastal, and marine environments. Thanks to the warmed probe technology and latest generation HUMICAP® R2 sensor technology, the HMP155 delivers excellent long-term stability in the harshest environments, especially where measurements may be corrupted by chemicals, fog, mist, rain, and heavy dew.",
+  definition: |||-
+    The HMP155 Humidity and Temperature Probe provides fast, accurate humidity measurements across a
+    range of conditions including tropical, coastal, and marine environments. Thanks to the warmed
+    probe technology and latest generation HUMICAP® R2 sensor technology, the HMP155 delivers
+    excellent long-term stability in the harshest environments, especially where measurements may be
+    corrupted by chemicals, fog, mist, rain, and heavy dew.
+  |||,
   broader: ["bb5a51d9-0ded-40ed-9bfd-7cb0e788f1a5"],
   alt_labels: [
     {

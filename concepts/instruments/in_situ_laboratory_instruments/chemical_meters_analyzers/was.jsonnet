@@ -5,7 +5,12 @@ gcmd.concept({
   uuid: "ca207c43-257d-459f-98e4-0f93e7105dc2",
   scheme: "instruments",
   pref_label: "WAS",
-  definition: "The Whole Air Sampler (WAS) collects samples for a range oftrace gases including CFCs, HCFCs, HFCs, Methane, C2-C5 alkanes,C1 and C2 chlorinated compounds, Halons, methyl halides,Bromochloromethanes, alkyl nitrates, etc.Additional information available at'http://www.atd.ucar.edu/dir_off/airborne/was.html'[Source: NCAR]",
+  definition: |||-
+    The Whole Air Sampler (WAS) collects samples for a range oftrace gases including CFCs, HCFCs,
+    HFCs, Methane, C2-C5 alkanes,C1 and C2 chlorinated compounds, Halons, methyl
+    halides,Bromochloromethanes, alkyl nitrates, etc.Additional information available
+    at'http://www.atd.ucar.edu/dir_off/airborne/was.html'[Source: NCAR]
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

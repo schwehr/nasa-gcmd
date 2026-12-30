@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2016-06-28",
   modified: "2016-06-28 14:09:39.0",
   reference: "Glossary of Meteorology, American Meteorological Society, 2016.",
-  definition: "(Also called silver storm.) A storm characterized by a fall of freezing liquid precipitation.",
+  definition: |||-
+    (Also called silver storm.) A storm characterized by a fall of freezing liquid precipitation.
+  |||,
   broader: ["b7d562cf-9b9b-4461-900b-50423a8c4d29"],
 })

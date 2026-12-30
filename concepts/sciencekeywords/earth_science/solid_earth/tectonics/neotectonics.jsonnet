@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "NEOTECTONICS",
   modified: "2017-03-10 11:09:00.0",
   reference: "USGS",
-  definition: "Pertaining to the study of late Cenozoic deformation and the crustal motion that caused that deformation.",
+  definition: |||-
+    Pertaining to the study of late Cenozoic deformation and the crustal motion that caused that
+    deformation.
+  |||,
   broader: ["1e17c8d3-81d0-473c-8f24-d2a4ea52b6b9"],
 })

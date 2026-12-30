@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "LIQUID WATER CONTENT",
   created: "2020-09-11",
   reference: "NSIDC DAAC, https://nsidc.org/daac/",
-  definition: "This keyword refers to the wetness of the snow pack and may be an indicator of snow melt or stability.",
+  definition: |||-
+    This keyword refers to the wetness of the snow pack and may be an indicator of snow melt or
+    stability.
+  |||,
   broader: ["50b8fe04-9149-4b7f-a8b2-b33b1e3aa192"],
 })

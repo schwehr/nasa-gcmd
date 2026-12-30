@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "platforms",
   pref_label: "NAVSTAR",
   modified: "2022-03-04 15:23:03.0",
-  definition: "The Navstar Global Positioning System (GPS) is a constellationof orbiting satellites that provides navigation data to militaryand civilian users all over the world. The system is operatedand controlled by the 50th Space Wing, located at Schriever AirForce Base, Colo.",
+  definition: |||-
+    The Navstar Global Positioning System (GPS) is a constellationof orbiting satellites that
+    provides navigation data to militaryand civilian users all over the world. The system is
+    operatedand controlled by the 50th Space Wing, located at Schriever AirForce Base, Colo.
+  |||,
   broader: ["1506fb17-7ac4-44ce-bde5-074885bdb2d2"],
 })

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2013-04-02 10:06:23.0",
   reference: "Caltech Submillimeter Observatory",
-  definition: "The rate and speed at which the Earth rotates around its own axis. The Earth rotates towards the east. As viewed from the North Star Polaris, the Earth turns counter-clockwise.",
+  definition: |||-
+    The rate and speed at which the Earth rotates around its own axis. The Earth rotates towards the
+    east. As viewed from the North Star Polaris, the Earth turns counter-clockwise.
+  |||,
   broader: ["05225982-60ab-4772-a0b7-f67c3b853ab9"],
 })

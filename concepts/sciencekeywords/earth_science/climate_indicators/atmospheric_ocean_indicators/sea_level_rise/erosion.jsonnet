@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2012-07-05 15:32:21.0",
   reference: "Adapted from: Garrison, T. 1993. Oceanography, An Invitation to Marine Science. Wadsworth Publishing Co. p. 519.",
-  definition: "The process by which soil, rock or sand is gradually worn away by water orwind action.",
+  definition: |||-
+    The process by which soil, rock or sand is gradually worn away by water orwind action.
+  |||,
   broader: ["536a86bd-3dd1-4f4a-9b4a-222a12746db5"],
 })

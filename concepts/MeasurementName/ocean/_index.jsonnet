@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2019-10-25",
   modified: "2020-12-21 12:56:33.0",
   reference: "http://purl.obolibrary.org/obo/ENVO_00000015",
-  definition: "A marine water body which is constitutes the majority of an astronomical body's hydrosphere.",
+  definition: |||-
+    A marine water body which is constitutes the majority of an astronomical body's hydrosphere.
+  |||,
   broader: ["2bc6e372-93d8-4672-96b1-ec159aff2e19"],
 })

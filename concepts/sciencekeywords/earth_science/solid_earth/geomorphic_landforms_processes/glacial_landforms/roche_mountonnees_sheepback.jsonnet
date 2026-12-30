@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2013-04-01 10:35:54.0",
   reference: "PhysicalGeography.net",
-  definition: "A rock formation created by the passing of a glacier. When a glacier erodes down to bedrock, it can form tear-drop shaped hills that taper in the up-ice direction.",
+  definition: |||-
+    A rock formation created by the passing of a glacier. When a glacier erodes down to bedrock, it
+    can form tear-drop shaped hills that taper in the up-ice direction.
+  |||,
   broader: ["3c78951a-0293-4fb0-baff-ec7372fe784d"],
 })

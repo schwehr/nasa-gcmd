@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2012-06-28",
   modified: "2012-07-03 09:10:16.0",
   reference: "Internet Geography",
-  definition: "A measurement of the number of people in an area. It is an average number. Population density is calculated by dividing the number of people by area.",
+  definition: |||-
+    A measurement of the number of people in an area. It is an average number. Population density is
+    calculated by dividing the number of people by area.
+  |||,
   broader: ["085edf65-1c8c-414a-b8e4-a1a08ff08f22"],
 })

@@ -6,6 +6,11 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "CLOUD PRECIPITABLE WATER",
   reference: "The Glossary of Weather and Climate, American Meteorological Society, 1996.",
-  definition: "The total atmospheric water vapor contained in a vertical column ofunit cross-sectional area (in a cloud) extending between any two specifiedlevels, commonly expressed in terms of the height to which that watersubstance would stand if completely condensed and collected in a vessel ofthe same unit cross section.",
+  definition: |||-
+    The total atmospheric water vapor contained in a vertical column ofunit cross-sectional area (in
+    a cloud) extending between any two specifiedlevels, commonly expressed in terms of the height to
+    which that watersubstance would stand if completely condensed and collected in a vessel ofthe
+    same unit cross section.
+  |||,
   broader: ["0cfcbaa7-727b-4199-8cca-93824b427e9b"],
 })

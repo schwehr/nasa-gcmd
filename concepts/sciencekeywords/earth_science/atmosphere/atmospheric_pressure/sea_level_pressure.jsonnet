@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SEA LEVEL PRESSURE",
   reference: "Glossary of Weather and Climate, American Meteorological Society, 1996.",
-  definition: "The atmospheric pressure at mean sea level, either directly measured, or,most commonly, empirically determined from the observed station pressure.",
+  definition: |||-
+    The atmospheric pressure at mean sea level, either directly measured, or,most commonly,
+    empirically determined from the observed station pressure.
+  |||,
   broader: ["08fd82a1-4370-46a2-82ea-94c0f91498a7"],
 })

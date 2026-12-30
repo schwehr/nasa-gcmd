@@ -5,7 +5,11 @@ gcmd.concept({
   uuid: "740d9c2a-d5d2-471e-8f76-9474a3b1c52f",
   scheme: "providers",
   pref_label: "U-KASSEL/AG/OAS",
-  definition: "Ecological agrarian sciences Research and theory within ranges that Ecological agriculture as well as theecology and lasting rural regional development with regional and internationalpurchases",
+  definition: |||-
+    Ecological agrarian sciences Research and theory within ranges that Ecological agriculture as
+    well as theecology and lasting rural regional development with regional and
+    internationalpurchases
+  |||,
   broader: ["7700280b-68ee-4644-bf5e-84e7a6adf897"],
   alt_labels: [
     {

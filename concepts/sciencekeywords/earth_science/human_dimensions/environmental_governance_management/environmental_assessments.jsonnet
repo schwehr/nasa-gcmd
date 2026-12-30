@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "ENVIRONMENTAL ASSESSMENTS",
   modified: "2017-03-10 08:16:15.0",
   reference: "McGraw-Hill Encyclopedia of Environmental Science and Engineering, Third Edition. New York:McGraw-Hill, Inc.",
-  definition: "The systematic identification and evaluation of the potential impacts of proposed projects, plans, programs, policies, or legislative actions upon the physical, chemical, biological, cultural, and socioeconomic components of the environment.",
+  definition: |||-
+    The systematic identification and evaluation of the potential impacts of proposed projects,
+    plans, programs, policies, or legislative actions upon the physical, chemical, biological,
+    cultural, and socioeconomic components of the environment.
+  |||,
   broader: ["d81b77be-0177-4e26-942c-aa911239482d"],
 })

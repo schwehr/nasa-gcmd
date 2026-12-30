@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2013-03-14 14:16:39.0",
   reference: "NASA GCMD",
-  definition: "The vertical and geographic distribution of metamorphic rocks within the solid Earth.",
+  definition: |||-
+    The vertical and geographic distribution of metamorphic rocks within the solid Earth.
+  |||,
   broader: ["d220bbb1-410e-4b77-9663-78cb68c6b134"],
 })

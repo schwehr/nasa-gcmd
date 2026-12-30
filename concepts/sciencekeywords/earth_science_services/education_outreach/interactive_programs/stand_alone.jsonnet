@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "STAND ALONE",
   reference: "NASA GCMD",
-  definition: "Stand alone programs are interactive programs that educators and students can use without the use of the Internet. This may include CD-ROMs, DVD’s, and downloadable programs.",
+  definition: |||-
+    Stand alone programs are interactive programs that educators and students can use without the
+    use of the Internet. This may include CD-ROMs, DVD’s, and downloadable programs.
+  |||,
   broader: ["247b151a-2f56-41f9-8a19-51e34a64d61e"],
 })

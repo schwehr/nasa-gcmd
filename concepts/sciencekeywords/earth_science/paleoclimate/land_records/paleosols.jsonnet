@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "PALEOSOLS",
   reference: "Jackson, J.A., ed. 1997. Glossary of Geology, 4th edition. American Geological Institute",
-  definition: "Paleosols are soils that formed in a landscape of the past with distinctivemorphological features resulting from a soil-forming environment that no longerexists at the site.",
+  definition: |||-
+    Paleosols are soils that formed in a landscape of the past with distinctivemorphological
+    features resulting from a soil-forming environment that no longerexists at the site.
+  |||,
   broader: ["486f2c33-2401-4292-9d74-8756ee95211f"],
 })

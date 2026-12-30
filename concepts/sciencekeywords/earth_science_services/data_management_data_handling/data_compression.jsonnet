@@ -7,8 +7,11 @@ gcmd.concept({
   pref_label: "DATA COMPRESSION",
   reference: "NASA GCMD",
   definition: |||-
-    Compression services are defined as Data Handling Services that reduce the proportions (file size, physical size, volume or mass) of Earth science data. Data can be reduced by mechanical means (e.g., dehydration) or by 
-     computer algorithms (e.g., .zip). EXAMPLES: Dehydration or Deflation (mechanical). ZIP, TAR, JAR, GZIP (computer).
+    Compression services are defined as Data Handling Services that reduce the proportions (file
+    size, physical size, volume or mass) of Earth science data. Data can be reduced by mechanical
+    means (e.g., dehydration) or by 
+     computer algorithms (e.g., .zip). EXAMPLES: Dehydration or Deflation (mechanical). ZIP, TAR,
+    JAR, GZIP (computer).
   |||,
   broader: ["02d92216-70c6-437c-8c15-2b76f2132921"],
 })

@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "METEOSAT-12",
   modified: "2026-01-26T12:05:16.938Z",
   reference: "https://www.eumetsat.int/meteosat-third-generation",
-  definition: "The Meteosat Third Generation satellite system is set to revolutionize weather forecasting and enable more precise monitoring of our changing atmosphere, land and oceans.",
+  definition: |||-
+    The Meteosat Third Generation satellite system is set to revolutionize weather forecasting and
+    enable more precise monitoring of our changing atmosphere, land and oceans.
+  |||,
   broader: ["28eac19a-5500-4a21-af30-ab7a364ff8d0"],
 })

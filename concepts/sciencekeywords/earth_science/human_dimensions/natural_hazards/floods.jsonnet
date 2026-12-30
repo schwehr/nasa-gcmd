@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "FLOODS",
   modified: "2012-07-02 08:41:30.0",
   reference: "Internet Geography",
-  definition: "Water covering previously dry area: a very large amount of water that has overflowed from a source such as a river or a broken pipe onto a previously dry area.",
+  definition: |||-
+    Water covering previously dry area: a very large amount of water that has overflowed from a
+    source such as a river or a broken pipe onto a previously dry area.
+  |||,
   broader: ["ec0e2762-f57a-4fdc-b395-c8d7d5590d18"],
 })

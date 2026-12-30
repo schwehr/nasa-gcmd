@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "CHaNGE",
   created: "2017-03-31",
   modified: "2017-03-31 06:52:13.0",
-  definition: "This project is a multidisciplinary investigation of coastal system response to sea-level rise, climate dynamics, and geomorphic change at the East Carolina University.http://www2.ecu.edu/geol/CHaNGE/",
+  definition: |||-
+    This project is a multidisciplinary investigation of coastal system response to sea-level rise,
+    climate dynamics, and geomorphic change at the East Carolina
+    University.http://www2.ecu.edu/geol/CHaNGE/
+  |||,
   broader: ["0c89f3f4-7ab1-43ce-89ee-795d35f0e30a"],
   alt_labels: [
     {

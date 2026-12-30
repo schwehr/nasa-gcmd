@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "ERUPTION DYNAMICS",
   modified: "2013-04-08 08:28:52.0",
-  definition: "Pertaining to the processes involved in the extrusion of magma at the Earth'ssurface, these can include: eruption induced seismic activity, lahars, ashflows/clouds, etc.",
+  definition: |||-
+    Pertaining to the processes involved in the extrusion of magma at the Earth'ssurface, these can
+    include: eruption induced seismic activity, lahars, ashflows/clouds, etc.
+  |||,
   broader: ["1faaede0-2cd6-4447-b28b-0a28d9e2d067"],
 })

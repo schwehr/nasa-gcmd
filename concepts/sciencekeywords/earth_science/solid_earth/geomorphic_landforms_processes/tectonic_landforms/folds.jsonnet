@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2024-10-29 14:21:19.0",
   reference: "PhysicalGeography.net",
-  definition: "A geological fold occurs when one or a stack of originally flat and planar surfaces, such as sedimentary strata, are bent or curved as a result of permanent deformation.",
+  definition: |||-
+    A geological fold occurs when one or a stack of originally flat and planar surfaces, such as
+    sedimentary strata, are bent or curved as a result of permanent deformation.
+  |||,
   broader: ["46172bbe-8bf0-49a0-848f-129c089aeb8e"],
   related: [
     "12d2d3ab-2f04-436f-abd4-e28517e6f86c",

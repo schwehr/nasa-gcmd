@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2019-10-30",
   modified: "2020-12-21 12:33:05.0",
   reference: "http://purl.obolibrary.org/obo/PATO_0001025",
-  definition: "A physical quality that inheres in a bearer by virtue of the bearer's amount of force per unit area it exerts.",
+  definition: |||-
+    A physical quality that inheres in a bearer by virtue of the bearer's amount of force per unit
+    area it exerts.
+  |||,
   broader: ["dc8bbde4-6d14-44b9-937e-730925d40c0a"],
 })

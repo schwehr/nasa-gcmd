@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "AZ-STATE/HPC",
   created: "2013-06-03",
   modified: "2013-06-03 09:22:28.0",
-  definition: "The Advanced Computing Center at Arizona State University provides transformative advanced computing solutions, in a cost-effective manner, to support the University’s mission and goals as they apply to research, education, and public service.",
+  definition: |||-
+    The Advanced Computing Center at Arizona State University provides transformative advanced
+    computing solutions, in a cost-effective manner, to support the University’s mission and goals
+    as they apply to research, education, and public service.
+  |||,
   broader: ["7700280b-68ee-4644-bf5e-84e7a6adf897"],
   alt_labels: [
     {

@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2020-06-23",
   modified: "2022-08-11 09:31:04.0",
   reference: "https://en.wikipedia.org/wiki/QuickTime",
-  definition: "QuickTime is an extensible multimedia framework developed by Apple Inc., capable of handling various formats of digital video, picture, sound, panoramic images, and interactivity.",
+  definition: |||-
+    QuickTime is an extensible multimedia framework developed by Apple Inc., capable of handling
+    various formats of digital video, picture, sound, panoramic images, and interactivity.
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
   alt_labels: [
     {

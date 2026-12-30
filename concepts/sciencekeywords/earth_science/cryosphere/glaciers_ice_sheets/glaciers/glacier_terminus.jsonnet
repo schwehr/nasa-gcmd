@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "GLACIER TERMINUS",
   created: "2019-08-26",
   reference: "https://nsidc.org/cryosphere/glaciers/gallery/terminus.html",
-  definition: "The terminus is the end of a glacier, usually the lowest end, and is also often called a glacier toe or snout.",
+  definition: |||-
+    The terminus is the end of a glacier, usually the lowest end, and is also often called a glacier
+    toe or snout.
+  |||,
   broader: ["68eed887-8008-4352-b420-949457ab59ab"],
 })

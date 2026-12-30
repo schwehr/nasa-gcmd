@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "ANIMAL PHENOLOGICAL CHANGES",
   created: "2019-07-15",
   reference: "Adapted from merriam-webster.com",
-  definition: "Changes in the timing of periodic biological phenomena in animals,such as hibernation, reproduction, and migration, that are correlatedwith climatic conditions.",
+  definition: |||-
+    Changes in the timing of periodic biological phenomena in animals,such as hibernation,
+    reproduction, and migration, that are correlatedwith climatic conditions.
+  |||,
   broader: ["cc5ab64b-11d0-4196-b7b3-f9c61e5e3ac6"],
   alt_labels: [
     {

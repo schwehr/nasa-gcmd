@@ -6,7 +6,17 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "INFRARED RADIOMETERS",
   modified: "2021-08-05 12:22:35.0",
-  definition: "INFRARED RADIOMETERS are meters used to detect and measureradiant energy that is either electromagnetic or acoustic andthat is also in the infrared part of the electromagneticspectrum (visible spectrum at its red end); Infrared iselectromagnetic wave frequencies below the visible range whichhave wavelengths longer than light but shorter than radio waves.Group: Instrument_Details   Entry_ID: INFRARED RADIOMETERS   Group: Instrument_Identification      Instrument_Category: Earth Remote Sensing Instruments      Instrument_Class: Passive Remote Sensing      Instrument_Type: Spectrometers/Radiometers      Instrument_Subtype: Radiometers      Short_Name: INFRARED RADIOMETERS   End_Group   Group: Associated_Platforms      Short_Name: METEOR 2-21   End_GroupEnd_Group",
+  definition: |||-
+    INFRARED RADIOMETERS are meters used to detect and measureradiant energy that is either
+    electromagnetic or acoustic andthat is also in the infrared part of the electromagneticspectrum
+    (visible spectrum at its red end); Infrared iselectromagnetic wave frequencies below the visible
+    range whichhave wavelengths longer than light but shorter than radio waves.Group:
+    Instrument_Details   Entry_ID: INFRARED RADIOMETERS   Group: Instrument_Identification
+    Instrument_Category: Earth Remote Sensing Instruments      Instrument_Class: Passive Remote
+    Sensing      Instrument_Type: Spectrometers/Radiometers      Instrument_Subtype: Radiometers
+    Short_Name: INFRARED RADIOMETERS   End_Group   Group: Associated_Platforms      Short_Name:
+    METEOR 2-21   End_GroupEnd_Group
+  |||,
   broader: ["5b753e40-b3f1-426a-8d92-ffee1d675468"],
   related: [
     "a805fcaf-f9c2-4bca-8496-4b0dc032c016",

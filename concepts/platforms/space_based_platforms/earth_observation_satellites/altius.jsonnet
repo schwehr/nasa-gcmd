@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2024-06-03",
   modified: "2024-06-03 16:23:13.0",
   reference: "https://www.eoportal.org/satellite-missions/altius#eop-quick-facts-section",
-  definition: "The European Space Agency’s (ESA) Atmospheric Limb Tracker for Investigation of the Upcoming Stratosphere (ALTIUS) mission will aim to monitor the distribution and evolution of stratospheric ozone in the Earth’s atmosphere. ALTIUS will provide support to services such as weather forecasting, and monitor long-term trends in atmospheric ozone.",
+  definition: |||-
+    The European Space Agency’s (ESA) Atmospheric Limb Tracker for Investigation of the Upcoming
+    Stratosphere (ALTIUS) mission will aim to monitor the distribution and evolution of
+    stratospheric ozone in the Earth’s atmosphere. ALTIUS will provide support to services such as
+    weather forecasting, and monitor long-term trends in atmospheric ozone.
+  |||,
   broader: ["3466eed1-2fbb-49bf-ab0b-dc08731d502b"],
   alt_labels: [
     {

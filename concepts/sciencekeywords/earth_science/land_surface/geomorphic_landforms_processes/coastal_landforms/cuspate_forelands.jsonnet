@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2013-08-06",
   modified: "2024-10-29 09:43:33.0",
   reference: "PhysicalGeography.net",
-  definition: "Geographical features found on coastlines and created by long shore drift. Made out of sand and shingle, and later stabilized by vegetation, cuspate forelands are triangular-shaped accretions and extend seawards.",
+  definition: |||-
+    Geographical features found on coastlines and created by long shore drift. Made out of sand and
+    shingle, and later stabilized by vegetation, cuspate forelands are triangular-shaped accretions
+    and extend seawards.
+  |||,
   broader: ["0cff6e4b-e42a-4565-89ff-350adf41ed69"],
   related: ["0c51bdb0-54b0-4d0d-afd0-35ef7458ccb7"],
 })

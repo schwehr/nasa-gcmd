@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2013-09-04",
   modified: "2015-03-04 17:19:29.0",
   reference: "National Weather Service Glossary, NOAA, 2009",
-  definition: "The rate at which the temperature of a parcel of saturated air decreases as the parcel is lifted in the atmosphere.",
+  definition: |||-
+    The rate at which the temperature of a parcel of saturated air decreases as the parcel is lifted
+    in the atmosphere.
+  |||,
   broader: ["72304037-ce59-451a-beeb-4258f3db296a"],
   alt_labels: [
     {

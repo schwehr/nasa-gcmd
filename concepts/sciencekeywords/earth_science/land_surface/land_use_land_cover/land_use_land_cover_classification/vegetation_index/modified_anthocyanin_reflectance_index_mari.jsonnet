@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "MODIFIED ANTHOCYANIN REFLECTANCE INDEX (MARI)",
   modified: "2026-01-08T13:49:54.526Z",
   reference: "https://docs.geopera.com/en/docs/spectral-indices/bj3n/ari2 https://pmc.ncbi.nlm.nih.gov/articles/PMC10109386/",
-  definition: "The Modified Anthocyanin Reflectance Index (mARI or ARI2) is an enhanced version of ARI that corrects for leaf density and thickness by incorporating a near-infrared band. This modification improves the accuracy of anthocyanin estimation by accounting for leaf scattering properties.",
+  definition: |||-
+    The Modified Anthocyanin Reflectance Index (mARI or ARI2) is an enhanced version of ARI that
+    corrects for leaf density and thickness by incorporating a near-infrared band. This modification
+    improves the accuracy of anthocyanin estimation by accounting for leaf scattering properties.
+  |||,
   broader: ["e63844c1-015c-4776-b01c-e3e7d5dd3d0c"],
 })

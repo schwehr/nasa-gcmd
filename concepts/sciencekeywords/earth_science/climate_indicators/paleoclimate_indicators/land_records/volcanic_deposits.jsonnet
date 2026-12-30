@@ -8,7 +8,13 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2024-10-25 09:50:57.0",
   reference: "Bradley, R.S. 1999. Paleoclimatology: Reconstructing Climates of the Quaternary, 2nd edition. Harcourt Academic Press.",
-  definition: "Volcanic deposits can consist of tephra, which is airborne pyroclastic material. Extremely explosive volcanic eruptions can produce vast quantities of tephra over wide areas. Tephra layers can form regional isochronous stratigraphic markers. Tephrachronology can a very important tool in paleoclimatic studies. Volcanic ash horizons can also be used as chronostratigraphic markers.",
+  definition: |||-
+    Volcanic deposits can consist of tephra, which is airborne pyroclastic material. Extremely
+    explosive volcanic eruptions can produce vast quantities of tephra over wide areas. Tephra
+    layers can form regional isochronous stratigraphic markers. Tephrachronology can a very
+    important tool in paleoclimatic studies. Volcanic ash horizons can also be used as
+    chronostratigraphic markers.
+  |||,
   broader: ["2bedb6b3-6e92-42e2-b382-60e2a6aab8e9"],
   related: [
     "2f4ccb5c-7b99-442c-9054-964070d95f7b",

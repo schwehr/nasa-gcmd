@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2022-12-20",
   modified: "2022-12-20 11:14:19.0",
   reference: "https://glad.umd.edu/projects/global-land-disturbance-mapping-jpl-opera-observational-products-end-users-remote-sensing",
-  definition: "The Global Land Analysis and Discovery (GLAD) laboratory in the Department of Geographical Sciences at the University of Maryland investigates methods, causes and impacts of global land surface change.  Earth observation imagery are the primary data source and land cover extent and change the primary topic of interest. ",
+  definition: |||-
+    The Global Land Analysis and Discovery (GLAD) laboratory in the Department of Geographical
+    Sciences at the University of Maryland investigates methods, causes and impacts of global land
+    surface change.  Earth observation imagery are the primary data source and land cover extent and
+    change the primary topic of interest. 
+  |||,
   broader: ["7700280b-68ee-4644-bf5e-84e7a6adf897"],
   alt_labels: [
     {

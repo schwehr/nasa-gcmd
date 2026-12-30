@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2015-08-10",
   modified: "2022-03-11 13:10:00.0",
   reference: "https://geomodeling.njnu.edu.cn/modelItem/2f593bec-0cac-4525-a471-0a3946bd6520",
-  definition: "MICOM is a primitive equation numerical model that describes the evolution of momentum, mass, heat and salt in the ocean.",
+  definition: |||-
+    MICOM is a primitive equation numerical model that describes the evolution of momentum, mass,
+    heat and salt in the ocean.
+  |||,
   broader: ["0a184cdc-c074-4946-90a6-02f03c686341"],
   alt_labels: [
     {

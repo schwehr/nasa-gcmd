@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2021-10-21",
   modified: "2021-10-21 11:03:46.0",
   reference: "https://oceanservice.noaa.gov/hazards/hab/gulf-mexico.html",
-  definition: "Cell concentration/abundance of harmful algal blooms used to inform harmful algal bloom forecasts.",
+  definition: |||-
+    Cell concentration/abundance of harmful algal blooms used to inform harmful algal bloom
+    forecasts.
+  |||,
   broader: ["ba506291-2799-4877-a886-8e906704a060"],
 })

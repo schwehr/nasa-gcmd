@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "DIGITAL/VIRTUAL REFERENCE DESKS",
   reference: "<a  HREF= 'http://www.vrd.org/' target='_blank'> http://www.vrd.org/</a>",
-  definition: "Digital reference services use the Internet to connect people with peoplewho can answer questions and support the development of skills.",
+  definition: |||-
+    Digital reference services use the Internet to connect people with peoplewho can answer
+    questions and support the development of skills.
+  |||,
   broader: ["a3a5d0dd-0e8f-4649-8a55-25f9251e1008"],
 })

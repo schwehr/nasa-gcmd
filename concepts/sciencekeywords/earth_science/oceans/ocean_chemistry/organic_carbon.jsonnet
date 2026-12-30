@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "ORGANIC CARBON",
   reference: "Adapted from: Webster's College Dictionary. 1991. Random House.",
-  definition: "Carbon species that are hydrocarbons or hydrocarbon derivatives. Variablessuch as particulate organic carbon (POC) are included as detailedvariables under organic carbon.",
+  definition: |||-
+    Carbon species that are hydrocarbons or hydrocarbon derivatives. Variablessuch as particulate
+    organic carbon (POC) are included as detailedvariables under organic carbon.
+  |||,
   broader: ["6eb3919b-85ce-4988-8b78-9d0018fd8089"],
 })

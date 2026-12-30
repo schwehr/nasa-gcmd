@@ -8,6 +8,11 @@ gcmd.concept({
   created: "2017-11-09",
   modified: "2017-11-15 14:58:45.0",
   reference: "https://en.wikipedia.org/wiki/Comma-separated_values",
-  definition: "MIME Type for CSV files.In computing, a comma-separated values (CSV) file stores tabular data (numbers and text) in plain text. Each line of the file is a data record. Each record consists of one or more fields, separated by commas. The use of the comma as a field separator is the source of the name for this file format.",
+  definition: |||-
+    MIME Type for CSV files.In computing, a comma-separated values (CSV) file stores tabular data
+    (numbers and text) in plain text. Each line of the file is a data record. Each record consists
+    of one or more fields, separated by commas. The use of the comma as a field separator is the
+    source of the name for this file format.
+  |||,
   broader: ["ec1a1350-be24-42e6-a5cc-ccb806793def"],
 })

@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "pyxis",
   modified: "2025-12-16T13:10:37.317Z",
   reference: "https://planetiq.com/technology/",
-  definition: "The PlanetIQ Pyxis is a next-generation commercial spaceborne Global Navigation Satellite System – Radio Occultation (GNSS-RO) instrument. Pyxis tracks signals from multiple GNSS constellations generating over 10,000 high-quality occultations per day.",
+  definition: |||-
+    The PlanetIQ Pyxis is a next-generation commercial spaceborne Global Navigation Satellite System
+    – Radio Occultation (GNSS-RO) instrument. Pyxis tracks signals from multiple GNSS constellations
+    generating over 10,000 high-quality occultations per day.
+  |||,
   broader: ["e87a9716-cf7e-42c7-8e70-a45e6ee337d2"],
   alt_labels: [
     {

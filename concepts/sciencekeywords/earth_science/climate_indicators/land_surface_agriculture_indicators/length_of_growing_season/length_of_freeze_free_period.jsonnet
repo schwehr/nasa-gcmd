@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2012-07-18 18:09:03.0",
   reference: "http://www.climatesource.com/us/fact_sheets/fact_freezefree_days_us.html",
-  definition: "Calculated as the difference between mean/median dates of last Spring and first Autumn freezes.",
+  definition: |||-
+    Calculated as the difference between mean/median dates of last Spring and first Autumn freezes.
+  |||,
   broader: ["ed8797be-661a-48c9-a7fe-2600b6c7c067"],
 })

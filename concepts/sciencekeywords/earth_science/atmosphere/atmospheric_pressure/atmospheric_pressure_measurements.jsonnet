@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "ATMOSPHERIC PRESSURE MEASUREMENTS",
   reference: "Glossary of Weather and Climate, American Meteorological Society, 1996.  <B>",
-  definition: "The force exerted per unit of area by the atmosphere as a consequenceof gravitational attraction upon the 'column' of air lying directly abovethe point in question.",
+  definition: |||-
+    The force exerted per unit of area by the atmosphere as a consequenceof gravitational attraction
+    upon the 'column' of air lying directly abovethe point in question.
+  |||,
   broader: ["08fd82a1-4370-46a2-82ea-94c0f91498a7"],
 })

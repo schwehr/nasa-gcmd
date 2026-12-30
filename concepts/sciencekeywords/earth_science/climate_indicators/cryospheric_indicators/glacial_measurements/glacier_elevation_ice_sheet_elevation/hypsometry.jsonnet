@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "Hypsometry",
   created: "2021-12-02",
   reference: "National Snow and Ice Data Center, NSIDC, https://nsidc.org/",
-  definition: "elevation and depth measurements of features of the Earth’s surface made with respect to sea level",
+  definition: |||-
+    elevation and depth measurements of features of the Earth’s surface made with respect to sea
+    level
+  |||,
   broader: ["83bd640d-cd05-49a8-9ec7-aab60820b126"],
 })

@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2019-04-08",
   modified: "2023-12-29 16:10:17.0",
   reference: "Asad Ullah, LANCE MODIS https://lance.modaps.eosdis.nasa.gov/",
-  definition: "The LANCE-MODIS data system operated by the GSFC Terrestrial Information Systems Laboratory, Code 619. LANCE-MODIS provides certain Aqua and Terra MODIS L0, L1, L2, L2G, L3 products, and NPP/JPSS1 VIIRS L1 and L2 products on a near-real-time basis.",
+  definition: |||-
+    The LANCE-MODIS data system operated by the GSFC Terrestrial Information Systems Laboratory,
+    Code 619. LANCE-MODIS provides certain Aqua and Terra MODIS L0, L1, L2, L2G, L3 products, and
+    NPP/JPSS1 VIIRS L1 and L2 products on a near-real-time basis.
+  |||,
   broader: ["4fd0aa9d-1a80-4dde-8452-c69b5c4d08cc"],
   alt_labels: [
     {

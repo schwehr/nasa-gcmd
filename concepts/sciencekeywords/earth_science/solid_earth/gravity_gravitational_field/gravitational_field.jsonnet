@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "GRAVITATIONAL FIELD",
   modified: "2017-03-10 10:50:41.0",
   reference: "Boston University Department of Physics",
-  definition: "Pertaining to the measurement, strength, size, etc. of the Earth's gravitational field.",
+  definition: |||-
+    Pertaining to the measurement, strength, size, etc. of the Earth's gravitational field.
+  |||,
   broader: ["221386f6-ef9b-4990-82b3-f990b0fe39fa"],
 })

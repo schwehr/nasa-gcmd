@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SOFT CORALS",
   reference: "marine species.org",
-  definition: "Phylum Cnidaria. Class Anthozoa. Subclass Octocorallia.  Common name of water-based organisms formed by colonial polyps with 8 fold symmetry, clacking a distinct stony skeleton distinguished by minute, spiny skeletal sclerites used in identification",
+  definition: |||-
+    Phylum Cnidaria. Class Anthozoa. Subclass Octocorallia.  Common name of water-based organisms
+    formed by colonial polyps with 8 fold symmetry, clacking a distinct stony skeleton distinguished
+    by minute, spiny skeletal sclerites used in identification
+  |||,
   broader: ["cbdf4f94-efc6-4965-a329-5df989a9a211"],
 })

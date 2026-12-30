@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "INTERACTIVE PROGRAMS",
   reference: "U.S. Department of Education",
-  definition: "Interactive Programs are primarily software that allows a student to query the particular program and foster learning Earth Science on an individual level. Interactive Programs will allow a student to query the program as well as be instructed by the program.",
+  definition: |||-
+    Interactive Programs are primarily software that allows a student to query the particular
+    program and foster learning Earth Science on an individual level. Interactive Programs will
+    allow a student to query the program as well as be instructed by the program.
+  |||,
   broader: ["dc2088f9-ffb7-41c3-b0a1-856ecfec89de"],
 })

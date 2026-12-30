@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2019-10-30",
   modified: "2020-12-21 12:32:25.0",
   reference: "http://purl.obolibrary.org/obo/ENVO_01000267",
-  definition: "An atmosphere is a layer of gases surrounding a material body of sufficient mass that is held in place by the gravity of the body.",
+  definition: |||-
+    An atmosphere is a layer of gases surrounding a material body of sufficient mass that is held in
+    place by the gravity of the body.
+  |||,
   broader: ["2bc6e372-93d8-4672-96b1-ec159aff2e19"],
 })

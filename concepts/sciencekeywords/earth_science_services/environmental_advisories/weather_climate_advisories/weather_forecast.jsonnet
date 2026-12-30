@@ -6,6 +6,8 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "WEATHER FORECAST",
   reference: "<i>Glossary of Weather and Climate</i>, American Meteorological Society, 1996",
-  definition: "A statement of expected meteorological conditions for a specific period and fora specific area.",
+  definition: |||-
+    A statement of expected meteorological conditions for a specific period and fora specific area.
+  |||,
   broader: ["89554e78-d69d-4a38-b7f1-78d9e1e4aa57"],
 })

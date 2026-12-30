@@ -5,7 +5,18 @@ gcmd.concept({
   uuid: "0fa676d8-e487-4905-81c7-1a98150e86c8",
   scheme: "platforms",
   pref_label: "C-131A",
-  definition: "The C-131 was a military transport version of the Convair-Liner 240 built by General Dynamics. It was the first pressurized, twin engine transport ordered by the Military Air Transport Service. The T-29 version of this aircraft filled the back of the plane with student stations and was used to train bombardiers, navigators and electronic warfare officers. [Text and Photo provided by: http://www.marchfield.org/c131d.htm ]Group: Platform_Details   Entry_ID: C-131A   Group: Platform_Identification      Platform_Category: Aircraft      Short_Name: C-131A      Long_Name: Convair C-131 Samaritan   End_Group   Creation_Date: 2008-07-14   Online_Resource: http://aeroweb.brooklyn.cuny.edu/specs/convair/c-131a.htm   Online_Resource: http://www.marchfield.org/c131d.htm   Sample_Image: http://www.marchfield.org/c131z262.jpgEnd_Group",
+  definition: |||-
+    The C-131 was a military transport version of the Convair-Liner 240 built by General Dynamics.
+    It was the first pressurized, twin engine transport ordered by the Military Air Transport
+    Service. The T-29 version of this aircraft filled the back of the plane with student stations
+    and was used to train bombardiers, navigators and electronic warfare officers. [Text and Photo
+    provided by: http://www.marchfield.org/c131d.htm ]Group: Platform_Details   Entry_ID: C-131A
+    Group: Platform_Identification      Platform_Category: Aircraft      Short_Name: C-131A
+    Long_Name: Convair C-131 Samaritan   End_Group   Creation_Date: 2008-07-14   Online_Resource:
+    http://aeroweb.brooklyn.cuny.edu/specs/convair/c-131a.htm   Online_Resource:
+    http://www.marchfield.org/c131d.htm   Sample_Image:
+    http://www.marchfield.org/c131z262.jpgEnd_Group
+  |||,
   broader: ["6175c78e-432c-4254-b442-40d3cf0f6b34"],
   has_instrument: [
     "055a79c7-61db-4250-abad-f1e09909f14c",

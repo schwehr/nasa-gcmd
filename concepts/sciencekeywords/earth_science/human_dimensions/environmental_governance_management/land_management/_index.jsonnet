@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "LAND MANAGEMENT",
   modified: "2012-06-29 14:30:35.0",
   reference: "British Columbia Ministry of Forests 'http://www.for.gov.bc.ca/PAB/PUBLCTNS/GLOSSARY/glossary.htm'",
-  definition: "Following certain land practices to sustain areas for recreation, wildlife habitat, livestock grazing, wilderness, etc.",
+  definition: |||-
+    Following certain land practices to sustain areas for recreation, wildlife habitat, livestock
+    grazing, wilderness, etc.
+  |||,
   broader: ["d81b77be-0177-4e26-942c-aa911239482d"],
 })

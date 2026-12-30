@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "BJERKNES",
   created: "2015-01-26",
   modified: "2015-01-26 08:59:13.0",
-  definition: "Bjerknes Centre is a collaboration between Climate University of Bergen, Uni Research, Nansen Environmental and Remote Sensing Center (NERSC) and Institute of Marine Research (IMR).Bjerknes Centre's goal is to understand and quantify the climate system for the benefit of society.",
+  definition: |||-
+    Bjerknes Centre is a collaboration between Climate University of Bergen, Uni Research, Nansen
+    Environmental and Remote Sensing Center (NERSC) and Institute of Marine Research (IMR).Bjerknes
+    Centre's goal is to understand and quantify the climate system for the benefit of society.
+  |||,
   broader: ["7700280b-68ee-4644-bf5e-84e7a6adf897"],
   alt_labels: [
     {

@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "Diadem",
   modified: "2024-11-19 09:39:34.0",
   reference: "https://ilrs.gsfc.nasa.gov/missions/satellite_missions/past_missions/di1c_general.html",
-  definition: "The Diadem satellites were a pair of French geodetic satellites launched in 1967. The satellites were magnetically stabilized, which made them difficult to track in the southern hemisphere.",
+  definition: |||-
+    The Diadem satellites were a pair of French geodetic satellites launched in 1967. The satellites
+    were magnetically stabilized, which made them difficult to track in the southern hemisphere.
+  |||,
   broader: ["3466eed1-2fbb-49bf-ab0b-dc08731d502b"],
 })

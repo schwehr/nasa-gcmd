@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "PROXIMITY ANALYSIS SERVICES",
   reference: "Open Geospatial Consortium (OGC)",
-  definition: "Given a position or geographic feature, finds all objects with a specified setof properties that are located within a user-specified distance of the position or feature.",
+  definition: |||-
+    Given a position or geographic feature, finds all objects with a specified setof properties that
+    are located within a user-specified distance of the position or feature.
+  |||,
   broader: ["431eca76-9d34-4f86-b1d3-a0b40221e905"],
 })

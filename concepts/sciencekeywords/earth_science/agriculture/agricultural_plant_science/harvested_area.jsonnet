@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "HARVESTED AREA",
   modified: "2026-02-18T12:50:38.103Z",
   reference: "https://knowledge4policy.ec.europa.eu/glossary-item/harvested-area_en",
-  definition: "The part of the cropped area that is harvested.  Area harvested excludes the area from which, although sown or planted, there was no harvest due to damage, failure, etc.",
+  definition: |||-
+    The part of the cropped area that is harvested.  Area harvested excludes the area from which,
+    although sown or planted, there was no harvest due to damage, failure, etc.
+  |||,
   broader: ["25be3b9a-9d4c-4b5b-8d24-b1f519913d90"],
 })

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2018-03-07",
   modified: "2018-03-07 09:38:16.0",
   reference: "Oxford University Press",
-  definition: "A chemical element and a lustrous transition metal with a silver color, low density, and high strength. Titanium is resistant to corrosion in sea water, aqua regia, and chlorine.",
+  definition: |||-
+    A chemical element and a lustrous transition metal with a silver color, low density, and high
+    strength. Titanium is resistant to corrosion in sea water, aqua regia, and chlorine.
+  |||,
   broader: ["42c6d91b-afef-4638-95c5-0d130828b2e7"],
 })

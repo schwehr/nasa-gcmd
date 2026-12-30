@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2013-03-13 13:09:23.0",
   reference: "NASA GCMD",
-  definition: "The study and analysis of the various physical and optical properties of gas hydrates.",
+  definition: |||-
+    The study and analysis of the various physical and optical properties of gas hydrates.
+  |||,
   broader: ["a654a922-8b69-46f2-be40-d4d830ce999c"],
 })

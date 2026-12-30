@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2016-06-14",
   modified: "2016-06-14 11:45:38.0",
   reference: "Encyclopedia Britannica",
-  definition: "Pertaining to hot-water vents formed on the ocean floor when seawater circulates through hot volcanic rock.",
+  definition: |||-
+    Pertaining to hot-water vents formed on the ocean floor when seawater circulates through hot
+    volcanic rock.
+  |||,
   broader: ["1c286cb7-2668-4db3-a5ac-cb8b710bebc2"],
 })

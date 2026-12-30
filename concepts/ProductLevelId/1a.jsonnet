@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2016-09-21",
   modified: "2023-08-17 15:23:14.0",
   reference: "NASA EOSDIS Standard Processing Levels: https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-information-policy/data-levels",
-  definition: "Level 1A (L1A) data are reconstructed, unprocessed instrument data at full resolution, time-referenced, and annotated with ancillary information, including radiometric and geometric calibration coefficients and georeferencing parameters (e.g., platform ephemeris) computed and appended but not applied to L0 data.",
+  definition: |||-
+    Level 1A (L1A) data are reconstructed, unprocessed instrument data at full resolution,
+    time-referenced, and annotated with ancillary information, including radiometric and geometric
+    calibration coefficients and georeferencing parameters (e.g., platform ephemeris) computed and
+    appended but not applied to L0 data.
+  |||,
   broader: ["6eb7a3bb-2330-4086-9a77-79e46470f1e6"],
   alt_labels: [
     {

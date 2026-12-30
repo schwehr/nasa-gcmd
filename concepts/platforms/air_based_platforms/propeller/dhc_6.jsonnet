@@ -7,7 +7,17 @@ gcmd.concept({
   pref_label: "DHC-6",
   modified: "2022-02-17 12:29:18.0",
   reference: "NOAA",
-  definition: "The DeHavilland Twin Otter (DHC-6) is a highly maneuverable, versatile aircraft which can be flown slowly (80-160 knots/150-300 km/hr) and in tight circles. The Twin Otter is a high-winged, unpressurized, twin-engine turboprop aircraft equipped with color weather radar, radar altimeter, dual GPS/Loran-C navigation systems with scientific data drops, and camera ports in the nose and belly areas. A standard flight crew consists of two NOAA pilots. In support of NOAA or NOAA-related missions, this platform has conducted low-level slow speed aerial surveys of marine mammals, aerial video surveys of coastal erosion, various remote sensing missions, atmospheric air chemistry sampling, and atmospheric eddy flux and concentration gradient assessments.",
+  definition: |||-
+    The DeHavilland Twin Otter (DHC-6) is a highly maneuverable, versatile aircraft which can be
+    flown slowly (80-160 knots/150-300 km/hr) and in tight circles. The Twin Otter is a high-winged,
+    unpressurized, twin-engine turboprop aircraft equipped with color weather radar, radar
+    altimeter, dual GPS/Loran-C navigation systems with scientific data drops, and camera ports in
+    the nose and belly areas. A standard flight crew consists of two NOAA pilots. In support of NOAA
+    or NOAA-related missions, this platform has conducted low-level slow speed aerial surveys of
+    marine mammals, aerial video surveys of coastal erosion, various remote sensing missions,
+    atmospheric air chemistry sampling, and atmospheric eddy flux and concentration gradient
+    assessments.
+  |||,
   broader: ["6175c78e-432c-4254-b442-40d3cf0f6b34"],
   has_instrument: [
     "029feed6-79dc-4316-b8ac-be8f1e557f89",

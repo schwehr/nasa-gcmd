@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2013-04-01 09:19:29.0",
   reference: "PhysicalGeography.net",
-  definition: "An area or ridge of land that separates waters flowing to different rivers, basins, or seas.",
+  definition: |||-
+    An area or ridge of land that separates waters flowing to different rivers, basins, or seas.
+  |||,
   broader: ["cb5193ab-2d7a-4b35-b7ec-f16ce78ae270"],
 })

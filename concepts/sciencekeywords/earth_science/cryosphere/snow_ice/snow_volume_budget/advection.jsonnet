@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2020-08-28",
   modified: "2024-10-25 10:10:30.0",
   reference: "https://nsidc.org/learn/cryosphere-glossary/advection",
-  definition: "The horizontal transfer of air mass properties that can impact snowmelt, snowpack, and temperature.",
+  definition: |||-
+    The horizontal transfer of air mass properties that can impact snowmelt, snowpack, and
+    temperature.
+  |||,
   broader: ["46c8754c-8adf-48e7-a14c-b91945d343bb"],
   related: [
     "0cb7f2c6-5e99-4781-8d4f-19ecbad2e2e0",

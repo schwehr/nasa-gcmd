@@ -7,7 +7,13 @@ gcmd.concept({
   pref_label: "DHHS/NIH/NLM/NCBI",
   modified: "2025-03-07 16:53:57.0",
   reference: "https://www.ncbi.nlm.nih.gov/",
-  definition: "Established in 1988 as a national resource for molecular biologyinformation, the National Center for Biotechnology Information(NCBI) creates public databases, conducts research incomputational biology, develops software tools for analyzinggenome data, and disseminates biomedical information - all forthe better understanding of molecular processes affecting humanhealth and disease.[Summary provided by NCBI]",
+  definition: |||-
+    Established in 1988 as a national resource for molecular biologyinformation, the National Center
+    for Biotechnology Information(NCBI) creates public databases, conducts research incomputational
+    biology, develops software tools for analyzinggenome data, and disseminates biomedical
+    information - all forthe better understanding of molecular processes affecting humanhealth and
+    disease.[Summary provided by NCBI]
+  |||,
   broader: ["0894a8e3-71f9-402f-a7e7-3d6f201ce6c9"],
   alt_labels: [
     {

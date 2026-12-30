@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "WADERS/GULLS/AUKS AND ALLIES",
   modified: "2017-03-15 13:38:53.0",
   reference: "encyclopedia of life",
-  definition: "Phylum Chordata. Class Aves. Order Charadriiformes are very diverse group of birds. Waders feed mostly in the mud. Gulls are generally larger and feed on small fish. Auks nest on sea cliffs.",
+  definition: |||-
+    Phylum Chordata. Class Aves. Order Charadriiformes are very diverse group of birds. Waders feed
+    mostly in the mud. Gulls are generally larger and feed on small fish. Auks nest on sea cliffs.
+  |||,
   broader: ["1bf8f27a-d6ff-4cb6-acb7-7e5cce11e029"],
 })

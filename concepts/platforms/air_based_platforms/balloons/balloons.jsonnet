@@ -5,7 +5,13 @@ gcmd.concept({
   uuid: "a1586112-38f5-461c-9e88-0a95cf62062c",
   scheme: "platforms",
   pref_label: "BALLOONS",
-  definition: "1. A flexible bag designed to be inflated with hot air or with agas, such as helium, that is lighter than the surrounding air,causing it to rise and float in the atmosphere.Such a bag with sufficient capacity to lift and transport asuspended gondola or other load.Such a bag shaped like a figure or object when inflated; an inflatable.[Source: The American Heritage? Dictionary of the EnglishLanguage, Fourth Edition Copyright ? 2000 by Houghton MifflinCompany.]",
+  definition: |||-
+    1. A flexible bag designed to be inflated with hot air or with agas, such as helium, that is
+    lighter than the surrounding air,causing it to rise and float in the atmosphere.Such a bag with
+    sufficient capacity to lift and transport asuspended gondola or other load.Such a bag shaped
+    like a figure or object when inflated; an inflatable.[Source: The American Heritage? Dictionary
+    of the EnglishLanguage, Fourth Edition Copyright ? 2000 by Houghton MifflinCompany.]
+  |||,
   broader: ["90077852-8e6b-4f16-92b3-24a52eecdd4a"],
   has_instrument: [
     "01cc0beb-7c9a-40ed-ad86-0661b41aee53",

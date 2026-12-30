@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2016-03-31",
   modified: "2016-07-12 10:45:19.0",
   reference: "NASA Global Change Master Directory",
-  definition: "Describes how ground water is measured and the various ground water processes throughout the ground water system.",
+  definition: |||-
+    Describes how ground water is measured and the various ground water processes throughout the
+    ground water system.
+  |||,
   broader: ["734f8f27-6976-4b67-8794-c7fc79d6161e"],
 })

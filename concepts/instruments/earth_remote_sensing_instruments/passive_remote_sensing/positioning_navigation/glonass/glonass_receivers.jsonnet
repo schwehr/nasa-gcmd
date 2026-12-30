@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2017-08-14",
   modified: "2017-08-15 10:31:14.0",
   reference: "http://www.navipedia.net/index.php/GLONASS_Receivers",
-  definition: "A GLONASS Receiver is a L-band radio processor capable of solving the navigation equations in order to determine the user position, velocity and precise time (PVT), by processing the signal broadcasted by GLONASS satellites.",
+  definition: |||-
+    A GLONASS Receiver is a L-band radio processor capable of solving the navigation equations in
+    order to determine the user position, velocity and precise time (PVT), by processing the signal
+    broadcasted by GLONASS satellites.
+  |||,
   broader: ["7954c30c-becb-4793-83ea-2c53ad0c6706"],
 })

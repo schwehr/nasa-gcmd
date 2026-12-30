@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "SEISMIC PROFILE",
   modified: "2017-03-10 11:14:09.0",
   reference: "USGS",
-  definition: "Pertaining to the data collected on a seismic survey in order to examine the subsurface structure of the Earth.",
+  definition: |||-
+    Pertaining to the data collected on a seismic survey in order to examine the subsurface
+    structure of the Earth.
+  |||,
   broader: ["601d36fc-8171-475c-a1c5-84802aecb77e"],
 })

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2018-03-06",
   modified: "2018-03-12 10:04:24.0",
   reference: "U.S. Geological Survey",
-  definition: "Describes the major physical characteristics of water that respond to the senses of sight, touch, taste, or smell.",
+  definition: |||-
+    Describes the major physical characteristics of water that respond to the senses of sight,
+    touch, taste, or smell.
+  |||,
   broader: ["8c02f5d1-ce86-4bf5-84d5-b3496cdba6ad"],
 })

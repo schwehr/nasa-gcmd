@@ -7,6 +7,12 @@ gcmd.concept({
   pref_label: "LIDAR WAVEFORM",
   created: "2020-04-02",
   reference: "LP DAAC, https://lpdaac.usgs.gov/",
-  definition: "LIDAR (Light Detection and Ranging) is an optical remote sensing technology that measures properties of scattered light to find range and/or other information of a distant target. A Full Waveform LiDAR System records the entire emitted and backscattered signal of each laser pulse. Full waveform LiDAR data are more complex to process however they can often capture more information compared to discrete return LiDAR systems.",
+  definition: |||-
+    LIDAR (Light Detection and Ranging) is an optical remote sensing technology that measures
+    properties of scattered light to find range and/or other information of a distant target. A Full
+    Waveform LiDAR System records the entire emitted and backscattered signal of each laser pulse.
+    Full waveform LiDAR data are more complex to process however they can often capture more
+    information compared to discrete return LiDAR systems.
+  |||,
   broader: ["6182be8b-d006-4327-994d-6f27c7e4d9a9"],
 })

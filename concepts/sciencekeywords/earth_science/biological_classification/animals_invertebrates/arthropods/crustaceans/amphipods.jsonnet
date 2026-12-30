@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "AMPHIPODS",
   modified: "2017-03-09 15:40:54.0",
   reference: "Marinespecies.org",
-  definition: "Crustacean class Malacostraca with three pairs of pleopods and three pairs of uropods.",
+  definition: |||-
+    Crustacean class Malacostraca with three pairs of pleopods and three pairs of uropods.
+  |||,
   broader: ["f2044dcf-40da-4fcc-97ab-914343d885a5"],
 })

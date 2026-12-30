@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SUBMARINE CANYONS",
   reference: "Alyn C. Duxbury, Alison B. Duxbury, and Keith A. Sverdrup. An Introduction to  the World's Oceans. 6th edition. McGraw-Hill Higher Education, 2000.",
-  definition: "Submarine canyon are relatively narrow, V-shaped, deep depression with steepslopes, the bottom of which grades continuously downward across the continentalslope.",
+  definition: |||-
+    Submarine canyon are relatively narrow, V-shaped, deep depression with steepslopes, the bottom
+    of which grades continuously downward across the continentalslope.
+  |||,
   broader: ["c16bda61-353b-4668-af2f-bbb98785b6fa"],
 })

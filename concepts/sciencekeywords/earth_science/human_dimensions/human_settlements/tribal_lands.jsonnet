@@ -6,7 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "TRIBAL LANDS",
   created: "2019-03-12",
-  definition: "Areas of land reserved for, managed by, or associated with indigenous peoples or tribal nations.",
+  definition: |||-
+    Areas of land reserved for, managed by, or associated with indigenous peoples or tribal nations.
+  |||,
   broader: ["fee25cad-7ffe-4ee2-a6f2-8116b8a0a707"],
   alt_labels: [
     {

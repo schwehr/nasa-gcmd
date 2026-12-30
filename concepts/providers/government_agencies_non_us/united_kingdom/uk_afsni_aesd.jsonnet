@@ -6,7 +6,16 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "UK/AFSNI/AESD",
   modified: "2014-04-30 09:07:05.0",
-  definition: "The Agriculture and Food Science In Northern Ireland (AFSNI)department of Agriculture and Rural Development aim to improve theeconomic performance of the agri-food, fishing and forestry sectors;to protect the public, animals and property; to conserve and enhancethe rural environment and to strengthen the economy and socialinfrastructure of disadvantaged areas.  In pursuit of theseobjectives, Science Service programmes integrate research, analyticaland diagnostic work, technology transfer and degree-level education inthe School of Agriculture and Food Science at The Queen's Universityof Belfast.Website: 'http://www.afsni.ac.uk/'[Summary provided by AFSNI.]",
+  definition: |||-
+    The Agriculture and Food Science In Northern Ireland (AFSNI)department of Agriculture and Rural
+    Development aim to improve theeconomic performance of the agri-food, fishing and forestry
+    sectors;to protect the public, animals and property; to conserve and enhancethe rural
+    environment and to strengthen the economy and socialinfrastructure of disadvantaged areas.  In
+    pursuit of theseobjectives, Science Service programmes integrate research, analyticaland
+    diagnostic work, technology transfer and degree-level education inthe School of Agriculture and
+    Food Science at The Queen's Universityof Belfast.Website: 'http://www.afsni.ac.uk/'[Summary
+    provided by AFSNI.]
+  |||,
   broader: ["d241896a-ffa0-4dda-a4d9-d14a962509b6"],
   alt_labels: [
     {

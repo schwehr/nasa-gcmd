@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "EVOLUTIONARY ADAPTATION",
   reference: "Nebel, Bernard J. and Richard T. Wright. 1998. Environmental Science: the Way the World Works.-6th ed. Prentice Hall, Inc. Upper Saddle River, New Jersey.",
-  definition: "Adaptation is an ecological or evolutionary change in structure orfunction that produces better adjustment of an organism to its environmentand hence enhances its ability to survive and reproduce.",
+  definition: |||-
+    Adaptation is an ecological or evolutionary change in structure orfunction that produces better
+    adjustment of an organism to its environmentand hence enhances its ability to survive and
+    reproduce.
+  |||,
   broader: ["58f39353-7e1c-4884-9501-376cd0377fbf"],
 })

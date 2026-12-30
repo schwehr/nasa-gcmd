@@ -7,7 +7,12 @@ gcmd.concept({
   pref_label: "NASA/JPL/ECOSTRESS",
   created: "2018-05-09",
   modified: "2018-05-09 07:30:57.0",
-  definition: "The NASA Jet Propulsion Laboratory's (JPL) ECOsystem Spaceborne Thermal Radiometer Experiment on Space Station, or ECOSTRESS, team generates Level 0 through Level 4 ECOSTRESS science products for distribution and archival through the Land Processes Distributed Active Archive Center (LP DAAC).",
+  definition: |||-
+    The NASA Jet Propulsion Laboratory's (JPL) ECOsystem Spaceborne Thermal Radiometer Experiment on
+    Space Station, or ECOSTRESS, team generates Level 0 through Level 4 ECOSTRESS science products
+    for distribution and archival through the Land Processes Distributed Active Archive Center (LP
+    DAAC).
+  |||,
   broader: ["4fd0aa9d-1a80-4dde-8452-c69b5c4d08cc"],
   alt_labels: [
     {

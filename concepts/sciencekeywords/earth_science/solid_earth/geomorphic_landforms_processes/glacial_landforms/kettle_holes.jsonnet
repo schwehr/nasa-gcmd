@@ -8,7 +8,9 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2024-10-31 08:33:31.0",
   reference: "PhysicalGeography.net",
-  definition: "A shallow, sediment-filled body of water formed by retreating glaciers or draining floodwaters.",
+  definition: |||-
+    A shallow, sediment-filled body of water formed by retreating glaciers or draining floodwaters.
+  |||,
   broader: ["3c78951a-0293-4fb0-baff-ec7372fe784d"],
   related: ["0557b602-cf85-4b04-82a7-ca76f364e5f4"],
 })

@@ -8,7 +8,8 @@ gcmd.concept({
   reference: "Allaby, Michael, 1994, The Concise Oxford Dictionary of Ecology. See also the Global Terrestrial Observing System (GTOS) Terrestrial Ecosystem Monitoring Sites (TEMS) database: 'http://www.fao.org/gtos/tems/index.jsp'",
   definition: |||-
     Indicator species are defined as species which can provide information on
-    ecological changes and give early warning signals regarding ecosystem processesin site-specific conditions due to their sensitive reactions to them. They can
+    ecological changes and give early warning signals regarding ecosystem processesin site-specific
+    conditions due to their sensitive reactions to them. They can
     also be called sentinel species, indicator organisms, biological indicators
     ('bioindicators'), biological markers, or environmental indicators. The latter
     three expressions do not necessarily refer to species but also to other

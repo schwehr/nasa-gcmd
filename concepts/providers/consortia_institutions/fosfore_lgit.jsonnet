@@ -6,7 +6,14 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "FOSFORE/LGIT",
   modified: "2017-12-08 09:16:55.0",
-  definition: "ISTerre (Institute of Earth Sciences) is resulting from the combination of LGCA (Laboratory of Geodynamics of the Alpine Chains) and LGIT (Laboratory of Internal Geophysics and Tectonophysics). It brings together researchers in Earth Sciences in the PRES of the University of Grenoble.The scientific objective of our unity is the physical and chemical study of planet Earth, particularly focusing on the coupling between the observations of natural objects, experimentation and modeling of complex processes involved.",
+  definition: |||-
+    ISTerre (Institute of Earth Sciences) is resulting from the combination of LGCA (Laboratory of
+    Geodynamics of the Alpine Chains) and LGIT (Laboratory of Internal Geophysics and
+    Tectonophysics). It brings together researchers in Earth Sciences in the PRES of the University
+    of Grenoble.The scientific objective of our unity is the physical and chemical study of planet
+    Earth, particularly focusing on the coupling between the observations of natural objects,
+    experimentation and modeling of complex processes involved.
+  |||,
   broader: ["aef2fc80-def0-46a4-9259-9dc37e80ed08"],
   alt_labels: [
     {

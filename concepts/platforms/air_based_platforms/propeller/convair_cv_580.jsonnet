@@ -6,7 +6,19 @@ gcmd.concept({
   scheme: "platforms",
   pref_label: "CONVAIR CV-580",
   modified: "2021-07-23 16:32:51.0",
-  definition: "While Convair (based in San Diego like the Classic Airliner Page) was quite successful with its piston powered CV-240/340/440 series of twins, it recognized as early as 1950 that turboprop engines offered some clear advantages over the 'round engines'.  Instead of building a new plane, Convair decided that those very Convair-Liners could be re-engined instead.  An experimental installation of Allison T56 engines into a CV-240 in 1950 was quite successful, but the first commercial conversion did not take place until 1954, and then with British Napier Elands. [Text provided by: http://www.calclassic.com/580.htm ][Photo provided by: http://images3.jetphotos.net/ ]Group: Platform_Details   Entry_ID: CONVAIR CV-580   Group: Platform_Identification      Platform_Category: Aircraft      Short_Name: CONVAIR CV-580   End_Group   Creation_Date: 2008-07-14   Online_Resource: http://www.calclassic.com/580.htm   Sample_Image: http://images3.jetphotos.net/img/2/4/6/2/79826_1215091264.jpgEnd_Group",
+  definition: |||-
+    While Convair (based in San Diego like the Classic Airliner Page) was quite successful with its
+    piston powered CV-240/340/440 series of twins, it recognized as early as 1950 that turboprop
+    engines offered some clear advantages over the 'round engines'.  Instead of building a new
+    plane, Convair decided that those very Convair-Liners could be re-engined instead.  An
+    experimental installation of Allison T56 engines into a CV-240 in 1950 was quite successful, but
+    the first commercial conversion did not take place until 1954, and then with British Napier
+    Elands. [Text provided by: http://www.calclassic.com/580.htm ][Photo provided by:
+    http://images3.jetphotos.net/ ]Group: Platform_Details   Entry_ID: CONVAIR CV-580   Group:
+    Platform_Identification      Platform_Category: Aircraft      Short_Name: CONVAIR CV-580
+    End_Group   Creation_Date: 2008-07-14   Online_Resource: http://www.calclassic.com/580.htm
+    Sample_Image: http://images3.jetphotos.net/img/2/4/6/2/79826_1215091264.jpgEnd_Group
+  |||,
   broader: ["6175c78e-432c-4254-b442-40d3cf0f6b34"],
   has_instrument: [
     "0bf12743-3ab8-4be7-9b48-b565723ed0ad",

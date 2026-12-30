@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "DEGRADATION",
   created: "2013-03-05",
   reference: "PhysicalGeography.net",
-  definition: "Refers to the lowering of a fluvial surface, such as a stream bed or floodplain, through erosional processes.",
+  definition: |||-
+    Refers to the lowering of a fluvial surface, such as a stream bed or floodplain, through
+    erosional processes.
+  |||,
   broader: ["d7b62912-5970-46b1-be45-6a603c9a6979"],
 })

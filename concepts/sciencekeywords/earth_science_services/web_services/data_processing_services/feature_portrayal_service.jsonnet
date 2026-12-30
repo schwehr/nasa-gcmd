@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "FEATURE PORTRAYAL SERVICE",
   reference: "Open Geospatial Consortium (OGC)",
-  definition: "Dynamically produces client-specified pictorial renderings in an image or graphics format of features and feature collections usually dynamically retrieved from a Web Feature Server (WFS).",
+  definition: |||-
+    Dynamically produces client-specified pictorial renderings in an image or graphics format of
+    features and feature collections usually dynamically retrieved from a Web Feature Server (WFS).
+  |||,
   broader: ["431eca76-9d34-4f86-b1d3-a0b40221e905"],
 })

@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "PARTICLE COMPOSITION",
   reference: "Jursa, A.S., ed. 1985. Handbook of Geophysics and the Space Enviornment, Air Force Geophysics Laboratory, USAF. (Available from NTIS, Springfield, VA).",
-  definition: "Particle composition refers to the elemental composition of solar particles,such as protons, electrons, atoms, etc.",
+  definition: |||-
+    Particle composition refers to the elemental composition of solar particles,such as protons,
+    electrons, atoms, etc.
+  |||,
   broader: ["a82d885e-34cd-496a-b34d-17a23ad04126"],
 })

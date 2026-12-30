@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2013-03-22 08:34:54.0",
   reference: "NASA GCMD",
-  definition: "The vertical and geographic distribution of non-metallic minerals within the solid Earth.",
+  definition: |||-
+    The vertical and geographic distribution of non-metallic minerals within the solid Earth.
+  |||,
   broader: ["d64a9627-3cf8-41d3-aaf7-8c2c46fb4a13"],
 })

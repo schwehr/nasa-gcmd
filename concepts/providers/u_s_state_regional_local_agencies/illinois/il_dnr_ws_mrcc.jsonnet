@@ -7,7 +7,14 @@ gcmd.concept({
   pref_label: "IL/DNR/WS/MRCC",
   modified: "2025-04-18 17:26:59.0",
   reference: "https://mrcc.purdue.edu/",
-  definition: "The Midwestern Regional Climate Center (MRCC) is a cooperativeprogram of the Illinois State Water Survey and the NationalClimatic Data Center (National Oceanic and AtmosphericAdministration, U.S, Department of Commerce).The MRCC supports a three-tiered Climate services supportprogram. The partners include the National Climatic Data Center, Regional Climate Centers , and State Climate Offices .[Summary provided by the Midwestern Regional Climate Center]",
+  definition: |||-
+    The Midwestern Regional Climate Center (MRCC) is a cooperativeprogram of the Illinois State
+    Water Survey and the NationalClimatic Data Center (National Oceanic and
+    AtmosphericAdministration, U.S, Department of Commerce).The MRCC supports a three-tiered Climate
+    services supportprogram. The partners include the National Climatic Data Center, Regional
+    Climate Centers , and State Climate Offices .[Summary provided by the Midwestern Regional
+    Climate Center]
+  |||,
   broader: ["11680a6f-9e00-4dc9-97ac-f1e28b6de43d"],
   alt_labels: [
     {

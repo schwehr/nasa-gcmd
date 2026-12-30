@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "SOIL MOISTURE PROBE",
   modified: "2026-08-19T18:28:06.854Z",
-  definition: "A SOIL MOISTURE PROBE is a device that measures the total amountof water, including the water vapor, in unsaturated soil.",
+  definition: |||-
+    A SOIL MOISTURE PROBE is a device that measures the total amountof water, including the water
+    vapor, in unsaturated soil.
+  |||,
   broader: ["def72d78-3c2f-4f46-91e7-259a0e63e2de"],
   is_on_platform: [
     "2516981b-e560-479d-ba96-f8edfb54efe9",

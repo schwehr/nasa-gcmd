@@ -6,7 +6,19 @@ gcmd.concept({
   scheme: "platforms",
   pref_label: "King Air",
   modified: "2022-02-17 12:39:21.0",
-  definition: "The Beechcraft King Air family is part of a line of twin-turboprop aircraft produced by the Beech Aircraft Corporation (now Beechcraft Division of Hawker Beechcraft). The King Air line comprises a number of models that have been divided into two families; the Model 90 and 100 series are known as King Airs, while the Model 200 and 300 series were originally marketed as Super King Airs, with 'Super' being dropped by Beechcraft in 1996 (although it is still often used to differentiate the 200 and 300 series King Airs from their smaller stablemates). As of October 2007, the only small King Air in production is the conventional-tail C90GT.The King Air was the first aircraft in its class and has been in continuous production since 1964. It has outsold all of its turboprop competitors combined and is the only small twin-turboprop business aircraft in production. It now faces competition from jet aircraft such as the Beechcraft Premier I and Cessna Citation Mustang.",
+  definition: |||-
+    The Beechcraft King Air family is part of a line of twin-turboprop aircraft produced by the
+    Beech Aircraft Corporation (now Beechcraft Division of Hawker Beechcraft). The King Air line
+    comprises a number of models that have been divided into two families; the Model 90 and 100
+    series are known as King Airs, while the Model 200 and 300 series were originally marketed as
+    Super King Airs, with 'Super' being dropped by Beechcraft in 1996 (although it is still often
+    used to differentiate the 200 and 300 series King Airs from their smaller stablemates). As of
+    October 2007, the only small King Air in production is the conventional-tail C90GT.The King Air
+    was the first aircraft in its class and has been in continuous production since 1964. It has
+    outsold all of its turboprop competitors combined and is the only small twin-turboprop business
+    aircraft in production. It now faces competition from jet aircraft such as the Beechcraft
+    Premier I and Cessna Citation Mustang.
+  |||,
   broader: ["6175c78e-432c-4254-b442-40d3cf0f6b34"],
   has_instrument: [
     "080d3032-aef9-4b1a-bab9-43ecbc12480c",

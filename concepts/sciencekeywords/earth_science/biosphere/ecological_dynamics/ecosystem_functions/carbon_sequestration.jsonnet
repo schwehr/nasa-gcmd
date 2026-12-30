@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "CARBON SEQUESTRATION",
   created: "2019-09-11",
   reference: "Adapted from Climate-Policy-Watcher.org (https://www.climate-policy-watcher.org/greenhouse-gases-2/types-of-carbon-sequestration.html)",
-  definition: "Carbon sequestration is the process through which CO2 from the atmosphere is absorbed by various carbon sinks. Types of sinks include agricultural sinks, forests, geologic formations, oceanic sinks,as well as roots and within the soil.",
+  definition: |||-
+    Carbon sequestration is the process through which CO2 from the atmosphere is absorbed by various
+    carbon sinks. Types of sinks include agricultural sinks, forests, geologic formations, oceanic
+    sinks,as well as roots and within the soil.
+  |||,
   broader: ["233a4d81-44f8-4b0e-8ad3-695f641729f8"],
   alt_labels: [
     {

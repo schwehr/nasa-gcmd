@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2024-04-08",
   modified: "2024-04-09 13:24:59.0",
   reference: "ISRO IRS EO4: https://www.isro.gov.in/mission_PSLV_C52_EOS_04.html",
-  definition: "EOS-04 Radar Imaging Satellite provides data with high-quality images under all weather conditions for applications such as Agriculture, Forestry & Plantations, Soil Moisture & Hydrology and Flood mapping.",
+  definition: |||-
+    EOS-04 Radar Imaging Satellite provides data with high-quality images under all weather
+    conditions for applications such as Agriculture, Forestry & Plantations, Soil Moisture &
+    Hydrology and Flood mapping.
+  |||,
   broader: ["3e8bc0c6-f599-4e23-9535-449af00edd61"],
   alt_labels: [
     {

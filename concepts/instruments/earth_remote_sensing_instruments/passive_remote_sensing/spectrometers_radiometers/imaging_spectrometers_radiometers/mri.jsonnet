@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2019-05-06",
   modified: "2019-05-06 06:47:35.0",
   reference: "https://www.wmo-sat.info/oscar/instruments/view/303",
-  definition: "Full name\tMedium Resolution ImagerPurpose\tHigh-resolution land observation and disasters monitoringShort description\t4-channel VIS/NIR camera [see detailed characteristics below]Background\tConsolidated technologyScanning Technique\tPushbroom; swath 300 kmResolution\t32 mCoverage / Cycle\tGlobal coverage in 10 days",
+  definition: |||-
+    Full name	Medium Resolution ImagerPurpose	High-resolution land observation and disasters
+    monitoringShort description	4-channel VIS/NIR camera [see detailed characteristics
+    below]Background	Consolidated technologyScanning Technique	Pushbroom; swath 300 kmResolution	32
+    mCoverage / Cycle	Global coverage in 10 days
+  |||,
   broader: ["944b7691-af37-4fb4-9393-c114e7997829"],
   is_on_platform: ["1dda5116-4079-445e-ae1c-614e49879cf3"],
   alt_labels: [

@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "STREAM GAUGES",
   modified: "2021-08-05 17:36:14.0",
-  definition: "STREAM GAUGES are devices for measuring the river stage or levelof the water surface in a river measured with reference to somedatum; also called a river gauge.",
+  definition: |||-
+    STREAM GAUGES are devices for measuring the river stage or levelof the water surface in a river
+    measured with reference to somedatum; also called a river gauge.
+  |||,
   broader: ["271601ce-3e85-4090-b70d-d28a70095c2d"],
   is_on_platform: [
     "2516981b-e560-479d-ba96-f8edfb54efe9",

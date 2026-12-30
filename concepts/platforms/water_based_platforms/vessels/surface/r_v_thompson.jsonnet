@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2020-08-12",
   modified: "2020-08-12 15:00:16.0",
   reference: "https://oceanexplorer.noaa.gov/technology/vessels/thompson/thompson.html",
-  definition: "Research Vessel (R/V) Thomas G. Thompson is owned by the U.S. Navy Ofﬁce of Naval Research and is operated by the School of Oceanography at the University of Washington  as part of the University National Oceanographic Laboratories System (UNOLS) fleet .",
+  definition: |||-
+    Research Vessel (R/V) Thomas G. Thompson is owned by the U.S. Navy Ofﬁce of Naval Research and
+    is operated by the School of Oceanography at the University of Washington  as part of the
+    University National Oceanographic Laboratories System (UNOLS) fleet .
+  |||,
   broader: ["59b97a6c-385e-40a2-8422-ecbdb6023c4c"],
   alt_labels: [
     {

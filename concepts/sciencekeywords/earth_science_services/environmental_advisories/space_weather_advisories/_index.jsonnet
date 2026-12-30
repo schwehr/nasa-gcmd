@@ -7,8 +7,10 @@ gcmd.concept({
   pref_label: "SPACE WEATHER ADVISORIES",
   reference: "Adapted from  'http://en.wikipedia.org/wiki/Space_weather'",
   definition: |||-
-    Reports providing information on changes in environmental factors includingwarnings of potential threat to life, property, resources, and/or theenvironment arising from space weather.<br>
-    Space weather, originating on the sun, are changes in the space environment;sometimes violent and dramatic changes.
+    Reports providing information on changes in environmental factors includingwarnings of potential
+    threat to life, property, resources, and/or theenvironment arising from space weather.<br>
+    Space weather, originating on the sun, are changes in the space environment;sometimes violent
+    and dramatic changes.
   |||,
   broader: ["09d00879-6d96-4df4-9f50-73bd761118d9"],
 })

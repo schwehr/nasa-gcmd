@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2017-05-11",
   modified: "2017-05-11 07:46:24.0",
   reference: "http://www.geo-airbusds.com/",
-  definition: "Airbus Defence and Space provides decision makers with sustainable solutions to increase security, optimize mission planning and operations, boost performance, improve management of natural resources and, last but not least, protect our environment.",
+  definition: |||-
+    Airbus Defence and Space provides decision makers with sustainable solutions to increase
+    security, optimize mission planning and operations, boost performance, improve management of
+    natural resources and, last but not least, protect our environment.
+  |||,
   broader: ["1bb6821d-8534-40ce-a6ee-7c88ce4d3c9f"],
 })

@@ -7,7 +7,14 @@ gcmd.concept({
   pref_label: "Joint Polar Satellite System (JPSS)",
   modified: "2023-05-24 13:55:17.0",
   reference: "Source: https://www.jpss.noaa.gov",
-  definition: "The Joint Polar Satellite System (JPSS) is the Nation's new generation polar-orbiting operational environmental satellite system. JPSS is a collaborative program between the National Oceanic and Atmospheric Administration (NOAA) and its acquisition agent, National Aeronautics and Space Administration (NASA). This interagency effort is the latest generation of U.S. polar-orbiting, non-geosynchronous environmental satellites.More Information: https://www.jpss.noaa.gov",
+  definition: |||-
+    The Joint Polar Satellite System (JPSS) is the Nation's new generation polar-orbiting
+    operational environmental satellite system. JPSS is a collaborative program between the National
+    Oceanic and Atmospheric Administration (NOAA) and its acquisition agent, National Aeronautics
+    and Space Administration (NASA). This interagency effort is the latest generation of U.S.
+    polar-orbiting, non-geosynchronous environmental satellites.More Information:
+    https://www.jpss.noaa.gov
+  |||,
   broader: ["3466eed1-2fbb-49bf-ab0b-dc08731d502b"],
   related: [
     "043dc242-1014-4e9a-91ee-c472b791b026",

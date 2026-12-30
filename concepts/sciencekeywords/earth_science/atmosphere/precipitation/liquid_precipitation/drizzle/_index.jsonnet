@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2014-04-14",
   modified: "2015-03-04 16:13:54.0",
   reference: "National Weather Service Glossary, NOAA, 2009",
-  definition: "Precipitation consisting of numerous minute droplets of water less than 0.5 mm (500 micrometers) in diameter.",
+  definition: |||-
+    Precipitation consisting of numerous minute droplets of water less than 0.5 mm (500 micrometers)
+    in diameter.
+  |||,
   broader: ["7d45f108-dda2-4341-b853-ee3a490aad59"],
 })

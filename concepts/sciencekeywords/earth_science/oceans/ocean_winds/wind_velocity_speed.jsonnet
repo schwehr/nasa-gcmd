@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2022-08-05",
   modified: "2022-08-22 13:01:45.0",
   reference: "Glossary of Meteorology, American Meteorological Society",
-  definition: "Generally, the wind speeds (velocities) at various levels in the atmosphere above the domain of surface weather observations, as determined by any of the methods of winds-aloft observation.",
+  definition: |||-
+    Generally, the wind speeds (velocities) at various levels in the atmosphere above the domain of
+    surface weather observations, as determined by any of the methods of winds-aloft observation.
+  |||,
   broader: ["346cade5-801a-4afc-9652-48d02905bc4f"],
 })

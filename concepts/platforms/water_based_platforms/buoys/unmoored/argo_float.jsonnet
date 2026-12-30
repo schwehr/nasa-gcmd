@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2022-06-01",
   modified: "2022-06-01 12:45:51.0",
   reference: "https://argo.ucsd.edu/ https://www.aoml.noaa.gov/phod/argo/",
-  definition: "A platform that consists of a fleet of robotic instruments that drift with the ocean currents and move up and down between the surface and a mid-water level, supported by an international program (Argo) that collects ocean information.",
+  definition: |||-
+    A platform that consists of a fleet of robotic instruments that drift with the ocean currents
+    and move up and down between the surface and a mid-water level, supported by an international
+    program (Argo) that collects ocean information.
+  |||,
   broader: ["a5418190-0d3e-4dfb-a9d1-7e5bd0453d61"],
 })

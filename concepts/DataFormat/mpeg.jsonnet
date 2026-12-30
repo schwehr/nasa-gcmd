@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "DataFormat",
   pref_label: "MPEG",
   modified: "2025-11-14T14:08:03.886Z",
-  definition: "MPEG, which stands for Moving Picture Experts Group, refers to a family of compression standards and file formats for digital video and audio. ",
+  definition: |||-
+    MPEG, which stands for Moving Picture Experts Group, refers to a family of compression standards
+    and file formats for digital video and audio. 
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
 })

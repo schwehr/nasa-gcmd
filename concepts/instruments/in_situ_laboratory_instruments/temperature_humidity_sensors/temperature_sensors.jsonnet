@@ -6,7 +6,13 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "TEMPERATURE SENSORS",
   modified: "2021-08-05 17:43:39.0",
-  definition: "A meteorological sensor used to measure temperature.Group: Instrument_Details   Entry_ID: TEMPERATURE SENSORS   Group: Instrument_Identification      Instrument_Category: In Situ/Laboratory Instruments      Instrument_Class: Temperature/Humidity Sensors      Short_Name: TEMPERATURE SENSORS   End_Group   Group: Associated_Platforms      Short_Name: SGO   End_Group   Creation_Date: 2007-07-10End_Group",
+  definition: |||-
+    A meteorological sensor used to measure temperature.Group: Instrument_Details   Entry_ID:
+    TEMPERATURE SENSORS   Group: Instrument_Identification      Instrument_Category: In
+    Situ/Laboratory Instruments      Instrument_Class: Temperature/Humidity Sensors      Short_Name:
+    TEMPERATURE SENSORS   End_Group   Group: Associated_Platforms      Short_Name: SGO   End_Group
+    Creation_Date: 2007-07-10End_Group
+  |||,
   broader: ["bb5a51d9-0ded-40ed-9bfd-7cb0e788f1a5"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

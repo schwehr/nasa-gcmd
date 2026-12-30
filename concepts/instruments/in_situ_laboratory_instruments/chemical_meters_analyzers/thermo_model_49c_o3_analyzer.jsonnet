@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2021-08-10",
   modified: "2022-11-10 08:20:02.0",
   reference: "https://www.eol.ucar.edu/instruments/thermo-environmental-instruments-model-49-ozone-analyzer",
-  definition: "The Model 49C combines the unique, time shared dual cell design with an enhanced electronics package and user interface. The outcome is a powerful, easy-to-use, UV photometric based ozone analyzer which offers increased specificity via its balanced optical system.",
+  definition: |||-
+    The Model 49C combines the unique, time shared dual cell design with an enhanced electronics
+    package and user interface. The outcome is a powerful, easy-to-use, UV photometric based ozone
+    analyzer which offers increased specificity via its balanced optical system.
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   alt_labels: [
     {

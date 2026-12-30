@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "OCEAN CRUST DEFORMATION",
   modified: "2017-03-10 10:49:27.0",
   reference: "USGS",
-  definition: "Pertaining to use of gravitational anomalies to track deformation which occurs in the rocks of the ocean floor.",
+  definition: |||-
+    Pertaining to use of gravitational anomalies to track deformation which occurs in the rocks of
+    the ocean floor.
+  |||,
   broader: ["122f7d15-7e5c-4249-992c-c753c80cf05b"],
 })

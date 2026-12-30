@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "DIATOMS",
   modified: "2017-03-15 11:24:25.0",
   reference: "Gould, J. and W.Keaton. 1996. Biological Science. W.W. Norton and Company. New York, New York.",
-  definition: "'Diatoms are algae of the Phylum Ochrista that lack flagella.  They havea jewel-like appearance.\tThey play an extremely important role inaquatic food webs in that they are the second most abundant component ofmarine plankton (after blue-green algae).",
+  definition: |||-
+    'Diatoms are algae of the Phylum Ochrista that lack flagella.  They havea jewel-like appearance.
+    They play an extremely important role inaquatic food webs in that they are the second most
+    abundant component ofmarine plankton (after blue-green algae).
+  |||,
   broader: ["d3594523-ba0d-4275-b121-95039f905058"],
 })

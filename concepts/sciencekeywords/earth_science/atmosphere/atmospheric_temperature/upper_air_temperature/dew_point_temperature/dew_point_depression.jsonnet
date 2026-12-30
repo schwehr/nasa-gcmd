@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-09-04",
   modified: "2013-10-16 19:26:45.0",
   reference: "Glossary of Meteorology, American Meteorological Society, 2013, http://glossary.ametsoc.org/wiki/Dewpoint_depression",
-  definition: "(Also called spread, dewpoint spread, dewpoint deficit.) The difference in degrees between the air temperature and the dewpoint.",
+  definition: |||-
+    (Also called spread, dewpoint spread, dewpoint deficit.) The difference in degrees between the
+    air temperature and the dewpoint.
+  |||,
   broader: ["76103e17-59c2-4458-972d-9ff9801e5d32"],
 })

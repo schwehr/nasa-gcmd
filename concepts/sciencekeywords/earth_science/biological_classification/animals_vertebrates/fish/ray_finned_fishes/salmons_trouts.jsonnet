@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "SALMONS/TROUTS",
   modified: "2017-03-15 10:41:04.0",
   reference: "nmfs.noaa.gov",
-  definition: "Phylum Chordata. Class Actinopterygii. Salmon, a common name for ray-finned fish, are a commercially important anadromous fish. Trout, common name for freshwater fish, have fins without spine and small adipose fin near the tail.",
+  definition: |||-
+    Phylum Chordata. Class Actinopterygii. Salmon, a common name for ray-finned fish, are a
+    commercially important anadromous fish. Trout, common name for freshwater fish, have fins
+    without spine and small adipose fin near the tail.
+  |||,
   broader: ["c69cde73-7bd9-489b-a20b-bd23cfb82d92"],
 })

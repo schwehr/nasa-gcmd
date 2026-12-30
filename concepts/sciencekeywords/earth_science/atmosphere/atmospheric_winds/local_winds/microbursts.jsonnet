@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2017-04-20",
   modified: "2017-04-21 11:43:02.0",
   reference: "Glossary of Meteorology, American Meteorological Society",
-  definition: "A downburst that covers an area less than 4 km along a side with peak winds that last 2–5 minutes.",
+  definition: |||-
+    A downburst that covers an area less than 4 km along a side with peak winds that last 2–5
+    minutes.
+  |||,
   broader: ["1488b98d-6497-48b9-88db-6ee82a2e3ed3"],
 })

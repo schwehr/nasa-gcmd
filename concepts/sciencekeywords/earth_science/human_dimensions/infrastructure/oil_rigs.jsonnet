@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "OIL RIGS",
   modified: "2025-08-13T14:38:07.751Z",
   reference: "https://www.merriam-webster.com/dictionary/oil%20rig",
-  definition: "A structure above an oil well on land or in the sea that has special equipment attached to it for drilling and removing oil from the ground.",
+  definition: |||-
+    A structure above an oil well on land or in the sea that has special equipment attached to it
+    for drilling and removing oil from the ground.
+  |||,
   broader: ["d4313915-2d24-424c-a171-30ee9a6f4bb5"],
 })

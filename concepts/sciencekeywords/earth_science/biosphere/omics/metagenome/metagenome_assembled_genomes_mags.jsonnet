@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2024-03-01",
   modified: "2024-03-01 13:05:28.0",
   reference: "https://www.sciencedirect.com/science/article/pii/S2001037021004931",
-  definition: "MAGs represent a microbial genome by a group of sequences from genome assembly with similar characteristics. It enables researchers to identify novel species and understand their potential functions in a dynamic ecosystem.",
+  definition: |||-
+    MAGs represent a microbial genome by a group of sequences from genome assembly with similar
+    characteristics. It enables researchers to identify novel species and understand their potential
+    functions in a dynamic ecosystem.
+  |||,
   broader: ["1a6ed5fe-608e-46a0-ab9e-1306de875ebe"],
 })

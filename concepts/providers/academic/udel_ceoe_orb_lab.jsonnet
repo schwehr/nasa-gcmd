@@ -7,7 +7,14 @@ gcmd.concept({
   pref_label: "UDEL/CEOE/ORB_LAB",
   created: "2025-04-14",
   modified: "2025-04-14 09:49:53.0",
-  definition: "The Ocean Exploration, Remote Sensing and Biogeography Laboratory (ORB Lab), led by Dr. Matthew J. Oliver, extends research to the science community and public in a variety of ways. Our goal is to understand where marine organisms are found in various environments throughout the oceans using satellites and robots. This will allow us to better understand how human influences may alter ecosystems in the future and afford us solutions to reduce potential impacts. Our environmental data is publicly available and free to use.",
+  definition: |||-
+    The Ocean Exploration, Remote Sensing and Biogeography Laboratory (ORB Lab), led by Dr. Matthew
+    J. Oliver, extends research to the science community and public in a variety of ways. Our goal
+    is to understand where marine organisms are found in various environments throughout the oceans
+    using satellites and robots. This will allow us to better understand how human influences may
+    alter ecosystems in the future and afford us solutions to reduce potential impacts. Our
+    environmental data is publicly available and free to use.
+  |||,
   broader: ["7700280b-68ee-4644-bf5e-84e7a6adf897"],
   alt_labels: [
     {

@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "WATER ION CONCENTRATIONS",
   modified: "2018-03-14 09:32:07.0",
   reference: "Water Resources Glossaries from the USGS",
-  definition: "The concentration of ions in water. Ions are positively or negatively charged atom or group of atoms.",
+  definition: |||-
+    The concentration of ions in water. Ions are positively or negatively charged atom or group of
+    atoms.
+  |||,
   broader: ["f7e97dc3-1181-41b5-8b90-946eb2504110"],
 })

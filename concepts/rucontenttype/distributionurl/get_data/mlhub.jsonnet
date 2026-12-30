@@ -7,6 +7,11 @@ gcmd.concept({
   pref_label: "MLHub",
   created: "2022-01-06",
   reference: "Text Source from https://www.radiant.earth/mlhub/",
-  definition: "Radiant MLHub is the world’s first cloud-based open library dedicated to Earth observation training data for use with machine learning algorithms. Designed to encourage widespread data collaboration, Radiant MLHub allows anyone to access, store, register, and share open training datasets for high-quality Earth observations.",
+  definition: |||-
+    Radiant MLHub is the world’s first cloud-based open library dedicated to Earth observation
+    training data for use with machine learning algorithms. Designed to encourage widespread data
+    collaboration, Radiant MLHub allows anyone to access, store, register, and share open training
+    datasets for high-quality Earth observations.
+  |||,
   broader: ["750f6c61-0f15-4185-94d8-c029dec04bc5"],
 })

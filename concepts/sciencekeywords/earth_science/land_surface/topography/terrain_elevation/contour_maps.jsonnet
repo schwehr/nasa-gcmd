@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "CONTOUR MAPS",
   modified: "2013-08-16 09:46:28.0",
   reference: "U.S. Geological Survey",
-  definition: "A map that contains contours, which are imaginary lines that connect points of equal value (e.g. elevation of the land surface).",
+  definition: |||-
+    A map that contains contours, which are imaginary lines that connect points of equal value (e.g.
+    elevation of the land surface).
+  |||,
   broader: ["74ed1690-968e-444c-8a31-7b8344a2aad3"],
 })

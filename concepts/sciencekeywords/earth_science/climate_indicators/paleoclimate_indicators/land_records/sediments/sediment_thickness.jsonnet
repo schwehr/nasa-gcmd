@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2024-11-05 14:32:23.0",
   reference: "CLCS/11, paragraph 8.1.4. - http://www.continentalshelf.org/",
-  definition: "The sediment thickness at any location on the continental margin is the vertical distance from the sea floor to the top of the basement at the base of the sediments, regardless of the slope of the sea floor or the slope of the top basement surface.",
+  definition: |||-
+    The sediment thickness at any location on the continental margin is the vertical distance from
+    the sea floor to the top of the basement at the base of the sediments, regardless of the slope
+    of the sea floor or the slope of the top basement surface.
+  |||,
   broader: ["0960827a-ecdb-40a0-babc-fbd6df27bb53"],
   related: [
     "13090c27-d808-4e51-a8ca-2f2c7b958f57",

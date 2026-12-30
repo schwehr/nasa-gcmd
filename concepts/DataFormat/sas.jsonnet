@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2019-10-28",
   modified: "2022-08-17 13:33:21.0",
   reference: "https://kb.iu.edu/d/aevb",
-  definition: "SAS transport data set files are machine-independent files that let you move SAS data sets between computers running different operating systems. You can directly read SAS transport data set files with several statistical software packages (e.g., SPSS and BMDP).",
+  definition: |||-
+    SAS transport data set files are machine-independent files that let you move SAS data sets
+    between computers running different operating systems. You can directly read SAS transport data
+    set files with several statistical software packages (e.g., SPSS and BMDP).
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
   alt_labels: [
     {

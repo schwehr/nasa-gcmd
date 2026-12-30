@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "WHEEL WEAVERS (CYCLIOPHORANS)",
   modified: "2017-03-15 08:40:17.0",
   reference: "animalediversity.org",
-  definition: "Phylum Cycliophora. Commonly called Wheel Weavers are acoelomate, bilateral obligate commensalist animals on the mouthparts of lobsters.",
+  definition: |||-
+    Phylum Cycliophora. Commonly called Wheel Weavers are acoelomate, bilateral obligate
+    commensalist animals on the mouthparts of lobsters.
+  |||,
   broader: ["abc6f016-d1f0-4725-b847-639de054d13f"],
 })

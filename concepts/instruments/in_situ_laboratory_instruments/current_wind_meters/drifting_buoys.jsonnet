@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "DRIFTING BUOYS",
   modified: "2021-08-05 11:33:21.0",
-  definition: "A drifting buoy is a floating (or drifting on ice) ocean buoy equipped withmeteorological and/or oceanographic sensing instruments linked to transmittingequipment for sending the observed data to collecting centers.[Source: NSIDC]",
+  definition: |||-
+    A drifting buoy is a floating (or drifting on ice) ocean buoy equipped withmeteorological and/or
+    oceanographic sensing instruments linked to transmittingequipment for sending the observed data
+    to collecting centers.[Source: NSIDC]
+  |||,
   broader: ["1b41692e-c7fe-4567-bed9-b938a7400462"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

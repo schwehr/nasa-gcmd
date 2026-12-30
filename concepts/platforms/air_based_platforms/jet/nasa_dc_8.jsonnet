@@ -7,7 +7,18 @@ gcmd.concept({
   pref_label: "NASA DC-8",
   modified: "2022-02-17 09:12:50.0",
   reference: "NASA",
-  definition: "NASA operates a highly modified Douglas DC-8 jetliner as a flying science laboratory. The aircraft, based at NASA's Dryden Aircraft Operations Facility in Palmdale, Calif., is used to collect data for experiments in support of projects serving the world's scientific community. Federal, state, academic and foreign investigators are among those who use NASA’s DC-8. Data gathered with the aircraft at flight altitude and by remote sensing have been used for studies in archaeology, ecology, geography, hydrology, meteorology, oceanography, volcanology, atmospheric chemistry, cryospheric science, soil science and biology. Four types of missions are flown with the DC-8: sensor development, satellite sensor verification, space vehicle launch or re-entry telemetry data retrieval and optical tracking, and basic research studies of Earth's surface and atmosphere.",
+  definition: |||-
+    NASA operates a highly modified Douglas DC-8 jetliner as a flying science laboratory. The
+    aircraft, based at NASA's Dryden Aircraft Operations Facility in Palmdale, Calif., is used to
+    collect data for experiments in support of projects serving the world's scientific community.
+    Federal, state, academic and foreign investigators are among those who use NASA’s DC-8. Data
+    gathered with the aircraft at flight altitude and by remote sensing have been used for studies
+    in archaeology, ecology, geography, hydrology, meteorology, oceanography, volcanology,
+    atmospheric chemistry, cryospheric science, soil science and biology. Four types of missions are
+    flown with the DC-8: sensor development, satellite sensor verification, space vehicle launch or
+    re-entry telemetry data retrieval and optical tracking, and basic research studies of Earth's
+    surface and atmosphere.
+  |||,
   broader: ["5b8e4067-db4e-42d4-b4a5-7de5e683125d"],
   related: ["b80a7d46-989b-41df-a0c2-f294f72e5a6e"],
   has_instrument: [

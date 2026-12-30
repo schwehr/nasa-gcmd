@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2013-08-06",
   modified: "2024-11-05 15:18:57.0",
   reference: "PhysicalGeography.net",
-  definition: "A short reef resembling a fringing reef, but more sloped; extending out and downward from a point or peninsular shore.",
+  definition: |||-
+    A short reef resembling a fringing reef, but more sloped; extending out and downward from a
+    point or peninsular shore.
+  |||,
   broader: ["c6244bfb-300f-4818-bf45-cf1a15e7e073"],
   related: ["0e566bce-90bf-4a0a-a000-5bb5fb430788"],
 })

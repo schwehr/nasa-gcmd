@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "NET RADIOMETERS",
   modified: "2021-08-05 16:09:33.0",
-  definition: "NET RADIOMETERS are radiometers designed to measure thedifference in irradiance coming form two opposing hemisphericfields of view.",
+  definition: |||-
+    NET RADIOMETERS are radiometers designed to measure thedifference in irradiance coming form two
+    opposing hemisphericfields of view.
+  |||,
   broader: ["ecd58f82-8f96-45e1-9547-dd4a02291bd9"],
   is_on_platform: [
     "2516981b-e560-479d-ba96-f8edfb54efe9",

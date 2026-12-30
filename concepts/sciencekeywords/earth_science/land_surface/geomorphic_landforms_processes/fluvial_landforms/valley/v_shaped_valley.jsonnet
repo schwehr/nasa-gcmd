@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-08-05",
   modified: "2013-08-15 13:17:47.0",
   reference: "PhysicalGeography.net",
-  definition: "A valley having a cross-sectional profile in the form of the letter V, commonly produced by stream erosion.",
+  definition: |||-
+    A valley having a cross-sectional profile in the form of the letter V, commonly produced by
+    stream erosion.
+  |||,
   broader: ["f4f9c238-2d7e-4529-944b-52389c13932c"],
 })

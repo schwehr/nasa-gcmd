@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2023-02-16",
   modified: "2024-10-23 10:23:17.0",
   reference: "https://www.iqair.com/us/newsroom/pm1",
-  definition: "A type of air pollution that is made up of particles that are less than 1 micron in size. PM1 is particularly dangerous because of its small size, which allows it to penetrate lung tissue and enter the bloodstream.",
+  definition: |||-
+    A type of air pollution that is made up of particles that are less than 1 micron in size. PM1 is
+    particularly dangerous because of its small size, which allows it to penetrate lung tissue and
+    enter the bloodstream.
+  |||,
   broader: ["548a3f85-bf22-473b-b641-45c32d9c6a0c"],
   related: [
     "52153867-76e4-4beb-8f52-d8a69e90b9a3",

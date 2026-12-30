@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2024-10-10 13:30:55.0",
   reference: "Eurobodalla Shire Council",
-  definition: "The lowering of a fluvial surface, such as a stream bed or floodplain, through erosional processes.",
+  definition: |||-
+    The lowering of a fluvial surface, such as a stream bed or floodplain, through erosional
+    processes.
+  |||,
   broader: ["86405d6d-eb37-4aa5-a525-bf6a23fd131d"],
   related: [
     "32f6083c-f6a2-40cf-8cf4-782b02b9df9e",

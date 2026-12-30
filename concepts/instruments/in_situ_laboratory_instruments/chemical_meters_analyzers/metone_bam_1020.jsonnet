@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2021-05-12",
   modified: "2021-05-12 09:03:12.0",
   reference: "https://metone.com/products/bam-1020/",
-  definition: "The BAM 1020 automatically measures and records airborne particulate concentration levels (in milligrams or micrograms per cubic meter) using the industry-proven principle of beta ray attenuation. Thousands of BAM 1020 units are currently deployed worldwide, making the unit one of the most successful air monitoring platforms in the world.",
+  definition: |||-
+    The BAM 1020 automatically measures and records airborne particulate concentration levels (in
+    milligrams or micrograms per cubic meter) using the industry-proven principle of beta ray
+    attenuation. Thousands of BAM 1020 units are currently deployed worldwide, making the unit one
+    of the most successful air monitoring platforms in the world.
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   alt_labels: [
     {

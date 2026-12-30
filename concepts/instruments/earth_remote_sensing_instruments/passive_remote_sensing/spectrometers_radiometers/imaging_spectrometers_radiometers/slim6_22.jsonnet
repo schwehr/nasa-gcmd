@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2018-07-11",
   modified: "2018-07-11 12:44:39.0",
   reference: "http://eo.belspo.be/Directory/SensorDetail.aspx?senID=202",
-  definition: "Type\tImaging multi-spectral radiometers (vis/IR)Spectrum\tVIS (~0.40µm to ~0.75µm)NIR (~0.75µm to ~1.3µm)Resolution class\tMedium (20m - 200m)PAN resolution\t22mMS resolution\t22mSwath\t650kmRevisit Time\t daysMax look angle\t52°Other characteristics\tOn-board of\tUK-DMC-2UK-DMC Nigeriasat-XUK-DMC DEIMOS-1Distributors\tESA (European Space Agency)Catalogues\tESA Earth Online",
+  definition: |||-
+    Type	Imaging multi-spectral radiometers (vis/IR)Spectrum	VIS (~0.40µm to ~0.75µm)NIR (~0.75µm to
+    ~1.3µm)Resolution class	Medium (20m - 200m)PAN resolution	22mMS resolution	22mSwath	650kmRevisit
+    Time	 daysMax look angle	52°Other characteristics	On-board of	UK-DMC-2UK-DMC Nigeriasat-XUK-DMC
+    DEIMOS-1Distributors	ESA (European Space Agency)Catalogues	ESA Earth Online
+  |||,
   broader: ["944b7691-af37-4fb4-9393-c114e7997829"],
   alt_labels: [
     {

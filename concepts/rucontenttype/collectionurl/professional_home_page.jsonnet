@@ -6,6 +6,8 @@ gcmd.concept({
   scheme: "rucontenttype",
   pref_label: "PROFESSIONAL HOME PAGE",
   modified: "2018-03-12 10:45:37.0",
-  definition: "The URL for accessing a professional web page of a PI at a data center or university.",
+  definition: |||-
+    The URL for accessing a professional web page of a PI at a data center or university.
+  |||,
   broader: ["c7bbd6c7-8b0a-46ed-a428-a2f0453ed69e"],
 })

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-02-12",
   modified: "2024-10-09 09:43:01.0",
   reference: "https://weathertogether.net/weather-101/convective-clouds/",
-  definition: "Refers to clouds and related systems that are formed by convection, which is simply the process of warmer air rising since it is less dense than the surrounding atmosphere.",
+  definition: |||-
+    Refers to clouds and related systems that are formed by convection, which is simply the process
+    of warmer air rising since it is less dense than the surrounding atmosphere.
+  |||,
   broader: ["162e2243-3266-4999-b352-d8a1a9dc82ac"],
 })

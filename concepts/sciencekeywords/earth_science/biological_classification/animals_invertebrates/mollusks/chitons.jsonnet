@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "CHITONS",
   modified: "2017-03-13 13:58:43.0",
   reference: "shells.tricity.wsu.edu",
-  definition: "Rock dwelling marine mollusks with oval shaped bodies that are flattened dorsoventrally with overlapping and separate plates that form a shell",
+  definition: |||-
+    Rock dwelling marine mollusks with oval shaped bodies that are flattened dorsoventrally with
+    overlapping and separate plates that form a shell
+  |||,
   broader: ["d85c386f-e4f7-4e1c-a16e-34dbb12bb2be"],
 })

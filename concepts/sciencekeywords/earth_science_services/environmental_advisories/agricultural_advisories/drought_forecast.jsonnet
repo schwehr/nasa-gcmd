@@ -11,11 +11,13 @@ gcmd.concept({
     extensive damage to crops, resulting in loss of yield.
     Lack of rainfall for an extended period of time can bring farmers and major
     metropolitan areas to their knees. It does not take very long; a few rain-free
-    weeks spreads panic and shrivels crops. A drought forecast would be issued forone of the following:<BR><BR>
+    weeks spreads panic and shrivels crops. A drought forecast would be issued forone of the
+    following:<BR><BR>
     Meteorological - a measure of departure of precipitation from normal.  Due to
     climatic differences what is considered a drought in one location may not be a
     drought in another location.<p>
-    Agricultural - refers to a situation when the amount of moisture in the soil nolonger meets the needs of a particular crop and can also affect livestock and
+    Agricultural - refers to a situation when the amount of moisture in the soil nolonger meets the
+    needs of a particular crop and can also affect livestock and
     other dry-land agricultural operations.<P>
     Hydrological -	occurs when surface and subsurface water supplies are below
     normal.<p>

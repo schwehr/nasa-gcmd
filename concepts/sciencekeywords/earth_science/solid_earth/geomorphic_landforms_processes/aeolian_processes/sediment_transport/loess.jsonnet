@@ -8,6 +8,11 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2013-03-22 10:21:38.0",
   reference: "PhysicalGeography.net",
-  definition: "An aeolian sediment formed by the accumulation of wind-blown silt and lesser and variable amounts of sand and clay that are loosely cemented by calcium carbonate. It is usually homogeneous and highly porous and is traversed by vertical capillaries that permit the sediment to fracture and form vertical bluffs.",
+  definition: |||-
+    An aeolian sediment formed by the accumulation of wind-blown silt and lesser and variable
+    amounts of sand and clay that are loosely cemented by calcium carbonate. It is usually
+    homogeneous and highly porous and is traversed by vertical capillaries that permit the sediment
+    to fracture and form vertical bluffs.
+  |||,
   broader: ["fe2d9f93-ee9c-4d1e-af28-0c15ee762019"],
 })

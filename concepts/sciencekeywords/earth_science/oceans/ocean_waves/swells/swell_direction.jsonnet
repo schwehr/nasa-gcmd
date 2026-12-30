@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2021-10-20",
   modified: "2021-10-20 15:02:32.0",
   reference: "https://www.ndbc.noaa.gov/waveobs.shtml",
-  definition: "The direction that the swells are coming from. Direction is given on a 16 point compass scale.",
+  definition: |||-
+    The direction that the swells are coming from. Direction is given on a 16 point compass scale.
+  |||,
   broader: ["4e4d3c18-cdd4-474a-a936-6e127ec526f7"],
 })

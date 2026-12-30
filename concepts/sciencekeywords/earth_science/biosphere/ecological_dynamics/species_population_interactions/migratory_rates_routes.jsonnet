@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "MIGRATORY RATES/ROUTES",
   reference: "Feldhamer, G., L.Drickamer, S.Vessey, J.Merritt.  1999.  Mammalogy: Adaptation, Diversity, Ecology.  McGraw Hill-Hill Companies, Inc.",
-  definition: "Migration is a persistent movement across different habitats in responseto seasonal changes in resource availability and quality. Migratory ratesand routes are observed for many migrating species.",
+  definition: |||-
+    Migration is a persistent movement across different habitats in responseto seasonal changes in
+    resource availability and quality. Migratory ratesand routes are observed for many migrating
+    species.
+  |||,
   broader: ["58f39353-7e1c-4884-9501-376cd0377fbf"],
 })

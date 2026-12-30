@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "Capella SAR Constellation",
   modified: "2025-12-15T14:19:03.693Z",
   reference: "https://www.capellaspace.com/technology",
-  definition: "Capella’s high-performance SAR satellites carry an advanced X-band sensor and utilize modern innovations to deliver SAR data.",
+  definition: |||-
+    Capella’s high-performance SAR satellites carry an advanced X-band sensor and utilize modern
+    innovations to deliver SAR data.
+  |||,
   broader: ["3466eed1-2fbb-49bf-ab0b-dc08731d502b"],
   alt_labels: [
     {

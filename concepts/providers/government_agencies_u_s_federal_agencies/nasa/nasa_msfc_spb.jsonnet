@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "NASA/MSFC/SPB",
   modified: "2025-03-07 17:20:18.0",
   reference: "https://solarscience.msfc.nasa.gov/",
-  definition: "The Solar Physics Branch at NASA's Marshall Space Flight Center was formed in the early 1970's in conjunction with the Apollo Skylab Mission and conducts studies in solar structures, solar features and sun interactions with the Earth.      [Summary provided by NASA.]",
+  definition: |||-
+    The Solar Physics Branch at NASA's Marshall Space Flight Center was formed in the early 1970's
+    in conjunction with the Apollo Skylab Mission and conducts studies in solar structures, solar
+    features and sun interactions with the Earth.      [Summary provided by NASA.]
+  |||,
   broader: ["4fd0aa9d-1a80-4dde-8452-c69b5c4d08cc"],
   alt_labels: [
     {

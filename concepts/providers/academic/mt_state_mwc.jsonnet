@@ -7,7 +7,12 @@ gcmd.concept({
   pref_label: "MT-STATE/MWC",
   created: "2014-04-11",
   modified: "2014-04-11 09:46:59.0",
-  definition: "Established in 1964 by an act of Congress, the Montana Water Center advances water research, information, education, and problem-solving partnerships throughout the state of Montana and beyond. It is one of 54 Centers in the nation collectively known as the Water Resources Research Institutes.",
+  definition: |||-
+    Established in 1964 by an act of Congress, the Montana Water Center advances water research,
+    information, education, and problem-solving partnerships throughout the state of Montana and
+    beyond. It is one of 54 Centers in the nation collectively known as the Water Resources Research
+    Institutes.
+  |||,
   broader: ["7700280b-68ee-4644-bf5e-84e7a6adf897"],
   alt_labels: [
     {

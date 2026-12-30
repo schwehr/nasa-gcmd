@@ -5,7 +5,11 @@ gcmd.concept({
   uuid: "e5699e2a-68ed-4cf3-823d-3e4144151db6",
   scheme: "providers",
   pref_label: "DOI/USGS/WRD/NJ",
-  definition: "The USGS mission is to provide water information that benefits the Nation's citizens: Publications, data, maps, and applications software. USGS Water-Resources offices are located in every State.Summary provided by http://water.usgs.gov/",
+  definition: |||-
+    The USGS mission is to provide water information that benefits the Nation's citizens:
+    Publications, data, maps, and applications software. USGS Water-Resources offices are located in
+    every State.Summary provided by http://water.usgs.gov/
+  |||,
   broader: ["5fea4160-25a7-44b5-bfba-ef140fdffaf4"],
   alt_labels: [
     {

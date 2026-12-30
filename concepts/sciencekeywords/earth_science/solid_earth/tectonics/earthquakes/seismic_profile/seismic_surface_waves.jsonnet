@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "SEISMIC SURFACE WAVES",
   modified: "2017-03-10 11:15:55.0",
   reference: "USGS",
-  definition: "Pertaining to the measurement of shock-waves on the surface of the Earth, either generated through an earthquake, or a man-made source.",
+  definition: |||-
+    Pertaining to the measurement of shock-waves on the surface of the Earth, either generated
+    through an earthquake, or a man-made source.
+  |||,
   broader: ["688191e0-c70c-4cf9-a5b6-a26a2bca7198"],
 })

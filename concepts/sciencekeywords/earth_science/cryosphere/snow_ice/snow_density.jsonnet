@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SNOW DENSITY",
   modified: "2024-10-03 09:50:55.0",
-  definition: "Pertaining to the ratio between the volume of snow, and the amount ofmeltwater derived from that volume of snow.",
+  definition: |||-
+    Pertaining to the ratio between the volume of snow, and the amount ofmeltwater derived from that
+    volume of snow.
+  |||,
   broader: ["aa35a52f-e3d9-41bd-abd2-ec7e1a8101d1"],
   related: ["fde70d8c-d64c-4784-971d-589eedfc42d1"],
 })

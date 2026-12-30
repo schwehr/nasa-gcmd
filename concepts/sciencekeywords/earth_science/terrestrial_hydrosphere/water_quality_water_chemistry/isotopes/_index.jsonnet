@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2018-03-06",
   modified: "2024-10-24 09:08:26.0",
   reference: "Encyclopedia Britannica",
-  definition: "One of two or more species of atoms of a chemical element with the same atomic number and position in the periodic table and nearly identical chemical behavior but with different atomic masses and physical properties. Every chemical element has one or more isotopes.",
+  definition: |||-
+    One of two or more species of atoms of a chemical element with the same atomic number and
+    position in the periodic table and nearly identical chemical behavior but with different atomic
+    masses and physical properties. Every chemical element has one or more isotopes.
+  |||,
   broader: ["8c02f5d1-ce86-4bf5-84d5-b3496cdba6ad"],
   related: [
     "096f466a-a86a-42ac-93f7-05a799910817",

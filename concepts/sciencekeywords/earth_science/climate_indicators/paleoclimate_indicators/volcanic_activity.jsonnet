@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2012-07-26 14:50:42.0",
   reference: "Merriam-Webster Dictionary",
-  definition: "a vent in the crust of the earth or another planet or a moon from which usually molten or hot rock and steam issue; also : a hill or mountain composed wholly or in part of the ejected material",
+  definition: |||-
+    a vent in the crust of the earth or another planet or a moon from which usually molten or hot
+    rock and steam issue; also : a hill or mountain composed wholly or in part of the ejected
+    material
+  |||,
   broader: ["c9a5b3eb-7556-41a8-a2b8-c015db80e5b2"],
 })

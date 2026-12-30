@@ -5,7 +5,26 @@ gcmd.concept({
   uuid: "3e2eef5b-8257-462f-bfff-8f260d041a73",
   scheme: "instruments",
   pref_label: "MS-THEOS",
-  definition: "Multispectral Cameral on the Thai Earth Observation System.More Information:  http://www.space-risks.com/SpaceData/index.php?id_page=8&Satellite_Name=THEOSGroup: Instrument_Details   Entry_ID: MS   Group: Instrument_Identification      Instrument_Category: Earth Remote Sensing Instruments      Instrument_Class: Passive Remote Sensing      Instrument_Type: Photon/Optical Detectors      Instrument_Subtype: Cameras      Short_Name: MS      Long_Name: Multispectral Camera   End_Group   Group: Associated_Platforms      Short_Name: THEOS   End_Group   Group: Spectral_Frequency_Information      Wavelength_Keyword: Near Infrared      Spectral_Frequency_Coverage_Range: 0.450 micrometers to 0.520 micrometers   End_Group   Group: Spectral_Frequency_Information      Wavelength_Keyword: Near Infrared      Spectral_Frequency_Coverage_Range: 0.530 micrometers to 0.600 micrometers   End_Group   Group: Spectral_Frequency_Information      Wavelength_Keyword: Near Infrared      Spectral_Frequency_Coverage_Range: 0.620 micrometers to 0.690 micrometers   End_Group   Group: Spectral_Frequency_Information      Wavelength_Keyword: Near Infrared      Spectral_Frequency_Coverage_Range: 0.770 micrometers to 0.900 micrometers   End_Group   Online_Resource: http://www.astrium.eads.net/families/daily-life-benefits/remote-sensing/theos   Online_Resource: http://www.space-risks.com/SpaceData/index.php?id_page=8&Satellite_Name=THEOS   Sample_Image: http://www.space-risks.com/SpaceData/ImaSat/theos.jpg   Creation_Date: 2008-07-03   Group: Instrument_Logistics      Instrument_Owner: Thailand GISTDA   End_GroupEnd_Group",
+  definition: |||-
+    Multispectral Cameral on the Thai Earth Observation System.More Information:
+    http://www.space-risks.com/SpaceData/index.php?id_page=8&Satellite_Name=THEOSGroup:
+    Instrument_Details   Entry_ID: MS   Group: Instrument_Identification      Instrument_Category:
+    Earth Remote Sensing Instruments      Instrument_Class: Passive Remote Sensing
+    Instrument_Type: Photon/Optical Detectors      Instrument_Subtype: Cameras      Short_Name: MS
+    Long_Name: Multispectral Camera   End_Group   Group: Associated_Platforms      Short_Name: THEOS
+    End_Group   Group: Spectral_Frequency_Information      Wavelength_Keyword: Near Infrared
+    Spectral_Frequency_Coverage_Range: 0.450 micrometers to 0.520 micrometers   End_Group   Group:
+    Spectral_Frequency_Information      Wavelength_Keyword: Near Infrared
+    Spectral_Frequency_Coverage_Range: 0.530 micrometers to 0.600 micrometers   End_Group   Group:
+    Spectral_Frequency_Information      Wavelength_Keyword: Near Infrared
+    Spectral_Frequency_Coverage_Range: 0.620 micrometers to 0.690 micrometers   End_Group   Group:
+    Spectral_Frequency_Information      Wavelength_Keyword: Near Infrared
+    Spectral_Frequency_Coverage_Range: 0.770 micrometers to 0.900 micrometers   End_Group
+    Online_Resource: http://www.astrium.eads.net/families/daily-life-benefits/remote-sensing/theos
+    Online_Resource: http://www.space-risks.com/SpaceData/index.php?id_page=8&Satellite_Name=THEOS
+    Sample_Image: http://www.space-risks.com/SpaceData/ImaSat/theos.jpg   Creation_Date: 2008-07-03
+    Group: Instrument_Logistics      Instrument_Owner: Thailand GISTDA   End_GroupEnd_Group
+  |||,
   broader: ["d322ae9d-bde0-448f-948d-777aef096eb6"],
   is_on_platform: [
     "11212d0c-dd70-46ff-9082-ce3e44a49280",

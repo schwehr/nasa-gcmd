@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "Radiometers",
   modified: "2024-12-06 10:56:09.0",
   reference: "https://www.sciencedirect.com/topics/engineering/radiometer",
-  definition: "A device for measuring the radiant flux (power) of electromagnetic radiation. Generally, a radiometer is an infrared radiation detector or an ultraviolet detector. Microwave radiometers operate in the microwave wavelengths.",
+  definition: |||-
+    A device for measuring the radiant flux (power) of electromagnetic radiation. Generally, a
+    radiometer is an infrared radiation detector or an ultraviolet detector. Microwave radiometers
+    operate in the microwave wavelengths.
+  |||,
   broader: ["2e38423f-a5e6-411a-88d3-8fdc00aaf30a"],
   alt_labels: [
     {

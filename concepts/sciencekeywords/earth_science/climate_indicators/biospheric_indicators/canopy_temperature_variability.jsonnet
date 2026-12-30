@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2024-10-08 13:59:37.0",
   reference: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8983952/",
-  definition: "Refers to the variability of the canopy temperature, which is an integrative trait that reflects the plant water status or the resultant equilibrium between the root water uptake and shoot transpiration.",
+  definition: |||-
+    Refers to the variability of the canopy temperature, which is an integrative trait that reflects
+    the plant water status or the resultant equilibrium between the root water uptake and shoot
+    transpiration.
+  |||,
   broader: ["76943142-e5a9-4ecf-b496-050dd3d97101"],
 })

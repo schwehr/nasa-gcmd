@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "SEA SQUIRTS",
   modified: "2017-03-13 14:21:38.0",
   reference: "speciesidentification.org",
-  definition: "Phylum Chordata. Subphylum Tunicata. Common name for Tunicates, sessile marine invertebrate filter feeders characterized by a tough outer layer of polysaccharide cellulose",
+  definition: |||-
+    Phylum Chordata. Subphylum Tunicata. Common name for Tunicates, sessile marine invertebrate
+    filter feeders characterized by a tough outer layer of polysaccharide cellulose
+  |||,
   broader: ["c34af039-4868-41f0-aaf0-39e8e9554e03"],
 })

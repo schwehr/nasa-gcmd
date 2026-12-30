@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "ANTHMS",
   modified: "2022-02-10 09:51:01.0",
   reference: "https://glossary.ametsoc.org/wiki/Hydrometric_station",
-  definition: "A station on a river, lake, estuary, or reservoir where water quantity and quality data are collected and recorded.",
+  definition: |||-
+    A station on a river, lake, estuary, or reservoir where water quantity and quality data are
+    collected and recorded.
+  |||,
   broader: ["0ec10fd9-492c-498a-b6d8-e2840cc3643b"],
   alt_labels: [
     {

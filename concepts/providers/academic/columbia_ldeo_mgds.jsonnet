@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "COLUMBIA/LDEO/MGDS",
   modified: "2024-10-25 17:11:23.0",
   reference: "https://www.marine-geo.org/",
-  definition: "The Marine Geoscience Data System (MGDS) is a multi-disciplinary repository for marine geoscience data and services for the NSF Ridge 2000, MARGINS, and U.S. Antarctic Programs, representing 1000+ researchers, educators, and students.",
+  definition: |||-
+    The Marine Geoscience Data System (MGDS) is a multi-disciplinary repository for marine
+    geoscience data and services for the NSF Ridge 2000, MARGINS, and U.S. Antarctic Programs,
+    representing 1000+ researchers, educators, and students.
+  |||,
   broader: ["7700280b-68ee-4644-bf5e-84e7a6adf897"],
   alt_labels: [
     {

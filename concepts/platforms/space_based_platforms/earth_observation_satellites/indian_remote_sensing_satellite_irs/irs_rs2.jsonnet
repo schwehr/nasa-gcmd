@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2016-04-05",
   modified: "2024-11-19 13:50:24.0",
   reference: "https://earth.esa.int/eogateway/missions/resourcesat-2",
-  definition: "IRS-R2 (ResourceSat-2) is an environmental satellite from the Indian Space Research Organization (ISRO) which launched on 20 April 2011 and remains operational. It is the eighteenth remote sensing satellite built by ISRO.",
+  definition: |||-
+    IRS-R2 (ResourceSat-2) is an environmental satellite from the Indian Space Research Organization
+    (ISRO) which launched on 20 April 2011 and remains operational. It is the eighteenth remote
+    sensing satellite built by ISRO.
+  |||,
   broader: ["3e8bc0c6-f599-4e23-9535-449af00edd61"],
   has_instrument: [
     "3a3c2498-8e0e-4138-b5a2-7c2a80e1b598",

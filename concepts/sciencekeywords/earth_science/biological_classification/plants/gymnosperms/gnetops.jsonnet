@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "GNETOPS",
   modified: "2017-03-15 11:14:53.0",
   reference: "lifeofplant.com",
-  definition: "Gnetophytes are a small group of Gymnosperms characterized by the presence of vessels elements.",
+  definition: |||-
+    Gnetophytes are a small group of Gymnosperms characterized by the presence of vessels elements.
+  |||,
   broader: ["566e22da-d72e-4663-89d2-ced5aea948ea"],
 })

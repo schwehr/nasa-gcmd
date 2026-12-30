@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "DRAINAGE",
   modified: "2016-03-31 09:20:18.0",
   reference: "Dictionary of Earth Science, 5th ed.. 1997.  Sybil Parker, ed. in chief. McGraw-Hill.",
-  definition: "The pattern followed by the waters of an area as they pass or flow offin surface streams.",
+  definition: |||-
+    The pattern followed by the waters of an area as they pass or flow offin surface streams.
+  |||,
   broader: ["9d86cd70-062a-4c39-b3f3-226abebc07f7"],
 })

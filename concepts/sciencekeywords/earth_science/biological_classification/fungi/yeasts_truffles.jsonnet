@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "YEASTS/TRUFFLES",
   reference: "Gould, J. and W.Keaton. 1996. Biological Science. W.W. Norton and Company. New York, New York.",
-  definition: "Yeasts are members of the Ascomycota Division.\tYeasts are unicellular andthey reproduce asexually by budding.",
+  definition: |||-
+    Yeasts are members of the Ascomycota Division.	Yeasts are unicellular andthey reproduce
+    asexually by budding.
+  |||,
   broader: ["3546cb0a-27a2-4914-85cf-1774b5c4ed19"],
 })

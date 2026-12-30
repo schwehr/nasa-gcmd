@@ -7,7 +7,17 @@ gcmd.concept({
   pref_label: "AC-500S",
   modified: "2022-02-17 09:45:42.0",
   reference: "NOAA",
-  definition: "The Rockwell Aero Commander (AC-500S) is a versatile and stable high-winged twin piston-engine aircraft that is suitable for a variety of missions. Standard configuration allows for mission equipment and two pilots. However, with the scientific packages removed, seating for five additional passengers may be installed. NOAA's two aero commanders are utilized primarily as aerial survey platforms for visual verification of aeronautical charts, high-resolution aerial photography, and snow water equivalent and soil moisture content measurements. Additionally, the aircraft has been used in biological investigations, such as algal bloom measurements and sea turtle population assessments, and post-hurricane and severe flood damage assessment photography.",
+  definition: |||-
+    The Rockwell Aero Commander (AC-500S) is a versatile and stable high-winged twin piston-engine
+    aircraft that is suitable for a variety of missions. Standard configuration allows for mission
+    equipment and two pilots. However, with the scientific packages removed, seating for five
+    additional passengers may be installed. NOAA's two aero commanders are utilized primarily as
+    aerial survey platforms for visual verification of aeronautical charts, high-resolution aerial
+    photography, and snow water equivalent and soil moisture content measurements. Additionally, the
+    aircraft has been used in biological investigations, such as algal bloom measurements and sea
+    turtle population assessments, and post-hurricane and severe flood damage assessment
+    photography.
+  |||,
   broader: ["6175c78e-432c-4254-b442-40d3cf0f6b34"],
   has_instrument: [
     "195f58c2-8ba2-4bcd-87e4-2c8d26997b3f",

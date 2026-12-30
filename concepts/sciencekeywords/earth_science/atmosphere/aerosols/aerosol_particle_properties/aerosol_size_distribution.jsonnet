@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2021-02-26",
   modified: "2021-03-02 09:13:54.0",
   reference: "https://glossary.ametsoc.org/wiki/Aerosol_size_distribution",
-  definition: "The amounts of different size particles of solids or liquids that are suspended in air as an aerosol.",
+  definition: |||-
+    The amounts of different size particles of solids or liquids that are suspended in air as an
+    aerosol.
+  |||,
   broader: ["02ea239e-4bca-4fda-ab87-be12c723c30a"],
 })

@@ -124,9 +124,16 @@ def jsonnet_str(value: str) -> str:
   return "".join(out)
 
 
-def can_use_text_block(value: str) -> bool:
+MAX_LINE_WIDTH = 100
+DEF_BLOCK_INDENT = "    "
+DEF_CONTENT_WIDTH = MAX_LINE_WIDTH - len(DEF_BLOCK_INDENT)
+
+
+def can_use_text_block(value: str, *, allow_single_line: bool = False) -> bool:
   """Return True when value round-trips losslessly as a Jsonnet |||- block."""
-  if "\n" not in value or value.startswith("\n") or value.endswith("\n"):
+  if not value or value.startswith("\n") or value.endswith("\n"):
+    return False
+  if not allow_single_line and "\n" not in value:
     return False
   if "|||" in value:
     return False
@@ -141,7 +148,63 @@ def can_use_text_block(value: str) -> bool:
   return True
 
 
-def jsonnet_text_block(value: str, indent: str = "    ", close_indent: str = "  ") -> str:
+def wrap_line_preserving_tokens(line: str, max_width: int = DEF_CONTENT_WIDTH) -> list[str]:
+  """Wrap one line on whitespace boundaries without splitting URLs or tokens."""
+  if len(line) <= max_width or not line.strip():
+    return [line]
+  parts = re.findall(r"\S+|\s+", line)
+  out: list[str] = []
+  cur = ""
+  pending_ws = ""
+  for part in parts:
+    if part.isspace():
+      if cur:
+        pending_ws += part
+      else:
+        cur = part
+      continue
+    if not cur:
+      cur = part
+    elif len(cur) + len(pending_ws) + len(part) <= max_width:
+      cur += pending_ws + part
+      pending_ws = ""
+    else:
+      out.append(cur)
+      cur = part
+      pending_ws = ""
+  if cur or pending_ws:
+    out.append(cur + pending_ws)
+  return out
+
+
+def wrap_definition_for_jsonnet(value: str, max_width: int = DEF_CONTENT_WIDTH) -> str:
+  """Wrap each paragraph of value to max_width without breaking non-whitespace tokens."""
+  wrapped_lines: list[str] = []
+  for line in value.split("\n"):
+    wrapped_lines.extend(wrap_line_preserving_tokens(line, max_width))
+  return "\n".join(wrapped_lines)
+
+
+def should_use_text_block(def_val: str) -> bool:
+  """Return True when definition should render as a Jsonnet |||- text block."""
+  if "\n" in def_val:
+    return can_use_text_block(def_val)
+  single_line = f"  definition: {jsonnet_str(def_val)},"
+  return len(single_line) > MAX_LINE_WIDTH and can_use_text_block(
+      def_val, allow_single_line=True
+  )
+
+
+def expected_definition_value(def_val: str) -> str:
+  """Return the exact string value expected after parsing formatted Jsonnet."""
+  if should_use_text_block(def_val):
+    return wrap_definition_for_jsonnet(def_val)
+  return def_val
+
+
+def jsonnet_text_block(
+    value: str, indent: str = DEF_BLOCK_INDENT, close_indent: str = "  "
+) -> str:
   lines = ["|||-"]
   for ln in value.split("\n"):
     lines.append(f"{indent}{ln}" if ln else "")
@@ -183,8 +246,10 @@ def format_jsonnet(record: dict, rel_path: str) -> str:
     lines.append(f"  reference_lang: {jsonnet_str(record['reference_lang'])},")
   if "definition" in record:
     def_val = record["definition"]
-    if can_use_text_block(def_val):
-      lines.append(f"  definition: {jsonnet_text_block(def_val)},")
+    if should_use_text_block(def_val):
+      lines.append(
+          f"  definition: {jsonnet_text_block(wrap_definition_for_jsonnet(def_val))},"
+      )
     else:
       lines.append(f"  definition: {jsonnet_str(def_val)},")
   if "definition_lang" in record:
@@ -911,7 +976,16 @@ def verify_output(base_dir: Path) -> None:
       jnet_path = base_dir / rp
       raw_text = jnet_path.read_text(encoding="utf-8")
       parsed_meta = _JsonnetParser(raw_text, jnet_path).parse_document()
-      if parsed_meta != c:
+      expected_record = dict(c)
+      if "definition" in c:
+        expected_record["definition"] = expected_definition_value(
+            c["definition"]
+        )
+        if re.sub(r"\s+", " ", parsed_meta.get("definition", "")) != re.sub(
+            r"\s+", " ", c["definition"]
+        ):
+          raise AssertionError(f"Definition text mismatch in {jnet_path}")
+      if parsed_meta != expected_record:
         raise AssertionError(f"Round-trip mismatch in {jnet_path}")
       if raw_text != format_jsonnet(c, rp):
         raise AssertionError(

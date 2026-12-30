@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2022-12-15",
   modified: "2022-12-15 08:06:49.0",
   reference: "Mildrexler, D.J., Zhao, M. and Running, S.W. 2009, Testing a MODIS Global Disturbance Index across North America. Remote Sensing of Environment, 113, 2103-2117.",
-  definition: "Any event that occurs outside the range of natural variability and may be due to human-induced or natural causes.",
+  definition: |||-
+    Any event that occurs outside the range of natural variability and may be due to human-induced
+    or natural causes.
+  |||,
   broader: ["e5815f58-8232-4c7f-b50d-ea71d73891a9"],
 })

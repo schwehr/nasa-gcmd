@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2012-07-10 15:41:51.0",
   reference: "NASA/JPL Polar Oceanography Glossary http://oceans-www.jpl.nasa.gov/polar/Glossary/terms.html",
-  definition: "How salty the water is. Brine has a very high salinity. Fresh water has a salinity of zero.",
+  definition: |||-
+    How salty the water is. Brine has a very high salinity. Fresh water has a salinity of zero.
+  |||,
   broader: ["76b8c21c-c221-4724-86ef-c07222cb152b"],
 })

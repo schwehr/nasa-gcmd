@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "Land Surface Reflectance",
   modified: "2026-11-30T15:03:46.657Z",
   reference: "https://www.usgs.gov/landsat-missions/landsat-surface-reflectance",
-  definition: "Landsat Surface Reflectance measures the fraction of incoming solar radiation reflected from Earth's surface to a sensor on a satellite platform.",
+  definition: |||-
+    Landsat Surface Reflectance measures the fraction of incoming solar radiation reflected from
+    Earth's surface to a sensor on a satellite platform.
+  |||,
   broader: ["996e8a4b-e690-4a9c-afcf-205fff95b38b"],
 })

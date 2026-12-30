@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2022-08-23",
   modified: "2022-08-23 13:49:17.0",
   reference: "https://podaac.jpl.nasa.gov/COWVR-TEMPEST?tab=instruments",
-  definition: "The Temporal Experiment for Storms and Tropical Systems (TEMPEST) instrument performs cross-track imaging at five frequencies (89, 166, 176, 180, and 182 GHz).",
+  definition: |||-
+    The Temporal Experiment for Storms and Tropical Systems (TEMPEST) instrument performs
+    cross-track imaging at five frequencies (89, 166, 176, 180, and 182 GHz).
+  |||,
   broader: ["5b753e40-b3f1-426a-8d92-ffee1d675468"],
   is_on_platform: ["93c5d18c-be62-46c4-9545-42f73a854d85"],
   alt_labels: [

@@ -6,6 +6,8 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "DIMENSION MEASUREMENT SERVICES",
   reference: "Open Geospatial Consortium (OGC)",
-  definition: "Services that compute dimensions of objects visible in an image or other geospatial data.",
+  definition: |||-
+    Services that compute dimensions of objects visible in an image or other geospatial data.
+  |||,
   broader: ["431eca76-9d34-4f86-b1d3-a0b40221e905"],
 })

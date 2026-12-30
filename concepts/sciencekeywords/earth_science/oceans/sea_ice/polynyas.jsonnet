@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "POLYNYAS",
   modified: "2024-10-03 09:07:47.0",
   reference: "Canadian Ice Service - Environment Canada 'http://www.cis.ec.gc.ca/manice/chp1_eng.htm'  See also Hall, D.K. and J. Martinec. 1985. Remote Sensing of Ice and Snow, Chapman and Hall. London.",
-  definition: "Any non-linear shaped opening enclosed by ice. May contain brash ice and/orbe covered with new ice, nilas or young ice; sub-mariners refer to theseas skylights. Polynyas are important in the study of the energy budget ofthe polar ocean and local and regional climatology.",
+  definition: |||-
+    Any non-linear shaped opening enclosed by ice. May contain brash ice and/orbe covered with new
+    ice, nilas or young ice; sub-mariners refer to theseas skylights. Polynyas are important in the
+    study of the energy budget ofthe polar ocean and local and regional climatology.
+  |||,
   broader: ["d73e969a-4b66-4713-8d63-fa3cbb1e25e3"],
   related: ["70acf223-7895-4cbe-aca6-815babb2b7ed"],
 })

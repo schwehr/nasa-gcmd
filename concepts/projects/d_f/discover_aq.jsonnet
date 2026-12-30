@@ -6,7 +6,15 @@ gcmd.concept({
   scheme: "projects",
   pref_label: "DISCOVER-AQ",
   modified: "2026-02-20T16:52:08.799Z",
-  definition: "The overarching objective of DISCOVER-AQ was to improve the interpretation of satellite observations to diagnose near-surface conditions relating to air quality. To diagnose air quality conditions from space, reliable satellite information on aerosols and ozone precursors is needed for specific, highly correlated times and locations to be used in air quality models and compared to surface- and aircraft-based measurements. DISCOVER-AQ provided an integrated dataset of airborne and surface observations relevant to the diagnosis of surface air quality conditions from space.",
+  definition: |||-
+    The overarching objective of DISCOVER-AQ was to improve the interpretation of satellite
+    observations to diagnose near-surface conditions relating to air quality. To diagnose air
+    quality conditions from space, reliable satellite information on aerosols and ozone precursors
+    is needed for specific, highly correlated times and locations to be used in air quality models
+    and compared to surface- and aircraft-based measurements. DISCOVER-AQ provided an integrated
+    dataset of airborne and surface observations relevant to the diagnosis of surface air quality
+    conditions from space.
+  |||,
   broader: ["24cf4b0e-4464-4edb-8f0c-415e851a6d79"],
   alt_labels: [
     {

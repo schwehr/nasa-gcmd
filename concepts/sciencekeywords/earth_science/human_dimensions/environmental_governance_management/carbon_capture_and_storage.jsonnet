@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "CARBON CAPTURE AND STORAGE",
   created: "2019-03-13",
   reference: "https://www.ipcc.ch/site/assets/uploads/2018/03/srccs_summaryforpolicymakers-1.pdf",
-  definition: "Carbon dioxide capture and storage (CCS) is a process consisting of the separation of carbon dioxide from industrial and energy-related sources, transport to a storage location, and long-term isolation from the atmosphere.",
+  definition: |||-
+    Carbon dioxide capture and storage (CCS) is a process consisting of the separation of carbon
+    dioxide from industrial and energy-related sources, transport to a storage location, and
+    long-term isolation from the atmosphere.
+  |||,
   broader: ["d81b77be-0177-4e26-942c-aa911239482d"],
   alt_labels: [
     {

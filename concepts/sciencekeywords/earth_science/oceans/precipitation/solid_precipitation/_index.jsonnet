@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2022-08-05",
   modified: "2022-08-05 14:14:03.0",
   reference: "American Meteorological Society, Glossary of Meteorology. http://glossary.ametsoc.org/wiki/Hydrometeor",
-  definition: "Solid (frozen) precipitation, for example, snow, hail, ice pellets, snow pellets (soft hail, graupel), snow grains, and ice crystals;",
+  definition: |||-
+    Solid (frozen) precipitation, for example, snow, hail, ice pellets, snow pellets (soft hail,
+    graupel), snow grains, and ice crystals;
+  |||,
   broader: ["ea213be5-fe37-4179-9a9b-030c2bf42cf5"],
 })

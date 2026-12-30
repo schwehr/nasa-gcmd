@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "NEPHELOMETERS",
   modified: "2023-06-16 10:31:48.0",
-  definition: "A nephelometer measures the scattering coefficient of lightcaused by suspended particles in the air instantaneously.",
+  definition: |||-
+    A nephelometer measures the scattering coefficient of lightcaused by suspended particles in the
+    air instantaneously.
+  |||,
   broader: ["72227178-bb4c-4ff5-98a3-f976aa3f3714"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

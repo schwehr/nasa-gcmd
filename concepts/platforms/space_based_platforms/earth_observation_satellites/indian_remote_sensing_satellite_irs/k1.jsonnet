@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2015-09-14",
   modified: "2024-11-19 13:52:55.0",
   reference: "https://www.isro.gov.in/KALPANA_1.html",
-  definition: "METSAT (renamed as Kalpana – 1) is the first in the series of exclusive meteorological satellites built by ISRO. It provides the first set to transponders for Swaran Jayanti Vidya Vikas Antariksh Upagraha Yojana (Vidya Vahini) for interactive training and developmental communication giving fillip to the training and developmental Communication channel of INSAT.",
+  definition: |||-
+    METSAT (renamed as Kalpana – 1) is the first in the series of exclusive meteorological
+    satellites built by ISRO. It provides the first set to transponders for Swaran Jayanti Vidya
+    Vikas Antariksh Upagraha Yojana (Vidya Vahini) for interactive training and developmental
+    communication giving fillip to the training and developmental Communication channel of INSAT.
+  |||,
   broader: ["3e8bc0c6-f599-4e23-9535-449af00edd61"],
   alt_labels: [
     {

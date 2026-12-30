@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "DRY BULB THERMOMETERS",
   modified: "2021-08-05 11:34:43.0",
-  definition: "DRY BULB THERMOMETERS: In a psychrometer (an instrument used tomeasure humidity), the thermometer that has a dry bulb andtherefore directly measures air temperature.",
+  definition: |||-
+    DRY BULB THERMOMETERS: In a psychrometer (an instrument used tomeasure humidity), the
+    thermometer that has a dry bulb andtherefore directly measures air temperature.
+  |||,
   broader: ["84496caa-d54c-491a-8ff7-fe0e54851341"],
   is_on_platform: [
     "2516981b-e560-479d-ba96-f8edfb54efe9",

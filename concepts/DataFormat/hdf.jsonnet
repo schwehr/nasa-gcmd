@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "HDF",
   modified: "2025-08-26T18:58:44.904Z",
   reference: "https://hdfeos.org/",
-  definition: "HDF is the prescribed format for standard data products that are derived from EOS missions.",
+  definition: |||-
+    HDF is the prescribed format for standard data products that are derived from EOS missions.
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
 })

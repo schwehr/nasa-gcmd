@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2022-07-25",
   modified: "2022-07-27 12:35:13.0",
   reference: "Encyclopedia of Machine Learning and Data Science: https://doi.org/10.1007/978-1-4899-7502-7",
-  definition: "A machine learning model type that is part of deep learning algorithms that mimic the operations of a human brain to recognize relationships between vast amounts of data.",
+  definition: |||-
+    A machine learning model type that is part of deep learning algorithms that mimic the operations
+    of a human brain to recognize relationships between vast amounts of data.
+  |||,
   broader: ["fe4392b0-13a9-43ff-bacc-f44a65aed4fa"],
 })

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2016-06-15",
   modified: "2016-07-12 11:12:04.0",
   reference: "The Nature Conservancy",
-  definition: "An index of plant “greenness” or photosynthetic activity, and is one of the most commonly used vegetation indices.",
+  definition: |||-
+    An index of plant “greenness” or photosynthetic activity, and is one of the most commonly used
+    vegetation indices.
+  |||,
   broader: ["b7812c71-4b9e-4016-b4ba-dfcdb7e62365"],
 })

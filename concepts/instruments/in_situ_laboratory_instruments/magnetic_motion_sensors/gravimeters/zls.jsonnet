@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2015-12-29",
   modified: "2024-12-19 10:45:11.0",
   reference: "https://www.zlscorp.com/dynamic-meter",
-  definition: "A meter designed to eliminate inherent cross-coupling errors, frequent damper adjustments, and vibration sensitivity problems associated with beam-type gravity meters.",
+  definition: |||-
+    A meter designed to eliminate inherent cross-coupling errors, frequent damper adjustments, and
+    vibration sensitivity problems associated with beam-type gravity meters.
+  |||,
   broader: ["1707b0ef-5e6f-4abc-bd7b-905c4ea18ba7"],
   alt_labels: [
     {

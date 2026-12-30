@@ -6,7 +6,13 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "ION CHROMATOGRAPHS",
   modified: "2021-08-05 12:24:41.0",
-  definition: "ION CHROMATOGRAPHS are recorders that are used inchromatography; a form of high pressure liquid chromatographyusing conductivity detectors where a combination of weak ionicsolvents are used to separate anions and cations of a solution,with the contribution of the solvent to conductivity suppressedjust prior to detection; measures anions such as sulfate,nitrate, and chloride in hydrometers.",
+  definition: |||-
+    ION CHROMATOGRAPHS are recorders that are used inchromatography; a form of high pressure liquid
+    chromatographyusing conductivity detectors where a combination of weak ionicsolvents are used to
+    separate anions and cations of a solution,with the contribution of the solvent to conductivity
+    suppressedjust prior to detection; measures anions such as sulfate,nitrate, and chloride in
+    hydrometers.
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

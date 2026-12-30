@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2017-04-20",
   modified: "2017-04-21 11:13:49.0",
   reference: "Glossary of Meteorology, American Meteorological Society",
-  definition: "The process of transport of an atmospheric property solely by the mass motion (velocity field) of the atmosphere; also, the rate of change of the value of the advected property at a given point.",
+  definition: |||-
+    The process of transport of an atmospheric property solely by the mass motion (velocity field)
+    of the atmosphere; also, the rate of change of the value of the advected property at a given
+    point.
+  |||,
   broader: ["492ffe26-8fbe-4d7d-a537-495fb96bdcce"],
 })

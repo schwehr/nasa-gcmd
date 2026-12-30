@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2016-06-13",
   modified: "2016-06-15 09:27:55.0",
   reference: "Encyclopedia Britannica",
-  definition: "Pertaining to coastline consisting of rocky outcrops that are exposed to daily tides.",
+  definition: |||-
+    Pertaining to coastline consisting of rocky outcrops that are exposed to daily tides.
+  |||,
   broader: ["47be68db-d10d-43e7-b150-61cfd3f06126"],
 })

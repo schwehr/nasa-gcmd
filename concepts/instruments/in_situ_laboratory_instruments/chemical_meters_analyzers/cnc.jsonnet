@@ -5,7 +5,10 @@ gcmd.concept({
   uuid: "6c810285-f58a-4790-800e-1fb55919b30e",
   scheme: "instruments",
   pref_label: "CNC",
-  definition: "The Condensation Nuclei Counter (CNC) is optical method forcounting atmospheric aerosol particles.[Source: NOAA]",
+  definition: |||-
+    The Condensation Nuclei Counter (CNC) is optical method forcounting atmospheric aerosol
+    particles.[Source: NOAA]
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

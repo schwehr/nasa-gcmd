@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SWAMPS",
   reference: "Allaby, M. 1978.  A Dictionary of Ecology.  Oxford University Press.  Oxford, New York.",
-  definition: "Swamps are wet areas that are normally covered by water all year and subjectto drying out during the summer.  The parameter Swamp may becolloquially interchanged with the parameter Marshes.",
+  definition: |||-
+    Swamps are wet areas that are normally covered by water all year and subjectto drying out during
+    the summer.  The parameter Swamp may becolloquially interchanged with the parameter Marshes.
+  |||,
   broader: ["7da95c01-4b39-437e-a8d4-fd572e43f693"],
 })

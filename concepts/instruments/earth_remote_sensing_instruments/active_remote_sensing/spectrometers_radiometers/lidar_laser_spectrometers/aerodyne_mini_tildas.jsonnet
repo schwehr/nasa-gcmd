@@ -8,7 +8,15 @@ gcmd.concept({
   created: "2021-05-11",
   modified: "2021-05-11 08:58:21.0",
   reference: "https://www.aerodyne.com/wp-content/uploads/2020/05/Product-sheet-HCHO.pdf",
-  definition: "Aerodyne instruments use tunable infrared laser direct absorption spectroscopy (TILDAS) at mid-IR wavelengths to probe molecules at their strongest “finger-print” transition frequencies. We further enhance sensitivity by employing a patented multi-pass broad-band absorption cell thatprovides optical path lengths upto 76 m. Direct absorption spectroscopy allows for fast (<1 sec) absolute trace gas concentrations without need for elaborate calibration procedures. Moreover, TILDAS instrumentsarefree of measurement interference from other molecular species, enabling extremely specific detection.",
+  definition: |||-
+    Aerodyne instruments use tunable infrared laser direct absorption spectroscopy (TILDAS) at
+    mid-IR wavelengths to probe molecules at their strongest “finger-print” transition frequencies.
+    We further enhance sensitivity by employing a patented multi-pass broad-band absorption cell
+    thatprovides optical path lengths upto 76 m. Direct absorption spectroscopy allows for fast (<1
+    sec) absolute trace gas concentrations without need for elaborate calibration procedures.
+    Moreover, TILDAS instrumentsarefree of measurement interference from other molecular species,
+    enabling extremely specific detection.
+  |||,
   broader: ["46238695-5577-4fad-91bf-0a2fdf8a9b19"],
   alt_labels: [
     {

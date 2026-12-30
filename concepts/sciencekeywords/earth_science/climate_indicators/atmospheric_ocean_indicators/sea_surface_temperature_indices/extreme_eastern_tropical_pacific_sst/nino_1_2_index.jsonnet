@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2012-06-25",
   modified: "2012-07-06 11:53:24.0",
   reference: "Ocean Observations Panel for Climate (OOPC): http://ioc3.unesco.org/oopc/state_of_the_ocean/sur/pac/nino1+2.php",
-  definition: "The Niño1+2 SST anomaly index is an indicator of far eastern tropical Pacific El Niño conditions, off the coasts of Peru and Chile. It is calculated with SSTs in the box 90°W - 80°W, 10°S - 0°.",
+  definition: |||-
+    The Niño1+2 SST anomaly index is an indicator of far eastern tropical Pacific El Niño
+    conditions, off the coasts of Peru and Chile. It is calculated with SSTs in the box 90°W - 80°W,
+    10°S - 0°.
+  |||,
   broader: ["4b862c68-9cd9-4fee-942a-7cec0e6b05c2"],
 })

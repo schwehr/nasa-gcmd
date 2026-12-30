@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "EVAPOTRANSPIRATION",
   modified: "2017-04-21 12:58:16.0",
   reference: "Glossary of Meteorology, American Meteorological Society",
-  definition: "The combined processes through which water is transferred to the atmosphere from open water and ice surfaces, bare soil, and vegetation that make up the earth's surface.",
+  definition: |||-
+    The combined processes through which water is transferred to the atmosphere from open water and
+    ice surfaces, bare soil, and vegetation that make up the earth's surface.
+  |||,
   broader: ["3c4fe00c-6fb1-403e-a053-3a0174a6dfe6"],
 })

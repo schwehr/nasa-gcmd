@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "IMAGING RADIOMETERS",
   modified: "2021-08-05 12:20:29.0",
-  definition: "IMAGING RADIOMETERS are meters used to detect and measureradiant energy that can be either electromagnetic or acousticand put that information in the form of images or visualpictures.",
+  definition: |||-
+    IMAGING RADIOMETERS are meters used to detect and measureradiant energy that can be either
+    electromagnetic or acousticand put that information in the form of images or visualpictures.
+  |||,
   broader: ["944b7691-af37-4fb4-9393-c114e7997829"],
   alt_labels: [
     {

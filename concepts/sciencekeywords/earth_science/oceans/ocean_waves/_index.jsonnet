@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "OCEAN WAVES",
   modified: "2021-10-20 15:16:45.0",
   reference: "Adapated from: Garrison, T., 1993, Oceanography, An Invitation to Marine Science, Wadsworth Publishing Co., p. 529.",
-  definition: "Study of the disturbances of the ocean medium caused by the movement ofenergy through that medium.  Variables include types and characteristicsof waves.",
+  definition: |||-
+    Study of the disturbances of the ocean medium caused by the movement ofenergy through that
+    medium.  Variables include types and characteristicsof waves.
+  |||,
   broader: ["91697b7d-8f2b-4954-850e-61d5f61c867d"],
 })

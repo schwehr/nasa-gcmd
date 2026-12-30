@@ -6,7 +6,13 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "NASA/GSFC/SED/ESD/HBSL/BISB/MODAPS_SERVICES",
   modified: "2017-06-12 14:28:59.0",
-  definition: "Welcome to the MODIS Adaptive Processing System (MODAPS) Services website. The website is intended to provide user information concerning all aspects of MODAPS data production, archive, and distribution. The website is a companion to LAADS Web, which provides access to the data products archived by MODAPS in the Level 1 and Atmospheres Archive and Distribution System (LAADS).https://modaps.modaps.eosdis.nasa.gov/",
+  definition: |||-
+    Welcome to the MODIS Adaptive Processing System (MODAPS) Services website. The website is
+    intended to provide user information concerning all aspects of MODAPS data production, archive,
+    and distribution. The website is a companion to LAADS Web, which provides access to the data
+    products archived by MODAPS in the Level 1 and Atmospheres Archive and Distribution System
+    (LAADS).https://modaps.modaps.eosdis.nasa.gov/
+  |||,
   broader: ["4fd0aa9d-1a80-4dde-8452-c69b5c4d08cc"],
   alt_labels: [
     {

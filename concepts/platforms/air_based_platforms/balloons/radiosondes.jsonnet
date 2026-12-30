@@ -7,7 +7,20 @@ gcmd.concept({
   pref_label: "RADIOSONDES",
   modified: "2022-02-17 08:51:29.0",
   reference: "University of Wisconsin, Atmospheric and Ocean Sciences",
-  definition: "The radiosonde is a balloon-borne instrument platform with radio transmitting capabilities. Originally named a radio-meteorograph, the instrument is now referred to as a radiosonde, a name apparently derived by H. Hergesell from a combination of the words 'radio' for the onboard radio transmitter and 'sonde', which is messenger from old English.The radiosonde contains instruments capable of making direct in-situ measurements of air temperature, humidity and pressure with height, typically to altitudes of approximately 30 km. These observed data are transmitted immediately to the ground station by a radio transmitter located within the instrument package. The ascent of a radiosonde provides an indirect measure of the wind speed and direction at various levels throughout the troposphere. Ground based radio direction finding antenna equipment track the motion of the radiosonde during its ascent through the air. The recorded elevation and azimuth information are converted to wind speed and direction at various levels by triangulation techniques.",
+  definition: |||-
+    The radiosonde is a balloon-borne instrument platform with radio transmitting capabilities.
+    Originally named a radio-meteorograph, the instrument is now referred to as a radiosonde, a name
+    apparently derived by H. Hergesell from a combination of the words 'radio' for the onboard radio
+    transmitter and 'sonde', which is messenger from old English.The radiosonde contains instruments
+    capable of making direct in-situ measurements of air temperature, humidity and pressure with
+    height, typically to altitudes of approximately 30 km. These observed data are transmitted
+    immediately to the ground station by a radio transmitter located within the instrument package.
+    The ascent of a radiosonde provides an indirect measure of the wind speed and direction at
+    various levels throughout the troposphere. Ground based radio direction finding antenna
+    equipment track the motion of the radiosonde during its ascent through the air. The recorded
+    elevation and azimuth information are converted to wind speed and direction at various levels by
+    triangulation techniques.
+  |||,
   broader: ["90077852-8e6b-4f16-92b3-24a52eecdd4a"],
   has_instrument: [
     "01cc0beb-7c9a-40ed-ad86-0661b41aee53",

@@ -6,5 +6,10 @@ gcmd.concept({
   scheme: "platforms",
   pref_label: "Platforms",
   modified: "2021-11-30 13:40:13.0",
-  definition: "A schematic description of a system, theory, or phenomenon that accounts for its known or inferred properties and may be used for further study of its characteristics[Source: The Free Dictionary]Group: Platform_Details   Entry_ID: MODELS/ANALYSES   Group: Platform_Identification      Platform_Category: MODELS/ANALYSES   End_GroupEnd_Group",
+  definition: |||-
+    A schematic description of a system, theory, or phenomenon that accounts for its known or
+    inferred properties and may be used for further study of its characteristics[Source: The Free
+    Dictionary]Group: Platform_Details   Entry_ID: MODELS/ANALYSES   Group: Platform_Identification
+    Platform_Category: MODELS/ANALYSES   End_GroupEnd_Group
+  |||,
 })

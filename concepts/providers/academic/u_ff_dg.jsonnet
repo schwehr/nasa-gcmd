@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "U-FF/DG",
   created: "2012-07-30",
-  definition: "The Fluminense Federal University (Portuguese: Universidade Federal Fluminense, UFF) is one of the four federally funded public universities in the State of Rio de Janeiro, Brazil.",
+  definition: |||-
+    The Fluminense Federal University (Portuguese: Universidade Federal Fluminense, UFF) is one of
+    the four federally funded public universities in the State of Rio de Janeiro, Brazil.
+  |||,
   broader: ["7700280b-68ee-4644-bf5e-84e7a6adf897"],
   alt_labels: [
     {

@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "EARTHQUAKE PREDICTIONS",
   modified: "2017-03-10 11:13:10.0",
   reference: "NASA GCMD",
-  definition: "Pertaining to the data used to forecast the likelihood of an earthquake in any given area.",
+  definition: |||-
+    Pertaining to the data used to forecast the likelihood of an earthquake in any given area.
+  |||,
   broader: ["601d36fc-8171-475c-a1c5-84802aecb77e"],
 })

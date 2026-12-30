@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2021-02-26",
   modified: "2021-03-04 08:08:46.0",
   reference: "GOES-R SERIES PRODUCT DEFINITION AND USERS’ GUIDE https://www.goes-r.gov/products/docs/PUG-L2%2B-vol5.pdf",
-  definition: "A product formed from the cloud type algorithm. There are 4 categories (consistent with NOAA and NASA cloud products): warm liquid water, super-cooled liquid water, mixed phase clouds, and ice phase clouds.",
+  definition: |||-
+    A product formed from the cloud type algorithm. There are 4 categories (consistent with NOAA and
+    NASA cloud products): warm liquid water, super-cooled liquid water, mixed phase clouds, and ice
+    phase clouds.
+  |||,
   broader: ["c9e429cb-eff0-4dd3-9eca-527e0081f65c"],
 })

@@ -9,7 +9,8 @@ gcmd.concept({
   definition: |||-
     The preparation or customized data sets for delivery to customers.  Methods of
      data delivery may include, but are not limited to, the following:
-    - On-line download of the data over the Internet. - Placing an order for delivery of data via either on-line (e.g. ftp) or
+    - On-line download of the data over the Internet. - Placing an order for delivery of data via
+    either on-line (e.g. ftp) or
      off-line (e.g. CD/DVD via U.S. Mail) delivery. 
     - Display of contact (who to call) information so that the user may contact
      some person to obtain the data of interest.

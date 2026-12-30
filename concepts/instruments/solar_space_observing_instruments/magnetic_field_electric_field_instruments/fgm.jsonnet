@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "FGM",
   modified: "2024-08-05 15:04:53.0",
-  definition: "FLUXGATE MAGNETOMETERS are measuring meter instruments thatmeasure the Earth's magnetic field intensity using multiplegates or connections on the complete circuit for current to flowthrough.",
+  definition: |||-
+    FLUXGATE MAGNETOMETERS are measuring meter instruments thatmeasure the Earth's magnetic field
+    intensity using multiplegates or connections on the complete circuit for current to flowthrough.
+  |||,
   broader: ["bb175474-5e70-47be-8e1f-8dcd7563cc5b"],
   is_on_platform: [
     "1bfe5750-3641-4ff1-b8bf-40deb163abf0",

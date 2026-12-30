@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "SURFACE TEMPERATURE",
   modified: "2015-03-04 17:06:48.0",
   reference: "Glossary of Weather and Climate, American Meteorological Society, 1996.",
-  definition: "In meteorology, the temperature of the ambient air near the surface of the earth, almost invariably determined by a thermometer in an instrument shelter.",
+  definition: |||-
+    In meteorology, the temperature of the ambient air near the surface of the earth, almost
+    invariably determined by a thermometer in an instrument shelter.
+  |||,
   broader: ["35e1f93b-99b3-4430-b477-0ecafa80d67a"],
 })

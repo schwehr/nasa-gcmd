@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2016-06-13",
   modified: "2016-06-13 13:46:55.0",
   reference: "NOAA Ocean Service",
-  definition: "Pertaining areas of dense groupings of kelp species in cold and relatively shallow coastal waters.",
+  definition: |||-
+    Pertaining areas of dense groupings of kelp species in cold and relatively shallow coastal
+    waters.
+  |||,
   broader: ["47be68db-d10d-43e7-b150-61cfd3f06126"],
 })

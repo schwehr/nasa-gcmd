@@ -7,7 +7,12 @@ gcmd.concept({
   pref_label: "EARTH RADIATION BUDGET",
   created: "2019-11-08",
   reference: "[Source: Department of Marine and Coastal Sciences, Rutgers University, https://marine.rutgers.edu/cool/education/class/yuri/erb.html]",
-  definition: "The Earth Radiation Budget is the balance between incoming energy from the sun and the outgoing longwave (thermal) and reflected shortwave energy from the Earth.[Source: Department of Marine and Coastal Sciences, Rutgers University, https://marine.rutgers.edu/cool/education/class/yuri/erb.html]",
+  definition: |||-
+    The Earth Radiation Budget is the balance between incoming energy from the sun and the outgoing
+    longwave (thermal) and reflected shortwave energy from the Earth.[Source: Department of Marine
+    and Coastal Sciences, Rutgers University,
+    https://marine.rutgers.edu/cool/education/class/yuri/erb.html]
+  |||,
   broader: ["4ad0c52d-6449-48ff-8678-adc6b2cebcb7"],
   alt_labels: [
     {

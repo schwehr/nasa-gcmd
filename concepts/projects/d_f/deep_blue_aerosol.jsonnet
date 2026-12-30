@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "Deep Blue Aerosol",
   modified: "2026-11-23T19:46:32.138Z",
   reference: "https://ladsweb.modaps.eosdis.nasa.gov/missions-and-measurements/science-domain/aerosol/",
-  definition: "The deep-blue aerosol is an algorithm developed to get aerosol optical thickness over bright land areas.",
+  definition: |||-
+    The deep-blue aerosol is an algorithm developed to get aerosol optical thickness over bright
+    land areas.
+  |||,
   broader: ["24cf4b0e-4464-4edb-8f0c-415e851a6d79"],
 })

@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2013-08-06",
   modified: "2024-10-30 09:31:09.0",
   reference: "PhysicalGeography.net",
-  definition: "The terms U-shaped and V-shaped are descriptive terms of geography to characterize the form of valleys. Most valleys belong to one of these two main types or a mixture of them, at least with respect of the cross section of the slopes or hillsides.",
+  definition: |||-
+    The terms U-shaped and V-shaped are descriptive terms of geography to characterize the form of
+    valleys. Most valleys belong to one of these two main types or a mixture of them, at least with
+    respect of the cross section of the slopes or hillsides.
+  |||,
   broader: ["b895f4b5-5273-49ef-883f-b67d9f199505"],
   related: ["d23f75ed-29ea-4aa2-8785-fd3a3726bc33"],
 })

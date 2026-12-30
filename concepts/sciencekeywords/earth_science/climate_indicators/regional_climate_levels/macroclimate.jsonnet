@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "MACROCLIMATE",
   created: "2020-05-11",
   reference: "http://glossary.ametsoc.org/wiki/Macroclimate",
-  definition: "The general large-scale climate of a large area or country, as distinguished from the mesoclimate and microclimate.",
+  definition: |||-
+    The general large-scale climate of a large area or country, as distinguished from the
+    mesoclimate and microclimate.
+  |||,
   broader: ["83ec2082-64bb-48d7-bcd2-454f082d608e"],
 })

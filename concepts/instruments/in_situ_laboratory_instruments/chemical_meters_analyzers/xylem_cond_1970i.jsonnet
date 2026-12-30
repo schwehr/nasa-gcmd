@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2023-06-02",
   modified: "2023-06-02 13:18:36.0",
   reference: "https://xylem.manymanuals.com/tools/cond-1970i/user-manual-41381",
-  definition: "The portable Cond 1970i measuring instrument enables you to carry out conductivity measurements rapidly and reliably. The Cond 1970i provides the maximum degree of operating comfort, reliability and measuring certainty for all applications.",
+  definition: |||-
+    The portable Cond 1970i measuring instrument enables you to carry out conductivity measurements
+    rapidly and reliably. The Cond 1970i provides the maximum degree of operating comfort,
+    reliability and measuring certainty for all applications.
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   alt_labels: [
     {

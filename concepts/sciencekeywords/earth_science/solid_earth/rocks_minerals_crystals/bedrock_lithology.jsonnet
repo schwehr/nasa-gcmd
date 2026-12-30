@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "BEDROCK LITHOLOGY",
   modified: "2017-03-10 10:57:32.0",
   reference: "USGS",
-  definition: "Pertaining to the identification, measurement, analysis, and documentation of lithologic composition of the earth's bedrock.",
+  definition: |||-
+    Pertaining to the identification, measurement, analysis, and documentation of lithologic
+    composition of the earth's bedrock.
+  |||,
   broader: ["ba8d7f68-ad3a-4874-bc75-312b24b1b1ac"],
 })

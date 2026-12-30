@@ -7,7 +7,13 @@ gcmd.concept({
   pref_label: "DHS/FEMA/MD/HAZUS",
   modified: "2025-03-21 15:32:38.0",
   reference: "https://www.fema.gov/emergency-managers/risk-management/hazard-mitigation-planning",
-  definition: "Hazard mitigation planning reduces loss of life and property by minimizing the impact of disasters. It begins with state, tribal and local governments identifying natural disaster risks and vulnerabilities that are common in their area. After identifying these risks, they develop long-term strategies for protecting people and property from similar events. Mitigation plans are key to breaking the cycle of disaster damage and reconstruction.",
+  definition: |||-
+    Hazard mitigation planning reduces loss of life and property by minimizing the impact of
+    disasters. It begins with state, tribal and local governments identifying natural disaster risks
+    and vulnerabilities that are common in their area. After identifying these risks, they develop
+    long-term strategies for protecting people and property from similar events. Mitigation plans
+    are key to breaking the cycle of disaster damage and reconstruction.
+  |||,
   broader: ["68057636-bb40-472f-86cd-9b5c01f3c3d0"],
   alt_labels: [
     {

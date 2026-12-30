@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "WEB TERRAIN SERVICE",
   reference: "Open Geospatial Consortium (OGC)",
-  definition: "Dynamically produces client-specified perspective views from geographic feature and/or coverage data, returning client-specified pictorial renderings of data in an image or graphics format.",
+  definition: |||-
+    Dynamically produces client-specified perspective views from geographic feature and/or coverage
+    data, returning client-specified pictorial renderings of data in an image or graphics format.
+  |||,
   broader: ["431eca76-9d34-4f86-b1d3-a0b40221e905"],
 })

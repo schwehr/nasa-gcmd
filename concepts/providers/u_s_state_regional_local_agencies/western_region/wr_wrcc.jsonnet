@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "WR/WRCC",
   modified: "2024-12-27 17:57:36.0",
   reference: "https://wrcc.dri.edu/",
-  definition: "The Western Regional Climate Center (WRCC) is a Three-PartnerNational Climate Services Program - the Partners Include:National Climatic Data Center (NCDC), Regional Climate Centers(RCC's), and State Climate Offices.[Summary provided by the WRCC]",
+  definition: |||-
+    The Western Regional Climate Center (WRCC) is a Three-PartnerNational Climate Services Program -
+    the Partners Include:National Climatic Data Center (NCDC), Regional Climate Centers(RCC's), and
+    State Climate Offices.[Summary provided by the WRCC]
+  |||,
   broader: ["67a6312d-9164-48c9-86b5-310320a1f50c"],
   alt_labels: [
     {

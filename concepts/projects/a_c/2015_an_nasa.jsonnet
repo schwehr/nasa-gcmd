@@ -13,7 +13,9 @@ gcmd.concept({
     Principal Investigators: NASA Headquarters
     Aircraft: NSF/NCAR 677 HIAPER Gulfstream V (Research Aviation Facility)
     Additional Sensors: LVIS
-    Objective: Operation IceBridge, a multi-year NASA field campaign, is the largest airborne survey of Earth's polar ice ever flown. It will yield an unprecedented three-dimensional view of Arctic and Antarctic ice sheets, ice shelves and sea ice.
+    Objective: Operation IceBridge, a multi-year NASA field campaign, is the largest airborne survey
+    of Earth's polar ice ever flown. It will yield an unprecedented three-dimensional view of Arctic
+    and Antarctic ice sheets, ice shelves and sea ice.
   |||,
   broader: ["0c89f3f4-7ab1-43ce-89ee-795d35f0e30a"],
   alt_labels: [

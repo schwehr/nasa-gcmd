@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "SOIL TEMPERATURE",
   modified: "2021-08-31 08:35:20.0",
   reference: "The Nature and Properties of Soils, Prentice Hall, 1996.",
-  definition: "The degree of hotness or coldness of the soil as measured on some definite temperature scale.",
+  definition: |||-
+    The degree of hotness or coldness of the soil as measured on some definite temperature scale.
+  |||,
   broader: ["376a1d5c-2496-4381-981f-bc047af92044"],
 })

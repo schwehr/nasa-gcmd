@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "VISIBLE RADIANCE",
   reference: "Glossary of Meteorology, American Meteorological Society, 1998.<BR> Remote Sensing: Optics and Optical Systems, Philip N. Slatter, 1980.",
-  definition: "In radiometery, a measure of the intrinsic radiant intensity emitted bya radiator in a given direction. Radiance is measured in watts per squaremeter and steradian.",
+  definition: |||-
+    In radiometery, a measure of the intrinsic radiant intensity emitted bya radiator in a given
+    direction. Radiance is measured in watts per squaremeter and steradian.
+  |||,
   broader: ["c5ff6f39-0c35-488a-96f2-f3498c678e45"],
 })

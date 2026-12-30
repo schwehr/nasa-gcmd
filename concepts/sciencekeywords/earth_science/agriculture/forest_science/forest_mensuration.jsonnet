@@ -6,6 +6,8 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "FOREST MENSURATION",
   reference: "Dean, W., D.S. Evans.  1978.  Terms of the Trade. A Handbook for the Forest Products Industry.  Eugene, OR.  Random Lengths Publications, Inc.  130p.",
-  definition: "In forestry, the measurement of both standing and harvested timber;Forest measurements.",
+  definition: |||-
+    In forestry, the measurement of both standing and harvested timber;Forest measurements.
+  |||,
   broader: ["22ec2f9b-1f1a-469b-bc09-851d58637ff4"],
 })

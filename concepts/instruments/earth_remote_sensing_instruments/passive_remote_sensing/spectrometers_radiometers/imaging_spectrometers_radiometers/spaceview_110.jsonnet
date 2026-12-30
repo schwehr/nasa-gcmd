@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2020-08-04",
   modified: "2020-08-04 17:06:23.0",
   reference: "https://www.wmo-sat.info/oscar/instruments/view/678",
-  definition: "5-channel VIS/NIR radiometer with one panchromatic channel and 4 multi-spectral. 110-cm telescope [see detailed characteristics below]",
+  definition: |||-
+    5-channel VIS/NIR radiometer with one panchromatic channel and 4 multi-spectral. 110-cm
+    telescope [see detailed characteristics below]
+  |||,
   broader: ["944b7691-af37-4fb4-9393-c114e7997829"],
   is_on_platform: ["341b5eb7-19bd-4337-83f3-885730103df1"],
   alt_labels: [

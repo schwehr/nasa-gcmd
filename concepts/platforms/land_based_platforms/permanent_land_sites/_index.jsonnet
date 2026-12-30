@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2021-11-17",
   modified: "2025-06-17 08:46:42.0",
   reference: "Allaby M., 2008. Dictionary of Earth Sciences, Oxford University Press, ISBN 978-0-19-921194-4",
-  definition: "A fixed site or location where an instrument or platform can be setup to conduct field work.",
+  definition: |||-
+    A fixed site or location where an instrument or platform can be setup to conduct field work.
+  |||,
   broader: ["3850efdc-1839-4881-a7c0-347b57587850"],
 })

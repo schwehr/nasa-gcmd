@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2018-03-07",
   modified: "2018-03-07 12:23:59.0",
   reference: "Webster's College Dictionary. 1991. Random House",
-  definition: "Dissolved or particulate substances that are not hydrocarbons or hydrocarbon derivatives.",
+  definition: |||-
+    Dissolved or particulate substances that are not hydrocarbons or hydrocarbon derivatives.
+  |||,
   broader: ["f7e97dc3-1181-41b5-8b90-946eb2504110"],
 })

@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "MICROFLORA",
   reference: "Adapted from Allaby, Michael. 1998. A Dictionary of Plant Sciences, New York: Oxford University Press.",
-  definition: "Microflora (or simply microbiota) refers to the smallest soil organisms,including fungi and algae.",
+  definition: |||-
+    Microflora (or simply microbiota) refers to the smallest soil organisms,including fungi and
+    algae.
+  |||,
   broader: ["199e3af8-4cf3-48ba-8b28-b9b54756b3db"],
 })

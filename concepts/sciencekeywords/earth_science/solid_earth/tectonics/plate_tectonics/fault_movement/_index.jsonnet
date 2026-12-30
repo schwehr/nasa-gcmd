@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "FAULT MOVEMENT",
   modified: "2013-04-02 09:20:16.0",
-  definition: "Pertaining to the measurement, mapping, structure, analysis, and detection of fault lines, and fault movement.",
+  definition: |||-
+    Pertaining to the measurement, mapping, structure, analysis, and detection of fault lines, and
+    fault movement.
+  |||,
   broader: ["71e9bc66-6f8c-41ec-8b22-2fe390223639"],
 })

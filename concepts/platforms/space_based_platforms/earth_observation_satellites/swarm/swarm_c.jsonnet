@@ -8,7 +8,13 @@ gcmd.concept({
   created: "2018-06-13",
   modified: "2020-07-15 12:29:28.0",
   reference: "https://earth.esa.int/web/guest/missions/esa-eo-missions/swarm/mission-fact-sheet",
-  definition: "Primary objectives:* studies of core dynamics, geodynamo processes and core-mantle interaction* mapping of the lithospheric magnetisation and its geological interpretation* determination of the 3D electrical conductivity of the mantle* investigation of electric currents flowing in the magnetosphere and ionosphere* identifying the ocean circulation by its magnetic signature* quantifying the magnetic forcing of the upper atmosphere",
+  definition: |||-
+    Primary objectives:* studies of core dynamics, geodynamo processes and core-mantle interaction*
+    mapping of the lithospheric magnetisation and its geological interpretation* determination of
+    the 3D electrical conductivity of the mantle* investigation of electric currents flowing in the
+    magnetosphere and ionosphere* identifying the ocean circulation by its magnetic signature*
+    quantifying the magnetic forcing of the upper atmosphere
+  |||,
   broader: ["1d6d5f82-acd5-4bd2-9324-12884718b353"],
   has_instrument: [
     "03d748ff-7398-4ea8-87e7-38d0ef3e6167",

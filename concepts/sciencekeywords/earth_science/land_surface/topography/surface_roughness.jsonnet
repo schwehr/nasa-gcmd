@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "SURFACE ROUGHNESS",
   modified: "2013-08-16 09:40:10.0",
   reference: "NASA EOSDIS",
-  definition: "The unevenness of the land surface that results in friction for fluid flow. This can be influenced by the presence of such things as vegetation, water bodies, mountains and other landforms, etc.",
+  definition: |||-
+    The unevenness of the land surface that results in friction for fluid flow. This can be
+    influenced by the presence of such things as vegetation, water bodies, mountains and other
+    landforms, etc.
+  |||,
   broader: ["3e822484-c94a-457b-a32f-376fcbd6fd35"],
 })

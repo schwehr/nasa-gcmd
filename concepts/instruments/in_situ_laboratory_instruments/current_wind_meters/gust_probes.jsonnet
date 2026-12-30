@@ -6,7 +6,12 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "GUST PROBES",
   modified: "2021-08-05 12:15:30.0",
-  definition: "GUST PROBES are air velocity sensing instruments usually mountedon the front of an aircraft that resolves turbulent fluctuationsin all three components relative to the aircraft; includespressure probes, vanes, and heated wires (hot-wire anemometers);it measures air velocity relative to the earth corrected for theaircraft attitude and velocity.",
+  definition: |||-
+    GUST PROBES are air velocity sensing instruments usually mountedon the front of an aircraft that
+    resolves turbulent fluctuationsin all three components relative to the aircraft;
+    includespressure probes, vanes, and heated wires (hot-wire anemometers);it measures air velocity
+    relative to the earth corrected for theaircraft attitude and velocity.
+  |||,
   broader: ["1b41692e-c7fe-4567-bed9-b938a7400462"],
   related: ["a805fcaf-f9c2-4bca-8496-4b0dc032c016"],
   is_on_platform: [

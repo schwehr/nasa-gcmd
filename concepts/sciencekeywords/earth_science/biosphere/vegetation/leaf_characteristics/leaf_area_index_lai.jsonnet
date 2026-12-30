@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2016-06-15",
   modified: "2016-06-15 08:54:27.0",
   reference: "ORNL DAAC",
-  definition: "The one sided green leaf area per unit ground area in broadleaf canopies, or as the projected needleleaf area per unit ground area in needle canopies.",
+  definition: |||-
+    The one sided green leaf area per unit ground area in broadleaf canopies, or as the projected
+    needleleaf area per unit ground area in needle canopies.
+  |||,
   broader: ["bca1b724-3370-4a26-bcbc-3530ce4ddc97"],
 })

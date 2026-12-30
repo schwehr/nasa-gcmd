@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "CODS/HADDOCKS",
   modified: "2017-03-15 08:47:45.0",
   reference: "encyclopedia of life",
-  definition: "Phylum Chordata. Class Actinopterygii. Order Gadiformes. Family Gadidae. Commonly called cods or haddock, are small commercially important fishes characterized by three dorsal fins, two anal fins, no fin spines, forward pectoral fins, even tail fins and protruding lower jaw.",
+  definition: |||-
+    Phylum Chordata. Class Actinopterygii. Order Gadiformes. Family Gadidae. Commonly called cods or
+    haddock, are small commercially important fishes characterized by three dorsal fins, two anal
+    fins, no fin spines, forward pectoral fins, even tail fins and protruding lower jaw.
+  |||,
   broader: ["c69cde73-7bd9-489b-a20b-bd23cfb82d92"],
 })

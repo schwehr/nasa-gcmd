@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "WATER QUALITY/WATER CHEMISTRY",
   modified: "2018-03-07 08:52:24.0",
   reference: "Water Resources Glossaries of the USGS",
-  definition: "Water quality refers to the physical, chemical, and biological characteristics of water with respect to its suitability for a particular use. Water chemistry refers to the chemical characteristics of water.",
+  definition: |||-
+    Water quality refers to the physical, chemical, and biological characteristics of water with
+    respect to its suitability for a particular use. Water chemistry refers to the chemical
+    characteristics of water.
+  |||,
   broader: ["885735f3-121e-4ca0-ac8b-f37dbc972f03"],
 })

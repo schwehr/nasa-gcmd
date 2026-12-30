@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2016-09-21",
   modified: "2023-08-17 15:23:47.0",
   reference: "NASA EOSDIS Standard Processing Levels: https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-information-policy/data-levels",
-  definition: "L1B data are L1A data that have been processed to sensor units (not all instruments have L1B source data).",
+  definition: |||-
+    L1B data are L1A data that have been processed to sensor units (not all instruments have L1B
+    source data).
+  |||,
   broader: ["6eb7a3bb-2330-4086-9a77-79e46470f1e6"],
   alt_labels: [
     {

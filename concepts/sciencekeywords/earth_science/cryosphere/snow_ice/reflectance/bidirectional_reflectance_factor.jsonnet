@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "BIDIRECTIONAL REFLECTANCE FACTOR",
   created: "2019-08-26",
   reference: "http://glossary.ametsoc.org/wiki/Bidirectional_reflectance_factor",
-  definition: "A function describing the anisotropy of reflected radiance from a surface illuminated from a single direction",
+  definition: |||-
+    A function describing the anisotropy of reflected radiance from a surface illuminated from a
+    single direction
+  |||,
   broader: ["00a21e9c-0c1d-4931-b9fa-b0204625a98a"],
 })

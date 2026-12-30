@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "SNOW/ICE CHEMISTRY",
   modified: "2021-08-31 09:02:18.0",
   reference: "Goudie, Andrew. 1997. The Encyclopedic Dictionary of Physical Geography. Blackwell Publishing, Malden, Massachusetts.",
-  definition: "Refers to the chemical composition of snow and ice as determined from snow cores, ice cores, and snow pits.",
+  definition: |||-
+    Refers to the chemical composition of snow and ice as determined from snow cores, ice cores, and
+    snow pits.
+  |||,
   broader: ["aa35a52f-e3d9-41bd-abd2-ec7e1a8101d1"],
 })

@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2024-10-11 10:43:33.0",
   reference: "PhysicalGeography.net",
-  definition: "Oval or circular mounds that generally lack a slipface, dome dunes are rare, and these occur at the far upwind margins of sand seas.",
+  definition: |||-
+    Oval or circular mounds that generally lack a slipface, dome dunes are rare, and these occur at
+    the far upwind margins of sand seas.
+  |||,
   broader: ["0c279e58-9ad3-4748-816a-de8cabeaf0c4"],
   related: [
     "8971f15d-bee3-4eaf-a7dd-ceb005448b37",

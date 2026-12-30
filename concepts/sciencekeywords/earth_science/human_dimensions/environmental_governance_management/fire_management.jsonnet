@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2012-06-27",
   modified: "2012-06-29 14:26:40.0",
   reference: "U.S. Forest Service Fire and Aviation Management Division",
-  definition: "Involves the management of wildland fires to restore and maintain the health of ecosystems. Fires are managed through a variety of methods that include prevention, suppression, managing wildfire for resource benefits, prescribed fires, and mechanical treatment of hazardous fuels.",
+  definition: |||-
+    Involves the management of wildland fires to restore and maintain the health of ecosystems.
+    Fires are managed through a variety of methods that include prevention, suppression, managing
+    wildfire for resource benefits, prescribed fires, and mechanical treatment of hazardous fuels.
+  |||,
   broader: ["d81b77be-0177-4e26-942c-aa911239482d"],
 })

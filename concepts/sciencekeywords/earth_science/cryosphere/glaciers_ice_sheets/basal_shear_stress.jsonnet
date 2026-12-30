@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2015-07-10",
   modified: "2017-03-15 13:13:23.0",
   reference: "antarcticglaciers.org",
-  definition: "At the base of a glacier with minimal slope, the normal stress (σ) acting on the bed is mainly a result of the weight of a glacier.",
+  definition: |||-
+    At the base of a glacier with minimal slope, the normal stress (σ) acting on the bed is mainly a
+    result of the weight of a glacier.
+  |||,
   broader: ["8603db51-3484-4439-8b3b-a06f48e8c686"],
 })

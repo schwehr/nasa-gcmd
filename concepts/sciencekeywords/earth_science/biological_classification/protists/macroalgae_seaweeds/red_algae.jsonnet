@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "RED ALGAE",
   reference: "Tree of Life Project: Rhodophyta",
-  definition: "Division Rhodophyta. Red algae are characterized by accessory pigments phycoerythrin, phycocyanin and allophycocyanins in the phycobillisomes, lack of flagella and centrioles, starch as their storage product, unstacked thylakoids, and no chloroplast in the endoplasmic reticulum",
+  definition: |||-
+    Division Rhodophyta. Red algae are characterized by accessory pigments phycoerythrin,
+    phycocyanin and allophycocyanins in the phycobillisomes, lack of flagella and centrioles, starch
+    as their storage product, unstacked thylakoids, and no chloroplast in the endoplasmic reticulum
+  |||,
   broader: ["81655dc5-83d3-4daf-81c8-dc1522e9906e"],
 })

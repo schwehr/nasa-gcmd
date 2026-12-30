@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2020-08-28",
   modified: "2024-10-25 13:00:16.0",
   reference: "Oceanography: Perspectives on a Fluid Earth, Steve Neshyba, John Wiley & Sons, 1987.",
-  definition: "In the oceans, a mixing process through which a component of seawater (e.g. salt) is transferred from a zone of higher concentration to a zone of lesser concentration.",
+  definition: |||-
+    In the oceans, a mixing process through which a component of seawater (e.g. salt) is transferred
+    from a zone of higher concentration to a zone of lesser concentration.
+  |||,
   broader: ["2e8a0665-3488-40f3-ac96-f9d660e31a4f"],
   related: [
     "064d919e-3262-44c3-a636-8094bc963001",

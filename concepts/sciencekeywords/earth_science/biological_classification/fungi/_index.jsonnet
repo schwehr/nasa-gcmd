@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "FUNGI",
   reference: "From Allaby, Michael. 1998. A Dictionary of Plant Sciences. New York: Oxford University Press.",
-  definition: "One of the taxonomic kingdoms, comprising eukaryotic, non-photosyntheticorganisms, which obtain nutrients by the absorption of organic compounds fromtheir surroundings. Fungi usually have chitin-containing cell walls and may beunicellular, filamentous (mycelial), or plasmoidal.",
+  definition: |||-
+    One of the taxonomic kingdoms, comprising eukaryotic, non-photosyntheticorganisms, which obtain
+    nutrients by the absorption of organic compounds fromtheir surroundings. Fungi usually have
+    chitin-containing cell walls and may beunicellular, filamentous (mycelial), or plasmoidal.
+  |||,
   broader: ["fbec5145-79e6-4ed0-a804-6228aa6daba5"],
 })

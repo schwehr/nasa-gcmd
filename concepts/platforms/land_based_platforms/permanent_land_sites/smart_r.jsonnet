@@ -7,7 +7,14 @@ gcmd.concept({
   pref_label: "SMART-R",
   modified: "2022-02-11 09:25:14.0",
   reference: "NOAA",
-  definition: "The Shared Mobile Atmospheric Research and Teaching Radar (SMART-R) is a new mobile radar built with partners Texas A&M University, Texas Tech University and the University of Oklahoma. SMART-R is the first mobile 5 cm radar in the United States. It was designed using the latest computer and radar signal processing hardware and software. With the capability to see through an entire thunderstorm or hurricane, it can observe precipitation over a larger area than other mobile radars.",
+  definition: |||-
+    The Shared Mobile Atmospheric Research and Teaching Radar (SMART-R) is a new mobile radar built
+    with partners Texas A&M University, Texas Tech University and the University of Oklahoma.
+    SMART-R is the first mobile 5 cm radar in the United States. It was designed using the latest
+    computer and radar signal processing hardware and software. With the capability to see through
+    an entire thunderstorm or hurricane, it can observe precipitation over a larger area than other
+    mobile radars.
+  |||,
   broader: ["0ec10fd9-492c-498a-b6d8-e2840cc3643b"],
   alt_labels: [
     {

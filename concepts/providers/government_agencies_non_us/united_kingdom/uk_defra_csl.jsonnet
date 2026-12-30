@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "UK/DEFRA/CSL",
   modified: "2014-04-30 09:11:55.0",
-  definition: "Our schemes follow the International Guidelines for Proficiency Testing. Each scheme has a scientific advisory committee of internationally recognised experts who will provide guidance on content and answer questions from customers.Summary Provided By:http://www.fapas.com/",
+  definition: |||-
+    Our schemes follow the International Guidelines for Proficiency Testing. Each scheme has a
+    scientific advisory committee of internationally recognised experts who will provide guidance on
+    content and answer questions from customers.Summary Provided By:http://www.fapas.com/
+  |||,
   broader: ["d241896a-ffa0-4dda-a4d9-d14a962509b6"],
   alt_labels: [
     {

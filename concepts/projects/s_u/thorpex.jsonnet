@@ -6,7 +6,13 @@ gcmd.concept({
   scheme: "projects",
   pref_label: "THORPEX",
   modified: "2026-02-06T12:45:24.624Z",
-  definition: "THe Observing-system Research and predictability experiment (THORpex) was a ten-year international research program where the primary objective was to accelerate improvements in short range weather predictions and warnings over the Northern Hemisphere. THORpex is the primary over-water validation experiment for the Geosynchronous Imaging Fourier Transform Spectrometer (GIFTS) satellite.",
+  definition: |||-
+    THe Observing-system Research and predictability experiment (THORpex) was a ten-year
+    international research program where the primary objective was to accelerate improvements in
+    short range weather predictions and warnings over the Northern Hemisphere. THORpex is the
+    primary over-water validation experiment for the Geosynchronous Imaging Fourier Transform
+    Spectrometer (GIFTS) satellite.
+  |||,
   broader: ["4eb1894b-35b4-406b-8864-944a42bc7702"],
   alt_labels: [
     {

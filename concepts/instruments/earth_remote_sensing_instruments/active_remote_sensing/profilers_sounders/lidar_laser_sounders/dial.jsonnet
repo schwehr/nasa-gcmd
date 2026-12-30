@@ -5,7 +5,20 @@ gcmd.concept({
   uuid: "bebf8e8d-babf-4f4f-bff3-d04c80bc67dc",
   scheme: "instruments",
   pref_label: "DIAL",
-  definition: "The Differential Absorption LIDAR (DIAL) system is a lidar instrumentthat sends pulses of laser radiation at different wavelengths into theatmosphere to measure ozone and also simultaneously measure aerosolsand clouds. The laser beams are pointed both upwards and downwards outof the aircraft. The UV DIAL system uses five laser (or lidar)wavelengths in three different regions of the electromagnetic spectrum(Fig. 1): two in the UV region for ozone measurements, two in thevisible region, and one in the near infrared (IR) region. IR andvisible wavelengths both measure aerosols and clouds. Comparing thesetwo wavelengths can reveal information about the size distribution ofaerosols. The two UV wavelengths determine the profile of ozone byanalyzing the absorption differences due to ozone between the twolidar returns. From this measurement, scientists can determine thelocation and amount of aerosols, clouds, and ozone along theline-of-sight of the UV DIAL system.Additional information available at'http://asd-www.larc.nasa.gov/lidar/lidar.html'      [Summary provided by NASA}",
+  definition: |||-
+    The Differential Absorption LIDAR (DIAL) system is a lidar instrumentthat sends pulses of laser
+    radiation at different wavelengths into theatmosphere to measure ozone and also simultaneously
+    measure aerosolsand clouds. The laser beams are pointed both upwards and downwards outof the
+    aircraft. The UV DIAL system uses five laser (or lidar)wavelengths in three different regions of
+    the electromagnetic spectrum(Fig. 1): two in the UV region for ozone measurements, two in
+    thevisible region, and one in the near infrared (IR) region. IR andvisible wavelengths both
+    measure aerosols and clouds. Comparing thesetwo wavelengths can reveal information about the
+    size distribution ofaerosols. The two UV wavelengths determine the profile of ozone byanalyzing
+    the absorption differences due to ozone between the twolidar returns. From this measurement,
+    scientists can determine thelocation and amount of aerosols, clouds, and ozone along
+    theline-of-sight of the UV DIAL system.Additional information available
+    at'http://asd-www.larc.nasa.gov/lidar/lidar.html'      [Summary provided by NASA}
+  |||,
   broader: ["7c13f166-8711-4d2f-9251-4635002c6c31"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

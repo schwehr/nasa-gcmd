@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2020-09-01",
   modified: "2020-09-10 12:56:38.0",
   reference: "https://fileinfo.com/extension/mdb",
-  definition: "An MDB file is a database file created by Microsoft Access, a widely-used desktop relational database program. It contains the database structure (tables and fields) and database entries (table rows). MDB files may also store data entry forms, queries, stored procedures, reports, and database security settings.",
+  definition: |||-
+    An MDB file is a database file created by Microsoft Access, a widely-used desktop relational
+    database program. It contains the database structure (tables and fields) and database entries
+    (table rows). MDB files may also store data entry forms, queries, stored procedures, reports,
+    and database security settings.
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
   alt_labels: [
     {

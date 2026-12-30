@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2017-08-14",
   modified: "2017-08-15 10:57:58.0",
   reference: "http://www.navipedia.net/index.php/SBAS_Systems",
-  definition: "SBAS is a satellite-based augmentation system that supports wide-area or regional augmentation through the use of additional satellite broadcast messages. There are several SBAS systems around the world, such as WAAS in the U.S. and EGNOS in Europe.",
+  definition: |||-
+    SBAS is a satellite-based augmentation system that supports wide-area or regional augmentation
+    through the use of additional satellite broadcast messages. There are several SBAS systems
+    around the world, such as WAAS in the U.S. and EGNOS in Europe.
+  |||,
   broader: ["596a5700-b3fd-4261-b8f8-a054d052e3fe"],
 })

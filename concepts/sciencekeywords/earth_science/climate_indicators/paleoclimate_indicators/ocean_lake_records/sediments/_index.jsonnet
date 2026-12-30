@@ -8,7 +8,13 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2024-10-24 12:50:57.0",
   reference: "Bradley, R.S. 1999. Paleoclimatology: Reconstructing Climates of the Quaternary, 2nd edition. Harcourt Academic Press (Chapter 6).",
-  definition: "Marine sediments are composed of both biogenic and terrigenous materials. Biogenic sediments includes the remains of planktic and benthic organisms, which provide a record of past climate and oceanic circulation. Terrigenous material provides a record of humidity-aridity variations on the continents, intensity and direction of winds, and other modes of sediment transport (rivers, glaciers, erosion, etc.).",
+  definition: |||-
+    Marine sediments are composed of both biogenic and terrigenous materials. Biogenic sediments
+    includes the remains of planktic and benthic organisms, which provide a record of past climate
+    and oceanic circulation. Terrigenous material provides a record of humidity-aridity variations
+    on the continents, intensity and direction of winds, and other modes of sediment transport
+    (rivers, glaciers, erosion, etc.).
+  |||,
   broader: ["5237fae3-c98e-4d4a-9013-d7c824b3862b"],
   related: [
     "0960827a-ecdb-40a0-babc-fbd6df27bb53",

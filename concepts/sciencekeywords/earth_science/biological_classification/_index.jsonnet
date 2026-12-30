@@ -7,6 +7,12 @@ gcmd.concept({
   pref_label: "BIOLOGICAL CLASSIFICATION",
   modified: "2017-03-15 12:10:00.0",
   reference: "www.amentsoc.org",
-  definition: "Biological classification is the process by which scientists group living organisms. Organisms are classified based on how similar they are. Historically, similarity was determined by examining the physical characteristics of an organism but modern classification uses a variety of techniques including genetic analysis.Organisms are classified according to a system of seven ranks:KingdomPhylumClassOrderFamilyGenusSpecies",
+  definition: |||-
+    Biological classification is the process by which scientists group living organisms. Organisms
+    are classified based on how similar they are. Historically, similarity was determined by
+    examining the physical characteristics of an organism but modern classification uses a variety
+    of techniques including genetic analysis.Organisms are classified according to a system of seven
+    ranks:KingdomPhylumClassOrderFamilyGenusSpecies
+  |||,
   broader: ["e9f67a66-e9fc-435c-b720-ae32a2c3d8f5"],
 })

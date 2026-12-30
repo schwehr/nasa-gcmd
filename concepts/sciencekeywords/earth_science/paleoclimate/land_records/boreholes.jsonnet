@@ -7,7 +7,13 @@ gcmd.concept({
   pref_label: "BOREHOLES",
   modified: "2024-10-04 12:49:02.0",
   reference: "Burroughs, William J. 2001. Climate Change: A Multidisciplinary Approach. Cambridge University Press, Cambridge, UK.",
-  definition: "Boreholes are holes drilled deep into the ground (or ocean crust). Profiles ofrock temperatures with depth can be related to the history of temperaturechanges at the surface, which can be converted to estimates of air temperature.Borehhole temperature measurements can provide estimates of local temperaturevariations over time intervals of a few hundred to over a thousand years.",
+  definition: |||-
+    Boreholes are holes drilled deep into the ground (or ocean crust). Profiles ofrock temperatures
+    with depth can be related to the history of temperaturechanges at the surface, which can be
+    converted to estimates of air temperature.Borehhole temperature measurements can provide
+    estimates of local temperaturevariations over time intervals of a few hundred to over a thousand
+    years.
+  |||,
   broader: ["486f2c33-2401-4292-9d74-8756ee95211f"],
   related: [
     "8f8c1808-ac5f-43e5-8397-dbb3d171144c",

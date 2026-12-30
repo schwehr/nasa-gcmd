@@ -6,7 +6,12 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "EHH/FAMV/UEH",
   modified: "2016-10-21 10:45:25.0",
-  definition: "There are several topics that could be discussed on this page of our web site. We may provide the history of the school and discuss how we have developed into one of the leading educational institutions. Another area of interest is our philosophy and mission for the education of children.",
+  definition: |||-
+    There are several topics that could be discussed on this page of our web site. We may provide
+    the history of the school and discuss how we have developed into one of the leading educational
+    institutions. Another area of interest is our philosophy and mission for the education of
+    children.
+  |||,
   broader: ["7700280b-68ee-4644-bf5e-84e7a6adf897"],
   alt_labels: [
     {

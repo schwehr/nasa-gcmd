@@ -8,7 +8,13 @@ gcmd.concept({
   created: "2023-03-10",
   modified: "2023-03-10 16:41:29.0",
   reference: "https://catalog.opticalscientific.com/Asset/ORG-815-DS%20Brochure%202021.pdf",
-  definition: "ORG® Optical Rain Gauge ORG-815 OSi’s ORG® (Optical Rain Gauge) is a superior toolfor rain measurement. The ORG® is the only instrument available to measure true rain rate. Thismeans you avoid the reading errors due to mechanical limitations, which plague other low-tech gauges. No other rain sensor comes close to the ORG® in performance and features. Our scintillation technology has undisputed advantages over the competition.",
+  definition: |||-
+    ORG® Optical Rain Gauge ORG-815 OSi’s ORG® (Optical Rain Gauge) is a superior toolfor rain
+    measurement. The ORG® is the only instrument available to measure true rain rate. Thismeans you
+    avoid the reading errors due to mechanical limitations, which plague other low-tech gauges. No
+    other rain sensor comes close to the ORG® in performance and features. Our scintillation
+    technology has undisputed advantages over the competition.
+  |||,
   broader: ["271601ce-3e85-4090-b70d-d28a70095c2d"],
   alt_labels: [
     {

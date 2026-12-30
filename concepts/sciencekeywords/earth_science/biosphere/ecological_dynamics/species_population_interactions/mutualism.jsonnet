@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "MUTUALISM",
   modified: "2013-09-16 16:06:47.0",
   reference: "Krebs, Charles K. Ecology - 4th ed. 1994.  HarperCollins College Publishers, New York, New York.",
-  definition: "Mutualism is an interaction between two species in which both benefit fromthe association and cannot live separately.",
+  definition: |||-
+    Mutualism is an interaction between two species in which both benefit fromthe association and
+    cannot live separately.
+  |||,
   broader: ["58f39353-7e1c-4884-9501-376cd0377fbf"],
 })

@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "CLOUD FREQUENCY",
   reference: "Glossary of Weather and Climate, American Meteorological Society, 1996.",
-  definition: "The fraction of the skycover (reported in tenths of sky covered) thatis attributed to a particular cloud type, or cloud layer; often usedsynonymously with cloud cover.",
+  definition: |||-
+    The fraction of the skycover (reported in tenths of sky covered) thatis attributed to a
+    particular cloud type, or cloud layer; often usedsynonymously with cloud cover.
+  |||,
   broader: ["c9e429cb-eff0-4dd3-9eca-527e0081f65c"],
 })

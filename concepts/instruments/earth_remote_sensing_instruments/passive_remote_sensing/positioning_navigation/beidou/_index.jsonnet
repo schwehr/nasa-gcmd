@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2017-08-14",
   modified: "2017-08-15 10:23:18.0",
   reference: "http://en.beidou.gov.cn",
-  definition: "The Beidou Navigation Satellite System (BDS) is China’s satellite navigation system and will consist of 35 satellites.",
+  definition: |||-
+    The Beidou Navigation Satellite System (BDS) is China’s satellite navigation system and will
+    consist of 35 satellites.
+  |||,
   broader: ["596a5700-b3fd-4261-b8f8-a054d052e3fe"],
 })

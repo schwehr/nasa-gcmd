@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2024-10-10 10:29:27.0",
   reference: "PhysicalGeography.net",
-  definition: "A hill of sand built by aeolian processes. Dunes occur in different forms and sizes, formed by interaction with the wind. Most kinds of dunes are longer on the windward side where the sand is pushed up the dune and have a shorter 'slip face' in the lee of the wind.",
+  definition: |||-
+    A hill of sand built by aeolian processes. Dunes occur in different forms and sizes, formed by
+    interaction with the wind. Most kinds of dunes are longer on the windward side where the sand is
+    pushed up the dune and have a shorter 'slip face' in the lee of the wind.
+  |||,
   broader: ["26637389-f4f6-47a0-9c3d-17e93ab99dea"],
   related: [
     "0c279e58-9ad3-4748-816a-de8cabeaf0c4",

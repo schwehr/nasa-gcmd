@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SLEET",
   reference: "Glossary of Weather and Climate, American Meteorological Society, 1996.",
-  definition: "In the United States, frozen rain drops that bounce on impact with theground or other objects. Elsewhere, may refer to a mix of rain and snow, amix of rain and hail, or melting snow.",
+  definition: |||-
+    In the United States, frozen rain drops that bounce on impact with theground or other objects.
+    Elsewhere, may refer to a mix of rain and snow, amix of rain and hail, or melting snow.
+  |||,
   broader: ["cac27b59-7810-4132-87b4-53108663584e"],
 })

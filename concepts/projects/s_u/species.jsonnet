@@ -8,7 +8,16 @@ gcmd.concept({
   created: "2016-08-09",
   modified: "2016-08-09 15:46:32.0",
   reference: "NASA's Socioeconomic Data and Applications Center (SEDAC)",
-  definition: "The Gridded Species Distribution data collection contains richness grids for amphibian and mammal families, and IUCN Red List Threat categories which include all species that are threatened (All Threats), Critically Endangered, Endangered, and Vulnerable.  The download facility allows for users to locate and download 30 arc-second (~1 kilometer) resolution rasters of the species family and threat categories.  The grids are available in GeoTIFF format. The grids are intended to be of assistance to researchers for modeling, conservation, and human dimensions research purposes. This collection replaces the Gridded Species Distribution, Version 1 collection which is no longer available for distribution.",
+  definition: |||-
+    The Gridded Species Distribution data collection contains richness grids for amphibian and
+    mammal families, and IUCN Red List Threat categories which include all species that are
+    threatened (All Threats), Critically Endangered, Endangered, and Vulnerable.  The download
+    facility allows for users to locate and download 30 arc-second (~1 kilometer) resolution rasters
+    of the species family and threat categories.  The grids are available in GeoTIFF format. The
+    grids are intended to be of assistance to researchers for modeling, conservation, and human
+    dimensions research purposes. This collection replaces the Gridded Species Distribution, Version
+    1 collection which is no longer available for distribution.
+  |||,
   broader: ["4eb1894b-35b4-406b-8864-944a42bc7702"],
   alt_labels: [
     {

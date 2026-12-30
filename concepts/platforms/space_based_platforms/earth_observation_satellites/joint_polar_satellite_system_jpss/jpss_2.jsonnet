@@ -8,7 +8,13 @@ gcmd.concept({
   created: "2016-07-19",
   modified: "2020-10-06 09:26:55.0",
   reference: "Source: NOAA JPSS, https://www.jpss.noaa.gov/mission_and_instruments.html",
-  definition: "JPSS-2 will provide operational continuity of satellite-based observations and products for NOAA Polar-Orbiting Environmental Satellites (POES) and Suomi NPP satellite and ground systems. The baseline plan for JPSS Ground System will be sustained to support JPSS-2, similar to JPSS-1. The JPSS-2 spacecraft will host the following instruments: (1) VIIRS, (2) CrIS, (3) ATMS, (4) OMPS-N, and (5) RBI.More Information: https://www.jpss.noaa.gov",
+  definition: |||-
+    JPSS-2 will provide operational continuity of satellite-based observations and products for NOAA
+    Polar-Orbiting Environmental Satellites (POES) and Suomi NPP satellite and ground systems. The
+    baseline plan for JPSS Ground System will be sustained to support JPSS-2, similar to JPSS-1. The
+    JPSS-2 spacecraft will host the following instruments: (1) VIIRS, (2) CrIS, (3) ATMS, (4)
+    OMPS-N, and (5) RBI.More Information: https://www.jpss.noaa.gov
+  |||,
   broader: ["5c2364ca-c01a-4f69-8808-282c3854b2f6"],
   related: [
     "10adce36-ce10-4ae6-94f9-211911c7dd15",

@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2012-06-27",
   modified: "2012-07-02 08:52:13.0",
   reference: "Glossary of Meteorology Online, American Meteorological Society, 2010.",
-  definition: "A tropical cyclone with 1-min average surface (10 m) winds in excess of 32 m s−1 (64 knots) in the Western Hemisphere (North Atlantic Ocean, Caribbean Sea, Gulf of Mexico, and in the eastern and central North Pacific east of the date line).",
+  definition: |||-
+    A tropical cyclone with 1-min average surface (10 m) winds in excess of 32 m s−1 (64 knots) in
+    the Western Hemisphere (North Atlantic Ocean, Caribbean Sea, Gulf of Mexico, and in the eastern
+    and central North Pacific east of the date line).
+  |||,
   broader: ["00fc45e0-400d-4024-a82a-4d6544735f64"],
 })

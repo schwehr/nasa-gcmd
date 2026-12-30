@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "WWLLN",
   created: "2017-09-11",
   modified: "2017-09-11 13:49:21.0",
-  definition: "The World Wide Lightning Location Network (WWLLN) is a global, ground-based lightning sensor network operated by the University of Washington in Seattle. This network monitors and maps global lightningactivity.",
+  definition: |||-
+    The World Wide Lightning Location Network (WWLLN) is a global, ground-based lightning sensor
+    network operated by the University of Washington in Seattle. This network monitors and maps
+    global lightningactivity.
+  |||,
   broader: ["0ec10fd9-492c-498a-b6d8-e2840cc3643b"],
   alt_labels: [
     {

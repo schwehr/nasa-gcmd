@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "Radar Sounders",
   modified: "2025-05-13 08:19:57.0",
   reference: "https://ieeexplore.ieee.org/document/9884343",
-  definition: "Active sensors that use radar pulses to image the subsurface of planets and the Earth.",
+  definition: |||-
+    Active sensors that use radar pulses to image the subsurface of planets and the Earth.
+  |||,
   broader: ["662347ea-36e2-42fe-9189-f22eb8f022ee"],
 })

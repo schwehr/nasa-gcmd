@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "WATER VAPOR",
   modified: "2017-04-21 13:10:16.0",
   reference: "Glossary of Meteorology, American Meteorological Society",
-  definition: "Water substance in vapor form; one of the most important of all constituents of the atmosphere.",
+  definition: |||-
+    Water substance in vapor form; one of the most important of all constituents of the atmosphere.
+  |||,
   broader: ["005d192a-95b9-4fc2-afed-f87da3c3dc33"],
 })

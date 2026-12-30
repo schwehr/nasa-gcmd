@@ -7,7 +7,18 @@ gcmd.concept({
   pref_label: "UND CITATION II",
   created: "2012-10-16",
   modified: "2022-02-17 09:41:11.0",
-  definition: "The University of North Dakota owns and operates a Cessna Citation II aircraft for the purpose of atmospheric research. This aircraft type has a number of design and performance characteristics that make it an ideal platform for a wide range of atmospheric studies. The Citation II is a twin-engine fanjet with an operating ceiling of 43,000 feet (13.1 km). The turbofan engines provide sufficient power to cruise at speeds of up to 340 knots (175 m s-1) or climb at 3300 feet per minute (16.8 m s-1). These high performance capabilities are accompanied by relatively low fuel consumption at all altitudes, giving the Citation an on-station time of 3-5 hours, depending on mission type. Long wings allow it to be operated out of relatively short airstrips and to be flown at the slower speeds (140 kts/72 m s-1) necessary for many types of measurements. The Citation is certified for flight into known icing conditions.",
+  definition: |||-
+    The University of North Dakota owns and operates a Cessna Citation II aircraft for the purpose
+    of atmospheric research. This aircraft type has a number of design and performance
+    characteristics that make it an ideal platform for a wide range of atmospheric studies. The
+    Citation II is a twin-engine fanjet with an operating ceiling of 43,000 feet (13.1 km). The
+    turbofan engines provide sufficient power to cruise at speeds of up to 340 knots (175 m s-1) or
+    climb at 3300 feet per minute (16.8 m s-1). These high performance capabilities are accompanied
+    by relatively low fuel consumption at all altitudes, giving the Citation an on-station time of
+    3-5 hours, depending on mission type. Long wings allow it to be operated out of relatively short
+    airstrips and to be flown at the slower speeds (140 kts/72 m s-1) necessary for many types of
+    measurements. The Citation is certified for flight into known icing conditions.
+  |||,
   broader: ["5b8e4067-db4e-42d4-b4a5-7de5e683125d"],
   has_instrument: [
     "060f030c-1f31-4d72-b288-a4ec16295b60",

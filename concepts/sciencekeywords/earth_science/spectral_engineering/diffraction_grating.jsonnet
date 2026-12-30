@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "DIFFRACTION GRATING",
   modified: "2026-04-20T14:28:25.364Z",
   reference: "https://www.thorlabs.com/diffraction-gratings-tutorial?tabName=Gratings%20Tutorial",
-  definition: "Surface with parallel grooves or slits that enable diffraction of incoming light into optical spectra.",
+  definition: |||-
+    Surface with parallel grooves or slits that enable diffraction of incoming light into optical
+    spectra.
+  |||,
   broader: ["83150c54-5da8-4ee8-9579-19b95a8dc10c"],
 })

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2019-10-30",
   modified: "2020-12-21 12:35:31.0",
   reference: "http://purl.obolibrary.org/obo/ENVO_01000760",
-  definition: "A cloud is a visible mass of aerosolised liquid droplets or frozen crystals suspended in an atmosphere above the surface of a planetary body.",
+  definition: |||-
+    A cloud is a visible mass of aerosolised liquid droplets or frozen crystals suspended in an
+    atmosphere above the surface of a planetary body.
+  |||,
   broader: ["2bc6e372-93d8-4672-96b1-ec159aff2e19"],
 })

@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "Recorders/Loggers",
   modified: "2025-03-20 17:22:18.0",
   reference: "https://www.omega.com/en-us/resources/data-loggers",
-  definition: "Instruments that monitor and records/logs changes in conditions over time. They can be single, stand-alone units or consist of multiple channels. Most stand-alone units are battery-powered, allowing them to record while in transit and for extended periods of time.",
+  definition: |||-
+    Instruments that monitor and records/logs changes in conditions over time. They can be single,
+    stand-alone units or consist of multiple channels. Most stand-alone units are battery-powered,
+    allowing them to record while in transit and for extended periods of time.
+  |||,
   broader: ["ff564c87-78f2-47eb-a857-a4bdc0a71ae5"],
 })

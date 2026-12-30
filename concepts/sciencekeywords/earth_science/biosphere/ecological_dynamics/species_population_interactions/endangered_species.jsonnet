@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "ENDANGERED SPECIES",
   reference: "Meffe, Gary K. and C. Ronald Carroll.  Principles of Conservation Biology.-2nd ed.  1997.  Sinauer Associates, Inc.  Sunderland, Massachusetts.",
-  definition: "An endangered species is a species in imminent danger of extinctionthroughout all or a significant portion of its range.",
+  definition: |||-
+    An endangered species is a species in imminent danger of extinctionthroughout all or a
+    significant portion of its range.
+  |||,
   broader: ["58f39353-7e1c-4884-9501-376cd0377fbf"],
 })

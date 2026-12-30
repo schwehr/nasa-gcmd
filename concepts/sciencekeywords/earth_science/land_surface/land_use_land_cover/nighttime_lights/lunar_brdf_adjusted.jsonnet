@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "LUNAR BRDF-ADJUSTED",
   modified: "2026-11-24T14:29:04.446Z",
   reference: "https://earthdata.nasa.gov/s3fs-public/2025-05/BlackMarbleUserGuide_Collection2.0.pdf?VersionId=DO.nS6lPFQ6QEBxSHotKTAs1ohYMEYim",
-  definition: "Satellite imagery data that has been mathematically processed to remove the shifting, distorting effects of changing moonlight and sun-sensor viewing angles. ",
+  definition: |||-
+    Satellite imagery data that has been mathematically processed to remove the shifting, distorting
+    effects of changing moonlight and sun-sensor viewing angles. 
+  |||,
   broader: ["f4c77cb3-f2c1-4d65-8c36-8084025808d0"],
 })

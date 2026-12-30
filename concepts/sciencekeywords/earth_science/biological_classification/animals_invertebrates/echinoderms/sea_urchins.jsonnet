@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "SEA URCHINS",
   modified: "2017-03-13 14:22:55.0",
   reference: "encyclopedia of life",
-  definition: "Phylum Echinodermata. Class Echinoidea. Marine invertebrates with five-fold symmetry visible on the test and spines used for protection",
+  definition: |||-
+    Phylum Echinodermata. Class Echinoidea. Marine invertebrates with five-fold symmetry visible on
+    the test and spines used for protection
+  |||,
   broader: ["70892c25-4206-4673-9504-2876927d19a3"],
 })

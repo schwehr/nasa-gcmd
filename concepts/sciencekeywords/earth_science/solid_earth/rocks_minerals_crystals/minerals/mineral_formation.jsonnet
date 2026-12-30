@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2013-03-21 14:33:27.0",
   reference: "Princeton University",
-  definition: "The formation of minerals due to solid homogeneous inorganic substances occurring with a definite chemical composition.",
+  definition: |||-
+    The formation of minerals due to solid homogeneous inorganic substances occurring with a
+    definite chemical composition.
+  |||,
   broader: ["387a51ad-382f-4297-be72-fdd4bb0fe3f9"],
 })

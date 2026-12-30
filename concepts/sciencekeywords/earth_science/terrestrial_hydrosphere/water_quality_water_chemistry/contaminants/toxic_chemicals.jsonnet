@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "TOXIC CHEMICALS",
   modified: "2018-03-07 09:59:18.0",
   reference: "Environmental Protection Agency",
-  definition: "Chemicals that can cause serious harm to the environment including lakes, oceans, and biota.",
+  definition: |||-
+    Chemicals that can cause serious harm to the environment including lakes, oceans, and biota.
+  |||,
   broader: ["42c6d91b-afef-4638-95c5-0d130828b2e7"],
 })

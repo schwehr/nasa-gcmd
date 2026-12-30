@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "EVEN-TOED UNGULATES",
   modified: "2017-03-15 09:14:47.0",
   reference: "encyclopedia of life",
-  definition: "Phylum Chordata. Class Mammalia. Order Artiodactyla. Hoofed animals whose weight is evenly distributed by the third and fourth toes",
+  definition: |||-
+    Phylum Chordata. Class Mammalia. Order Artiodactyla. Hoofed animals whose weight is evenly
+    distributed by the third and fourth toes
+  |||,
   broader: ["f5161094-3593-4bc1-85ea-c8c2ecab1d9a"],
 })

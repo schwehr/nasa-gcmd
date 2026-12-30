@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2016-06-13",
   modified: "2016-06-13 12:41:26.0",
   reference: "US EPA",
-  definition: "Pertaining to channels that experience seasonal water flow and may not have flowing surface water during dry periods.",
+  definition: |||-
+    Pertaining to channels that experience seasonal water flow and may not have flowing surface
+    water during dry periods.
+  |||,
   broader: ["43d51c24-0523-4b65-919f-17618c7d72b4"],
 })

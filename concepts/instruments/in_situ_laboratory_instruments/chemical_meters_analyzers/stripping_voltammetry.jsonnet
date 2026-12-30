@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "STRIPPING VOLTAMMETRY",
   modified: "2025-03-06 13:21:33.0",
   reference: "https://www.google.com/search?q=STRIPPING+VOLTAMMETRY",
-  definition: "Stripping voltammetry is a technique used to quantify ions in a solution by analyzing the current generated when an analyte is oxidized or reduced on an electrode. It's a type of electrochemical analysis that's often used to detect trace metals.",
+  definition: |||-
+    Stripping voltammetry is a technique used to quantify ions in a solution by analyzing the
+    current generated when an analyte is oxidized or reduced on an electrode. It's a type of
+    electrochemical analysis that's often used to detect trace metals.
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
 })

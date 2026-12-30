@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2020-10-22",
   modified: "2020-10-22 12:22:06.0",
   reference: "https://journals.ametsoc.org/bams/article/100/2/291/69189/The-Ozone-Water-Land-Environmental-Transition",
-  definition: "The Ozone Water–Land Environmental Transition Study (OWLETS) is an enhanced observational strategy aimed at better understanding chemical forecasts and pollution transport within the Chesapeake Bay watershed.",
+  definition: |||-
+    The Ozone Water–Land Environmental Transition Study (OWLETS) is an enhanced observational
+    strategy aimed at better understanding chemical forecasts and pollution transport within the
+    Chesapeake Bay watershed.
+  |||,
   broader: ["a31c2828-9b6d-44e9-b6ad-7ae81030f322"],
   alt_labels: [
     {

@@ -7,7 +7,12 @@ gcmd.concept({
   pref_label: "A-DCS3",
   modified: "2026-09-02T13:46:58.587Z",
   reference: "WHO OSCAR: https://space.oscar.wmo.int/instruments/view/a_dcs NOAA: https://www.ospo.noaa.gov/operations/dcs/argos/index.html",
-  definition: "The NOAA Argos Advanced Data Collection System 3 (A-DCS3), also known as Argos-3, is a satellite instrument used to collect, process, and relay environmental and location data from fixed and mobile platforms worldwide. It is managed via an international partnership involving NOAA and France's CNES.",
+  definition: |||-
+    The NOAA Argos Advanced Data Collection System 3 (A-DCS3), also known as Argos-3, is a satellite
+    instrument used to collect, process, and relay environmental and location data from fixed and
+    mobile platforms worldwide. It is managed via an international partnership involving NOAA and
+    France's CNES.
+  |||,
   broader: ["596a5700-b3fd-4261-b8f8-a054d052e3fe"],
   is_on_platform: [
     "19ca6acd-5a83-4f3c-8237-fd3178dad1af",

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2012-07-10 15:25:01.0",
   reference: "Goudie, Andrew. 1997. The Encyclopedic Dictionary of Physical Geography. Blackwell Publishing, Malden, Massachusetts.",
-  definition: "Pertaining to the extent, thickness, longevity, etc. of ice formations that occur on river systems.",
+  definition: |||-
+    Pertaining to the extent, thickness, longevity, etc. of ice formations that occur on river
+    systems.
+  |||,
   broader: ["76b8c21c-c221-4724-86ef-c07222cb152b"],
 })

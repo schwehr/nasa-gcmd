@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "ANEMOMETERS",
   modified: "2021-08-04 17:46:56.0",
-  definition: "ANEMOMETERS are instruments designed to measure either totalwind speed or the speed of one or more linear components of thewind vector; classified according to the transducer employed.",
+  definition: |||-
+    ANEMOMETERS are instruments designed to measure either totalwind speed or the speed of one or
+    more linear components of thewind vector; classified according to the transducer employed.
+  |||,
   broader: ["1b41692e-c7fe-4567-bed9-b938a7400462"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

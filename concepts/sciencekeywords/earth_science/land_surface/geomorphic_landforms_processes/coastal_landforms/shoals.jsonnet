@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-08-06",
   modified: "2013-08-20 09:23:13.0",
   reference: "PhysicalGeography.net",
-  definition: "A somewhat linear landform  within or extending into a body of water, typically composed of sand, silt or small pebbles. A spit or sandspit is a type of shoal.",
+  definition: |||-
+    A somewhat linear landform  within or extending into a body of water, typically composed of
+    sand, silt or small pebbles. A spit or sandspit is a type of shoal.
+  |||,
   broader: ["0cff6e4b-e42a-4565-89ff-350adf41ed69"],
 })

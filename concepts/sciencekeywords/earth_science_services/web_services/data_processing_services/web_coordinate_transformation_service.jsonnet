@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "WEB COORDINATE TRANSFORMATION SERVICE",
   reference: "Open Geospatial Consortium (OGC)",
-  definition: "Transforms the coordinates of feature or coverage data from one coordinatereference system (CRS) to another, including “transformations”, “conversions”, rectification, and orthorectification.",
+  definition: |||-
+    Transforms the coordinates of feature or coverage data from one coordinatereference system (CRS)
+    to another, including “transformations”, “conversions”, rectification, and orthorectification.
+  |||,
   broader: ["431eca76-9d34-4f86-b1d3-a0b40221e905"],
 })

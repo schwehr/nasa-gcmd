@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2017-04-20",
   modified: "2017-04-21 13:31:25.0",
   reference: "GHRC DAAC",
-  definition: "Vertically resolved backscattered light at 387nm and 407nm  – Raman shifted from 355 nm by nitrogen and water vapor respectively.",
+  definition: |||-
+    Vertically resolved backscattered light at 387nm and 407nm  – Raman shifted from 355 nm by
+    nitrogen and water vapor respectively.
+  |||,
   broader: ["acc824e7-8eea-4e7d-aa3d-757cda7e6ec9"],
 })

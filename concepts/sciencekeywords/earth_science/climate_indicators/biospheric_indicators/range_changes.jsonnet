@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2017-03-15 11:51:08.0",
   reference: "Feldhamer, G., L.Drickamer, S.Vessey, J.Merritt.  1999.  Mammalogy: Adaptation, Diversity, Ecology.  McGraw Hill-Hill Companies, Inc.",
-  definition: "Range Changes with respect to Migration include forays outside the home range, usually in search of suitable habitat or mating opportunities.",
+  definition: |||-
+    Range Changes with respect to Migration include forays outside the home range, usually in search
+    of suitable habitat or mating opportunities.
+  |||,
   broader: ["76943142-e5a9-4ecf-b496-050dd3d97101"],
 })

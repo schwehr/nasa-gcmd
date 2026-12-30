@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "CLOUD OPTICAL DEPTH/THICKNESS",
   reference: "The Glossary of Meteorology, American Meteorological Society, 1998.",
-  definition: "The degree to which a cloud prevents light from passing through it.Optical thickness depends upon the physical constitution (crystals, drop,droplets), the form, the concentration of particles, and the verticalextent of the cloud.",
+  definition: |||-
+    The degree to which a cloud prevents light from passing through it.Optical thickness depends
+    upon the physical constitution (crystals, drop,droplets), the form, the concentration of
+    particles, and the verticalextent of the cloud.
+  |||,
   broader: ["0cfcbaa7-727b-4199-8cca-93824b427e9b"],
 })

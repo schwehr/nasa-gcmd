@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "LIVESTOCK PRODUCTS",
   reference: "Adapted from: Herren, R.V., and R.L. Donahue.  1991.  The Agriculture Dictionary, Delmar Publishers INC.  Albany, New york.  553pp.",
-  definition: "Any measurement related to livestock commodities (does not include DAIRYor Poultry) including, but not limited to: meat, wool, leather, glue,chemicals (e.g. insulin), and any other edible or none edible productsfrom beef cattle, swine, sheep, horses, and goats.",
+  definition: |||-
+    Any measurement related to livestock commodities (does not include DAIRYor Poultry) including,
+    but not limited to: meat, wool, leather, glue,chemicals (e.g. insulin), and any other edible or
+    none edible productsfrom beef cattle, swine, sheep, horses, and goats.
+  |||,
   broader: ["c9f1a861-2173-4124-962c-759f71b6f131"],
 })

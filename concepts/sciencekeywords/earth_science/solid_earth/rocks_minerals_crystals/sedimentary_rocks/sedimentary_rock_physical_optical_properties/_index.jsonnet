@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2013-03-22 08:39:40.0",
   reference: "NASA GCMD",
-  definition: "The study and analysis of the various physical and optical properties of sedimentary rocks.",
+  definition: |||-
+    The study and analysis of the various physical and optical properties of sedimentary rocks.
+  |||,
   broader: ["85353d7b-05d8-4c32-a5b2-065f1f22f026"],
 })

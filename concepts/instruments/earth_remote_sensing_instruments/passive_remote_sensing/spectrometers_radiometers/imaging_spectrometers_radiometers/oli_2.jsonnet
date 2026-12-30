@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2023-02-24",
   modified: "2023-02-24 12:25:21.0",
   reference: "https://www.nasa.gov/content/landsat-9-instruments",
-  definition: "The Operational Land Imager 2 (OLI-2) measures in the visible, near-infrared, and shortwave infrared portions of the spectrum. Its images have 15 m (49 ft) panchromatic and 30 m multi-spectral spatial resolutions along a 185 km (115 mi) wide swath. The entire Earth falls within view once every 16 days due to Landsat 9’s near-polar orbit.",
+  definition: |||-
+    The Operational Land Imager 2 (OLI-2) measures in the visible, near-infrared, and shortwave
+    infrared portions of the spectrum. Its images have 15 m (49 ft) panchromatic and 30 m
+    multi-spectral spatial resolutions along a 185 km (115 mi) wide swath. The entire Earth falls
+    within view once every 16 days due to Landsat 9’s near-polar orbit.
+  |||,
   broader: ["944b7691-af37-4fb4-9393-c114e7997829"],
   is_on_platform: [
     "5d3ce672-39fb-4dd5-be5e-55f81fb7f40f",

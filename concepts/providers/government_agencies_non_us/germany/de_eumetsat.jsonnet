@@ -7,7 +7,12 @@ gcmd.concept({
   pref_label: "DE/EUMETSAT",
   created: "2014-05-19",
   modified: "2014-05-19 09:39:46.0",
-  definition: "EUMETSAT is a global operational satellite agency at the heart of Europe. Our purpose is to gather accurate and reliable satellite data on weather, climate and the environment around the clock, and to deliver them to our Member and Cooperating States, to our international partners, and to users world-wide.",
+  definition: |||-
+    EUMETSAT is a global operational satellite agency at the heart of Europe. Our purpose is to
+    gather accurate and reliable satellite data on weather, climate and the environment around the
+    clock, and to deliver them to our Member and Cooperating States, to our international partners,
+    and to users world-wide.
+  |||,
   broader: ["c1d6f18d-1a8c-4ed1-a85d-c2b0912fbf5f"],
   alt_labels: [
     {

@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2019-04-25",
   modified: "2019-04-25 07:30:47.0",
   reference: "http://fedeo.spacebel.be/thesaurus/en/page/cer",
-  definition: "the CER (Coherent Electromagnetic Radiation) objective is to determine ionospheric total electron density (TEC) by using a three-frequency beacon; cooperative ionospheric observations with fixed ground receivers.",
+  definition: |||-
+    the CER (Coherent Electromagnetic Radiation) objective is to determine ionospheric total
+    electron density (TEC) by using a three-frequency beacon; cooperative ionospheric observations
+    with fixed ground receivers.
+  |||,
   broader: ["449b7d65-85e6-43a5-b87b-1071dc9936b2"],
   is_on_platform: ["66f5d236-40fb-4a41-96a4-761d48103765"],
   alt_labels: [

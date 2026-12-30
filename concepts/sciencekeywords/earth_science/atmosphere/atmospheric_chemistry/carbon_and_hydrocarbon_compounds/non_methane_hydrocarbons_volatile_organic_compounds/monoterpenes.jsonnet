@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "MONOTERPENES",
   modified: "2026-02-18T17:36:38.865Z",
   reference: "https://www.merriam-webster.com/dictionary/monoterpene",
-  definition: "Any class of terpenes that contains two isoprene units per model and have the molecular formula C₁₀H₁₆.",
+  definition: |||-
+    Any class of terpenes that contains two isoprene units per model and have the molecular formula
+    C₁₀H₁₆.
+  |||,
   broader: ["06d230f1-08f8-48cc-9bbd-5f2358a84d13"],
 })

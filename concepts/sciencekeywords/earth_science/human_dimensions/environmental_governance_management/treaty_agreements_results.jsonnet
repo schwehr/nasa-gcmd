@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "TREATY AGREEMENTS/RESULTS",
   created: "2012-06-27",
   modified: "2012-06-29 14:31:45.0",
-  definition: "A written agreement between two states or sovereigns and the subsequent results of those agreements.",
+  definition: |||-
+    A written agreement between two states or sovereigns and the subsequent results of those
+    agreements.
+  |||,
   broader: ["d81b77be-0177-4e26-942c-aa911239482d"],
 })

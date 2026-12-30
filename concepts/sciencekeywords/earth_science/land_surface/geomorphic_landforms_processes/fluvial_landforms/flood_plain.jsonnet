@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-08-05",
   modified: "2013-08-15 12:48:35.0",
   reference: "PhysicalGeography.net",
-  definition: "Flat or nearly flat land adjacent to a stream or river that experiences occasional or periodic flooding.",
+  definition: |||-
+    Flat or nearly flat land adjacent to a stream or river that experiences occasional or periodic
+    flooding.
+  |||,
   broader: ["bdc0bd86-a3a3-48fa-b1fb-4ca5d13d4dde"],
 })

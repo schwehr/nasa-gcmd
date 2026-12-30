@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "SEDIMENT CORERS",
   modified: "2021-08-05 17:08:00.0",
-  definition: "A sediment corer is a device to collect undisturbed samples ofsaturated sands, silts, and sediments.[Summary provided by Rickly Hydrological Company]",
+  definition: |||-
+    A sediment corer is a device to collect undisturbed samples ofsaturated sands, silts, and
+    sediments.[Summary provided by Rickly Hydrological Company]
+  |||,
   broader: ["2315cd93-18c9-4553-a7d2-650d65d95505"],
   alt_labels: [
     {

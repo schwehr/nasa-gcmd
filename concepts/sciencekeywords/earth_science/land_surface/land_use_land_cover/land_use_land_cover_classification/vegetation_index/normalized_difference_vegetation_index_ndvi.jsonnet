@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "NORMALIZED DIFFERENCE VEGETATION INDEX (NDVI)",
   created: "2016-08-29",
   reference: "The Nature Conservancy",
-  definition: "An index of plant “greenness” or photosynthetic activity, and is one of the most commonly used vegetation indices.",
+  definition: |||-
+    An index of plant “greenness” or photosynthetic activity, and is one of the most commonly used
+    vegetation indices.
+  |||,
   broader: ["e63844c1-015c-4776-b01c-e3e7d5dd3d0c"],
 })

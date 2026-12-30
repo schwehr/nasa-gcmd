@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2012-06-29 13:57:11.0",
   reference: "U.S. Department of Energy",
-  definition: "Refers to the production and use of wave energy for human consumption. Wave energy is the transport of energy by ocean surface waves, and the capture of that energy to do useful work.",
+  definition: |||-
+    Refers to the production and use of wave energy for human consumption. Wave energy is the
+    transport of energy by ocean surface waves, and the capture of that energy to do useful work.
+  |||,
   broader: ["b73cee46-8e2c-4df9-b1ed-7f0aa98a04ac"],
 })

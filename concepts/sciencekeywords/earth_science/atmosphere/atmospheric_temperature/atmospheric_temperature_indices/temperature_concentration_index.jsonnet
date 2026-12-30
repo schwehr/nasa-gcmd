@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2013-09-04",
   modified: "2013-10-11 18:19:57.0",
   reference: "Snow, Richard Kenneth, Indiana State University, 'Climatic change in the Midwest as exhibited by selected temperature indices'",
-  definition: "Temperature Concentration Index (TCI) quantifies the distribution of mean monthly temperatures.",
+  definition: |||-
+    Temperature Concentration Index (TCI) quantifies the distribution of mean monthly temperatures.
+  |||,
   broader: ["25d73bcf-c8d4-4c0e-ac98-8f3e98677e73"],
 })

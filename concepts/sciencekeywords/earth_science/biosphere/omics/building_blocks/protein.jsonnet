@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2024-02-21",
   modified: "2024-02-22 09:19:42.0",
   reference: "https://www.genome.gov/genetics-glossary/Protein",
-  definition: "Proteins are large, complex molecules that play many important roles in the body. A protein is made up of one or more long, folded chains of amino acids (each called a polypeptide), whose sequences are determined by the DNA sequence of the protein-encoding gene.",
+  definition: |||-
+    Proteins are large, complex molecules that play many important roles in the body. A protein is
+    made up of one or more long, folded chains of amino acids (each called a polypeptide), whose
+    sequences are determined by the DNA sequence of the protein-encoding gene.
+  |||,
   broader: ["4bde697e-39b1-4a42-9803-ee775b132869"],
 })

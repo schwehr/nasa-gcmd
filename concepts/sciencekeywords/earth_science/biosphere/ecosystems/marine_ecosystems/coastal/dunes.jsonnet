@@ -7,7 +7,9 @@ gcmd.concept({
   pref_label: "DUNES",
   modified: "2024-10-10 10:21:29.0",
   reference: "Dictionary of Geological Terms, American Geological Institute, 1984.",
-  definition: "Mounds, ridges, or hills of wind-blown sand, either bare or covered with vegetation.",
+  definition: |||-
+    Mounds, ridges, or hills of wind-blown sand, either bare or covered with vegetation.
+  |||,
   broader: ["47be68db-d10d-43e7-b150-61cfd3f06126"],
   related: [
     "0c279e58-9ad3-4748-816a-de8cabeaf0c4",

@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "DERIVED QUANTITIES",
   modified: "2026-09-01T16:05:42.192Z",
   reference: "IPCC, 2021: Annex VII: Glossary",
-  definition: "Quantities computed from one or more measured or modeled variables to produce new geophysical information, such as indices or diagnostics, that is not directly present in the source data.",
+  definition: |||-
+    Quantities computed from one or more measured or modeled variables to produce new geophysical
+    information, such as indices or diagnostics, that is not directly present in the source data.
+  |||,
   broader: ["31ab3c10-1f10-4372-82d4-4c0c4be5999f"],
 })

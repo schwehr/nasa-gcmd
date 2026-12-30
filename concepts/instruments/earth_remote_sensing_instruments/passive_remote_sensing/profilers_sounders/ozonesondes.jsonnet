@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "OZONESONDES",
   modified: "2021-08-05 16:31:52.0",
-  definition: "OZONESONDES are adiosondes equipped with an instrument tomeasure the atmospheric concentration of the ozone.",
+  definition: |||-
+    OZONESONDES are adiosondes equipped with an instrument tomeasure the atmospheric concentration
+    of the ozone.
+  |||,
   broader: ["4190ebdc-e89a-4f3f-bc74-b2af4c68d009"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

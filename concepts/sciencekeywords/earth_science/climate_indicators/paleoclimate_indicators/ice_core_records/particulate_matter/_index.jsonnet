@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2015-07-02 11:23:35.0",
   reference: "National Ice Core Laboratory:  http://www.nicl-smo.sr.unh.edu/documents/1988/solubleInsoluble.html",
-  definition: "Particulate matter in ice cores (continental dust, volcanic ash, diatoms, and pollen) can provide information on past climate conditions and climate variability.",
+  definition: |||-
+    Particulate matter in ice cores (continental dust, volcanic ash, diatoms, and pollen) can
+    provide information on past climate conditions and climate variability.
+  |||,
   broader: ["08a4f002-f368-414d-b923-83dd498452d8"],
 })

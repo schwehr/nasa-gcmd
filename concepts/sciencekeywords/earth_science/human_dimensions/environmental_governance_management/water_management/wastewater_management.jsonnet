@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "WASTEWATER MANAGEMENT",
   created: "2019-05-30",
   reference: "Adapted from Encyclopædia Britannica (https://www.britannica.com/technology/wastewater-treatment)",
-  definition: "The management of wastewater or sewage, often in the form oftreatment that removes contaminants and impurities so that the watercan be directly reused or returned to aquifers or natural bodies of water.",
+  definition: |||-
+    The management of wastewater or sewage, often in the form oftreatment that removes contaminants
+    and impurities so that the watercan be directly reused or returned to aquifers or natural bodies
+    of water.
+  |||,
   broader: ["14555831-70ae-4650-8983-956d65595575"],
   alt_labels: [
     {

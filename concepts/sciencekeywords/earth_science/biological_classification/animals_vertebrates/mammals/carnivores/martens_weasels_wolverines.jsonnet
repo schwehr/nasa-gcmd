@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "MARTENS/WEASELS/WOLVERINES",
   modified: "2017-03-15 09:21:53.0",
   reference: "encyclopedia of life",
-  definition: "Phylum Chordata. Class Mammalia. Order Carnivora. Family Mustelidae are small carnivorous mammals with short legs, round ears and thick fur.",
+  definition: |||-
+    Phylum Chordata. Class Mammalia. Order Carnivora. Family Mustelidae are small carnivorous
+    mammals with short legs, round ears and thick fur.
+  |||,
   broader: ["7a00c50c-827c-4012-9afe-20972e6a00c6"],
 })

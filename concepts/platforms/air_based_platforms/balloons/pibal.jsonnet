@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "PIBAL",
   modified: "2022-02-20 11:56:07.0",
   reference: "NWS",
-  definition: "A small balloon whose ascent is followed by a theodolite in order to obtain data for the computation of the speed and direction of winds in the upper air.",
+  definition: |||-
+    A small balloon whose ascent is followed by a theodolite in order to obtain data for the
+    computation of the speed and direction of winds in the upper air.
+  |||,
   broader: ["90077852-8e6b-4f16-92b3-24a52eecdd4a"],
   has_instrument: [
     "0982484f-4bb9-41dd-8841-931435cc138d",

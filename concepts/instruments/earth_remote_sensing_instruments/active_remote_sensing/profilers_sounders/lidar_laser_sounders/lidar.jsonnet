@@ -5,7 +5,18 @@ gcmd.concept({
   uuid: "7166c458-f935-4bd9-a322-d92830cf0c33",
   scheme: "instruments",
   pref_label: "LIDAR",
-  definition: "Light Detection and Ranging (LIDAR) is an active remote sensing systemthat can be operated in either a profiling or scanning mode usingpulses of light to illuminate the terrain.  LIDAR data collectioninvolves mounting an airborne laser scanning system onboard anaircraft along with a kinematic Global Positioning System (GPS)receiver to locate an x and y position and an inertial navigationsystem to monitor the pitch and roll of the aircraft. By accuratelymeasuring the round trip travel time of the laser pulse from theaircraft to the ground, a highly accurate spot elevation can becalculated. Depending upon the altitude and speed of the aircraftalong with the laser repetition rate it is possible to obtain pointdensities that would likely take months to collect using traditionalground survey methods.      Additional information availabel at      'http://www.ngs.noaa.gov/RESEARCH/RSD/main/lidar/lidar.html'      [Summary provided by NOAA]",
+  definition: |||-
+    Light Detection and Ranging (LIDAR) is an active remote sensing systemthat can be operated in
+    either a profiling or scanning mode usingpulses of light to illuminate the terrain.  LIDAR data
+    collectioninvolves mounting an airborne laser scanning system onboard anaircraft along with a
+    kinematic Global Positioning System (GPS)receiver to locate an x and y position and an inertial
+    navigationsystem to monitor the pitch and roll of the aircraft. By accuratelymeasuring the round
+    trip travel time of the laser pulse from theaircraft to the ground, a highly accurate spot
+    elevation can becalculated. Depending upon the altitude and speed of the aircraftalong with the
+    laser repetition rate it is possible to obtain pointdensities that would likely take months to
+    collect using traditionalground survey methods.      Additional information availabel at
+    'http://www.ngs.noaa.gov/RESEARCH/RSD/main/lidar/lidar.html'      [Summary provided by NOAA]
+  |||,
   broader: ["7c13f166-8711-4d2f-9251-4635002c6c31"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

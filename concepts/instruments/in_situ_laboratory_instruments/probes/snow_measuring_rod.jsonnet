@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "SNOW MEASURING ROD",
   modified: "2021-08-05 17:10:50.0",
-  definition: "A snow measuring rod is a specially designed rod that is pushedinto the snow until the underlying surface is reached to measuresnow depth.",
+  definition: |||-
+    A snow measuring rod is a specially designed rod that is pushedinto the snow until the
+    underlying surface is reached to measuresnow depth.
+  |||,
   broader: ["def72d78-3c2f-4f46-91e7-259a0e63e2de"],
   is_on_platform: [
     "2516981b-e560-479d-ba96-f8edfb54efe9",

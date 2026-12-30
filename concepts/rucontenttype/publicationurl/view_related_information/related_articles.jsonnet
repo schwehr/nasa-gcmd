@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2023-10-13",
   modified: "2023-10-13 16:26:25.0",
   reference: "NASA Atmospheric Science Data Center, https://asdc.larc.nasa.gov/",
-  definition: "Links to publications or articles not directly associated with the collection but related to the mission.",
+  definition: |||-
+    Links to publications or articles not directly associated with the collection but related to the
+    mission.
+  |||,
   broader: ["5ec1bb9d-0efc-4099-9b31-ec791bbd8145"],
 })

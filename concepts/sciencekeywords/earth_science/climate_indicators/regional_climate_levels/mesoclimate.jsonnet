@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "MESOCLIMATE",
   created: "2020-05-11",
   reference: "http://glossary.ametsoc.org/wiki/Mesoclimate",
-  definition: "The climate of a natural region of small extent, for example, valley, forest, plantation, and park. Because of subtle differences in elevation and exposure, the climate may not be representative of the general climate of the region.",
+  definition: |||-
+    The climate of a natural region of small extent, for example, valley, forest, plantation, and
+    park. Because of subtle differences in elevation and exposure, the climate may not be
+    representative of the general climate of the region.
+  |||,
   broader: ["83ec2082-64bb-48d7-bcd2-454f082d608e"],
 })

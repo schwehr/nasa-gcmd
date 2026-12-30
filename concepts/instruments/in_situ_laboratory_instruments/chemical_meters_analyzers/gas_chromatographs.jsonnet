@@ -6,7 +6,12 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "GAS CHROMATOGRAPHS",
   modified: "2021-08-05 11:59:28.0",
-  definition: "Gas chromatography - specifically gas-liquid chromatography - involves a samplebeing vapourised and injected onto the head of the chromatographic column. Thesample is transported through the column by the flow of inert, gaseous mobilephase. The column itself contains a liquid stationary phase which is adsorbedonto the surface of an inert solid.",
+  definition: |||-
+    Gas chromatography - specifically gas-liquid chromatography - involves a samplebeing vapourised
+    and injected onto the head of the chromatographic column. Thesample is transported through the
+    column by the flow of inert, gaseous mobilephase. The column itself contains a liquid stationary
+    phase which is adsorbedonto the surface of an inert solid.
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

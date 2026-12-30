@@ -7,7 +7,12 @@ gcmd.concept({
   pref_label: "NASA/STEREO-SSC",
   modified: "2021-01-04 15:39:02.0",
   reference: "STEREO Science Center, https://stereo-ssc.nascom.nasa.gov/",
-  definition: "The STEREO Science Center serves the following functions:   1. Archive for STEREO telemetry, mission support data, and higher level instrument data and analysis software.   2. Processing center for STEREO space weather beacon data.   3. Focal point for science coordination.   4. Focal point for education and public outreach activities.",
+  definition: |||-
+    The STEREO Science Center serves the following functions:   1. Archive for STEREO telemetry,
+    mission support data, and higher level instrument data and analysis software.   2. Processing
+    center for STEREO space weather beacon data.   3. Focal point for science coordination.   4.
+    Focal point for education and public outreach activities.
+  |||,
   broader: ["4fd0aa9d-1a80-4dde-8452-c69b5c4d08cc"],
   related: [
     "661b5a64-9e81-41b4-aa81-5e1ceeeb2f13",

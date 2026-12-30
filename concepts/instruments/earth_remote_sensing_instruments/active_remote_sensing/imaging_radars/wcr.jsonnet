@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2013-06-17",
   modified: "2013-06-17 10:28:02.0",
   reference: "National Space Science Technology Center, Global Hydrology Resource Center, http://ghrc.nsstc.nasa.gov/",
-  definition: "The Wyoming Cloud Radar (WCR)  is a 95Ghz, dual-channel, Doppler Radar designed for airborne use.  The UW King Air installation of the WCR uses three antennas- one that can look either upward or horizontally (to the right of the aircraft) plus two downward--looking antennas  (one at nadir; the second slanted ~30 degrees forward of nadir along the aircraft centerline).",
+  definition: |||-
+    The Wyoming Cloud Radar (WCR)  is a 95Ghz, dual-channel, Doppler Radar designed for airborne
+    use.  The UW King Air installation of the WCR uses three antennas- one that can look either
+    upward or horizontally (to the right of the aircraft) plus two downward--looking antennas  (one
+    at nadir; the second slanted ~30 degrees forward of nadir along the aircraft centerline).
+  |||,
   broader: ["824070fa-da29-40fa-ba17-f3d60584bd4d"],
   alt_labels: [
     {

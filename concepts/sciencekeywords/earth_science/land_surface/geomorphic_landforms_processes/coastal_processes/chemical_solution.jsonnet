@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-08-06",
   modified: "2017-03-10 08:06:29.0",
   reference: "Geological Society",
-  definition: "The removal of rock in solution by acidic rainwater. In particular, limestone is weathered by rainwater containing dissolved CO2.",
+  definition: |||-
+    The removal of rock in solution by acidic rainwater. In particular, limestone is weathered by
+    rainwater containing dissolved CO2.
+  |||,
   broader: ["e26803a0-82ea-40c4-a41a-9e222c9bd09a"],
 })

@@ -6,7 +6,17 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "DOI/USGS/FRAMES",
   modified: "2014-03-26 15:24:08.0",
-  definition: "The Fire Research And Management Exchange System or FRAMES is a systematic            method of exchanging information and transferring technology between wildland            fire researchers, managers, and other stakeholders. In partnership with the US            Geological Survey, FRAMES is implementing web-based technologies that can help bridge the            gap between science and management. The goal is to make wildland fire data,            metadata, tools, and other information resources easy to find, access,            distribute, compare, and use. In collaboration, the wildland fire research and            management communities can use these technologies to help eliminate redundancy,            reduce costs, and promote increased productivity and efficiency.",
+  definition: |||-
+    The Fire Research And Management Exchange System or FRAMES is a systematic            method of
+    exchanging information and transferring technology between wildland            fire researchers,
+    managers, and other stakeholders. In partnership with the US            Geological Survey,
+    FRAMES is implementing web-based technologies that can help bridge the            gap between
+    science and management. The goal is to make wildland fire data,            metadata, tools, and
+    other information resources easy to find, access,            distribute, compare, and use. In
+    collaboration, the wildland fire research and            management communities can use these
+    technologies to help eliminate redundancy,            reduce costs, and promote increased
+    productivity and efficiency.
+  |||,
   broader: ["5fea4160-25a7-44b5-bfba-ef140fdffaf4"],
   alt_labels: [
     {

@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2016-03-31",
   modified: "2016-03-31 10:49:42.0",
   reference: "http://www.lenntech.com/groundwater/seawater-intrusions.htm",
-  definition: "The speed at which seawater moves into the fresh water aquifer within certain time period.",
+  definition: |||-
+    The speed at which seawater moves into the fresh water aquifer within certain time period.
+  |||,
   broader: ["4a11a257-99c6-4f87-8884-2a2aa46a49fa"],
 })

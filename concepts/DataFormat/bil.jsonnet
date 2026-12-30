@@ -8,7 +8,20 @@ gcmd.concept({
   created: "2019-10-25",
   modified: "2020-06-17 13:42:25.0",
   reference: "https://www.loc.gov/preservation/digital/formats/fdd/fdd000304.shtml",
-  definition: "Band interleaved by line (BIL) is is one of three primary methods for encoding image data for multiband raster images in the geospatial domain, such as images obtained from satellites. BIL is not in itself an image format, but is a scheme for storing the actual pixel values of an image in a file band by band for each line, or row, of the image. For example, given a three-band image, all three bands of data are written for row one, all three bands of data are written for row two, and so on. The BIL encoding is a compromise format, allowing fairly easy access to both spatial and spectral information. The BIL data organization can handle any number of bands, and thus accommodates black and white, grayscale, pseudocolor, true color, and multi-spectral image data. Additional information is needed to interpret the image data, such as the numbers of rows, columns, and bands, and relate the image to geospatial locations. This information may be supplied in a file header (typical on the tapes originally used for satellite image data) or in files associated with a raw image data file.",
+  definition: |||-
+    Band interleaved by line (BIL) is is one of three primary methods for encoding image data for
+    multiband raster images in the geospatial domain, such as images obtained from satellites. BIL
+    is not in itself an image format, but is a scheme for storing the actual pixel values of an
+    image in a file band by band for each line, or row, of the image. For example, given a
+    three-band image, all three bands of data are written for row one, all three bands of data are
+    written for row two, and so on. The BIL encoding is a compromise format, allowing fairly easy
+    access to both spatial and spectral information. The BIL data organization can handle any number
+    of bands, and thus accommodates black and white, grayscale, pseudocolor, true color, and
+    multi-spectral image data. Additional information is needed to interpret the image data, such as
+    the numbers of rows, columns, and bands, and relate the image to geospatial locations. This
+    information may be supplied in a file header (typical on the tapes originally used for satellite
+    image data) or in files associated with a raw image data file.
+  |||,
   broader: ["8e770fe1-6e82-43aa-9f8a-75d217d7e6cb"],
   alt_labels: [
     {

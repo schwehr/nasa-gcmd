@@ -6,7 +6,12 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "NASA",
   modified: "2025-03-25 17:29:34.0",
-  definition: "The mission of the National Aeronautics and Space Administration (NASA) is to      understand and protect our home planet, to explore the universe and search for      life, and to inspire the next generation of explorers as only NASA can.            Website: 'http://www.nasa.gov/'            [Summary provided by NASA.]",
+  definition: |||-
+    The mission of the National Aeronautics and Space Administration (NASA) is to      understand
+    and protect our home planet, to explore the universe and search for      life, and to inspire
+    the next generation of explorers as only NASA can.            Website: 'http://www.nasa.gov/'
+    [Summary provided by NASA.]
+  |||,
   broader: ["2b890e5b-1b50-4454-90a9-538dd891da9a"],
   alt_labels: [
     {

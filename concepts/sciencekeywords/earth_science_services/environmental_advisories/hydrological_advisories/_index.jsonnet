@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "HYDROLOGICAL ADVISORIES",
   modified: "2020-05-13 12:45:49.0",
-  definition: "Reports providing information on changes in environmental factors includingwarnings of potential threat to life, property, agricultural resources, and/orthe environment arising from the cycling of water on and inside the Earth.",
+  definition: |||-
+    Reports providing information on changes in environmental factors includingwarnings of potential
+    threat to life, property, agricultural resources, and/orthe environment arising from the cycling
+    of water on and inside the Earth.
+  |||,
   broader: ["09d00879-6d96-4df4-9f50-73bd761118d9"],
 })

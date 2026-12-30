@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2017-04-20",
   modified: "2017-04-21 11:42:27.0",
   reference: "Glossary of Meteorology, American Meteorological Society",
-  definition: "A coastal breeze blowing from land to sea, caused by the temperature difference when the sea surface is warmer than the adjacent land.",
+  definition: |||-
+    A coastal breeze blowing from land to sea, caused by the temperature difference when the sea
+    surface is warmer than the adjacent land.
+  |||,
   broader: ["1488b98d-6497-48b9-88db-6ee82a2e3ed3"],
 })

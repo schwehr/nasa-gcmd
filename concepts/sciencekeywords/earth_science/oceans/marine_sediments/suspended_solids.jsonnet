@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SUSPENDED SOLIDS",
   modified: "2024-10-04 11:02:02.0",
-  definition: "Particulate matter suspended in the water column, greater than0.45 micrometers, as distinguished from dissolved solids which are lessthan 0.45 micrometers.  Synonymous with Particulates.",
+  definition: |||-
+    Particulate matter suspended in the water column, greater than0.45 micrometers, as distinguished
+    from dissolved solids which are lessthan 0.45 micrometers.  Synonymous with Particulates.
+  |||,
   broader: ["ce4b2c6e-3d69-4cf1-8416-c36e5f9b1b2c"],
   related: [
     "69ff701a-674e-4b63-bb93-6ebe6cd95281",

@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "OPTICAL DEPTH",
   reference: "Adapted from: Apel, J.R. 1987. Principles of Ocean Physics. Academic Press. p. 577.",
-  definition: "The degree to which the ocean absorbs light, assuming verticalseparation between light source and light receiver.",
+  definition: |||-
+    The degree to which the ocean absorbs light, assuming verticalseparation between light source
+    and light receiver.
+  |||,
   broader: ["457883c4-b30c-4d26-bed8-6c2887ebbc90"],
 })

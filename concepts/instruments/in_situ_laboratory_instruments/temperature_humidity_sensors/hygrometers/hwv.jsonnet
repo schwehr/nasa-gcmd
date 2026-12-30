@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "HWV",
   created: "2021-12-02",
   reference: "https://espo.nasa.gov/sites/default/files/documents/HWV_SEAC4RS.pdf",
-  definition: "The Harvard Water Vapor (HWV) instrument combines two independent measurement methodsfor the simultaneous in situ detection of ambient water vapor mixing ratios in a single duct.",
+  definition: |||-
+    The Harvard Water Vapor (HWV) instrument combines two independent measurement methodsfor the
+    simultaneous in situ detection of ambient water vapor mixing ratios in a single duct.
+  |||,
   broader: ["2ac83116-414b-44ce-a075-eb65f42e8232"],
   alt_labels: [
     {

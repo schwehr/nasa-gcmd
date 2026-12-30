@@ -6,7 +6,13 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "DOC/NOAA/OAR/CSD",
   created: "2012-12-13",
-  definition: "NOAA/ESRL Chemical Sciences Division's mission is to discover, understand, and quantify the chemical reactions and related processes that affect Earth's atmosphere, so we can better understand its future – and ours.  Our research is centered on three major environmental issues – climate change, poor air quality, and stratospheric ozone layer depletion. CSD also studies the interactions among these issues.",
+  definition: |||-
+    NOAA/ESRL Chemical Sciences Division's mission is to discover, understand, and quantify the
+    chemical reactions and related processes that affect Earth's atmosphere, so we can better
+    understand its future – and ours.  Our research is centered on three major environmental issues
+    – climate change, poor air quality, and stratospheric ozone layer depletion. CSD also studies
+    the interactions among these issues.
+  |||,
   broader: ["c9003d36-020d-4e86-995a-498945576c23"],
   alt_labels: [
     {

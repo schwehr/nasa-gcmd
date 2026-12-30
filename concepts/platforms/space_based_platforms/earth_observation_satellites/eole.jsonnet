@@ -8,7 +8,13 @@ gcmd.concept({
   created: "2024-03-04",
   modified: "2024-03-12 12:57:03.0",
   reference: "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1971-071A",
-  definition: "EOLE 1, the second French experimental meteorological satellite and the first launched by NASA under a cooperative agreement with the Centre National d'Etudes Spatiales (CNES), was designed to function primarily as a communications satellite to acquire and relay telemetered data on altitude, pressure, temperature, moisture, and upper atmospheric wind velocities from instrumented earth-circling constant density meteorological balloons.",
+  definition: |||-
+    EOLE 1, the second French experimental meteorological satellite and the first launched by NASA
+    under a cooperative agreement with the Centre National d'Etudes Spatiales (CNES), was designed
+    to function primarily as a communications satellite to acquire and relay telemetered data on
+    altitude, pressure, temperature, moisture, and upper atmospheric wind velocities from
+    instrumented earth-circling constant density meteorological balloons.
+  |||,
   broader: ["3466eed1-2fbb-49bf-ab0b-dc08731d502b"],
   related: ["95707b1d-4451-4958-af57-0fdf70444cac"],
   alt_labels: [

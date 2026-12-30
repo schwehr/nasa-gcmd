@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2024-10-30",
   modified: "2024-10-30 13:42:07.0",
   reference: "https://science.nasa.gov/mission/ats/",
-  definition: "The ATS series was conceived of as a follow-on to the successful experimental communications satellites of the early 1960s with the addition of other technology demonstrations, such as weather observation and investigation of the space environment.",
+  definition: |||-
+    The ATS series was conceived of as a follow-on to the successful experimental communications
+    satellites of the early 1960s with the addition of other technology demonstrations, such as
+    weather observation and investigation of the space environment.
+  |||,
   broader: ["0c89f3f4-7ab1-43ce-89ee-795d35f0e30a"],
   alt_labels: [
     {

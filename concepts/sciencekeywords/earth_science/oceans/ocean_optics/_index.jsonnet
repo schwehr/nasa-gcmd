@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "OCEAN OPTICS",
   modified: "2021-10-20 09:39:13.0",
-  definition: "Scientific field of study of light in the oceans. Variables includemeasurable characteristics of underwater light.",
+  definition: |||-
+    Scientific field of study of light in the oceans. Variables includemeasurable characteristics of
+    underwater light.
+  |||,
   broader: ["91697b7d-8f2b-4954-850e-61d5f61c867d"],
 })

@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2013-04-01 10:33:08.0",
   reference: "PhysicalGeography.net",
-  definition: "Type of basal moraines that forms a series of ribs perpendicular to the ice flow in an ice sheet. The depressions between the ribs are sometimes filled with water making the Rogen moraines look like tigerstripes on aerial photographs.",
+  definition: |||-
+    Type of basal moraines that forms a series of ribs perpendicular to the ice flow in an ice
+    sheet. The depressions between the ribs are sometimes filled with water making the Rogen
+    moraines look like tigerstripes on aerial photographs.
+  |||,
   broader: ["4f590d94-110c-4762-9171-aba6d24af6a0"],
 })

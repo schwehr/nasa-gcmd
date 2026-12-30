@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2013-08-05",
   modified: "2024-10-04 14:20:13.0",
   reference: "PhysicalGeography.net",
-  definition: "A Karst landform is a feature created on the Earth's surface by the drainage of water into the ground or by its discharge at springs.",
+  definition: |||-
+    A Karst landform is a feature created on the Earth's surface by the drainage of water into the
+    ground or by its discharge at springs.
+  |||,
   broader: ["d35b9ba5-d018-48a5-8f0d-92b9c55b3279"],
   related: ["ac2d1035-1896-42c1-861b-042a917b6889"],
 })

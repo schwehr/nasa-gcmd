@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "RAWINSONDES",
   modified: "2021-08-05 17:02:36.0",
-  definition: "RAWINSONDES are an upper-air sounding that includesdetermination of wind speeds and directions. In the past, datawas collected by tracking a balloon-borne radiosonde with aradio direction finder.  Nowadays, GPS or Loran radio navigationsignals measure position or radiosonde velocity.",
+  definition: |||-
+    RAWINSONDES are an upper-air sounding that includesdetermination of wind speeds and directions.
+    In the past, datawas collected by tracking a balloon-borne radiosonde with aradio direction
+    finder.  Nowadays, GPS or Loran radio navigationsignals measure position or radiosonde velocity.
+  |||,
   broader: ["4190ebdc-e89a-4f3f-bc74-b2af4c68d009"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

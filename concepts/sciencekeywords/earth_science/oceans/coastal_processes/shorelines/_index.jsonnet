@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SHORELINES",
   modified: "2021-10-19 08:33:57.0",
-  definition: "Representation of the coast in vector format used to delineate theland-sea boundary in maps or geographic information systems.",
+  definition: |||-
+    Representation of the coast in vector format used to delineate theland-sea boundary in maps or
+    geographic information systems.
+  |||,
   broader: ["b6fd22ab-dca7-4dfa-8812-913453b5695b"],
 })

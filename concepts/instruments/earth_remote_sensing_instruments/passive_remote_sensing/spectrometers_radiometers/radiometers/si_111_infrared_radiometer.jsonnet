@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2021-05-12",
   modified: "2021-05-12 09:32:42.0",
   reference: "https://www.campbellsci.com/si-111",
-  definition: "The SI-111, manufactured by Apogee, is a precision infrared radiometer that determines the surface temperature of an object without physical contact. It measures both the subject's surface temperature and the sensor-body temperature. A Campbell Scientific data logger uses these measurements to calculate the correct temperature of the subject.",
+  definition: |||-
+    The SI-111, manufactured by Apogee, is a precision infrared radiometer that determines the
+    surface temperature of an object without physical contact. It measures both the subject's
+    surface temperature and the sensor-body temperature. A Campbell Scientific data logger uses
+    these measurements to calculate the correct temperature of the subject.
+  |||,
   broader: ["5b753e40-b3f1-426a-8d92-ffee1d675468"],
   alt_labels: [
     {

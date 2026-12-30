@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "UNE-L/EAS",
   created: "2018-05-04",
   modified: "2018-05-04 10:55:44.0",
-  definition: "The University of Nebraska-Lincoln’s Department of Earth & Atmospheric Sciences offers majors in geology or meteorology-climatology and encompasses an array of disciplines related to the study earth, air, and water.",
+  definition: |||-
+    The University of Nebraska-Lincoln’s Department of Earth & Atmospheric Sciences offers majors in
+    geology or meteorology-climatology and encompasses an array of disciplines related to the study
+    earth, air, and water.
+  |||,
   broader: ["7700280b-68ee-4644-bf5e-84e7a6adf897"],
   alt_labels: [
     {

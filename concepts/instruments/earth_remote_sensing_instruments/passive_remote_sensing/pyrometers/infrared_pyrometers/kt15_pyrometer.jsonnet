@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2018-09-26",
   modified: "2018-09-26 12:01:15.0",
   reference: "https://www.heitronics.com/en/infrarot-messtechnik/systems/systems-f-incinerators/kt1969-kt1569/kt1541/",
-  definition: "KT15 IIP is a digital, compact, programmable and universally applicable radiation pyrometer series with comprehensive and flexible functions for industrial temperature monitoring and control.",
+  definition: |||-
+    KT15 IIP is a digital, compact, programmable and universally applicable radiation pyrometer
+    series with comprehensive and flexible functions for industrial temperature monitoring and
+    control.
+  |||,
   broader: ["9669f608-8f98-46d3-a74e-6b9750d3e5e7"],
   alt_labels: [
     {

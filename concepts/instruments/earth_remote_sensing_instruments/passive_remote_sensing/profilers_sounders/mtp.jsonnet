@@ -5,7 +5,10 @@ gcmd.concept({
   uuid: "a4569574-019d-4b81-827b-a5d1388addde",
   scheme: "instruments",
   pref_label: "MTP",
-  definition: "A Microwave Temperature Profiler (MTP) is a a passive microwaveradiometer, which measures the thermal emission from oxygenmolecules in the atmosphere for a selection of elevation angles.",
+  definition: |||-
+    A Microwave Temperature Profiler (MTP) is a a passive microwaveradiometer, which measures the
+    thermal emission from oxygenmolecules in the atmosphere for a selection of elevation angles.
+  |||,
   broader: ["4190ebdc-e89a-4f3f-bc74-b2af4c68d009"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

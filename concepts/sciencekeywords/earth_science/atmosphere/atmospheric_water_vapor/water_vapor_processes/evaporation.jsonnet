@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "EVAPORATION",
   modified: "2017-04-21 12:57:34.0",
   reference: "Glossary of Meteorology, American Meteorological Society",
-  definition: "The physical process by which a liquid or solid is transformed to the gaseous state; the opposite of condensation.",
+  definition: |||-
+    The physical process by which a liquid or solid is transformed to the gaseous state; the
+    opposite of condensation.
+  |||,
   broader: ["3c4fe00c-6fb1-403e-a053-3a0174a6dfe6"],
 })

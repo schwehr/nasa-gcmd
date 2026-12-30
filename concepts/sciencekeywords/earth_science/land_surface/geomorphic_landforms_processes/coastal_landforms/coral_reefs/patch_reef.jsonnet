@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-08-06",
   modified: "2013-08-20 08:48:07.0",
   reference: "PhysicalGeography.net",
-  definition: "An isolated, comparatively small reef outcrop, usually within a lagoon or embayment, often circular and surrounded by sand or seagrass. Patch reefs are common.",
+  definition: |||-
+    An isolated, comparatively small reef outcrop, usually within a lagoon or embayment, often
+    circular and surrounded by sand or seagrass. Patch reefs are common.
+  |||,
   broader: ["c6244bfb-300f-4818-bf45-cf1a15e7e073"],
 })

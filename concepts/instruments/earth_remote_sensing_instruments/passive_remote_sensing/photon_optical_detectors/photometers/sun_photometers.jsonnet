@@ -6,7 +6,20 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "SUN PHOTOMETERS",
   modified: "2021-08-05 17:37:21.0",
-  definition: "A Sun photometer (also spelled Sunphotometer) is an instrumentthat measures the intensity of sunlight arriving directly fromthe Sun. Since it is designed to be pointed directly at the Sun,a Sun photometer measures only direct sunlight, not the diffuselight scattered from the sky, haze and clouds. Since haze blockssome direct sunlight, a Sun photometer is an ideal instrumentfor measuring haze.Scientists have used Sun photometers of various kinds for morethan a century. The modern generation of hand held Sunphotometers was pioneered in the late 1950's by Frederick Volz[1], who has made important discoveries about the effects ofnatural and volcanic haze on the environment.Although some Sun photometers respond to a wide range of colorsor wavelengths of sunlight, most include special filters thatadmit only a very narrow band of wavelengths. These filters areexpensive. They also have a limited life. While some filters maywork well for a decade or more, others may last only a fewyears.Additional information available at'http://www.concord.org/haze/spwhat.html'[Summary provided by The Concord Consortium]",
+  definition: |||-
+    A Sun photometer (also spelled Sunphotometer) is an instrumentthat measures the intensity of
+    sunlight arriving directly fromthe Sun. Since it is designed to be pointed directly at the Sun,a
+    Sun photometer measures only direct sunlight, not the diffuselight scattered from the sky, haze
+    and clouds. Since haze blockssome direct sunlight, a Sun photometer is an ideal instrumentfor
+    measuring haze.Scientists have used Sun photometers of various kinds for morethan a century. The
+    modern generation of hand held Sunphotometers was pioneered in the late 1950's by Frederick
+    Volz[1], who has made important discoveries about the effects ofnatural and volcanic haze on the
+    environment.Although some Sun photometers respond to a wide range of colorsor wavelengths of
+    sunlight, most include special filters thatadmit only a very narrow band of wavelengths. These
+    filters areexpensive. They also have a limited life. While some filters maywork well for a
+    decade or more, others may last only a fewyears.Additional information available
+    at'http://www.concord.org/haze/spwhat.html'[Summary provided by The Concord Consortium]
+  |||,
   broader: ["f66daf4f-4d71-49a0-9d3d-205dc7f1faed"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

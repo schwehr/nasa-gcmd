@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-08-05",
   modified: "2013-08-15 12:51:10.0",
   reference: "PhysicalGeography.net",
-  definition: "Piece of sub-continental land that is surrounded by water. Very small islands such as emergent land features on atolls can be called islets, cays or keys.",
+  definition: |||-
+    Piece of sub-continental land that is surrounded by water. Very small islands such as emergent
+    land features on atolls can be called islets, cays or keys.
+  |||,
   broader: ["bdc0bd86-a3a3-48fa-b1fb-4ca5d13d4dde"],
 })

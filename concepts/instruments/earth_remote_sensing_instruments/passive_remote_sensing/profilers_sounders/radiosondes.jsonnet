@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "RADIOSONDES",
   modified: "2021-08-05 17:00:06.0",
-  definition: "RADIOSONDES are expendable meteorological instrument packages,often aboard a free flight balloon, that measures, from thesurface to the stratosphere, the vertical profiles ofatmospheric variables and transmits the data via radio to aground receiving station.",
+  definition: |||-
+    RADIOSONDES are expendable meteorological instrument packages,often aboard a free flight
+    balloon, that measures, from thesurface to the stratosphere, the vertical profiles ofatmospheric
+    variables and transmits the data via radio to aground receiving station.
+  |||,
   broader: ["4190ebdc-e89a-4f3f-bc74-b2af4c68d009"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

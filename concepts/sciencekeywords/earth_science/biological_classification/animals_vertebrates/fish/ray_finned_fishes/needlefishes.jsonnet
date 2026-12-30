@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "NEEDLEFISHES",
   modified: "2017-03-15 09:22:16.0",
   reference: "speciesidentification.org",
-  definition: "Phylum Chordata. Class Actinopterygii. Order Beloniformes. Needlefish are slender piscivorous marine fish characterized by long, narrow beak with sharp teeth",
+  definition: |||-
+    Phylum Chordata. Class Actinopterygii. Order Beloniformes. Needlefish are slender piscivorous
+    marine fish characterized by long, narrow beak with sharp teeth
+  |||,
   broader: ["c69cde73-7bd9-489b-a20b-bd23cfb82d92"],
 })

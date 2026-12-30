@@ -8,7 +8,15 @@ gcmd.concept({
   created: "2013-05-21",
   modified: "2022-02-17 09:08:43.0",
   reference: "https://airbornescience.nasa.gov/aircraft/HU-25A_Guardian_-_LaRC",
-  definition: "The Dassault HU-25C Guardian is a modified twin-engine business jet, based on the civilian Dassault FA-20G Falcon. The aircraft was previously used by the U.S. Coast Guard as a search-and-rescue platform. NASA acquired this aircraft in 2011 to provide a medium altitude, medium range platform for remote sensing instruments and satellite support. Payload accommodations include a nadir camera port, large search windows on each side of the fuselage, a hard point with pylon under each wing, provisions for mounting atmospheric sampling probes on the crown of the fuselage, and a nadir drop hatch (32 in. long x 19.7 in. wide).",
+  definition: |||-
+    The Dassault HU-25C Guardian is a modified twin-engine business jet, based on the civilian
+    Dassault FA-20G Falcon. The aircraft was previously used by the U.S. Coast Guard as a
+    search-and-rescue platform. NASA acquired this aircraft in 2011 to provide a medium altitude,
+    medium range platform for remote sensing instruments and satellite support. Payload
+    accommodations include a nadir camera port, large search windows on each side of the fuselage, a
+    hard point with pylon under each wing, provisions for mounting atmospheric sampling probes on
+    the crown of the fuselage, and a nadir drop hatch (32 in. long x 19.7 in. wide).
+  |||,
   broader: ["5b8e4067-db4e-42d4-b4a5-7de5e683125d"],
   has_instrument: [
     "4d9f3a1b-9601-4b32-9a35-ae26981b1ee9",

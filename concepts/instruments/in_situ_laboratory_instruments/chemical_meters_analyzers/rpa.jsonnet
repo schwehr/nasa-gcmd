@@ -5,7 +5,17 @@ gcmd.concept({
   uuid: "6b018752-d66e-46d7-8fe7-76aa2c8e2e13",
   scheme: "instruments",
   pref_label: "RPA",
-  definition: "The Retarding Potential Analyzer (RPA) which was developed at the University ofTexas at Dallas,  were flown aboard NASA's Dynamics Explorer-2 spacecraft. Itconsists of two planar sensors that view approximately along the spacecraftvelocity vector. One sensor provides a measure of the total ion flux enteringthe sensor aperture from which structure in this parameter can be measured withextreme sensitivity. The other sensor has internal grids that can be steppedthrough positive voltage waveforms to modulate the incoming ion flux thatreaches the collector. The resulting ion-flux versus retarding potentialmeasurements are used to derive the ion temperature, the ion drift velocityalong the sensor look direction ,and the ion composition. [Source: University of Texas, Dallas.]",
+  definition: |||-
+    The Retarding Potential Analyzer (RPA) which was developed at the University ofTexas at Dallas,
+    were flown aboard NASA's Dynamics Explorer-2 spacecraft. Itconsists of two planar sensors that
+    view approximately along the spacecraftvelocity vector. One sensor provides a measure of the
+    total ion flux enteringthe sensor aperture from which structure in this parameter can be
+    measured withextreme sensitivity. The other sensor has internal grids that can be steppedthrough
+    positive voltage waveforms to modulate the incoming ion flux thatreaches the collector. The
+    resulting ion-flux versus retarding potentialmeasurements are used to derive the ion
+    temperature, the ion drift velocityalong the sensor look direction ,and the ion composition.
+    [Source: University of Texas, Dallas.]
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   is_on_platform: [
     "1bc7b5ee-93b6-4bc4-b340-89507104d33f",

@@ -5,7 +5,22 @@ gcmd.concept({
   uuid: "db003a32-cd6b-4bec-8f2f-fffeee8b221f",
   scheme: "instruments",
   pref_label: "EUVS",
-  definition: "The Extreme Ultraviolet Spectrometer (EUVS) was used to observethe variations in the solar EUV flux in the wavelength rangefrom 140 to 1850 A and the atmospheric attenuation at variousfixed wavelengths.  This provided quantitative atmosphericstructure and composition data.  The instrument consisted of 24grazing-incidence grating monochromators, using parallel-slitsystems for entrance collimation and photoelectric detectors atthe exit slits. Twelve of these monochromators had wavelengthscan capability, each with 128 selectable wavelength positions,which could also automatically step scan through thesepositions. The other 12 monochromators operated at fixedwavelengths with fields of view smaller than the full solar diskto aid in the atmospheric absorption analysis.  The spectralresolution varied from 2 to 54 A depending upon the particularinstrument. The field of view varied from 60 x 60 down to 3 x 6arc min.  All 24 monochromator-entrance axes were co-alignedparallel. A solar pointing system could point to 256 differentpositions, execute a 16-step one-dimensional sc an or a full256-step raster. The time resolution varied from 0.5 s forobserving 12 fixed wavelengths up to 256 s for programming theEUVS through all possible modes.[Summary provided by NASA]",
+  definition: |||-
+    The Extreme Ultraviolet Spectrometer (EUVS) was used to observethe variations in the solar EUV
+    flux in the wavelength rangefrom 140 to 1850 A and the atmospheric attenuation at variousfixed
+    wavelengths.  This provided quantitative atmosphericstructure and composition data.  The
+    instrument consisted of 24grazing-incidence grating monochromators, using parallel-slitsystems
+    for entrance collimation and photoelectric detectors atthe exit slits. Twelve of these
+    monochromators had wavelengthscan capability, each with 128 selectable wavelength
+    positions,which could also automatically step scan through thesepositions. The other 12
+    monochromators operated at fixedwavelengths with fields of view smaller than the full solar
+    diskto aid in the atmospheric absorption analysis.  The spectralresolution varied from 2 to 54 A
+    depending upon the particularinstrument. The field of view varied from 60 x 60 down to 3 x 6arc
+    min.  All 24 monochromator-entrance axes were co-alignedparallel. A solar pointing system could
+    point to 256 differentpositions, execute a 16-step one-dimensional sc an or a full256-step
+    raster. The time resolution varied from 0.5 s forobserving 12 fixed wavelengths up to 256 s for
+    programming theEUVS through all possible modes.[Summary provided by NASA]
+  |||,
   broader: ["b5e4912d-3224-4d7b-924c-a697677775c6"],
   is_on_platform: [
     "340b5b79-16c4-4cb7-9476-5cbab3efd834",

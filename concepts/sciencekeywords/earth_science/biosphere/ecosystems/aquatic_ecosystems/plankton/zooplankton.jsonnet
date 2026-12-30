@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "ZOOPLANKTON",
   reference: "Krebs, Charles K. Ecology - 4th ed. 1994.  HarperCollins College Publishers, New York, New York.",
-  definition: "Zooplankton is the animal portion of the plankton; the animal communityin marine and freshwater situations that floats free in the water,independent of the shore and the bottom, moving passively with thecurrents.",
+  definition: |||-
+    Zooplankton is the animal portion of the plankton; the animal communityin marine and freshwater
+    situations that floats free in the water,independent of the shore and the bottom, moving
+    passively with thecurrents.
+  |||,
   broader: ["ca8d77f2-9257-4298-9244-e81cd890f000"],
 })

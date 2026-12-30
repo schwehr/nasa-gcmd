@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "PYRGEOMETERS",
   modified: "2017-06-27 14:30:55.0",
-  definition: "PYRGEOMETERS are instruments for measuring radiation in the longwave range between 2 and 60 nm; it measures the terrestrialradiation and atmospheric radiation.",
+  definition: |||-
+    PYRGEOMETERS are instruments for measuring radiation in the longwave range between 2 and 60 nm;
+    it measures the terrestrialradiation and atmospheric radiation.
+  |||,
   broader: ["5440f386-8dac-4779-91a6-e610a06ab6f5"],
   related: ["a805fcaf-f9c2-4bca-8496-4b0dc032c016"],
   is_on_platform: [

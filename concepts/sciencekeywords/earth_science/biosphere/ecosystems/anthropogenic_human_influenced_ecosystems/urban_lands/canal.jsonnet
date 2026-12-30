@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2016-06-15",
   modified: "2016-06-15 07:40:16.0",
   reference: "Encyclopedia Britannica",
-  definition: "Pertaining to artificial waterways used for navigation, crop irrigation, water supply, or drainage.",
+  definition: |||-
+    Pertaining to artificial waterways used for navigation, crop irrigation, water supply, or
+    drainage.
+  |||,
   broader: ["3e59af3d-500b-4c66-a9a1-76db5cf4a00b"],
 })

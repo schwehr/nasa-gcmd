@@ -8,6 +8,11 @@ gcmd.concept({
   created: "2013-08-05",
   modified: "2013-08-16 10:26:54.0",
   reference: "PhysicalGeography.net",
-  definition: "A type of distinctive, flat-topped, steep-sided volcano formed when lava  erupts through a thick glacier or ice sheet. They are somewhat rare worldwide, being confined to regions which were formerly covered by continental ice sheets and also had active volcanism during the same time period.",
+  definition: |||-
+    A type of distinctive, flat-topped, steep-sided volcano formed when lava  erupts through a thick
+    glacier or ice sheet. They are somewhat rare worldwide, being confined to regions which were
+    formerly covered by continental ice sheets and also had active volcanism during the same time
+    period.
+  |||,
   broader: ["9673dc0b-89c0-4f0c-b378-f1c8cb267c8f"],
 })

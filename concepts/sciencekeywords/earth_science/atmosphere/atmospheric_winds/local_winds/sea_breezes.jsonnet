@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2017-04-20",
   modified: "2017-04-21 11:44:21.0",
   reference: "Glossary of Meteorology, American Meteorological Society",
-  definition: "A coastal local wind that blows from sea to land, caused by the temperature difference when the sea surface is colder than the adjacent land.",
+  definition: |||-
+    A coastal local wind that blows from sea to land, caused by the temperature difference when the
+    sea surface is colder than the adjacent land.
+  |||,
   broader: ["1488b98d-6497-48b9-88db-6ee82a2e3ed3"],
 })

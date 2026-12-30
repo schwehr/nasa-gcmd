@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "DatasetProgress",
   pref_label: "PLANNED",
   modified: "2025-09-23T19:33:39.899Z",
-  definition: "Refers to datasets to be collected in the future and are thus unavailable at the present time. Examples include: The Hydro spacecraft has not been launched, but information on planned datasets may be available.",
+  definition: |||-
+    Refers to datasets to be collected in the future and are thus unavailable at the present time.
+    Examples include: The Hydro spacecraft has not been launched, but information on planned
+    datasets may be available.
+  |||,
   broader: ["1638caf0-d46c-4858-8916-ec14d82cb44c"],
 })

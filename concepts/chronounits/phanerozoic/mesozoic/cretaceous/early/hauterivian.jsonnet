@@ -8,6 +8,11 @@ gcmd.concept({
   created: "2019-10-09",
   modified: "2019-10-09 10:19:08.0",
   reference: "International Commission on Stratigraphy (http://www.stratigraphy.org/)",
-  definition: "The Hauterivian is, in the geologic timescale, an age in the Early Cretaceous epoch or a stage in the Lower Cretaceous series. It spans the time between 132.9 ± 2 Ma and 129.4 ± 1.5 Ma (million years ago). The Hauterivian is preceded by the Valanginian and succeeded by the Barremian.",
+  definition: |||-
+    The Hauterivian is, in the geologic timescale, an age in the Early Cretaceous epoch or a stage
+    in the Lower Cretaceous series. It spans the time between 132.9 ± 2 Ma and 129.4 ± 1.5 Ma
+    (million years ago). The Hauterivian is preceded by the Valanginian and succeeded by the
+    Barremian.
+  |||,
   broader: ["db06b2a9-4ed5-4222-8533-fbf3ed3bdc23"],
 })

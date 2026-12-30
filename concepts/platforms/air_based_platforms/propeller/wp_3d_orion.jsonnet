@@ -6,7 +6,17 @@ gcmd.concept({
   scheme: "platforms",
   pref_label: "WP-3D ORION",
   modified: "2022-02-17 15:03:24.0",
-  definition: "Two of the world's premier research aircraft, the renowned NOAA WP-3D Orions, participate in a wide variety of national and international meteorological, oceanographic and environmental research programs in addition to their widely known use in hurricane research and reconnaissance. These versatile turboprop aircraft are equipped with an unprecedented variety of scientific instrumentation, radars and recording systems for both in-situ and remote sensing measurements of the atmosphere, the earth and its environment. Obtained as new aircraft from the Lockheed production line in the mid-70's, these robust and well maintained aircraft have led NOAA's continuing effort to monitor and study hurricanes and other severe storms, the quality of the atmosphere, the state of the ocean and its fish population, and climate trends.",
+  definition: |||-
+    Two of the world's premier research aircraft, the renowned NOAA WP-3D Orions, participate in a
+    wide variety of national and international meteorological, oceanographic and environmental
+    research programs in addition to their widely known use in hurricane research and
+    reconnaissance. These versatile turboprop aircraft are equipped with an unprecedented variety of
+    scientific instrumentation, radars and recording systems for both in-situ and remote sensing
+    measurements of the atmosphere, the earth and its environment. Obtained as new aircraft from the
+    Lockheed production line in the mid-70's, these robust and well maintained aircraft have led
+    NOAA's continuing effort to monitor and study hurricanes and other severe storms, the quality of
+    the atmosphere, the state of the ocean and its fish population, and climate trends.
+  |||,
   broader: ["6175c78e-432c-4254-b442-40d3cf0f6b34"],
   has_instrument: [
     "01cc0beb-7c9a-40ed-ad86-0661b41aee53",

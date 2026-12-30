@@ -7,7 +7,8 @@ gcmd.concept({
   pref_label: "PARTICLE TEMPERATURE",
   reference: "Jursa, A.S., ed. 1985. Handbook of Geophysics and the Space Enviornment, Air Force Geophysics Laboratory, USAF. (Available from NTIS, Springfield, VA).",
   definition: |||-
-    The measure of the heat of an object, namely of the average kinetic energy ofthe randomly moving particles in an object.  
+    The measure of the heat of an object, namely of the average kinetic energy ofthe randomly moving
+    particles in an object.  
     Reference: the Cambridge Encyclopedia of the Sun, The Cambridge UniversityPress,
     Cambridge, CB2, 2RU, UK, 2110.
   |||,

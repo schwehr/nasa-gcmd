@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "providers",
   pref_label: "DE/CLIM",
   modified: "2019-06-04 11:55:47.0",
-  definition: "The Delaware State Climatologist Office provides real-time weather data, Delaware climate data and informative links for the Citizens of Delaware.Website: http://climate.udel.edu[Summary provided by the University of Delaware.]",
+  definition: |||-
+    The Delaware State Climatologist Office provides real-time weather data, Delaware climate data
+    and informative links for the Citizens of Delaware.Website: http://climate.udel.edu[Summary
+    provided by the University of Delaware.]
+  |||,
   broader: ["20344fc8-d621-4a4a-94cd-dace16f94af1"],
   alt_labels: [
     {

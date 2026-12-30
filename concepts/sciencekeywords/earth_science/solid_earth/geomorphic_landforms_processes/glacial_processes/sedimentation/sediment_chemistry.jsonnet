@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2017-03-10 07:45:16.0",
   reference: "Geological Society",
-  definition: "The chemical makeup of silt, sand, rocks, fossils, and other matter carried and deposited by water, wind, or ice.",
+  definition: |||-
+    The chemical makeup of silt, sand, rocks, fossils, and other matter carried and deposited by
+    water, wind, or ice.
+  |||,
   broader: ["d8f33f0a-137c-49ac-aebf-f8a8b0540a09"],
 })

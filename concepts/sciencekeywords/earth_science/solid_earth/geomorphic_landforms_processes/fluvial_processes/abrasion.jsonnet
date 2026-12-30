@@ -8,7 +8,9 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2024-10-10 09:48:32.0",
   reference: "PhysicalGeography.net",
-  definition: "Mechanical scraping of a rock surface by friction between rocks and moving particles.",
+  definition: |||-
+    Mechanical scraping of a rock surface by friction between rocks and moving particles.
+  |||,
   broader: ["6f47ae88-f28f-43e3-be6a-34f86b15fe19"],
   related: [
     "6ae0d1f7-cc99-4da7-8446-e2dca16f546b",

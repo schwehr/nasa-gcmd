@@ -8,7 +8,13 @@ gcmd.concept({
   created: "2018-03-07",
   modified: "2024-10-24 13:26:09.0",
   reference: "Sedimentary Geology: An Introduction to Sedimentary Rocks and Stratigraphy",
-  definition: "Naturally occurring material that is broken down by processes of weathering and erosion, and is subsequently transported by the action of wind, water, or ice, and/or by the force of gravity acting on the particles. For example, sand and silt can be carried in suspension in river water and on reaching the sea be deposited by sedimentation and if buried this may eventually become sandstone and siltstone, (sedimentary rocks).",
+  definition: |||-
+    Naturally occurring material that is broken down by processes of weathering and erosion, and is
+    subsequently transported by the action of wind, water, or ice, and/or by the force of gravity
+    acting on the particles. For example, sand and silt can be carried in suspension in river water
+    and on reaching the sea be deposited by sedimentation and if buried this may eventually become
+    sandstone and siltstone, (sedimentary rocks).
+  |||,
   broader: ["fad79bec-0672-4c71-8910-174c8985a1b9"],
   related: [
     "0960827a-ecdb-40a0-babc-fbd6df27bb53",

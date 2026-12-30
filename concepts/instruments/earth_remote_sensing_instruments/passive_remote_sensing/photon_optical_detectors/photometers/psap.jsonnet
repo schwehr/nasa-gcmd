@@ -8,7 +8,15 @@ gcmd.concept({
   created: "2017-06-28",
   modified: "2024-12-19 15:30:29.0",
   reference: "https://gml.noaa.gov/aero/instrumentation/psap.html",
-  definition: "An instrument that measures the absorption of light by particles (like soot) at three different wavelengths, allowing for a more detailed analysis of the particle composition and size distribution compared to a single-wavelength measurement. The method is based on the integrating plate technique in which the change in optical transmission of a filter caused by particle deposition on the filter is related to the light absorption coefficient of the deposited particles using Beers Law. Older versions operated at 1 wavelength (nominally 565 nm) while new versions have 3 wavelengths (467, 530 and 660 nm).",
+  definition: |||-
+    An instrument that measures the absorption of light by particles (like soot) at three different
+    wavelengths, allowing for a more detailed analysis of the particle composition and size
+    distribution compared to a single-wavelength measurement. The method is based on the integrating
+    plate technique in which the change in optical transmission of a filter caused by particle
+    deposition on the filter is related to the light absorption coefficient of the deposited
+    particles using Beers Law. Older versions operated at 1 wavelength (nominally 565 nm) while new
+    versions have 3 wavelengths (467, 530 and 660 nm).
+  |||,
   broader: ["f66daf4f-4d71-49a0-9d3d-205dc7f1faed"],
   alt_labels: [
     {

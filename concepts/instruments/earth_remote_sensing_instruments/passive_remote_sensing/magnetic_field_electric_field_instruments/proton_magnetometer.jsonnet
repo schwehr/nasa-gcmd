@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "PROTON MAGNETOMETER",
   modified: "2021-08-04 17:31:27.0",
-  definition: "A PROTON MAGNETOMETER is a measuring meter instrument thatmeasures the Earth?s magnetic field intensity, but this usesprotons (positively charged particles) to help measure properly.",
+  definition: |||-
+    A PROTON MAGNETOMETER is a measuring meter instrument thatmeasures the Earth?s magnetic field
+    intensity, but this usesprotons (positively charged particles) to help measure properly.
+  |||,
   broader: ["449b7d65-85e6-43a5-b87b-1071dc9936b2"],
   alt_labels: [
     {

@@ -8,6 +8,11 @@ gcmd.concept({
   created: "2018-03-06",
   modified: "2018-03-06 15:40:13.0",
   reference: "LiveScience",
-  definition: "Nitrogen is essential to life on Earth. It is a component of all proteins, and it can be found in all living systems. Nitrogen compounds are present in organic materials, foods, fertilizers, explosives and poisons. Nitrogen is crucial to life, but in excess it can also be harmful to the environment.",
+  definition: |||-
+    Nitrogen is essential to life on Earth. It is a component of all proteins, and it can be found
+    in all living systems. Nitrogen compounds are present in organic materials, foods, fertilizers,
+    explosives and poisons. Nitrogen is crucial to life, but in excess it can also be harmful to the
+    environment.
+  |||,
   broader: ["7b98fcc5-4465-45c8-a647-557432276844"],
 })

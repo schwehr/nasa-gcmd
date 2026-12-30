@@ -5,7 +5,19 @@ gcmd.concept({
   uuid: "c639a90f-f720-40a7-be05-7ec1dece40c3",
   scheme: "instruments",
   pref_label: "ELECTROSTATIC ANALYZERS",
-  definition: "The Electrostatic Analyzers ('ESAs') measure the direction andenergy of charged particles in the polar ionosphere. Theseparticles are primarily electrons (-) and protons (+), but canalso include oxygen and helium as well. Changes in the solarwind and the local 'space weather' of the Earth can acceleratethese particles to high energies; when they hit the upper layersof our atmosphere, aurora can be the result. These instrumentstell us how many particles were present, their direction inspace, and if the particle masses are known, their velocities aswell. With this information, scientists can infer what processesmay have caused these particles to 'precipitate' towards theEarth and relate these to changes in the solar wind thatsurrounds the Earth.Additional information available at'http://sprg.ssl.berkeley.edu/PolarCusp/instruments2/B.html'[Summary provided by the Silver Space Sciences Laboratory]",
+  definition: |||-
+    The Electrostatic Analyzers ('ESAs') measure the direction andenergy of charged particles in the
+    polar ionosphere. Theseparticles are primarily electrons (-) and protons (+), but canalso
+    include oxygen and helium as well. Changes in the solarwind and the local 'space weather' of the
+    Earth can acceleratethese particles to high energies; when they hit the upper layersof our
+    atmosphere, aurora can be the result. These instrumentstell us how many particles were present,
+    their direction inspace, and if the particle masses are known, their velocities aswell. With
+    this information, scientists can infer what processesmay have caused these particles to
+    'precipitate' towards theEarth and relate these to changes in the solar wind thatsurrounds the
+    Earth.Additional information available
+    at'http://sprg.ssl.berkeley.edu/PolarCusp/instruments2/B.html'[Summary provided by the Silver
+    Space Sciences Laboratory]
+  |||,
   broader: ["bb175474-5e70-47be-8e1f-8dcd7563cc5b"],
   is_on_platform: [
     "080e9bc1-058f-4eab-b7ce-009b323299ca",

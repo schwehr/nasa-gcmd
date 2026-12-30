@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2013-04-01 09:34:42.0",
   reference: "PhysicalGeography.net",
-  definition: "A specific type of particle transport by fluids such as wind, or the denser fluid water. It occurs when loose material is removed from a bed and carried by the fluid, before being transported back to the surface.",
+  definition: |||-
+    A specific type of particle transport by fluids such as wind, or the denser fluid water. It
+    occurs when loose material is removed from a bed and carried by the fluid, before being
+    transported back to the surface.
+  |||,
   broader: ["6f47ae88-f28f-43e3-be6a-34f86b15fe19"],
 })

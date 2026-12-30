@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2013-07-02",
   modified: "2022-02-17 14:54:54.0",
   reference: "http://www.uwyo.edu/atsc/flightcenter/",
-  definition: "The University of Wyoming Beechcraft King Air 200T (N2UW) is the third atmospheric research aircraft we have operated since the mid 1960's. Click here for photos. Click here for driving instructions to the facility.",
+  definition: |||-
+    The University of Wyoming Beechcraft King Air 200T (N2UW) is the third atmospheric research
+    aircraft we have operated since the mid 1960's. Click here for photos. Click here for driving
+    instructions to the facility.
+  |||,
   broader: ["6175c78e-432c-4254-b442-40d3cf0f6b34"],
   alt_labels: [
     {

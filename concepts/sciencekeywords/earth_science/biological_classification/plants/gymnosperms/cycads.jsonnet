@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "CYCADS",
   modified: "2017-03-15 11:11:26.0",
   reference: "plantnet.rbgsyd.nsw.gov.au",
-  definition: "Division Cycadophyta. Plants  resembling palms with a ligneous trunk, stiff evergreen pinnate leaves.",
+  definition: |||-
+    Division Cycadophyta. Plants  resembling palms with a ligneous trunk, stiff evergreen pinnate
+    leaves.
+  |||,
   broader: ["566e22da-d72e-4663-89d2-ced5aea948ea"],
 })

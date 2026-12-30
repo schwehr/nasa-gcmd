@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "WET BULB THERMOMETERS",
   modified: "2021-08-05 18:01:21.0",
-  definition: "WET BULB THERMOMETERS, in a psychrometer, the thermometer thathas the wet, muslin covered bulb, and, therefore measures thewet-bulb temperature.",
+  definition: |||-
+    WET BULB THERMOMETERS, in a psychrometer, the thermometer thathas the wet, muslin covered bulb,
+    and, therefore measures thewet-bulb temperature.
+  |||,
   broader: ["84496caa-d54c-491a-8ff7-fe0e54851341"],
   is_on_platform: [
     "2516981b-e560-479d-ba96-f8edfb54efe9",

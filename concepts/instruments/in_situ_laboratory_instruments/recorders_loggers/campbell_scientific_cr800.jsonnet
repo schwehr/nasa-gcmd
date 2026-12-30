@@ -8,7 +8,13 @@ gcmd.concept({
   created: "2021-05-11",
   modified: "2021-05-11 09:16:50.0",
   reference: "https://www.campbellsci.com/cr800",
-  definition: "The CR800 is a smaller, research-grade data logger designed for stand-alone operation in harsh, remote environments. It is intended for smaller configurations in which fewer sensors will be measured. Each CR800 reads input from sensors, then transmits the data via a communication peripheral; most sensors and telecommunication devices are compatible. Multiple CR800s can be configured as a network or units can be deployed individually.",
+  definition: |||-
+    The CR800 is a smaller, research-grade data logger designed for stand-alone operation in harsh,
+    remote environments. It is intended for smaller configurations in which fewer sensors will be
+    measured. Each CR800 reads input from sensors, then transmits the data via a communication
+    peripheral; most sensors and telecommunication devices are compatible. Multiple CR800s can be
+    configured as a network or units can be deployed individually.
+  |||,
   broader: ["ebfff02c-2e5a-476e-aafb-c00167bf2daa"],
   alt_labels: [
     {

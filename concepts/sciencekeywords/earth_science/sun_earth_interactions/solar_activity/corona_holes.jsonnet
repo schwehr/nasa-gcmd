@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "CORONA HOLES",
   reference: "From: NASA/MSFC Solar Physics: http://wwwssl.msfc.nasa.gov/ssl/pad/solar/feature3.htm",
   definition: |||-
-    An extended region in the solar corona where the density and temperature arelower than other places in the corona. The weak diverging and open magneticfield lines in coronal holes extend radially outward and do not immediatelyreturn to the sun. The high speed part of the solar wind comes from coronalholes.
+    An extended region in the solar corona where the density and temperature arelower than other
+    places in the corona. The weak diverging and open magneticfield lines in coronal holes extend
+    radially outward and do not immediatelyreturn to the sun. The high speed part of the solar wind
+    comes from coronalholes.
     Reference: the Cambridge Encyclopedia of the Sun, The Cambridge UniversityPress,
     Cambridge, CB2, 2RU, UK, 2001.
   |||,

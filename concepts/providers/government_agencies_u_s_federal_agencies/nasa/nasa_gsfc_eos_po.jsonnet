@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "NASA/GSFC/EOS/PO",
   modified: "2017-06-21 16:26:27.0",
   reference: "https://eospso.gsfc.nasa.gov/",
-  definition: "The Earth Science Projects Division is the designated program management office for flight, ground, and science performed at the GSFC as the Earth Science Enterprise.Summary Provided By:https://eos.gsfc.nasa.gov/",
+  definition: |||-
+    The Earth Science Projects Division is the designated program management office for flight,
+    ground, and science performed at the GSFC as the Earth Science Enterprise.Summary Provided
+    By:https://eos.gsfc.nasa.gov/
+  |||,
   broader: ["4fd0aa9d-1a80-4dde-8452-c69b5c4d08cc"],
   alt_labels: [
     {

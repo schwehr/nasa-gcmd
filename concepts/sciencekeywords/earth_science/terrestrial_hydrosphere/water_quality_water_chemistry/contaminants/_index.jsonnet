@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "CONTAMINANTS",
   modified: "2024-10-04 09:58:33.0",
   reference: "Rand, Gary M. 1995. Fundamentals of Aquatic Toxicology: Effects, Environmental Fate, and Risk Assessment.  Taylor and Francis. Washington, D.C.",
-  definition: "Foreign agents that are present in water which may produce a physical or chemical change.",
+  definition: |||-
+    Foreign agents that are present in water which may produce a physical or chemical change.
+  |||,
   broader: ["8c02f5d1-ce86-4bf5-84d5-b3496cdba6ad"],
 })

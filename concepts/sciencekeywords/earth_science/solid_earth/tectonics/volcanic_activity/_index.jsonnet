@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "VOLCANIC ACTIVITY",
   modified: "2017-03-10 12:25:48.0",
   reference: "McGraw-Hill Dictionary of Earth Science. 1997.",
-  definition: "Describes characteristics of volcanoes: a mountain formed by the accumulation of magma extruded through openings or volcanic vents.",
+  definition: |||-
+    Describes characteristics of volcanoes: a mountain formed by the accumulation of magma extruded
+    through openings or volcanic vents.
+  |||,
   broader: ["1e17c8d3-81d0-473c-8f24-d2a4ea52b6b9"],
 })

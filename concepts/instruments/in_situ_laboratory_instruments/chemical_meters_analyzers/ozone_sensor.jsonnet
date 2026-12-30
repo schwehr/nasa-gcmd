@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "OZONE SENSOR",
   modified: "2021-08-05 16:30:48.0",
-  definition: "Ozone sensors are instruments that are able to to provide ozoneleak detection and ozone level measurements. [Summary provided by Ozone Services.]",
+  definition: |||-
+    Ozone sensors are instruments that are able to to provide ozoneleak detection and ozone level
+    measurements. [Summary provided by Ozone Services.]
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

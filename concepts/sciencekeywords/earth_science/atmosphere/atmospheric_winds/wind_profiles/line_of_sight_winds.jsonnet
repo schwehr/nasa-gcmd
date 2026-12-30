@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2017-04-20",
   modified: "2017-04-21 14:07:52.0",
   reference: "NASA Global Hydrology Data Center",
-  definition: "LOS winds measures the vector projection of the true 3-D wind into the direction of the pulsed laser beam, determined by the frequency change of the returned light due to the Doppler shift.",
+  definition: |||-
+    LOS winds measures the vector projection of the true 3-D wind into the direction of the pulsed
+    laser beam, determined by the frequency change of the returned light due to the Doppler shift.
+  |||,
   broader: ["dcc6cbbf-23a0-4ae7-bfbd-6207d35c741f"],
   alt_labels: [
     {

@@ -7,7 +7,8 @@ gcmd.concept({
   pref_label: "DATA SYNCHRONIZATION TIME",
   reference: "MSFC/GHRC",
   definition: |||-
-    Consists of various time parameters measured during an aircraft flight,including computer clock time and GPS time:<br>
+    Consists of various time parameters measured during an aircraft flight,including computer clock
+    time and GPS time:<br>
     - syncclock_time = time found at the syncclock (VSI-SYnCCLOCK-32) in
     seconds from first file name<br>
     - syncclock_m_time = time found at the syncclock (VSI-SYnCCLOCK-32) in

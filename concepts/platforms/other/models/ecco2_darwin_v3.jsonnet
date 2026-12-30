@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2020-06-18",
   modified: "2020-06-18 13:51:17.0",
   reference: "https://www.ecco-group.org/",
-  definition: "The 'Estimating the Circulation and Climate of the Ocean' (ECCO) consortium makes the best possible estimates of ocean circulation and its role in climate.",
+  definition: |||-
+    The 'Estimating the Circulation and Climate of the Ocean' (ECCO) consortium makes the best
+    possible estimates of ocean circulation and its role in climate.
+  |||,
   broader: ["0a184cdc-c074-4946-90a6-02f03c686341"],
   alt_labels: [
     {

@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "WIND PROFILERS",
   modified: "2021-08-05 18:03:28.0",
-  definition: "WIND PROFILERS are radars that are used to measure verticalprofiles of the wind; also called wind profiler radar.",
+  definition: |||-
+    WIND PROFILERS are radars that are used to measure verticalprofiles of the wind; also called
+    wind profiler radar.
+  |||,
   broader: ["4190ebdc-e89a-4f3f-bc74-b2af4c68d009"],
   related: [
     "a805fcaf-f9c2-4bca-8496-4b0dc032c016",

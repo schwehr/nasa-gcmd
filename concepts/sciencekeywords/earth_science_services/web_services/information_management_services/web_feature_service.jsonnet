@@ -6,6 +6,8 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "WEB FEATURE SERVICE",
   reference: "Open Geospatial Consortium (OGC)",
-  definition: "Retrieves features and feature collections stored that meet client-specified selection criteria.",
+  definition: |||-
+    Retrieves features and feature collections stored that meet client-specified selection criteria.
+  |||,
   broader: ["46c929ad-8729-4484-8dc5-0a58a4e696a6"],
 })

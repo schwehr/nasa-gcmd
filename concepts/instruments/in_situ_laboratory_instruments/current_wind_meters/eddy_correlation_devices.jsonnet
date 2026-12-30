@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "EDDY CORRELATION DEVICES",
   modified: "2021-08-05 11:36:55.0",
-  definition: "EDDY CORRELATION DEVICES are devices that use the method ofmeasuring the flux densities of mass, heat, and momentum acrossa plane at a point in turbulent flow; EDDY CORRELATION isdefined as the covariance between two variables associated withturbulent motions.",
+  definition: |||-
+    EDDY CORRELATION DEVICES are devices that use the method ofmeasuring the flux densities of mass,
+    heat, and momentum acrossa plane at a point in turbulent flow; EDDY CORRELATION isdefined as the
+    covariance between two variables associated withturbulent motions.
+  |||,
   broader: ["1b41692e-c7fe-4567-bed9-b938a7400462"],
   related: ["a805fcaf-f9c2-4bca-8496-4b0dc032c016"],
   is_on_platform: [

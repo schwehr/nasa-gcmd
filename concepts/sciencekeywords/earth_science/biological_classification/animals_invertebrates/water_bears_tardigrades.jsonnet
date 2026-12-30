@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "WATER BEARS (TARDIGRADES)",
   modified: "2017-03-15 08:39:30.0",
   reference: "marinespecies.org",
-  definition: "Phylum Tardigrada. Commonly known as Water Bears are extremophilic, water-dwelling, eight-legged semented micro-animals.",
+  definition: |||-
+    Phylum Tardigrada. Commonly known as Water Bears are extremophilic, water-dwelling, eight-legged
+    semented micro-animals.
+  |||,
   broader: ["abc6f016-d1f0-4725-b847-639de054d13f"],
 })

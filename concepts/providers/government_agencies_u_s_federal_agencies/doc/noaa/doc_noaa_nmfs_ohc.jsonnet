@@ -7,7 +7,13 @@ gcmd.concept({
   pref_label: "DOC/NOAA/NMFS/OHC",
   created: "2017-04-07",
   modified: "2018-02-06 14:34:25.0",
-  definition: "The NOAA Fisheries Office of Habitat Conservation protects, restores, and promotes stewardship of coastal and marine habitat to support our nation's fisheries for future generations.Our vision is healthy and sustainable habitat that provides a range of benefits for abundant fish and wildlife, commercial and recreational opportunities, and resilient coastal communities that can withstand hurricanes, flooding, and other threats.",
+  definition: |||-
+    The NOAA Fisheries Office of Habitat Conservation protects, restores, and promotes stewardship
+    of coastal and marine habitat to support our nation's fisheries for future generations.Our
+    vision is healthy and sustainable habitat that provides a range of benefits for abundant fish
+    and wildlife, commercial and recreational opportunities, and resilient coastal communities that
+    can withstand hurricanes, flooding, and other threats.
+  |||,
   broader: ["c9003d36-020d-4e86-995a-498945576c23"],
   alt_labels: [
     {

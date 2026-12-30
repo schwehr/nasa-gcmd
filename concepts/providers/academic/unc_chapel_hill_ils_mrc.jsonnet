@@ -7,7 +7,14 @@ gcmd.concept({
   pref_label: "UNC-CHAPEL_HILL/ILS/MRC",
   created: "2012-06-22",
   modified: "2012-06-22 13:05:48.0",
-  definition: "The University of North Carolina (UNC) School of Information and Library Science (SILS) Metadata Research Center (MRC) has been established to advance research in metadata, semantics, and ontologies.  Current (MRC) research initiatives target digital data, data-at-risk, and knowledge organization via leadership and engagement in Dryad, two HIVE datanet collaborations, the DCMI Science & Metadata Community, the DataONE/Preservation & Metadata Working Group, and the CODATA/Data-at-Risk Working Group.",
+  definition: |||-
+    The University of North Carolina (UNC) School of Information and Library Science (SILS) Metadata
+    Research Center (MRC) has been established to advance research in metadata, semantics, and
+    ontologies.  Current (MRC) research initiatives target digital data, data-at-risk, and knowledge
+    organization via leadership and engagement in Dryad, two HIVE datanet collaborations, the DCMI
+    Science & Metadata Community, the DataONE/Preservation & Metadata Working Group, and the
+    CODATA/Data-at-Risk Working Group.
+  |||,
   broader: ["7700280b-68ee-4644-bf5e-84e7a6adf897"],
   alt_labels: [
     {

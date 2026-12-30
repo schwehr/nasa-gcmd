@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "DOGS/FOXES/WOLVES",
   modified: "2017-03-15 09:05:48.0",
   reference: "animaldiversity.org",
-  definition: "Phylum Chordata. Class Mammalia. Order Carnivora. Family Canidae. Digitigrade caniform animals with elongated legs, non-retractile claws, with bodies covered in hair except the tip of nose and cushioned pads on feet. Mostly social animals, communicate by scent signal and vocalization",
+  definition: |||-
+    Phylum Chordata. Class Mammalia. Order Carnivora. Family Canidae. Digitigrade caniform animals
+    with elongated legs, non-retractile claws, with bodies covered in hair except the tip of nose
+    and cushioned pads on feet. Mostly social animals, communicate by scent signal and vocalization
+  |||,
   broader: ["7a00c50c-827c-4012-9afe-20972e6a00c6"],
 })

@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "PLANT COMMODITIES",
   reference: "Adapted from: Herren, R.V., and R.L. Donahue.  1991.  The Agriculture Dictionary, Delmar Publishers INC.  Albany, New york.  553pp.",
-  definition: "Measurements related to any transportable plant resource productwith commercial value; all plant resource products which are articles ofcommerce.  Does NOT include Forest Products (see Forest Science > ForestProducts).",
+  definition: |||-
+    Measurements related to any transportable plant resource productwith commercial value; all plant
+    resource products which are articles ofcommerce.  Does NOT include Forest Products (see Forest
+    Science > ForestProducts).
+  |||,
   broader: ["a956d045-3b12-441c-8a18-fac7d33b2b4e"],
 })

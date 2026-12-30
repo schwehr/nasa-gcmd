@@ -8,6 +8,13 @@ gcmd.concept({
   created: "2016-09-23",
   modified: "2017-11-15 14:59:15.0",
   reference: "https://en.wikipedia.org/wiki/HTML",
-  definition: "MIME Type for HTML files.Hypertext Markup Language (HTML) is the standard markup language for creating web pages and web applications. With Cascading Style Sheets (CSS) and JavaScript it forms a triad of cornerstone technologies for the World Wide Web.[3] Web browsers receive HTML documents from a web server or from local storage and render them into multimedia web pages. HTML describes the structure of a web page semantically and originally included cues for the appearance of the document.",
+  definition: |||-
+    MIME Type for HTML files.Hypertext Markup Language (HTML) is the standard markup language for
+    creating web pages and web applications. With Cascading Style Sheets (CSS) and JavaScript it
+    forms a triad of cornerstone technologies for the World Wide Web.[3] Web browsers receive HTML
+    documents from a web server or from local storage and render them into multimedia web pages.
+    HTML describes the structure of a web page semantically and originally included cues for the
+    appearance of the document.
+  |||,
   broader: ["ec1a1350-be24-42e6-a5cc-ccb806793def"],
 })

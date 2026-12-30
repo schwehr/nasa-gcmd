@@ -7,7 +7,9 @@ gcmd.concept({
   pref_label: "SOCIAL BEHAVIOR",
   modified: "2025-01-22 16:36:02.0",
   reference: "International Journal of Social Behavior and Personality",
-  definition: "Any behavior caused by or affecting another individual, usually of the same species.",
+  definition: |||-
+    Any behavior caused by or affecting another individual, usually of the same species.
+  |||,
   broader: ["fb93d937-c17c-45d0-a9e3-ca5c8a800ca8"],
   alt_labels: [
     {

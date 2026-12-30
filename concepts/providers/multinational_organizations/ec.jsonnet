@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2019-05-20",
   modified: "2019-05-20 05:42:15.0",
   reference: "https://ec.europa.eu/commission/index_en",
-  definition: "The European Commission is the executive of the European Union and promotes its general interest.",
+  definition: |||-
+    The European Commission is the executive of the European Union and promotes its general
+    interest.
+  |||,
   broader: ["756a90f8-4203-46f1-87e9-9e0d64bdee50"],
   alt_labels: [
     {

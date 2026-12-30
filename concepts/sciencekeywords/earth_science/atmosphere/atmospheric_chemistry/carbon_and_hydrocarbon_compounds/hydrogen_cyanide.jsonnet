@@ -17,7 +17,9 @@ gcmd.concept({
     to produce HCN for poison darts and arrows. HCN is produced by other plants,
     bacteria and fungi. Emissions from CN radicals are occasionally observed from
     lightning disturbed air. Hydrogen cyanide is produced by biomass burning since
-    nitrogen in plant material is mostly present as amino acids and upon combustionthis nitrogen is emitted as a variety of compounds including NH3, NO, NO2, N2O,organic nitriles and nitrates. It is interesting to note that the atmospheric
+    nitrogen in plant material is mostly present as amino acids and upon combustionthis nitrogen is
+    emitted as a variety of compounds including NH3, NO, NO2, N2O,organic nitriles and nitrates. It
+    is interesting to note that the atmospheric
     measurements of HCN reported by Zander et al. (1988) gave a mixing ratio for
     HCN in the Southern Hemisphere which was approximately 5% higher than that for
     the Northern Hemisphere. This may be due to biomass burning.

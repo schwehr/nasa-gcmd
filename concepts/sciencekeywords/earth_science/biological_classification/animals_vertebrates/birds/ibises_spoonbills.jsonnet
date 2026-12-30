@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "IBISES/SPOONBILLS",
   modified: "2017-03-15 09:18:59.0",
   reference: "nhptv.org",
-  definition: "Phylum Chordata. Class Aves. Order Pelecaniformes. Family Threskiornithidae are long-legged wading birds with long down-curved bills",
+  definition: |||-
+    Phylum Chordata. Class Aves. Order Pelecaniformes. Family Threskiornithidae are long-legged
+    wading birds with long down-curved bills
+  |||,
   broader: ["1bf8f27a-d6ff-4cb6-acb7-7e5cce11e029"],
 })

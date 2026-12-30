@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2019-11-19",
   modified: "2019-12-17 09:10:51.0",
   reference: "International Commission on Stratigraphy (http://www.stratigraphy.org/)",
-  definition: "The Roadian is an age or stage of the Permian. It is the earliest or lower of three subdivisions of the Guadalupian epoch or series. The Roadian lasted between 272.95 and 268.8 million years ago (Ma).",
+  definition: |||-
+    The Roadian is an age or stage of the Permian. It is the earliest or lower of three subdivisions
+    of the Guadalupian epoch or series. The Roadian lasted between 272.95 and 268.8 million years
+    ago (Ma).
+  |||,
   broader: ["c78b1ba6-5187-474e-a7ad-fd46cd6d93ae"],
 })

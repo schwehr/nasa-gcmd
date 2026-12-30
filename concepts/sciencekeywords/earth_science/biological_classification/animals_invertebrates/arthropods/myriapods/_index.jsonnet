@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "MYRIAPODS",
   modified: "2017-03-13 14:15:02.0",
   reference: "encyclopedia of life",
-  definition: "Subphylum Myriapoda, Phylum Arthropoda, are characterized by elongated segmented body, a single pair of antenna and simple eyes. Common examples are centipedes and millipedes",
+  definition: |||-
+    Subphylum Myriapoda, Phylum Arthropoda, are characterized by elongated segmented body, a single
+    pair of antenna and simple eyes. Common examples are centipedes and millipedes
+  |||,
   broader: ["bb87baf5-3844-4a56-865f-ea5ed420db06"],
 })

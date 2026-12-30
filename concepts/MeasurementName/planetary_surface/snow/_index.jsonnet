@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2019-10-29",
   modified: "2020-12-21 13:36:41.0",
   reference: "http://purl.obolibrary.org/obo/ENVO_01000406",
-  definition: "Snow is an environmental material which is primarily composed of flakes of crystalline water ice.",
+  definition: |||-
+    Snow is an environmental material which is primarily composed of flakes of crystalline water
+    ice.
+  |||,
   broader: ["1048db97-3dae-476f-9a94-277c915213f8"],
 })

@@ -7,7 +7,12 @@ gcmd.concept({
   pref_label: "DOD/USARMY/USACE/ERDC/GRL",
   created: "2020-09-28",
   modified: "2020-09-28 08:47:56.0",
-  definition: "The Geospatial Research Laboratory provides accurate and relevant geospatial information, capabilities, and research to the Warfighter. Our research and development technology solutions offer geospatially enabling data, information and decision framework capabilities that ensure detailed situational awareness of the battlefield.",
+  definition: |||-
+    The Geospatial Research Laboratory provides accurate and relevant geospatial information,
+    capabilities, and research to the Warfighter. Our research and development technology solutions
+    offer geospatially enabling data, information and decision framework capabilities that ensure
+    detailed situational awareness of the battlefield.
+  |||,
   broader: ["9a3a209f-1d22-4a48-bbb2-dbfbca2959b1"],
   alt_labels: [
     {

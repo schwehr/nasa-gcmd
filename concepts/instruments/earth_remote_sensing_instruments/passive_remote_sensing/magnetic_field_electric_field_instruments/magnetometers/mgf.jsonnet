@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2019-04-25",
   modified: "2019-04-25 13:30:18.0",
   reference: "http://fedeo.spacebel.be/thesaurus/en/page/mgf",
-  definition: "The MGF (Magnetic Field Instrument) primary objective is the characterization of electric currents flowing to and from the high latitude (auroral) ionosphere.",
+  definition: |||-
+    The MGF (Magnetic Field Instrument) primary objective is the characterization of electric
+    currents flowing to and from the high latitude (auroral) ionosphere.
+  |||,
   broader: ["deac2632-5c17-4d15-ae92-c61ebc5a405a"],
   is_on_platform: ["66f5d236-40fb-4a41-96a4-761d48103765"],
   alt_labels: [

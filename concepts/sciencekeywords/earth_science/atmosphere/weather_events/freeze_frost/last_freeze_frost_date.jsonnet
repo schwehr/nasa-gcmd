@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2016-06-28",
   modified: "2016-06-28 13:45:17.0",
   reference: "National Weather Service Jackson, MS Home Page",
-  definition: "Last frost was based on the last occurrence of 36°F or lower temperature, last freeze was based on the flast  occurrence of 32°F temperature.",
+  definition: |||-
+    Last frost was based on the last occurrence of 36°F or lower temperature, last freeze was based
+    on the flast  occurrence of 32°F temperature.
+  |||,
   broader: ["4539272a-f041-4fc6-883d-4c4c5bef1683"],
 })

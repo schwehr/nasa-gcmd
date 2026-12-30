@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "LOONS",
   modified: "2017-03-15 09:21:18.0",
   reference: "allaboutbirds.org",
-  definition: "Phylum Chordata. Class Aves. Order Gaviiformes. Loons are large diving aquatic birds with rounded heads, dagger-like bills and webbing between their toes.",
+  definition: |||-
+    Phylum Chordata. Class Aves. Order Gaviiformes. Loons are large diving aquatic birds with
+    rounded heads, dagger-like bills and webbing between their toes.
+  |||,
   broader: ["1bf8f27a-d6ff-4cb6-acb7-7e5cce11e029"],
 })

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2013-04-01 08:37:41.0",
   reference: "PhysicalGeography.net",
-  definition: "A closed drainage basin that retains water and allows no outflow to other bodies of water such as rivers or oceans.",
+  definition: |||-
+    A closed drainage basin that retains water and allows no outflow to other bodies of water such
+    as rivers or oceans.
+  |||,
   broader: ["cb5193ab-2d7a-4b35-b7ec-f16ce78ae270"],
 })

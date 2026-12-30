@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2019-10-25",
   modified: "2020-12-18 13:33:38.0",
   reference: "http://purl.obolibrary.org/obo/ENVO_00010505",
-  definition: "Airborne solid particles (also called dust or particulate matter (PM)) or liquid droplets.",
+  definition: |||-
+    Airborne solid particles (also called dust or particulate matter (PM)) or liquid droplets.
+  |||,
   broader: ["e384382c-fb2a-43ea-b064-610e6d4807e9"],
 })

@@ -8,7 +8,17 @@ gcmd.concept({
   created: "2019-05-02",
   modified: "2020-10-07 11:27:36.0",
   reference: "https://earth.esa.int/web/guest/missions/3rd-party-missions/current-missions/spire",
-  definition: "Spire's constellation of 60+ nanosatellites is designed, built, and operated by Spire out of Glasgow, UK and its European headquarters in Luxembourg. With a diversified launch manifest and the capacity to build up to two satellites per week, Spire's constellation continues to grow. The 28-strong ground station network provides timely data that is processed by Spire and made available through their customer API.Spire is a data and analytics company that collects data from space to solve problems on Earth. They identify, track, and predict the movement of the world's resources and weather systems by 'listening' to the planet in real-time and applying machine learning to understand what will happen in the future. They continue to launch additional satellites and add new payloads to the constellation.",
+  definition: |||-
+    Spire's constellation of 60+ nanosatellites is designed, built, and operated by Spire out of
+    Glasgow, UK and its European headquarters in Luxembourg. With a diversified launch manifest and
+    the capacity to build up to two satellites per week, Spire's constellation continues to grow.
+    The 28-strong ground station network provides timely data that is processed by Spire and made
+    available through their customer API.Spire is a data and analytics company that collects data
+    from space to solve problems on Earth. They identify, track, and predict the movement of the
+    world's resources and weather systems by 'listening' to the planet in real-time and applying
+    machine learning to understand what will happen in the future. They continue to launch
+    additional satellites and add new payloads to the constellation.
+  |||,
   broader: ["3466eed1-2fbb-49bf-ab0b-dc08731d502b"],
   has_instrument: [
     "4e7f5d0e-4d2a-4a03-bd89-6361cc46f207",

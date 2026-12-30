@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2020-08-28",
   modified: "2024-10-25 10:07:30.0",
   reference: "https://simplex.giss.nasa.gov/gcm/doc/ModelDescription/Ice_advection.html",
-  definition: "Sea ice advection is the movement of sea ice and is a function of the following factors: atmosphere-ice and ice-ocean momentum stress and sea surface gradient.",
+  definition: |||-
+    Sea ice advection is the movement of sea ice and is a function of the following factors:
+    atmosphere-ice and ice-ocean momentum stress and sea surface gradient.
+  |||,
   broader: ["2e8a0665-3488-40f3-ac96-f9d660e31a4f"],
   related: [
     "0cb7f2c6-5e99-4781-8d4f-19ecbad2e2e0",

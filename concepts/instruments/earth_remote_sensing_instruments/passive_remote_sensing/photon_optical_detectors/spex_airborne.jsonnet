@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2023-06-16",
   modified: "2023-06-16 10:29:52.0",
   reference: "https://www.sron.nl/missions-earth/spex-airborne",
-  definition: "SPEX airborne is a multi-angle spectro-polarimeter payload designed to fly onboard NASA’s high altitude research aircraft ER-2 where it performs remote sensing measurements of aerosol and cloud particles.",
+  definition: |||-
+    SPEX airborne is a multi-angle spectro-polarimeter payload designed to fly onboard NASA’s high
+    altitude research aircraft ER-2 where it performs remote sensing measurements of aerosol and
+    cloud particles.
+  |||,
   broader: ["72227178-bb4c-4ff5-98a3-f976aa3f3714"],
   alt_labels: [
     {

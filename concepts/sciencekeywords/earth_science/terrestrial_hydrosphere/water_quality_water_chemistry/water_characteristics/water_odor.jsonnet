@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2018-03-07",
   modified: "2018-03-14 09:32:49.0",
   reference: "EPA",
-  definition: "Describes the smell of water, which may be due to the breakdown of waste products or other containments present in the water.",
+  definition: |||-
+    Describes the smell of water, which may be due to the breakdown of waste products or other
+    containments present in the water.
+  |||,
   broader: ["f7e97dc3-1181-41b5-8b90-946eb2504110"],
 })

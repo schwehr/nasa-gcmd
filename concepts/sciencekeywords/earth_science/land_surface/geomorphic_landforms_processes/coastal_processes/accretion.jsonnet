@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2013-08-06",
   modified: "2013-08-20 09:56:38.0",
   reference: "PhysicalGeography.net",
-  definition: "The process where coastal sediments return to the visible portion of the beach following storm erosion.",
+  definition: |||-
+    The process where coastal sediments return to the visible portion of the beach following storm
+    erosion.
+  |||,
   broader: ["e26803a0-82ea-40c4-a41a-9e222c9bd09a"],
 })

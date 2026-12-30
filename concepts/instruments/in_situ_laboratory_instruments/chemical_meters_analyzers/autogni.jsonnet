@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2021-09-29",
   modified: "2021-09-29 08:36:03.0",
   reference: "https://doi.org/10.26023/r267-m386",
-  definition: "This instrument has been flown on multiple earth system science-focused field research campaigns, and as a mature instrument, will continue to be operated in future field research campaigns.",
+  definition: |||-
+    This instrument has been flown on multiple earth system science-focused field research
+    campaigns, and as a mature instrument, will continue to be operated in future field research
+    campaigns.
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   alt_labels: [
     {

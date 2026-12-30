@@ -6,7 +6,9 @@ gcmd.concept({
   scheme: "platforms",
   pref_label: "HAGGLUND",
   modified: "2022-02-08 13:52:09.0",
-  definition: "The Hagglund Oversnow vehicle can travel over large distances and on different terrain surfaces.",
+  definition: |||-
+    The Hagglund Oversnow vehicle can travel over large distances and on different terrain surfaces.
+  |||,
   broader: ["8dc44d7b-e349-42ab-860e-18f5acfc1b28"],
   alt_labels: [
     {

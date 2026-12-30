@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "TERRAIN ELEVATION",
   modified: "2023-05-11 12:43:13.0",
   reference: "Dictionary of Geological Terms, American Geological Institute",
-  definition: "The vertical distance from mean sea level to a point or object on the Earth's surface.",
+  definition: |||-
+    The vertical distance from mean sea level to a point or object on the Earth's surface.
+  |||,
   broader: ["3e822484-c94a-457b-a32f-376fcbd6fd35"],
 })

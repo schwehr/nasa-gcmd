@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "METALS",
   modified: "2017-03-10 11:01:32.0",
   reference: "USGS",
-  definition: "Pertaining to the location, mining, production, or uses of the metals or metallic ores found in or on the Earth's Crust.",
+  definition: |||-
+    Pertaining to the location, mining, production, or uses of the metals or metallic ores found in
+    or on the Earth's Crust.
+  |||,
   broader: ["ba8d7f68-ad3a-4874-bc75-312b24b1b1ac"],
 })

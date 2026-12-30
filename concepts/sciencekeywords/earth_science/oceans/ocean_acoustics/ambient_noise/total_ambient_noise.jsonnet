@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2021-10-19",
   modified: "2021-10-19 09:26:20.0",
   reference: "https://pmel.noaa.gov/sites/default/files/atoms/files/oceanacoustics2.pdf",
-  definition: "Ocean ambient noise assessments as a result of wind, ice, tectonic activity, and anthropocentric sources. Ambient noise may have profound effects on marine animals and ecosystems that use sound for navigation/communication.",
+  definition: |||-
+    Ocean ambient noise assessments as a result of wind, ice, tectonic activity, and anthropocentric
+    sources. Ambient noise may have profound effects on marine animals and ecosystems that use sound
+    for navigation/communication.
+  |||,
   broader: ["a74abbc1-dd75-4f22-bbec-7d45091a4593"],
 })

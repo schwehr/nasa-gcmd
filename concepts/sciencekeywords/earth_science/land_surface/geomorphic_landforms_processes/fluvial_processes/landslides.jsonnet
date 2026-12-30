@@ -8,7 +8,9 @@ gcmd.concept({
   created: "2013-08-05",
   modified: "2024-10-03 10:32:22.0",
   reference: "PhysicalGeography.net",
-  definition: "The down slope movement of soil, rock, and other weathered materials because of gravity.",
+  definition: |||-
+    The down slope movement of soil, rock, and other weathered materials because of gravity.
+  |||,
   broader: ["4b982bef-56fe-41e9-a131-af575a8fec6a"],
   related: [
     "36bdce45-37df-4475-9eed-73469a594edb",

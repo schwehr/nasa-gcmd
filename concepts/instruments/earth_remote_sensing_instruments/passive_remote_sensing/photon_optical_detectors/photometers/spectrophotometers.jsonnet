@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "SPECTROPHOTOMETERS",
   modified: "2021-08-05 17:29:26.0",
-  definition: "SPECTROPHOTOMETERS are photometers that measure the intensity ofradiation as a function of frequency (or wavelength) of theradiation; radiation enters the meter through a slit and isdispersed by means of a prism.",
+  definition: |||-
+    SPECTROPHOTOMETERS are photometers that measure the intensity ofradiation as a function of
+    frequency (or wavelength) of theradiation; radiation enters the meter through a slit and
+    isdispersed by means of a prism.
+  |||,
   broader: ["f66daf4f-4d71-49a0-9d3d-205dc7f1faed"],
   related: ["aacf1f4c-2d79-4946-bc18-6157262d7039"],
   is_on_platform: [

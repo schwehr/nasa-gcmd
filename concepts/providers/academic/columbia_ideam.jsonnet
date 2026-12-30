@@ -7,7 +7,12 @@ gcmd.concept({
   pref_label: "COLUMBIA/IDEAM",
   created: "2021-06-21",
   modified: "2021-06-21 09:04:33.0",
-  definition: "The Institute of Hydrology, Meteorology and Environmental Studies (IDEAM) is a government agency of the Ministry of Environment and Sustainable Development of Colombia. It is in charge of producing and managing the scientific and technical information on the environment of Colombia, and its territorial composition.",
+  definition: |||-
+    The Institute of Hydrology, Meteorology and Environmental Studies (IDEAM) is a government agency
+    of the Ministry of Environment and Sustainable Development of Colombia. It is in charge of
+    producing and managing the scientific and technical information on the environment of Colombia,
+    and its territorial composition.
+  |||,
   broader: ["7700280b-68ee-4644-bf5e-84e7a6adf897"],
   alt_labels: [
     {

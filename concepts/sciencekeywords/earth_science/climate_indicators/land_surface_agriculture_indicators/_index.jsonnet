@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2024-09-23 15:58:47.0",
   reference: "https://www.sciencedirect.com/science/article/abs/pii/S0034425711002471",
-  definition: "A set of parameters including topography and the heat-island effect that describe the changing climate on the land surface and agriculture lands.",
+  definition: |||-
+    A set of parameters including topography and the heat-island effect that describe the changing
+    climate on the land surface and agriculture lands.
+  |||,
   broader: ["23703b6b-ee15-4512-b5b2-f441547e2edf"],
   alt_labels: [
     {

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2017-04-20",
   modified: "2017-04-21 13:26:16.0",
   reference: "Glossary of Meteorology, American Meteorological Society",
-  definition: "In a system of moist air, the (dimensionless) ratio of the mass of water vapor to the total mass of the system.",
+  definition: |||-
+    In a system of moist air, the (dimensionless) ratio of the mass of water vapor to the total mass
+    of the system.
+  |||,
   broader: ["427e5121-a142-41cb-a8e9-a70b7f98eb6a"],
 })

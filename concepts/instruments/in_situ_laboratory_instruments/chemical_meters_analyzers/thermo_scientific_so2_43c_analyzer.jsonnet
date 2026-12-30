@@ -8,7 +8,13 @@ gcmd.concept({
   created: "2021-05-12",
   modified: "2021-05-12 09:54:28.0",
   reference: "http://www.thermo.com.cn/Resources/200802/productPDF_12267.pdf",
-  definition: "The Model 43C integrates the proven pulsed fluorescence design of Thermo Electron’s Model 43series with an enhanced electronics package and user interface.  The outcome is a sensitive, ultra stable SO2analyzer offering network operators and research scientists unlimited troubleshooting diagnostics and data communications capability.User software facilities include field programmable measurement ranges and SO2concentration value storage by date and time.",
+  definition: |||-
+    The Model 43C integrates the proven pulsed fluorescence design of Thermo Electron’s Model
+    43series with an enhanced electronics package and user interface.  The outcome is a sensitive,
+    ultra stable SO2analyzer offering network operators and research scientists unlimited
+    troubleshooting diagnostics and data communications capability.User software facilities include
+    field programmable measurement ranges and SO2concentration value storage by date and time.
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   alt_labels: [
     {

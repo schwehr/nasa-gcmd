@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "INORGANIC CARBON",
   reference: "Adapted from: Webster's College Dictionary. 1991. Random House.",
-  definition: "Carbon species that are not hydrocarbons or hydrocarbon derivatives.Variables such as dissolved inorganic carbon (DIC) or particulateinorganic carbon (PIC) are included as detailed variables under inorganiccarbon.",
+  definition: |||-
+    Carbon species that are not hydrocarbons or hydrocarbon derivatives.Variables such as dissolved
+    inorganic carbon (DIC) or particulateinorganic carbon (PIC) are included as detailed variables
+    under inorganiccarbon.
+  |||,
   broader: ["6eb3919b-85ce-4988-8b78-9d0018fd8089"],
 })

@@ -7,7 +7,11 @@ gcmd.concept({
   pref_label: "SEDIMENTS",
   modified: "2024-10-24 13:23:47.0",
   reference: "Lutgens, Frederick K., Edward J. Tarbuck.  Essentials of Geology, 5th Edition. Prentice-Hall, Inc.:  Englewood Cliffs, NJ, 1995.",
-  definition: "Unconsolidated particles created by the weathering and erosion of rock, by chemical precipitation from solution in water, or from the secretions of organisms, and transported by water, wind, or glaciers.",
+  definition: |||-
+    Unconsolidated particles created by the weathering and erosion of rock, by chemical
+    precipitation from solution in water, or from the secretions of organisms, and transported by
+    water, wind, or glaciers.
+  |||,
   broader: ["ba8d7f68-ad3a-4874-bc75-312b24b1b1ac"],
   related: [
     "0960827a-ecdb-40a0-babc-fbd6df27bb53",

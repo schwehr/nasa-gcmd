@@ -8,7 +8,13 @@ gcmd.concept({
   created: "2022-07-29",
   modified: "2022-07-29 10:00:51.0",
   reference: "https://seabass.gsfc.nasa.gov/",
-  definition: "Welcome to the SeaWiFS Bio-optical Archive and Storage System (SeaBASS), the publicly shared archive of in situ oceanographic and atmospheric data maintained by the NASA Ocean Biology Processing Group (OBPG). For information on how to search for data, please refer to the 'Get Data' menu options. For information about preparing files for submission to SeaBASS, refer to 'Contribute Data.'  https://seabass.gsfc.nasa.gov/",
+  definition: |||-
+    Welcome to the SeaWiFS Bio-optical Archive and Storage System (SeaBASS), the publicly shared
+    archive of in situ oceanographic and atmospheric data maintained by the NASA Ocean Biology
+    Processing Group (OBPG). For information on how to search for data, please refer to the 'Get
+    Data' menu options. For information about preparing files for submission to SeaBASS, refer to
+    'Contribute Data.'  https://seabass.gsfc.nasa.gov/
+  |||,
   broader: ["4fd0aa9d-1a80-4dde-8452-c69b5c4d08cc"],
   alt_labels: [
     {

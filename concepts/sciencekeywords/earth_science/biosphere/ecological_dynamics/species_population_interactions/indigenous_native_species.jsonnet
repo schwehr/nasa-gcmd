@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "INDIGENOUS/NATIVE SPECIES",
   reference: "Allaby, M. 1998. A Dictionary of Ecology. Oxford University Press.  Oxford, New York.",
-  definition: "Indigenous Species or native species is a term applied to a species thatoccurs naturally in an area, and therefore, one that has not beenintroduced by humans accidentally or intentionally.",
+  definition: |||-
+    Indigenous Species or native species is a term applied to a species thatoccurs naturally in an
+    area, and therefore, one that has not beenintroduced by humans accidentally or intentionally.
+  |||,
   broader: ["58f39353-7e1c-4884-9501-376cd0377fbf"],
 })

@@ -8,7 +8,12 @@ gcmd.concept({
   created: "2021-05-06",
   modified: "2021-05-06 16:46:34.0",
   reference: "https://gpm.nasa.gov/landslides/",
-  definition: "NASA scientists are building an open global inventory of landslides and we need your help! Knowing where and when landslides occur can help communities worldwide prepare for these disasters. Become a citizen scientist and you can help inform decisions that could save lives and property today.More Information: https://gpm.nasa.gov/landslides/",
+  definition: |||-
+    NASA scientists are building an open global inventory of landslides and we need your help!
+    Knowing where and when landslides occur can help communities worldwide prepare for these
+    disasters. Become a citizen scientist and you can help inform decisions that could save lives
+    and property today.More Information: https://gpm.nasa.gov/landslides/
+  |||,
   broader: ["996e8a4b-e690-4a9c-afcf-205fff95b38b"],
   alt_labels: [
     {

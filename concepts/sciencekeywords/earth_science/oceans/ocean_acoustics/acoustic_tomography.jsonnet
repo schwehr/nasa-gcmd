@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "ACOUSTIC TOMOGRAPHY",
   reference: "Adapted from: Open University. 1989. Seawater: its composition, properties and behaviour. Pergamon Press. p. 80.",
-  definition: "Identification of water masses and monitoring of water mass movementsusing acoustical techniques.",
+  definition: |||-
+    Identification of water masses and monitoring of water mass movementsusing acoustical
+    techniques.
+  |||,
   broader: ["0517ae1f-7617-4f3b-80cb-649178032825"],
 })

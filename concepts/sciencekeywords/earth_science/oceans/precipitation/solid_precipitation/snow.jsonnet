@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2022-08-05",
   modified: "2022-08-05 14:16:32.0",
   reference: "Glossary of Meteorology, https://glossary.ametsoc.org/wiki/Snow",
-  definition: "Precipitation composed of white or translucent ice crystals, chiefly in complex branch hexagonal form and often agglomerated into snowflakes.",
+  definition: |||-
+    Precipitation composed of white or translucent ice crystals, chiefly in complex branch hexagonal
+    form and often agglomerated into snowflakes.
+  |||,
   broader: ["c40d3dbc-5d7e-434d-996e-120ba44a5d44"],
 })

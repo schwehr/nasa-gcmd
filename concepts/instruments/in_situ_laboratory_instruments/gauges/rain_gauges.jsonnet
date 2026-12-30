@@ -6,7 +6,13 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "RAIN GAUGES",
   modified: "2021-08-05 17:01:13.0",
-  definition: "A RAIN GAUGE is an instrument that measures and records thelevel or levels of rain or precipitation.Group: Instrument_Details   Entry_ID: RAIN GAUGES   Group: Instrument_Identification      Instrument_Category: In Situ/Laboratory Instruments      Instrument_Class: Gauges      Short_Name: RAIN GAUGES   End_Group   Group: Associated_Platforms      Short_Name: SGO   End_Group   Creation_Date: 2007-07-10End_Group",
+  definition: |||-
+    A RAIN GAUGE is an instrument that measures and records thelevel or levels of rain or
+    precipitation.Group: Instrument_Details   Entry_ID: RAIN GAUGES   Group:
+    Instrument_Identification      Instrument_Category: In Situ/Laboratory Instruments
+    Instrument_Class: Gauges      Short_Name: RAIN GAUGES   End_Group   Group: Associated_Platforms
+    Short_Name: SGO   End_Group   Creation_Date: 2007-07-10End_Group
+  |||,
   broader: ["271601ce-3e85-4090-b70d-d28a70095c2d"],
   is_on_platform: [
     "2516981b-e560-479d-ba96-f8edfb54efe9",

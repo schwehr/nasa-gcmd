@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2020-10-14",
   modified: "2020-10-14 15:35:18.0",
   reference: "Global change data processing and Analysis Center",
-  definition: "This center aims to produce, integrate and share global change scientific data, and to form an international information platform to provide data, analysis and model support for global change scientific studies.",
+  definition: |||-
+    This center aims to produce, integrate and share global change scientific data, and to form an
+    international information platform to provide data, analysis and model support for global change
+    scientific studies.
+  |||,
   broader: ["85536e75-507b-4c8e-93f0-9048ef53e8f6"],
   alt_labels: [
     {

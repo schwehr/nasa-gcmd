@@ -6,6 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "OCEAN MIXED LAYER",
   reference: "Garrison, T. 1993. Oceanography, an Invitation to Marine Science. Wadsworth Publishing Co. p. 527.",
-  definition: "Also called the surface zone. The ocean mixed layer is the upper layerof ocean in which temperature and salinity are relatively constant withdepth. Depending on local conditions, the surface layer may reach to 1,000meters (3,300 feet) or be absent entirely.",
+  definition: |||-
+    Also called the surface zone. The ocean mixed layer is the upper layerof ocean in which
+    temperature and salinity are relatively constant withdepth. Depending on local conditions, the
+    surface layer may reach to 1,000meters (3,300 feet) or be absent entirely.
+  |||,
   broader: ["251c87cd-03b3-464f-8390-8ede2fec28fc"],
 })

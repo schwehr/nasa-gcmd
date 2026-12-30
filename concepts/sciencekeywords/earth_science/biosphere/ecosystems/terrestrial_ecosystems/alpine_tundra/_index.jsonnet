@@ -7,6 +7,11 @@ gcmd.concept({
   pref_label: "ALPINE/TUNDRA",
   modified: "2016-06-15 08:58:22.0",
   reference: "The Nature Conservancy",
-  definition: "Habitat found in the zone on mountain tops between permanent snow and the cold limits of trees, or in arctic regions, characterized by very low winter temperatures, short cool summers, permafrost below a surface layer subject to summer melt, short growing season, and low precipitation.",
+  definition: |||-
+    Habitat found in the zone on mountain tops between permanent snow and the cold limits of trees,
+    or in arctic regions, characterized by very low winter temperatures, short cool summers,
+    permafrost below a surface layer subject to summer melt, short growing season, and low
+    precipitation.
+  |||,
   broader: ["9361962c-cfc7-4428-8843-b3502718c382"],
 })

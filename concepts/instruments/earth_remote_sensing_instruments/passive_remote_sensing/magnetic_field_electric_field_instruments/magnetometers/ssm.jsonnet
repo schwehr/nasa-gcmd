@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2019-08-05",
   modified: "2019-08-05 11:06:33.0",
   reference: "Ran, Shannon K’doah (2004). Gravity Probe B: Exploring Einstein's Universe with Gyroscopes (PDF). NASA. p. 26.",
-  definition: "A SQUID (for superconducting quantum interference device) is a very sensitive magnetometer used to measure extremely subtle magnetic fields, based on superconducting loops containing Josephson junctions.",
+  definition: |||-
+    A SQUID (for superconducting quantum interference device) is a very sensitive magnetometer used
+    to measure extremely subtle magnetic fields, based on superconducting loops containing Josephson
+    junctions.
+  |||,
   broader: ["deac2632-5c17-4d15-ae92-c61ebc5a405a"],
   alt_labels: [
     {

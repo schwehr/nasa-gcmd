@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "PRESSURE ANOMALIES",
   reference: "Glossary of Weather and Climate, American Meteorological Society, 1996.",
-  definition: "The deviation of atmospheric pressure in a given region over a specifiedperiod from the long-term average value for the same region.",
+  definition: |||-
+    The deviation of atmospheric pressure in a given region over a specifiedperiod from the
+    long-term average value for the same region.
+  |||,
   broader: ["08fd82a1-4370-46a2-82ea-94c0f91498a7"],
 })

@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2013-08-05",
   modified: "2013-08-16 09:49:49.0",
   reference: "PhysicalGeography.net",
-  definition: "A digital model or 3D representation of a terrain's surface created from terrain elevation data.",
+  definition: |||-
+    A digital model or 3D representation of a terrain's surface created from terrain elevation data.
+  |||,
   broader: ["74ed1690-968e-444c-8a31-7b8344a2aad3"],
 })

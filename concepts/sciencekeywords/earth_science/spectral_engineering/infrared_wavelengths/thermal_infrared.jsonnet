@@ -6,6 +6,11 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "THERMAL INFRARED",
   reference: "AILSA ALLABY and MICHAEL ALLABY. 'thermal infrared.' A Dictionary of Earth Sciences. 1999. Encyclopedia.com. 4 Aug. 2009 <http://www.encyclopedia.com>.",
-  definition: "Thermal infrared Infrared radiation which has a wavelength between 3.0 μm and 100 μm. At normal environmental temperatures objects emit infrared between these wavelengths; hotter objects, such as fires, emit infrared at wavelengths shorter than thermal infrared. Compare REFLECTED INFRARED.",
+  definition: |||-
+    Thermal infrared Infrared radiation which has a wavelength between 3.0 μm and 100 μm. At normal
+    environmental temperatures objects emit infrared between these wavelengths; hotter objects, such
+    as fires, emit infrared at wavelengths shorter than thermal infrared. Compare REFLECTED
+    INFRARED.
+  |||,
   broader: ["7a73c724-b532-45eb-a9a5-c77330b61bab"],
 })

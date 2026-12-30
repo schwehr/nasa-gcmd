@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "SOILS",
   modified: "2024-10-03 10:44:33.0",
   reference: "The Nature and Properties of Soils, Prentice Hall, 1996.",
-  definition: "The range of dynamic natural bodies composed of  mineral and organicmaterials and living forms in which plants grow.",
+  definition: |||-
+    The range of dynamic natural bodies composed of  mineral and organicmaterials and living forms
+    in which plants grow.
+  |||,
   broader: ["a956d045-3b12-441c-8a18-fac7d33b2b4e"],
 })

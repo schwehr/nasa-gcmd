@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "FERNS",
   reference: "Starr, C. and R.Taggart. 1998. Biology: the unity and diversity of life. Wadsworth Publishing Company. Belmont, California.",
-  definition: "Ferns, of the phylum Pterophyta, with 12,000 species, are the largest groupof seedless vascular plants, and are in mainly tropical, temperatehabitats.",
+  definition: |||-
+    Ferns, of the phylum Pterophyta, with 12,000 species, are the largest groupof seedless vascular
+    plants, and are in mainly tropical, temperatehabitats.
+  |||,
   broader: ["589875d3-4770-4fb3-871c-b37c7aff4b47"],
 })

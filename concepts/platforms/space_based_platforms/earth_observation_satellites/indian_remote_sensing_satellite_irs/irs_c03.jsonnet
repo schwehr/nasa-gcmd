@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2024-04-08",
   modified: "2024-04-08 20:52:58.0",
   reference: "ISRO IRS C03: https://www.isro.gov.in/Cartosat_3.html",
-  definition: "Cartosat-3 satellite is a agile advanced satellite having high resolution imaging capability. Cartosat-3 provides data for large scale urban planning, rural resource and infrastructure development, coastal land use and land cover etc.",
+  definition: |||-
+    Cartosat-3 satellite is a agile advanced satellite having high resolution imaging capability.
+    Cartosat-3 provides data for large scale urban planning, rural resource and infrastructure
+    development, coastal land use and land cover etc.
+  |||,
   broader: ["3e8bc0c6-f599-4e23-9535-449af00edd61"],
   alt_labels: [
     {

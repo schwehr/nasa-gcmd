@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "ACORN WORMS",
   modified: "2017-03-09 15:39:35.0",
   reference: "Encyclopedia of Life",
-  definition: "Common name for any worm-shaped marine invertebrates characterized by three body parts, covering of cilia and solitary benthic lifestyle.",
+  definition: |||-
+    Common name for any worm-shaped marine invertebrates characterized by three body parts, covering
+    of cilia and solitary benthic lifestyle.
+  |||,
   broader: ["abc6f016-d1f0-4725-b847-639de054d13f"],
 })

@@ -6,7 +6,12 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "INCLINOMETERS",
   modified: "2021-08-05 12:21:19.0",
-  definition: "Inclinometer:1. An instrument used to determine the angle of the earth'smagnetic field in respect to the horizontal plane.2. An instrument for showing the inclination of an aircraft orship relative to the horizontal.[Source: The American Heritage Dictionary of the English Language:Fourth Edition.  2000]",
+  definition: |||-
+    Inclinometer:1. An instrument used to determine the angle of the earth'smagnetic field in
+    respect to the horizontal plane.2. An instrument for showing the inclination of an aircraft
+    orship relative to the horizontal.[Source: The American Heritage Dictionary of the English
+    Language:Fourth Edition.  2000]
+  |||,
   broader: ["1707b0ef-5e6f-4abc-bd7b-905c4ea18ba7"],
   alt_labels: [
     {

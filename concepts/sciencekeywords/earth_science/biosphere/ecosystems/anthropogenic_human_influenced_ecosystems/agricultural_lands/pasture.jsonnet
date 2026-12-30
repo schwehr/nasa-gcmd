@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2016-06-15",
   modified: "2016-06-15 08:06:39.0",
   reference: "USDA NRCS National Resource Inventory Glossary",
-  definition: "Pertaining to land managed primarily for the production of introduced forage plants for livestock grazing.",
+  definition: |||-
+    Pertaining to land managed primarily for the production of introduced forage plants for
+    livestock grazing.
+  |||,
   broader: ["38fb609b-2a10-4d4f-b2e8-7e51161ec974"],
 })

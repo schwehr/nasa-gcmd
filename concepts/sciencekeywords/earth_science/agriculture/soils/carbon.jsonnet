@@ -7,7 +7,9 @@ gcmd.concept({
   pref_label: "CARBON",
   modified: "2024-12-17 12:29:12.0",
   reference: "United States Department of Agriculture",
-  definition: "Any measure of the carbon content of the soil, in organic fractions or inorganic fractions.",
+  definition: |||-
+    Any measure of the carbon content of the soil, in organic fractions or inorganic fractions.
+  |||,
   broader: ["199e3af8-4cf3-48ba-8b28-b9b54756b3db"],
   related: [
     "6f6537f5-773f-4df1-862b-d9ab80eb5e04",

@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2020-08-27",
   modified: "2020-08-27 08:08:13.0",
   reference: "https://www.unols.org/",
-  definition: "University-National Oceanographic Laboratory System (UNOLS) is an organization of 59 academic institutions and National Laboratories involved in oceanographic research and joined for the purpose of coordinating oceanographic ships' schedules and research facilities.",
+  definition: |||-
+    University-National Oceanographic Laboratory System (UNOLS) is an organization of 59 academic
+    institutions and National Laboratories involved in oceanographic research and joined for the
+    purpose of coordinating oceanographic ships' schedules and research facilities.
+  |||,
   broader: ["aef2fc80-def0-46a4-9259-9dc37e80ed08"],
   alt_labels: [
     {

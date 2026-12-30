@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2021-12-02 14:56:36.0",
   reference: "From Rice University Glacier Glossary",
-  definition: "Pertaining to the measured height of large thick, glaciers, with an area ofat least 50,000 sq. km, covering a continuous stretch of land and growingin all directions.",
+  definition: |||-
+    Pertaining to the measured height of large thick, glaciers, with an area ofat least 50,000 sq.
+    km, covering a continuous stretch of land and growingin all directions.
+  |||,
   broader: ["2d79af4f-d15f-40cc-b0bf-8f5c8eb1fce5"],
 })

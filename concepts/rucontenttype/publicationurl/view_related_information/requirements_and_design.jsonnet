@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "REQUIREMENTS AND DESIGN",
   created: "2018-03-08",
   modified: "2018-03-08 11:22:52.0",
-  definition: "The URL for accessing requirements and design information for a data set or service/software/tool.",
+  definition: |||-
+    The URL for accessing requirements and design information for a data set or
+    service/software/tool.
+  |||,
   broader: ["5ec1bb9d-0efc-4099-9b31-ec791bbd8145"],
 })

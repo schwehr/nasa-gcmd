@@ -7,6 +7,10 @@ gcmd.concept({
   pref_label: "WETLANDS",
   modified: "2016-07-12 10:32:22.0",
   reference: "National Research Council.  1992.  Restoration of Aquatic Ecosystems.  National Academy Press.",
-  definition: "Wetlands is a term for a broad group of wet habitats.  They are transitional lands between terrestrial and aquatic ecosystems where the lands may be permanently or intermittently water covered.",
+  definition: |||-
+    Wetlands is a term for a broad group of wet habitats.  They are transitional lands between
+    terrestrial and aquatic ecosystems where the lands may be permanently or intermittently water
+    covered.
+  |||,
   broader: ["9361962c-cfc7-4428-8843-b3502718c382"],
 })

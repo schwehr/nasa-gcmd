@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "ORGANIC MATTER",
   modified: "2018-03-06 13:45:13.0",
   reference: "'Natural Organic Matter,' GreenFacts, 22 Apr, 2007",
-  definition: "Refers to the large pool of carbon-based compounds found within natural and engineered, terrestrial and aquatic environments.",
+  definition: |||-
+    Refers to the large pool of carbon-based compounds found within natural and engineered,
+    terrestrial and aquatic environments.
+  |||,
   broader: ["42c6d91b-afef-4638-95c5-0d130828b2e7"],
 })

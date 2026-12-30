@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "ATMOSPHERIC PRECIPITATION INDICES",
   created: "2014-04-14",
   modified: "2014-04-15 11:26:55.0",
-  definition: "Indices developed to quantify atmospheric precipitation over a given area and timescale.",
+  definition: |||-
+    Indices developed to quantify atmospheric precipitation over a given area and timescale.
+  |||,
   broader: ["1532e590-a62d-46e3-8d03-2351bc48166a"],
 })

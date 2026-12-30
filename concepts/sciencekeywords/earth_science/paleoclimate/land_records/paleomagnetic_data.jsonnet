@@ -7,7 +7,13 @@ gcmd.concept({
   pref_label: "PALEOMAGNETIC DATA",
   modified: "2024-10-24 10:48:41.0",
   reference: "Jackson, J.A., ed. 1997. Glossary of Geology, 4th edition. American Geological Institute. Bradley, R.S. 1999. Paleoclimatology: Reconstructing Climates of the Quaternary, 2nd edition. Harcourt Academic Press.",
-  definition: "Paleomagnetism is the study of natural remnant magnetization of the Earth'smaterials in order to determine the itensity and direction of the Earth'smagnetic field in the geologic past. Variations in the Earth's magnetic fieldcan be used as a means of stratigraphic correlation. Major reversals of theEarth's magnetic field are well known and the record of these reversals insediments can be used as time markers or chronostratigraphic horizons.",
+  definition: |||-
+    Paleomagnetism is the study of natural remnant magnetization of the Earth'smaterials in order to
+    determine the itensity and direction of the Earth'smagnetic field in the geologic past.
+    Variations in the Earth's magnetic fieldcan be used as a means of stratigraphic correlation.
+    Major reversals of theEarth's magnetic field are well known and the record of these reversals
+    insediments can be used as time markers or chronostratigraphic horizons.
+  |||,
   broader: ["486f2c33-2401-4292-9d74-8756ee95211f"],
   related: [
     "219ba382-6c90-43d2-a6cf-2ddcc358f70e",

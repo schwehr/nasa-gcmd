@@ -7,6 +7,8 @@ gcmd.concept({
   pref_label: "PHYTOPLANKTON",
   modified: "2026-02-18T14:44:17.536Z",
   reference: "https://oceanservice.noaa.gov/facts/phyto.html",
-  definition: "Microscopic marine algae that live in the upper sunlit layer of the ocean or other water bodies. ",
+  definition: |||-
+    Microscopic marine algae that live in the upper sunlit layer of the ocean or other water bodies. 
+  |||,
   broader: ["ed925b43-db83-4cbb-8347-3dc0081bb8f4"],
 })

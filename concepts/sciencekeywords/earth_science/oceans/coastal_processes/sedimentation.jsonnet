@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "SEDIMENTATION",
   reference: "Adapted from: Dictionary of Geological Terms, American Geological Institute, 1984.",
-  definition: "The process of deposition of loose particulate material, especiallyby mechanical means, from a state of suspension in water or air.",
+  definition: |||-
+    The process of deposition of loose particulate material, especiallyby mechanical means, from a
+    state of suspension in water or air.
+  |||,
   broader: ["b6fd22ab-dca7-4dfa-8812-913453b5695b"],
 })

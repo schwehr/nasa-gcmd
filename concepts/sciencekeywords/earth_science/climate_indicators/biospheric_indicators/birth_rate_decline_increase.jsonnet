@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2024-10-08 13:53:13.0",
   reference: "https://www.cia.gov/the-world-factbook/references/definitions-and-notes/",
-  definition: "Refers to the decline and increase of the birth rate. Birth rate, also known as natality, is the total number of live human births per 1,000 population for a given period divided by the length of the period in years.",
+  definition: |||-
+    Refers to the decline and increase of the birth rate. Birth rate, also known as natality, is the
+    total number of live human births per 1,000 population for a given period divided by the length
+    of the period in years.
+  |||,
   broader: ["76943142-e5a9-4ecf-b496-050dd3d97101"],
 })

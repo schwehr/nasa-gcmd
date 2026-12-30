@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "COVERAGE PORTRAYAL SERVICE",
   reference: "Open Geospatial Consortium (OGC)",
-  definition: "Dynamically produces client-specified pictorial renderings in an image or graphics format of a coverage subset dynamically retrieved from a Web Coverage Service (WCS).",
+  definition: |||-
+    Dynamically produces client-specified pictorial renderings in an image or graphics format of a
+    coverage subset dynamically retrieved from a Web Coverage Service (WCS).
+  |||,
   broader: ["431eca76-9d34-4f86-b1d3-a0b40221e905"],
 })

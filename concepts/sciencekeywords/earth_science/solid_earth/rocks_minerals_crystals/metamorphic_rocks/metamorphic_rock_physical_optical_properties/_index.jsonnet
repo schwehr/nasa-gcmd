@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2013-03-05",
   modified: "2013-03-14 14:19:17.0",
   reference: "NASA GCMD",
-  definition: "The study and analysis of the various physical and optical properties of metamorphic rocks.",
+  definition: |||-
+    The study and analysis of the various physical and optical properties of metamorphic rocks.
+  |||,
   broader: ["d220bbb1-410e-4b77-9663-78cb68c6b134"],
 })

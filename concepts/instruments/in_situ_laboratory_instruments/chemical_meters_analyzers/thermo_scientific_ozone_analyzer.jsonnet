@@ -8,7 +8,10 @@ gcmd.concept({
   created: "2021-05-10",
   modified: "2021-05-10 14:20:40.0",
   reference: "https://www.thermofisher.com/order/catalog/product/49I#/49I",
-  definition: "Measure the amount of ozone in ambient air with the dual-cell, UV photometric Thermo Scientific™ Model 49i Ozone Analyzer.",
+  definition: |||-
+    Measure the amount of ozone in ambient air with the dual-cell, UV photometric Thermo Scientific™
+    Model 49i Ozone Analyzer.
+  |||,
   broader: ["3d25724b-832f-4a61-b0b2-4f2ccecdba94"],
   alt_labels: [
     {

@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "BIOLOGICAL HAZARDS",
   modified: "2012-07-11 10:58:48.0",
   reference: "United States Environmental Protection Agency (U.S. EPA) Terminology Reference System",
-  definition: "Living organisms or derivates(e.g., viruses, bacteria, fungi, and mammal and bird antigens) that can cause harmful health effects when inhaled, swallowed, or otherwise taken into the body.",
+  definition: |||-
+    Living organisms or derivates(e.g., viruses, bacteria, fungi, and mammal and bird antigens) that
+    can cause harmful health effects when inhaled, swallowed, or otherwise taken into the body.
+  |||,
   broader: ["ec0e2762-f57a-4fdc-b395-c8d7d5590d18"],
 })

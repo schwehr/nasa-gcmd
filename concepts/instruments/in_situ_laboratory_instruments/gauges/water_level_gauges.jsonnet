@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "WATER LEVEL GAUGES",
   modified: "2021-08-05 17:59:56.0",
-  definition: "WATER LEVEL GAUGES are devices used for measuring and recordingwater levels in rivers, lakes, or wells with respect to time.",
+  definition: |||-
+    WATER LEVEL GAUGES are devices used for measuring and recordingwater levels in rivers, lakes, or
+    wells with respect to time.
+  |||,
   broader: ["271601ce-3e85-4090-b70d-d28a70095c2d"],
   alt_labels: [
     {

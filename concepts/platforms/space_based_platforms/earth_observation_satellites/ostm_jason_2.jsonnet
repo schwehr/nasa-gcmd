@@ -6,7 +6,11 @@ gcmd.concept({
   scheme: "platforms",
   pref_label: "OSTM/JASON-2",
   modified: "2020-10-28 08:09:47.0",
-  definition: "The Ocean Surface Topography Mission (OSTM)/Jason-2 was a follow-on altimetric mission to the very successful TOPEX/Poseidon mission and Jason-1. It was a joint mission between NASA and CNES (French space agency). It launched 20 June 2008 and began data collection on 12 July 2008.",
+  definition: |||-
+    The Ocean Surface Topography Mission (OSTM)/Jason-2 was a follow-on altimetric mission to the
+    very successful TOPEX/Poseidon mission and Jason-1. It was a joint mission between NASA and CNES
+    (French space agency). It launched 20 June 2008 and began data collection on 12 July 2008.
+  |||,
   broader: ["3466eed1-2fbb-49bf-ab0b-dc08731d502b"],
   has_instrument: [
     "688f088b-7ae9-45c3-abc4-cdb881a8fec3",

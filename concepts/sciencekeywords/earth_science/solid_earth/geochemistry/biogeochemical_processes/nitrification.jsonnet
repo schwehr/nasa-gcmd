@@ -8,6 +8,10 @@ gcmd.concept({
   created: "2013-02-18",
   modified: "2013-03-11 12:57:00.0",
   reference: "Collins English Dictionary",
-  definition: "The biological oxidation of ammonia with oxygen into nitrite followed by the oxidation of these nitrites into nitrates. Degradation of ammonia to nitrite is usually the rate limiting step of nitrification. Nitrification is an important step in the nitrogen cycle in soil.",
+  definition: |||-
+    The biological oxidation of ammonia with oxygen into nitrite followed by the oxidation of these
+    nitrites into nitrates. Degradation of ammonia to nitrite is usually the rate limiting step of
+    nitrification. Nitrification is an important step in the nitrogen cycle in soil.
+  |||,
   broader: ["b472632f-8e67-4892-9896-1c14c5089682"],
 })

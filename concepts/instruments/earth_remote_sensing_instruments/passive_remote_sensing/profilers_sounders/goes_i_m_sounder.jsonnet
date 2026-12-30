@@ -6,7 +6,28 @@ gcmd.concept({
   scheme: "instruments",
   pref_label: "GOES I-M SOUNDER",
   modified: "2026-10-01T13:57:45.903Z",
-  definition: "[Source: NASA GOES Project, http://goespoes.gsfc.nasa.gov/goes/instruments/i_m_sounder.html ]The GOES Sounder is a 19-channel discrete-filter radiometer covering the spectral range from the visible channel wavelengths to 15 microns. It is designed to provide data from which atmospheric temperature and moisture profiles, surface and cloud-top temperatures, and ozone distribution can be deduced by mathematical analysis. It operates independently of and simultaneously with the Imager, using a similarly flexible scan system. The Sounder's multi-element detector array assemblies simultaneously sample four separate fields or atmospheric columns. A rotating filter wheel, which brings spectral filters into the optical path of the detector array, provides the infrared channel definition.Group: Instrument_Details   Entry_ID: GOES I-M SOUNDER   Group: Instrument_Identification      Instrument_Category: Earth Remote Sensing Instruments      Instrument_Class: Passive Remote Sensing      Instrument_Type: Profilers/Sounders      Short_Name: GOES I-M SOUNDER   End_Group   Group: Associated_Platforms      Short_Name: GOES-8      Short_Name: GOES-9      Short_Name: GOES-10      Short_Name: GOES-11      Short_Name: GOES-12   End_Group   Group: Spectral_Frequency_Information      Wavelength_Keyword: Visible   End_Group   Group: Spectral_Frequency_Information      Wavelength_Keyword: Near Infrared   End_Group   Group: Spectral_Frequency_Information      Wavelength_Keyword: Infrared > Reflected   End_Group   Group: Spectral_Frequency_Information      Wavelength_Keyword: Infrared > Thermal   End_Group   Online_Resource: http://goespoes.gsfc.nasa.gov/goes/instruments/i_m_sounder.html   Group: Instrument_Logistics      Instrument_Owner: USA/NASA      Instrument_Owner: USA/NOAA   End_GroupEnd_Group",
+  definition: |||-
+    [Source: NASA GOES Project, http://goespoes.gsfc.nasa.gov/goes/instruments/i_m_sounder.html ]The
+    GOES Sounder is a 19-channel discrete-filter radiometer covering the spectral range from the
+    visible channel wavelengths to 15 microns. It is designed to provide data from which atmospheric
+    temperature and moisture profiles, surface and cloud-top temperatures, and ozone distribution
+    can be deduced by mathematical analysis. It operates independently of and simultaneously with
+    the Imager, using a similarly flexible scan system. The Sounder's multi-element detector array
+    assemblies simultaneously sample four separate fields or atmospheric columns. A rotating filter
+    wheel, which brings spectral filters into the optical path of the detector array, provides the
+    infrared channel definition.Group: Instrument_Details   Entry_ID: GOES I-M SOUNDER   Group:
+    Instrument_Identification      Instrument_Category: Earth Remote Sensing Instruments
+    Instrument_Class: Passive Remote Sensing      Instrument_Type: Profilers/Sounders
+    Short_Name: GOES I-M SOUNDER   End_Group   Group: Associated_Platforms      Short_Name: GOES-8
+    Short_Name: GOES-9      Short_Name: GOES-10      Short_Name: GOES-11      Short_Name: GOES-12
+    End_Group   Group: Spectral_Frequency_Information      Wavelength_Keyword: Visible   End_Group
+    Group: Spectral_Frequency_Information      Wavelength_Keyword: Near Infrared   End_Group
+    Group: Spectral_Frequency_Information      Wavelength_Keyword: Infrared > Reflected   End_Group
+    Group: Spectral_Frequency_Information      Wavelength_Keyword: Infrared > Thermal   End_Group
+    Online_Resource: http://goespoes.gsfc.nasa.gov/goes/instruments/i_m_sounder.html   Group:
+    Instrument_Logistics      Instrument_Owner: USA/NASA      Instrument_Owner: USA/NOAA
+    End_GroupEnd_Group
+  |||,
   broader: ["4190ebdc-e89a-4f3f-bc74-b2af4c68d009"],
   is_on_platform: [
     "2304694e-c900-4d63-b458-80163d5dcd86",

@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "platforms",
   pref_label: "SOON",
   modified: "2022-02-08 13:14:00.0",
-  definition: "The Solar Observing Optical Network (SOON), maintained and operated by the U.S. Air Force, monitors solar activity. The SOON sites are given below.",
+  definition: |||-
+    The Solar Observing Optical Network (SOON), maintained and operated by the U.S. Air Force,
+    monitors solar activity. The SOON sites are given below.
+  |||,
   broader: ["0ec10fd9-492c-498a-b6d8-e2840cc3643b"],
   alt_labels: [
     {

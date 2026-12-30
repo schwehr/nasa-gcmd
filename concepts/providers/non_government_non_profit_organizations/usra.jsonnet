@@ -7,7 +7,10 @@ gcmd.concept({
   pref_label: "USRA",
   modified: "2026-07-13T14:00:38.154Z",
   reference: "https://www.usra.edu/",
-  definition: "USRA is an independent, nonprofit research corporation where the combined efforts of in-house talent and university-based expertise merge to advance space science and technology.",
+  definition: |||-
+    USRA is an independent, nonprofit research corporation where the combined efforts of in-house
+    talent and university-based expertise merge to advance space science and technology.
+  |||,
   broader: ["f8762581-b92f-48f9-b077-964ee6b0c8ee"],
   alt_labels: [
     {

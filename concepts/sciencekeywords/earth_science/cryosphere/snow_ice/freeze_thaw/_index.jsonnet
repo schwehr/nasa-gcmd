@@ -6,7 +6,10 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "FREEZE/THAW",
   modified: "2024-10-02 09:29:54.0",
-  definition: "Pertaining to the measurement, rates, geographical extent of freezing,and melting of snow and ice cover.",
+  definition: |||-
+    Pertaining to the measurement, rates, geographical extent of freezing,and melting of snow and
+    ice cover.
+  |||,
   broader: ["aa35a52f-e3d9-41bd-abd2-ec7e1a8101d1"],
   related: [
     "24b052b6-5996-496d-9e91-1fdbda5897da",

@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2012-06-26",
   modified: "2012-07-10 10:26:10.0",
   reference: "Goudie, Andrew. 1997. The Encyclopedic Dictionary of Physical Geography. Blackwell Publishing, Malden, Massachusetts.",
-  definition: "Pertaining to the measuerment of a large mass of snow, ice, soil, rock, falling rapidly from heights far above a lowland area.",
+  definition: |||-
+    Pertaining to the measuerment of a large mass of snow, ice, soil, rock, falling rapidly from
+    heights far above a lowland area.
+  |||,
   broader: ["76b8c21c-c221-4724-86ef-c07222cb152b"],
 })

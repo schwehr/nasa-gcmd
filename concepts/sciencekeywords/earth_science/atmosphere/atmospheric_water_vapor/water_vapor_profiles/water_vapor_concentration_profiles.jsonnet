@@ -8,6 +8,9 @@ gcmd.concept({
   created: "2017-04-20",
   modified: "2017-04-21 13:32:12.0",
   reference: "ASDC DAAC",
-  definition: "Concentration term is based on retrieval of Molecules/cm3 also known as the water vapor number density.",
+  definition: |||-
+    Concentration term is based on retrieval of Molecules/cm3 also known as the water vapor number
+    density.
+  |||,
   broader: ["acc824e7-8eea-4e7d-aa3d-757cda7e6ec9"],
 })

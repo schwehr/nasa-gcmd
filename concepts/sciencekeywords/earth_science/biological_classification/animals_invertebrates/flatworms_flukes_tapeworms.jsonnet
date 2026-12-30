@@ -6,6 +6,9 @@ gcmd.concept({
   scheme: "sciencekeywords",
   pref_label: "FLATWORMS/FLUKES/TAPEWORMS",
   reference: "Burn, David M. Animal World.  1980.  Octopus Books Ltd. London.",
-  definition: "Flatworms have a dorsoventrally flattened, simple triploblastic body lackinga coelom, anus and blood vascular system.",
+  definition: |||-
+    Flatworms have a dorsoventrally flattened, simple triploblastic body lackinga coelom, anus and
+    blood vascular system.
+  |||,
   broader: ["abc6f016-d1f0-4725-b847-639de054d13f"],
 })

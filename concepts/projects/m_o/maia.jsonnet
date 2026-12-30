@@ -8,7 +8,11 @@ gcmd.concept({
   created: "2020-08-26",
   modified: "2020-08-26 07:47:44.0",
   reference: "https://maia.jpl.nasa.gov/",
-  definition: "The Multi-Angle Imager for Aerosols (MAIA) represents the first time NASA has partnered with epidemiologists and health organizations to use space-based data to study human health and improve lives.",
+  definition: |||-
+    The Multi-Angle Imager for Aerosols (MAIA) represents the first time NASA has partnered with
+    epidemiologists and health organizations to use space-based data to study human health and
+    improve lives.
+  |||,
   broader: ["a31c2828-9b6d-44e9-b6ad-7ae81030f322"],
   alt_labels: [
     {

@@ -7,6 +7,9 @@ gcmd.concept({
   pref_label: "PRIAPULANS",
   modified: "2017-03-13 14:18:41.0",
   reference: "speciesidentification.org",
-  definition: "Phylum Priapulida. Commonly called Penis Worms are gonochoristic burrowing marine vermiform pseudocoelomate animals with spines around the mouth",
+  definition: |||-
+    Phylum Priapulida. Commonly called Penis Worms are gonochoristic burrowing marine vermiform
+    pseudocoelomate animals with spines around the mouth
+  |||,
   broader: ["abc6f016-d1f0-4725-b847-639de054d13f"],
 })

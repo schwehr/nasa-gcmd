@@ -8,6 +8,8 @@ gcmd.concept({
   created: "2012-06-27",
   modified: "2012-07-03 08:55:57.0",
   reference: "The Dictionary of Human Geography",
-  definition: "An area outside of cities and major towns. Also pertaining to less-populated, non-urban areas.",
+  definition: |||-
+    An area outside of cities and major towns. Also pertaining to less-populated, non-urban areas.
+  |||,
   broader: ["fee25cad-7ffe-4ee2-a6f2-8116b8a0a707"],
 })
